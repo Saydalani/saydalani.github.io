@@ -80,8 +80,9 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 </header>
 
 <style>
-.hero{position:relative;color:#fbf8f4;background:linear-gradient(180deg,#1b2048 0%,#283270 48%,#3d3f86 78%,#57438a 100%);padding:calc(14px + env(safe-area-inset-top)) 0 40px;overflow:hidden;isolation:isolate}
-.hart{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero{position:relative;color:#fbf8f4;background:linear-gradient(165deg,#1d2350 0%,#27316c 55%,#323f83 100%);padding:calc(14px + env(safe-area-inset-top)) 0 40px;overflow:hidden;isolation:isolate}
+.hero::before,.feat::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--pat) 0 0/200px 200px;-webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 42%,#0006,#000 75%);mask-image:radial-gradient(ellipse 70% 55% at 50% 42%,#0006,#000 75%)}
+.feat::before{background-size:170px 170px;opacity:.9;-webkit-mask-image:none;mask-image:none}
 @media(min-width:900px){.hero{border-radius:0 0 34px 34px}}
 .htop{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .htop .ib{background:#ffffff14;border-color:#ffffff2e;color:#fdfbf8}
@@ -106,7 +107,7 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 .ci svg{width:25px;height:25px}.ci.a{background:var(--accs);color:var(--acc)}
 .lbl{margin-top:34px;color:var(--mute);font-size:13.5px;letter-spacing:.12em}
 .hd2{font:700 clamp(28px,6.5vw,38px)/1.65 var(--disp);margin-top:0}
-.feat{position:relative;margin-top:16px;padding:22px;border-radius:30px;color:#fdfbf8;background:linear-gradient(125deg,#232b5e 0%,#34407e 60%,#50438a 100%);display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;text-decoration:none;box-shadow:0 12px 30px #2b38702e;overflow:hidden;isolation:isolate}
+.feat{position:relative;margin-top:16px;padding:22px;border-radius:30px;color:#fdfbf8;background:linear-gradient(125deg,#222a5c 0%,#2f3b7a 100%);display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;text-decoration:none;box-shadow:0 12px 30px #2b38702e;overflow:hidden;isolation:isolate}
 .feat .ci{width:64px;height:64px;background:#ffffff12;color:#f0b89d;border:1.5px solid #f0b89d88}
 .feat h3{font:700 28px/1.6 var(--disp)}
 .feat p{margin:0;color:#d9dcf0;font-size:15px}
@@ -133,7 +134,7 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 </style>
 <main>
 <section class="view" id="v-home">
-  <div class="hero"><svg class="hart" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g id="stars" fill="#fff"></g><path d="M0 285C140 250 260 262 380 280C520 300 610 240 760 238C900 236 1000 282 1200 262V420H0Z" fill="#f0b89d" fill-opacity=".07"/><path d="M0 330C160 300 300 312 430 330C580 352 700 292 860 300C1000 307 1100 338 1200 320V420H0Z" fill="#f0b89d" fill-opacity=".09"/><path d="M0 382C200 352 380 360 560 378C760 398 900 352 1200 368V420H0Z" fill="#f0b89d" fill-opacity=".12"/><path d="M430 330C580 352 700 292 860 300C1000 307 1100 338 1200 320" fill="none" stroke="#f6d2bf" stroke-opacity=".3" stroke-width="1.2"/><path d="M380 280C520 300 610 240 760 238C900 236 1000 282 1200 262" fill="none" stroke="#f6d2bf" stroke-opacity=".18" stroke-width="1"/></svg>
+  <div class="hero">
     <div class="wrap">
       <div class="htop"><span class="hlogo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#ffffff1f"/><g transform="rotate(-40 20 21)"><rect x="8.5" y="16" width="23" height="10" rx="5" fill="#fdfbf8"/><path d="M20 16h6.5a5 5 0 0 1 0 10H20z" fill="#e3a68a"/></g></svg><span data-t="app">صيدلاني</span></span><button class="ib tx" type="button" data-act="lang" data-lang>EN</button></div>
       <div class="hin">
@@ -375,9 +376,23 @@ const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-/* night sky over Wadi Rum: a few faint stars above the dunes */
-{const g=document.getElementById('stars');let x=7,h='';const rnd=()=>(x=(x*16807)%2147483647)/2147483647;
-for(let i=0;i<46;i++){const cx=rnd()*1200,cy=rnd()*230,r=.6+rnd()*.9,o=.18+rnd()*.45;h+=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(2)}" opacity="${o.toFixed(2)}"/>`}g.innerHTML=h}
+/* pharmacy line pattern: capsules, tablets, molecules and the pharmacy cross */
+{const W='#ffffff',A='#f0b89d';
+const t=`<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4">
+<g stroke="${W}" stroke-opacity=".11">
+<g transform="translate(42 44) rotate(-35)"><rect x="-17" y="-7.5" width="34" height="15" rx="7.5"/><path d="M0-7.5v15"/></g>
+<g transform="translate(150 38)"><circle r="10.5"/><path d="M-7.4 0h14.8"/></g>
+<g transform="translate(118 118)"><path d="M0-13 11.3-6.5v13L0 13-11.3 6.5v-13Z"/><path d="M11.3-6.5 23-13M23-13l11.3 6.5v13L23 13 11.3 6.5"/><circle cx="0" cy="0" r="6"/></g>
+<g transform="translate(176 160) rotate(28)"><rect x="-11" y="-6" width="22" height="12" rx="6"/></g>
+<g transform="translate(70 170) rotate(15)"><rect x="-15" y="-6.5" width="30" height="13" rx="6.5"/><path d="M0-6.5v13"/></g>
+</g>
+<g stroke="${A}" stroke-opacity=".16">
+<path d="M40 118h8v-8h8v8h8v8h-8v8h-8v-8h-8z"/>
+<g transform="translate(96 30)"><circle r="2.2"/><path d="M2 1.2 12 7"/><circle cx="14" cy="8.2" r="2.2"/></g>
+<g transform="translate(178 96)"><ellipse rx="9" ry="6"/></g>
+<g transform="translate(18 82)"><circle r="1.6"/></g>
+</g></svg>`;
+document.documentElement.style.setProperty('--pat',`url("data:image/svg+xml,${encodeURIComponent(t)}")`)}
 
 
 const T={ar:{
@@ -567,7 +582,7 @@ function renderHome(){
   const qt=[['#search','search','qDrugs'],['#check','flask','qCheck'],['#compare','cols','qCompare'],['#bashir','hosp','qBashir']];
   $('#home').innerHTML=`<div class="qt">${qt.map(([h,i,k],n)=>`<a class="card" style="--i:${n}" href="${h}"><span class="ci">${ico(i)}</span>${t(k)}</a>`).join('')}</div>
   <div class="lbl">${t('tools')}</div><h2 class="hd2">${t('toolsH')}</h2>
-  <a class="feat" href="#bashir"><svg class="hart" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150C120 128 220 136 330 152C440 168 520 126 600 134V200H0Z" fill="#f0b89d" fill-opacity=".10"/><path d="M0 176C150 160 300 166 420 178C500 186 560 172 600 168V200H0Z" fill="#f0b89d" fill-opacity=".12"/></svg><span class="ci">${ico('hosp')}</span><div><h3>${t('featT')}</h3><p>${t('featP')}</p><span class="go">${t('explore')} ${ico('arrow')}</span></div></a>
+  <a class="feat" href="#bashir"><span class="ci">${ico('hosp')}</span><div><h3>${t('featT')}</h3><p>${t('featP')}</p><span class="go">${t('explore')} ${ico('arrow')}</span></div></a>
   <div class="g2">
     <a class="card tile wide" style="--i:0" href="#browse"><span class="ci">${ico('grid')}</span><b>${t('tBrowse')}</b><span>${t('dBrowse')}</span></a>
     <a class="card tile" style="--i:1" href="#compare"><span class="ci">${ico('cols')}</span><b>${t('tCompare')}</b><span>${t('dCompare')}</span></a>
