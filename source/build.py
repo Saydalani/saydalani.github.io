@@ -4,6 +4,10 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from src_generics import GEN
 from src_bashir import BASHIR
 from src_mono import MONO
+import glob as _glob, importlib as _il
+_HERE = pathlib.Path(__file__).resolve().parent
+_BATCH = sorted(_glob.glob(str(_HERE/'mono_b*.py')))
+for _f in _BATCH: MONO += '\n' + _il.import_module(pathlib.Path(_f).stem).EN
 from src_products import PROD, PAIRS
 
 def rows(txt):
@@ -236,6 +240,7 @@ print('csv rows', len(rows_out))
 # ---------- Arabic ----------
 from src_classes_ar import CLS_AR
 from src_mono_ar import MONO_AR
+for _f in _BATCH: MONO_AR += '\n' + _il.import_module(pathlib.Path(_f).stem).AR
 from src_pairs_ar import PAIRS_AR
 def parse_mono(txt):
     res={}
@@ -321,3 +326,4 @@ data = dict(v='2026-12-15', g=gens, p=P, b=B, x=X)
 out = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 open(OUT/'data.json', 'w', encoding='utf-8').write(out)
 print('data bytes', len(out.encode()))
+print('monographs', sum(1 for g in gens if 'm' in g), '/', len(gens), 'missing:', [g['id'] for g in gens if 'm' not in g][:8])
