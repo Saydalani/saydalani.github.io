@@ -1,0 +1,413 @@
+﻿variant_id,brand,strength,form
+panadol-500mg-tab,Panadol,500 mg,Tablets
+perfalgan-1g-100ml-inj,Perfalgan,1 g/100 mL,Solution for infusion
+norgesic-35-450mg-tab,Norgesic,35/450 mg,Tablets
+norvasc-5mg-tab,Norvasc,5 mg,Tablets
+norvasc-10mg-tab,Norvasc,10 mg,Tablets
+exforge-5-80mg-tab,Exforge,5/80 mg,Film-coated tablets
+exforge-5-160mg-tab,Exforge,5/160 mg,Film-coated tablets
+exforge-10-160mg-tab,Exforge,10/160 mg,Film-coated tablets
+caduet-5-10mg-tab,Caduet,5/10 mg,Film-coated tablets
+caduet-10-10mg-tab,Caduet,10/10 mg,Film-coated tablets
+lipitor-10mg-tab,Lipitor,10 mg,Film-coated tablets
+lipitor-20mg-tab,Lipitor,20 mg,Film-coated tablets
+lipitor-40mg-tab,Lipitor,40 mg,Film-coated tablets
+lipitor-80mg-tab,Lipitor,80 mg,Film-coated tablets
+concor-2_5mg-tab,Concor,2.5 mg,Film-coated tablets
+concor-5mg-tab,Concor,5 mg,Film-coated tablets
+concor-10mg-tab,Concor,10 mg,Film-coated tablets
+lasix-40mg-tab,Lasix,40 mg,Tablets
+lasix-20mg-2ml-inj,Lasix,20 mg/2 mL,Injection
+aldactone-25mg-tab,Aldactone,25 mg,Film-coated tablets
+aldactone-50mg-tab,Aldactone,50 mg,Film-coated tablets
+aldactone-100mg-tab,Aldactone,100 mg,Film-coated tablets
+renitec-5mg-tab,Renitec,5 mg,Tablets
+renitec-10mg-tab,Renitec,10 mg,Tablets
+renitec-20mg-tab,Renitec,20 mg,Tablets
+coumadin-1mg-tab,Coumadin,1 mg,Tablets
+coumadin-3mg-tab,Coumadin,3 mg,Tablets
+coumadin-5mg-tab,Coumadin,5 mg,Tablets
+xarelto-2_5mg-tab,Xarelto,2.5 mg,Film-coated tablets
+xarelto-10mg-tab,Xarelto,10 mg,Film-coated tablets
+xarelto-15mg-tab,Xarelto,15 mg,Film-coated tablets
+xarelto-20mg-tab,Xarelto,20 mg,Film-coated tablets
+pradaxa-75mg-cap,Pradaxa,75 mg,Hard capsules
+pradaxa-110mg-cap,Pradaxa,110 mg,Hard capsules
+pradaxa-150mg-cap,Pradaxa,150 mg,Hard capsules
+plavix-75mg-tab,Plavix,75 mg,Film-coated tablets
+brilinta-90mg-tab,Brilinta,90 mg,Film-coated tablets
+lanoxin-0_25mg-tab,Lanoxin,0.25 mg,Tablets
+lanoxin-0_5mg-2ml-inj,Lanoxin,0.5 mg/2 mL,Injection
+cordarone-200mg-tab,Cordarone,200 mg,Tablets
+cordarone-150mg-3ml-inj,Cordarone,150 mg/3 mL,Injection
+glucophage-500mg-tab,Glucophage,500 mg,Film-coated tablets
+glucophage-850mg-tab,Glucophage,850 mg,Film-coated tablets
+glucophage-1000mg-tab,Glucophage,1000 mg,Film-coated tablets
+lantus-100units-ml-inj,Lantus,100 units/mL,Pre-filled pen
+toujeo-300units-ml-inj,Toujeo,300 units/mL,Pre-filled pen
+diamicron-mr-30mg-tab,Diamicron MR,30 mg,Modified-release tablets
+diamicron-mr-60mg-tab,Diamicron MR,60 mg,Modified-release tablets
+amaryl-1mg-tab,Amaryl,1 mg,Tablets
+amaryl-2mg-tab,Amaryl,2 mg,Tablets
+amaryl-3mg-tab,Amaryl,3 mg,Tablets
+amaryl-4mg-tab,Amaryl,4 mg,Tablets
+daonil-5mg-tab,Daonil,5 mg,Tablets
+euthyrox-25mcg-tab,Euthyrox,25 mcg,Tablets
+euthyrox-50mcg-tab,Euthyrox,50 mcg,Tablets
+euthyrox-75mcg-tab,Euthyrox,75 mcg,Tablets
+euthyrox-100mcg-tab,Euthyrox,100 mcg,Tablets
+euthyrox-125mcg-tab,Euthyrox,125 mcg,Tablets
+euthyrox-150mcg-tab,Euthyrox,150 mcg,Tablets
+losec-20mg-cap,Losec,20 mg,Gastro-resistant capsules
+losec-40mg-inj,Losec,40 mg,Powder for injection
+nexium-20mg-tab,Nexium,20 mg,Gastro-resistant tablets
+nexium-40mg-tab,Nexium,40 mg,Gastro-resistant tablets
+nexium-40mg-inj,Nexium,40 mg,Powder for injection
+primperan-10mg-tab,Primperan,10 mg,Tablets
+primperan-10mg-2ml-inj,Primperan,10 mg/2 mL,Injection
+duphalac-3_3g-5ml-syr,Duphalac,3.335 g/5 mL (667 g/L),Oral solution
+rocephin-500mg-inj,Rocephin,500 mg,Powder for injection
+rocephin-1g-inj,Rocephin,1 g,Powder for injection
+rocephin-2g-inj,Rocephin,2 g,Powder for injection
+meronem-500mg-inj,Meronem,500 mg,Powder for injection
+meronem-1g-inj,Meronem,1 g,Powder for injection
+tazocin-4_5g-inj,Tazocin,4.5 g,Powder for infusion
+ciprobay-250mg-tab,Ciprobay,250 mg,Film-coated tablets
+ciprobay-500mg-tab,Ciprobay,500 mg,Film-coated tablets
+ciprobay-400mg-200ml-inj,Ciprobay,400 mg/200 mL,Solution for infusion
+clexane-20mg-0_2ml-inj,Clexane,20 mg/0.2 mL,Pre-filled syringe
+clexane-40mg-0_4ml-inj,Clexane,40 mg/0.4 mL,Pre-filled syringe
+clexane-60mg-0_6ml-inj,Clexane,60 mg/0.6 mL,Pre-filled syringe
+clexane-80mg-0_8ml-inj,Clexane,80 mg/0.8 mL,Pre-filled syringe
+clexane-100mg-1ml-inj,Clexane,100 mg/1 mL,Pre-filled syringe
+ventolin-100mcg-dose-inh,Ventolin,100 mcg/dose,Pressurised inhaler
+ventolin-2_5mg-2_5ml-inh,Ventolin,2.5 mg/2.5 mL,Nebules
+symbicort-turbuhaler-160-4_5mcg-inh,Symbicort Turbuhaler,160/4.5 mcg,Inhalation powder (Turbuhaler)
+symbicort-turbuhaler-80-4_5mcg-inh,Symbicort Turbuhaler,80/4.5 mcg,Inhalation powder (Turbuhaler)
+foracort-rotacaps-100-6mcg-inh,Foracort Rotacaps,100/6 mcg,Inhalation capsules
+foracort-rotacaps-200-6mcg-inh,Foracort Rotacaps,200/6 mcg,Inhalation capsules
+foracort-rotacaps-400-6mcg-inh,Foracort Rotacaps,400/6 mcg,Inhalation capsules
+keppra-500mg-tab,Keppra,500 mg,Film-coated tablets
+keppra-500mg-5ml-inj,Keppra,500 mg/5 mL,Concentrate for infusion
+dormicum-5mg-5ml-inj,Dormicum,5 mg/5 mL,Injection
+dormicum-15mg-3ml-inj,Dormicum,15 mg/3 mL,Injection
+augmentin-625mg-tab,Augmentin,625 mg,Film-coated tablets
+augmentin-1g-tab,Augmentin,1 g,Film-coated tablets
+augmentin-457mg-5ml-syr,Augmentin,457 mg/5 mL,Powder for oral suspension
+augmentin-1_2g-inj,Augmentin,1.2 g,Powder for injection
+amoclan-625mg-tab,Amoclan,625 mg,Tablets
+amoclan-1g-tab,Amoclan,1 g,Tablets
+amoclan-457mg-5ml-syr,Amoclan,457 mg/5 mL,Powder for oral suspension
+amoclan-312mg-5ml-syr,Amoclan,312.5 mg/5 mL,Powder for oral suspension
+diovan-80mg-tab,Diovan,80 mg,Film-coated tablets
+diovan-160mg-tab,Diovan,160 mg,Film-coated tablets
+diovan-320mg-tab,Diovan,320 mg,Film-coated tablets
+co-diovan-80-12_5mg-tab,Co-Diovan,80/12.5 mg,Film-coated tablets
+co-diovan-160-12_5mg-tab,Co-Diovan,160/12.5 mg,Film-coated tablets
+co-diovan-160-25mg-tab,Co-Diovan,160/25 mg,Film-coated tablets
+entresto-24-26mg-tab,Entresto,24/26 mg,Film-coated tablets
+entresto-49-51mg-tab,Entresto,49/51 mg,Film-coated tablets
+entresto-97-103mg-tab,Entresto,97/103 mg,Film-coated tablets
+atacand-8mg-tab,Atacand,8 mg,Tablets
+atacand-16mg-tab,Atacand,16 mg,Tablets
+atacand-32mg-tab,Atacand,32 mg,Tablets
+capoten-25mg-tab,Capoten,25 mg,Tablets
+capoten-50mg-tab,Capoten,50 mg,Tablets
+moduretic-5-50mg-tab,Moduretic,5/50 mg,Tablets
+natrilix-sr-1_5mg-tab,Natrilix SR,1.5 mg,Prolonged-release tablets
+tenormin-50mg-tab,Tenormin,50 mg,Film-coated tablets
+tenormin-100mg-tab,Tenormin,100 mg,Film-coated tablets
+dilatrend-6_25mg-tab,Dilatrend,6.25 mg,Tablets
+dilatrend-12_5mg-tab,Dilatrend,12.5 mg,Tablets
+dilatrend-25mg-tab,Dilatrend,25 mg,Tablets
+betaloc-100mg-tab,Betaloc,100 mg,Tablets
+betaloc-5mg-5ml-inj,Betaloc,5 mg/5 mL (1 mg/mL),Injection
+nebilet-5mg-tab,Nebilet,5 mg,Tablets
+inderal-10mg-tab,Inderal,10 mg,Tablets
+inderal-40mg-tab,Inderal,40 mg,Tablets
+procoralan-5mg-tab,Procoralan,5 mg,Film-coated tablets
+procoralan-7_5mg-tab,Procoralan,7.5 mg,Film-coated tablets
+vastarel-mr-35mg-tab,Vastarel MR,35 mg,Modified-release tablets
+adalat-20mg-tab,Adalat,20 mg,Prolonged-release tablets (Retard)
+adalat-30mg-tab,Adalat,30 mg,Prolonged-release tablets (LA)
+adalat-60mg-tab,Adalat,60 mg,Prolonged-release tablets (LA)
+isoptin-40mg-tab,Isoptin,40 mg,Film-coated tablets
+isoptin-80mg-tab,Isoptin,80 mg,Film-coated tablets
+isoptin-240mg-tab,Isoptin,240 mg,Sustained-release tablets
+imdur-60mg-tab,Imdur,60 mg,Extended-release tablets
+persantin-75mg-tab,Persantin,75 mg,Coated tablets
+aldomet-250mg-tab,Aldomet,250 mg,Film-coated tablets
+physiotens-0_2mg-tab,Physiotens,0.2 mg,Film-coated tablets
+physiotens-0_4mg-tab,Physiotens,0.4 mg,Film-coated tablets
+cardura-2mg-tab,Cardura,2 mg,Tablets
+cardura-4mg-tab,Cardura,4 mg,Tablets
+lescol-xl-80mg-tab,Lescol XL,80 mg,Prolonged-release tablets
+lipanthyl-200mg-cap,Lipanthyl,200 mg,Capsules
+galvus-50mg-tab,Galvus,50 mg,Tablets
+trajenta-5mg-tab,Trajenta,5 mg,Film-coated tablets
+jardiance-10mg-tab,Jardiance,10 mg,Film-coated tablets
+jardiance-25mg-tab,Jardiance,25 mg,Film-coated tablets
+forxiga-10mg-tab,Forxiga,10 mg,Film-coated tablets
+novorapid-100units-ml-inj,NovoRapid,100 units/mL,Pre-filled pen
+actrapid-100units-ml-inj,Actrapid,100 units/mL,Vial
+mixtard-30-100units-ml-inj,Mixtard 30,100 units/mL,Vial
+novomix-30-100units-ml-inj,NovoMix 30,100 units/mL,Pre-filled pen
+tresiba-100units-ml-inj,Tresiba,100 units/mL,Pre-filled pen
+mimpara-30mg-tab,Mimpara,30 mg,Film-coated tablets
+mimpara-60mg-tab,Mimpara,60 mg,Film-coated tablets
+one-alpha-0_25mcg-cap,One-Alpha,0.25 mcg,Soft capsules
+one-alpha-1mcg-cap,One-Alpha,1 mcg,Soft capsules
+creon-10000units-cap,Creon,10000 units,Gastro-resistant capsules
+creon-25000units-cap,Creon,25000 units,Gastro-resistant capsules
+hepa-merz-3g-sach,Hepa-Merz,3 g,Granules in sachets
+hepa-merz-5g-10ml-inj,Hepa-Merz,5 g/10 mL,Concentrate for infusion
+ursofalk-250mg-cap,Ursofalk,250 mg,Capsules
+duspatalin-135mg-tab,Duspatalin,135 mg,Tablets
+duspatalin-200mg-cap,Duspatalin,200 mg,Prolonged-release capsules
+motilium-10mg-tab,Motilium,10 mg,Film-coated tablets
+buscopan-10mg-tab,Buscopan,10 mg,Coated tablets
+buscopan-20mg-ml-inj,Buscopan,20 mg/mL,Injection
+dulcolax-5mg-tab,Dulcolax,5 mg,Gastro-resistant tablets
+dulcolax-10mg-supp,Dulcolax,10 mg,Suppositories
+pentasa-500mg-tab,Pentasa,500 mg,Prolonged-release tablets
+pentasa-1g-tab,Pentasa,1 g,Prolonged-release tablets
+pentasa-1g-supp,Pentasa,1 g,Suppositories
+salazopyrin-500mg-tab,Salazopyrin,500 mg,Tablets
+zofran-8mg-tab,Zofran,8 mg,Film-coated tablets
+zofran-4mg-2ml-inj,Zofran,4 mg/2 mL,Injection
+zofran-8mg-4ml-inj,Zofran,8 mg/4 mL,Injection
+sandostatin-0_05mg-ml-inj,Sandostatin,0.05 mg/mL,Injection
+sandostatin-0_1mg-ml-inj,Sandostatin,0.1 mg/mL,Injection
+zinnat-250mg-tab,Zinnat,250 mg,Film-coated tablets
+zinnat-500mg-tab,Zinnat,500 mg,Film-coated tablets
+zinacef-750mg-inj,Zinacef,750 mg,Powder for injection
+zinacef-1_5g-inj,Zinacef,1.5 g,Powder for injection
+klacid-250mg-tab,Klacid,250 mg,Film-coated tablets
+klacid-500mg-tab,Klacid,500 mg,Film-coated tablets
+zithromax-250mg-cap,Zithromax,250 mg,Capsules
+zithromax-500mg-tab,Zithromax,500 mg,Film-coated tablets
+zithromax-200mg-5ml-syr,Zithromax,200 mg/5 mL,Powder for oral suspension
+dalacin-c-150mg-cap,Dalacin C,150 mg,Capsules
+dalacin-c-300mg-cap,Dalacin C,300 mg,Capsules
+dalacin-c-300mg-2ml-inj,Dalacin C,300 mg/2 mL,Injection
+vibramycin-100mg-cap,Vibramycin,100 mg,Capsules
+tavanic-500mg-tab,Tavanic,500 mg,Film-coated tablets
+tavanic-500mg-100ml-inj,Tavanic,500 mg/100 mL,Solution for infusion
+flagyl-250mg-tab,Flagyl,250 mg,Tablets
+flagyl-500mg-tab,Flagyl,500 mg,Tablets
+flagyl-500mg-100ml-inj,Flagyl,500 mg/100 mL,Solution for infusion
+bactrim-400-80mg-tab,Bactrim,400/80 mg,Tablets
+diflucan-150mg-cap,Diflucan,150 mg,Capsules
+diflucan-200mg-100ml-inj,Diflucan,200 mg/100 mL,Solution for infusion
+vfend-50mg-tab,Vfend,50 mg,Film-coated tablets
+vfend-200mg-tab,Vfend,200 mg,Film-coated tablets
+vfend-200mg-inj,Vfend,200 mg,Powder for infusion
+cresemba-100mg-cap,Cresemba,100 mg,Hard capsules
+cresemba-200mg-inj,Cresemba,200 mg,Powder for infusion
+zovirax-200mg-tab,Zovirax,200 mg,Tablets
+zovirax-400mg-tab,Zovirax,400 mg,Tablets
+zovirax-800mg-tab,Zovirax,800 mg,Tablets
+zovirax-250mg-inj,Zovirax,250 mg,Powder for infusion
+zovirax-5pct-top,Zovirax,5%,Cream
+valcyte-450mg-tab,Valcyte,450 mg,Film-coated tablets
+tamiflu-75mg-cap,Tamiflu,75 mg,Hard capsules
+fluvir-75mg-cap,Fluvir,75 mg,Hard capsules
+baraclude-0_5mg-tab,Baraclude,0.5 mg,Film-coated tablets
+baraclude-1mg-tab,Baraclude,1 mg,Film-coated tablets
+zeffix-100mg-tab,Zeffix,100 mg,Film-coated tablets
+vemlidy-25mg-tab,Vemlidy,25 mg,Film-coated tablets
+rifadin-150mg-cap,Rifadin,150 mg,Capsules
+rifadin-300mg-cap,Rifadin,300 mg,Capsules
+veklury-100mg-inj,Veklury,100 mg,Powder for infusion
+maxipime-1g-inj,Maxipime,1 g,Powder for injection
+maxipime-2g-inj,Maxipime,2 g,Powder for injection
+claforan-1g-inj,Claforan,1 g,Powder for injection
+fortum-1g-inj,Fortum,1 g,Powder for injection
+fortum-2g-inj,Fortum,2 g,Powder for injection
+tienam-500-500mg-inj,Tienam,500/500 mg,Powder for infusion
+invanz-1g-inj,Invanz,1 g,Powder for infusion
+zerbaxa-1g-0_5g-inj,Zerbaxa,1 g/0.5 g,Powder for infusion
+zavicefta-2g-0_5g-inj,Zavicefta,2 g/0.5 g,Powder for infusion
+targocid-200mg-inj,Targocid,200 mg,Powder for injection
+targocid-400mg-inj,Targocid,400 mg,Powder for injection
+tygacil-50mg-inj,Tygacil,50 mg,Powder for infusion
+zyvox-600mg-tab,Zyvox,600 mg,Film-coated tablets
+zyvox-600mg-300ml-inj,Zyvox,600 mg/300 mL,Solution for infusion
+cancidas-50mg-inj,Cancidas,50 mg,Powder for infusion
+cancidas-70mg-inj,Cancidas,70 mg,Powder for infusion
+mycamine-50mg-inj,Mycamine,50 mg,Powder for infusion
+mycamine-100mg-inj,Mycamine,100 mg,Powder for infusion
+ecalta-100mg-inj,Ecalta,100 mg,Powder for infusion
+ambisome-50mg-inj,AmBisome,50 mg,Powder for infusion
+engerix-b-20mcg-1ml-inj,Engerix-B,20 mcg/1 mL,Suspension for injection (vial or pre-filled syringe)
+imuran-50mg-tab,Imuran,50 mg,Film-coated tablets
+cellcept-500mg-tab,CellCept,500 mg,Film-coated tablets
+myfortic-180mg-tab,Myfortic,180 mg,Gastro-resistant tablets
+myfortic-360mg-tab,Myfortic,360 mg,Gastro-resistant tablets
+prograf-0_5mg-cap,Prograf,0.5 mg,Hard capsules
+prograf-1mg-cap,Prograf,1 mg,Hard capsules
+prograf-5mg-cap,Prograf,5 mg,Hard capsules
+advagraf-0_5mg-cap,Advagraf,0.5 mg,Prolonged-release capsules
+advagraf-1mg-cap,Advagraf,1 mg,Prolonged-release capsules
+advagraf-3mg-cap,Advagraf,3 mg,Prolonged-release capsules
+advagraf-5mg-cap,Advagraf,5 mg,Prolonged-release capsules
+sandimmun-neoral-25mg-cap,Sandimmun Neoral,25 mg,Soft capsules
+sandimmun-neoral-50mg-cap,Sandimmun Neoral,50 mg,Soft capsules
+sandimmun-neoral-100mg-cap,Sandimmun Neoral,100 mg,Soft capsules
+rapamune-1mg-tab,Rapamune,1 mg,Coated tablets
+thymoglobulin-25mg-inj,Thymoglobulin,25 mg,Powder for infusion
+revolade-25mg-tab,Revolade,25 mg,Film-coated tablets
+revolade-50mg-tab,Revolade,50 mg,Film-coated tablets
+hydrea-500mg-cap,Hydrea,500 mg,Capsules
+tegretol-200mg-tab,Tegretol,200 mg,Tablets
+tegretol-200mgcr-tab,Tegretol,200 mg CR,Prolonged-release tablets
+tegretol-400mgcr-tab,Tegretol,400 mg CR,Prolonged-release tablets
+depakine-200mg-tab,Depakine,200 mg,Gastro-resistant tablets
+depakine-500mg-tab,Depakine,500 mg,Gastro-resistant tablets
+depakine-400mg-inj,Depakine,400 mg,Powder for injection
+depakine-chrono-500mg-tab,Depakine Chrono,500 mg,Prolonged-release tablets
+lamictal-25mg-tab,Lamictal,25 mg,Tablets
+lamictal-50mg-tab,Lamictal,50 mg,Tablets
+lamictal-100mg-tab,Lamictal,100 mg,Tablets
+topamax-25mg-tab,Topamax,25 mg,Film-coated tablets
+topamax-50mg-tab,Topamax,50 mg,Film-coated tablets
+topamax-100mg-tab,Topamax,100 mg,Film-coated tablets
+neurontin-300mg-cap,Neurontin,300 mg,Capsules
+neurontin-400mg-cap,Neurontin,400 mg,Capsules
+neurontin-600mg-tab,Neurontin,600 mg,Film-coated tablets
+rivotril-0_5mg-tab,Rivotril,0.5 mg,Tablets
+rivotril-2mg-tab,Rivotril,2 mg,Tablets
+valium-10mg-2ml-inj,Valium,10 mg/2 mL,Injection
+epanutin-100mg-cap,Epanutin,100 mg,Capsules
+epanutin-250mg-5ml-inj,Epanutin,250 mg/5 mL,Injection
+haldol-5mg-tab,Haldol,5 mg,Tablets
+haldol-5mg-ml-inj,Haldol,5 mg/mL,Injection
+saroten-10mg-tab,Saroten,10 mg,Film-coated tablets
+saroten-25mg-tab,Saroten,25 mg,Film-coated tablets
+sinemet-25-250mg-tab,Sinemet,25/250 mg,Tablets
+pk-merz-100mg-tab,PK-Merz,100 mg,Film-coated tablets
+stugeron-forte-75mg-cap,Stugeron Forte,75 mg,Capsules
+nimotop-30mg-tab,Nimotop,30 mg,Film-coated tablets
+ketalar-50mg-ml-inj,Ketalar,50 mg/mL,Injection
+anexate-0_5mg-5ml-inj,Anexate,0.5 mg/5 mL,Injection
+clenil-modulite-50mcg-dose-inh,Clenil Modulite,50 mcg/dose,Pressurised inhaler
+clenil-modulite-100mcg-dose-inh,Clenil Modulite,100 mcg/dose,Pressurised inhaler
+clenil-modulite-250mcg-dose-inh,Clenil Modulite,250 mcg/dose,Pressurised inhaler
+pulmicort-respules-0_25mg-ml-inh,Pulmicort Respules,0.25 mg/mL,Nebuliser suspension
+pulmicort-respules-0_5mg-ml-inh,Pulmicort Respules,0.5 mg/mL,Nebuliser suspension
+foradil-12mcg-inh,Foradil,12 mcg,Inhalation capsules
+seretide-diskus-50-100mcg-inh,Seretide Diskus,50/100 mcg,Inhalation powder (Diskus)
+seretide-diskus-50-250mcg-inh,Seretide Diskus,50/250 mcg,Inhalation powder (Diskus)
+seretide-diskus-50-500mcg-inh,Seretide Diskus,50/500 mcg,Inhalation powder (Diskus)
+combivent-udv-0_5-2_5mgper2_5ml-inh,Combivent UDV,0.5/2.5 mg per 2.5 mL,Nebuliser solution
+berodual-20-50mcg-dose-inh,Berodual,20/50 mcg/dose,Pressurised inhaler
+fucidin-2pct-top,Fucidin,2%,Cream
+fucidin-2pct-top-2,Fucidin,2%,Ointment
+daktarin-2pct-top,Daktarin,2%,Cream
+daktarin-2pct-top-2,Daktarin,2%,Oral gel
+betnovate-0_1pct-top,Betnovate,0.1%,Cream
+flamazine-1pct-top,Flamazine,1%,Cream
+contractubex-gel-top,Contractubex,,Gel
+voltaren-50mg-tab,Voltaren,50 mg,Gastro-resistant tablets
+voltaren-100mg-tab,Voltaren,100 mg,Sustained-release tablets
+voltaren-75mg-3ml-inj,Voltaren,75 mg/3 mL,Injection
+voltaren-1pct-top,Voltaren,1%,Emulgel
+procto-glyvenol-400-40mg-supp,Procto-Glyvenol,400/40 mg,Suppositories
+sopa-k-std-syr,Sopa-K,312 mg/mL,Oral solution
+konakion-10mg-ml-inj,Konakion,10 mg/mL,Injection
+cyklokapron-500mg-5ml-inj,Cyklokapron,500 mg/5 mL,Injection
+neupogen-30mu-inj,Neupogen,30 MU (0.3 mg),Solution for injection
+neorecormon-2000iu-inj,NeoRecormon,2000 IU,Pre-filled syringe
+neorecormon-4000iu-inj,NeoRecormon,4000 IU,Pre-filled syringe
+aranesp-10mcg-inj,Aranesp,10 mcg,Pre-filled syringe
+aranesp-20mcg-inj,Aranesp,20 mcg,Pre-filled syringe
+aranesp-30mcg-inj,Aranesp,30 mcg,Pre-filled syringe
+aranesp-40mcg-inj,Aranesp,40 mcg,Pre-filled syringe
+aranesp-60mcg-inj,Aranesp,60 mcg,Pre-filled syringe
+aranesp-100mcg-inj,Aranesp,100 mcg,Pre-filled syringe
+aranesp-300mcg-inj,Aranesp,300 mcg,Pre-filled syringe
+desferal-500mg-inj,Desferal,500 mg,Powder for injection
+cosmofer-100mg-2ml-inj,CosmoFer,100 mg/2 mL,Injection
+innohep-4500iu-inj,Innohep,4500 IU,Pre-filled syringe
+innohep-10000iu-inj,Innohep,10000 IU,Pre-filled syringe
+innohep-14000iu-inj,Innohep,14000 IU,Pre-filled syringe
+innohep-18000iu-inj,Innohep,18000 IU,Pre-filled syringe
+innohep-20000iu-ml-inj,Innohep,20000 IU/mL,Vial
+hibor-2500iu-inj,Hibor,2500 IU,Pre-filled syringe
+hibor-3500iu-inj,Hibor,3500 IU,Pre-filled syringe
+hibor-5000iu-inj,Hibor,5000 IU,Pre-filled syringe
+hibor-7500iu-inj,Hibor,7500 IU,Pre-filled syringe
+hibor-10000iu-inj,Hibor,10000 IU,Pre-filled syringe
+adenocor-6mg-2ml-inj,Adenocor,6 mg/2 mL,Injection
+apresoline-20mg-inj,Apresoline,20 mg,Powder for injection
+solu-medrol-40mg-inj,Solu-Medrol,40 mg,Powder for injection
+solu-medrol-125mg-inj,Solu-Medrol,125 mg,Powder for injection
+solu-medrol-500mg-inj,Solu-Medrol,500 mg,Powder for injection
+solu-medrol-1g-inj,Solu-Medrol,1 g,Powder for injection
+solu-cortef-100mg-inj,Solu-Cortef,100 mg,Powder for injection
+haes-steril-6pct-inj,HAES-steril,6%,Solution for infusion
+haes-steril-10pct-inj,HAES-steril,10%,Solution for infusion
+aminoven-10pct-inj,Aminoven,10%,Solution for infusion
+omnic-0_4mg-cap,Omnic,0.4 mg,Modified-release capsules
+mestinon-60mg-tab,Mestinon,60 mg,Tablets
+jo-zyloric-100-mg-tab,Zyloric,100 mg,Tablets
+jo-zyloric-300-mg-tab,Zyloric,300 mg,Tablets
+jo-goutex-300-mg-tab,Goutex,300 mg,Tablets
+jo-penamox-500-mg-cap,Penamox,500 mg,Capsules
+jo-21st-century-c-500-500-mg-tab,21st Century C-500,500 mg,Tablets
+jo-aspirin-protect-100-mg-tab,Aspirin Protect,100 mg,Tablets
+jo-betaserc-16-mg-tab,Betaserc,16 mg,Tablets
+jo-lima-500-mg-calcium-carbonate-tab,Lima,500 mg calcium carbonate,Tablets
+jo-carbimazole-5-mg-tab,Carbimazole,5 mg,Tablets
+jo-allerfin-4-mg-tab,Allerfin,4 mg,Tablets
+jo-allerfin-10-mg-ml-inj,Allerfin,10 mg/mL,Injection
+jo-biodal-2-000-iu-tab,Biodal,"2,000 IU",Tablets
+jo-biodal-50-000-iu-tab,Biodal,"50,000 IU",Tablets
+jo-colchiqan-1-mg-tab,Colchiqan,1 mg,Tablets
+jo-dilzacard-60-mg-tab,Dilzacard,60 mg,Tablets
+jo-dilzacard-retard-90-mg-tab,Dilzacard Retard,90 mg,Tablets
+jo-dexamed-0-5-mg-tab,Dexamed,0.5 mg,Tablets
+jo-dexamed-8-mg-2-ml-inj,Dexamed,8 mg/2 mL,Injection
+jo-famodar-40-mg-tab,Famodar,40 mg,Tablets
+jo-glucofer-300-mg-ferrous-gluconate-tab,Glucofer,300 mg ferrous gluconate,Tablets
+jo-joriver-folic-acid-5-mg-tab,Joriver Folic Acid,5 mg,Tablets
+jo-monozide-25-mg-tab,Monozide,25 mg,Tablets
+jo-brufen-400-mg-tab,Brufen,400 mg,Tablets
+jo-indogesic-25-mg-cap,Indogesic,25 mg,Capsules
+jo-indogesic-50-mg-supp,Indogesic,50 mg,Suppositories
+jo-indocid-25-mg-cap,Indocid,25 mg,Capsules
+jo-isoket-5-mg-tab,Isoket,5 mg,Tablets
+jo-takepron-30-mg-cap,Takepron,30 mg,Capsules
+jo-lansazol-30-mg-cap,Lansazol,30 mg,Capsules
+jo-methotrexate-ebewe-2-5-mg-tab,Methotrexate Ebewe,2.5 mg,Tablets
+jo-prednisolone-hikma-5-mg-tab,Prednisolone Hikma,5 mg,Tablets
+jo-flatidyl-40-mg-tab,Flatidyl,40 mg,Tablets
+jo-deflat-120-mg-tab,Deflat,120 mg,Tablets
+jo-valupak-vitamin-b-complex-90-tablets-tab,Valupak Vitamin B Complex,90 tablets,Tablets
+jo-joswe-zinc-25-mg-tab,JOSWE Zinc,25 mg,Tablets
+jo-dexaliv-4-mg-tab,Dexaliv,4 mg,Tablets
+jo-amicine-500-mg-2-ml-inj,Amicine,500 mg/2 mL,Injection
+jo-pamecil-1-g-inj,Pamecil,1 g,Injection
+jo-pamecil-500-mg-inj,Pamecil,500 mg,Injection
+jo-atacure-50-mg-5-ml-inj,Atacure,50 mg/5 mL,Injection
+jo-bleocin-15-mg-inj,Bleocin,15 mg,Injection
+jo-monoclox-500-mg-inj,Monoclox,500 mg,Injection
+jo-colistin-hikma-1-million-iu-inj,Colistin Hikma,1 million IU,Injection
+jo-colistin-hikma-2-million-iu-inj,Colistin Hikma,2 million IU,Injection
+jo-dopamine-fresenius-200-mg-5-ml-inj,Dopamine Fresenius,200 mg/5 mL,Injection
+jo-dobutamine-hikma-12-5-mg-ml-inj,Dobutamine Hikma,12.5 mg/mL,Injection
+jo-gentamed-80-mg-2-ml-inj,Gentamed,80 mg/2 mL,Injection
+jo-hikma-heparin-5-000-iu-ml-5-ml-inj,Hikma Heparin,"5,000 IU/mL × 5 mL",Injection
+jo-lidocaine-kpi-2-inj,Lidocaine KPI,2%,Injection
+jo-noradrenaline-hikma-4-mg-4-ml-inj,Noradrenaline Hikma,4 mg/4 mL,Injection
+jo-recofol-10-mg-ml-inj,Recofol,10 mg/mL,Injection
+jo-voxin-500-mg-inj,Voxin,500 mg,Injection
+jo-neurobion-b1-100-mg-b6-100-mg-b12-1-mg-inj,Neurobion,B1 100 mg + B6 100 mg + B12 1 mg,Injection
+jo-lidogeed-2-top,Lidogeed,2%,Topical
+jo-avalon-avocaine-10-top,Avalon Avocaine,10%,Topical
+jo-bactazon-0-2-top,Bactazon,0.2%,Topical
+jo-dextrose-bp-psi-5-fluid,Dextrose BP – PSI,5%,IV fluid
+jo-normal-saline-0-9-fluid,Normal Saline,0.9%,IV fluid
+jo-water-for-injection-usp-5-ml-fluid,Water for Injection USP,5 mL,IV fluid
+jo-ringer-lactate-psi-500-ml-iv-infusion-fluid,Ringer Lactate – PSI,500 mL IV infusion,IV fluid
+jo-water-for-injections-bp-demo-10-ml-fluid,Water for Injections BP – DEMO,10 mL,IV fluid
