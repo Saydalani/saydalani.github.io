@@ -13,7 +13,7 @@ ci: Severe hepatic impairment or active liver disease; Hypersensitivity to parac
 prec: Chronic alcohol use, malnutrition, low body weight; Chronic liver disease; G6PD deficiency (rare haemolysis); Duplicate therapy — check all combination products (e.g., Norgesic, cold remedies)
 preg: Analgesic of choice in pregnancy at the lowest effective dose for the shortest time. Compatible with breastfeeding.
 mon: LFTs and paracetamol level after overdose; INR in patients on warfarin taking regular doses
-ix: Warfarin — regular use ≥2 g/day for several days can raise INR; Enzyme inducers (carbamazepine, phenytoin, rifampicin) and chronic alcohol — ↑ NAPQI formation; Metoclopramide speeds absorption; cholestyramine reduces it
+ix: Warfarin — regular use ≥2 g/day for several days can raise INR; Enzyme inducers (carbamazepine, phenytoin, rifampicin) and chronic alcohol — ↑ NAPQI formation; Metoclopramide speeds absorption, while cholestyramine reduces it
 pearl: Always ask about hidden paracetamol in combination products (e.g., Orphenadrine/Paracetamol on the Al-Bashir list).
 
 @amlodipine
@@ -108,12 +108,12 @@ max: 40 mg/day
 tox: No defined toxic dose. Overdose → hypotension (may be severe), bradycardia, hyperkalaemia, renal failure.
 anti: No specific antidote; IV 0.9% saline for hypotension; haemodialysis removes enalaprilat.
 ade: Dry cough (bradykinin); Dizziness; First-dose hypotension; Hyperkalaemia; Rise in creatinine; Headache
-sade: Angioedema (can occur at any time; higher risk in Black patients); AKI (bilateral renal artery stenosis, volume depletion, NSAIDs); Severe hyperkalaemia; Neutropenia/agranulocytosis (rare); Cholestatic jaundice (rare)
+sade: Angioedema (can occur at any time, higher risk in Black patients); AKI (bilateral renal artery stenosis, volume depletion, NSAIDs); Severe hyperkalaemia; Neutropenia/agranulocytosis (rare); Cholestatic jaundice (rare)
 ci: History of ACE inhibitor–associated angioedema or hereditary/idiopathic angioedema; Pregnancy (2nd and 3rd trimesters); Within 36 h of sacubitril/valsartan; Aliskiren in diabetes or eGFR <60
 prec: Volume depletion; Renal artery stenosis; Aortic stenosis; Hyperkalaemia risk; A creatinine rise up to 30% after starting is acceptable
 preg: Contraindicated — fetotoxic (oligohydramnios, renal failure, skull hypoplasia); stop as soon as pregnancy is detected. Enalapril is compatible with breastfeeding (a preferred ACE inhibitor).
 mon: BP, K⁺, creatinine/eGFR at baseline and 1–2 weeks after starting or titrating
-ix: Sacubitril/valsartan — contraindicated (angioedema; 36-h washout); Spironolactone, amiloride, KCl, trimethoprim, ARBs → hyperkalaemia; NSAIDs → ↓ effect and AKI ("triple whammy" with diuretics); Lithium ↑ levels; Diuretics → first-dose hypotension
+ix: Sacubitril/valsartan — contraindicated (angioedema, 36-h washout); Spironolactone, amiloride, KCl, trimethoprim, ARBs → hyperkalaemia; NSAIDs → ↓ effect and AKI ("triple whammy" with diuretics); Lithium ↑ levels; Diuretics → first-dose hypotension
 
 @warfarin
 frm: Tablets 1, 3, 5 mg and other strengths (often colour-coded by strength — check the product)
@@ -162,7 +162,7 @@ ci: Active pathological bleeding (peptic ulcer, intracranial haemorrhage); Sever
 prec: CYP2C19 poor metabolisers (reduced effect); Surgery or recent trauma; Concomitant anticoagulants/NSAIDs (consider PPI — pantoprazole preferred)
 preg: Use only if clearly needed (limited data). Avoid in breastfeeding where possible.
 mon: CBC; bleeding signs; features of TTP
-ix: Omeprazole/esomeprazole (CYP2C19 inhibition) ↓ activation — avoid; pantoprazole preferred; Fluconazole/voriconazole ↓ effect; Anticoagulants, NSAIDs, SSRIs ↑ bleeding; Opioids (morphine) delay absorption; Repaglinide levels ↑ (CYP2C8) — avoid
+ix: Omeprazole/esomeprazole (CYP2C19 inhibition) ↓ activation — avoid, pantoprazole preferred; Fluconazole/voriconazole ↓ effect; Anticoagulants, NSAIDs, SSRIs ↑ bleeding; Opioids (morphine) delay absorption; Repaglinide levels ↑ (CYP2C8) — avoid
 
 @aspirin
 frm: Tablets 75/81/100 mg (enteric-coated or buffered); 300–500 mg analgesic tablets
@@ -239,7 +239,7 @@ anti: Glucose. Conscious: 15–20 g fast-acting oral carbohydrate. Unconscious: 
 ade: Hypoglycaemia; Weight gain; Injection-site reactions; Lipohypertrophy
 sade: Severe hypoglycaemia; Hypokalaemia; Allergic reactions (rare); Fluid retention when combined with pioglitazone
 ci: Hypoglycaemia; Hypersensitivity to insulin glargine; IV administration; Treatment of DKA (use IV regular insulin)
-prec: High-alert medication — double-check dose and units; never share pens; Rotate injection sites (lipohypertrophy causes erratic absorption); Renal/hepatic impairment; Changes in meals, exercise or illness; Ramadan — reduce basal dose (commonly 15–30%)
+prec: High-alert medication — double-check dose and units, never share pens; Rotate injection sites (lipohypertrophy causes erratic absorption); Renal/hepatic impairment; Changes in meals, exercise or illness; Ramadan — reduce basal dose (commonly 15–30%)
 preg: Can be used in pregnancy (detemir/NPH have the most data; glargine is widely used). Compatible with breastfeeding.
 mon: Fasting self-monitored glucose, HbA1c, hypoglycaemic episodes; K⁺ in hospital
 ix: Sulfonylureas, other insulins, alcohol, ACE inhibitors, fluoroquinolones → hypoglycaemia; β-blockers mask hypoglycaemia symptoms; Corticosteroids, thiazides, atypical antipsychotics, sympathomimetics → hyperglycaemia; Pioglitazone → oedema/heart failure
@@ -290,7 +290,7 @@ ci: Hypersensitivity to PPIs; Co-administration with rilpivirine or nelfinavir
 prec: Review need for long-term use (deprescribe); Alarm symptoms → endoscopy first (may mask gastric cancer); Osteoporosis; Hypomagnesaemia with diuretics/digoxin
 preg: Generally considered safe in pregnancy (most data among PPIs). Compatible with breastfeeding.
 mon: Mg²⁺ with long-term use (especially with digoxin or diuretics); vitamin B12; periodic review of the indication
-ix: Clopidogrel — ↓ activation (CYP2C19) — avoid; use pantoprazole; High-dose methotrexate ↑ levels; Drugs needing acid for absorption (itraconazole, ketoconazole, iron salts, mycophenolate mofetil) ↓; Citalopram, diazepam, phenytoin ↑ (CYP2C19); Voriconazole ↑ omeprazole — halve omeprazole doses ≥40 mg; Tacrolimus levels may rise
+ix: Clopidogrel — ↓ activation (CYP2C19) — avoid, use pantoprazole; High-dose methotrexate ↑ levels; Drugs needing acid for absorption (itraconazole, ketoconazole, iron salts, mycophenolate mofetil) ↓; Citalopram, diazepam, phenytoin ↑ (CYP2C19); Voriconazole ↑ omeprazole — halve omeprazole doses ≥40 mg; Tacrolimus levels may rise
 
 @metoclopramide
 frm: Tablets 10 mg; Injection 5 mg/mL (10 mg/2 mL)
@@ -301,7 +301,7 @@ max: 30 mg/day (0.5 mg/kg/day); maximum 5 days for nausea/vomiting
 tox: Overdose → extrapyramidal reactions (acute dystonia, oculogyric crisis), drowsiness, confusion, hallucinations; rarely cardiorespiratory arrest. Methaemoglobinaemia in neonates.
 anti: No specific antidote. Acute dystonia: anticholinergic (biperiden or benztropine) or diphenhydramine IV/IM; benzodiazepines. Methylene blue for methaemoglobinaemia (not in G6PD deficiency).
 ade: Drowsiness; Fatigue; Restlessness (akathisia); Diarrhoea; Low mood
-sade: Acute dystonic reactions (young adults, children); Tardive dyskinesia (risk ↑ with use >12 weeks and in the elderly; may be irreversible); Neuroleptic malignant syndrome; QT prolongation; Hyperprolactinaemia; Depression; Arrhythmia/hypotension with rapid IV injection
+sade: Acute dystonic reactions (young adults, children); Tardive dyskinesia (risk ↑ with use >12 weeks and in the elderly, may be irreversible); Neuroleptic malignant syndrome; QT prolongation; Hyperprolactinaemia; Depression; Arrhythmia/hypotension with rapid IV injection
 ci: GI haemorrhage, obstruction or perforation; Phaeochromocytoma; Epilepsy; Parkinson's disease; Concomitant levodopa or dopamine agonists; History of tardive dyskinesia; Children <1 year; History of methaemoglobinaemia
 prec: Elderly; Renal impairment; QT risk factors; Depression; Use the shortest possible duration
 preg: Can be used (large data without increased malformations, e.g., for hyperemesis); avoid near delivery (neonatal EPS). Short-term use is acceptable in breastfeeding.
@@ -336,10 +336,10 @@ anti: No antidote; supportive care. Not significantly removed by dialysis.
 ade: Diarrhoea; Rash; Injection-site pain / phlebitis; Eosinophilia; Raised LFTs
 sade: Anaphylaxis; C. difficile colitis; Biliary pseudolithiasis / sludge; Immune haemolytic anaemia; Nephrolithiasis; Encephalopathy (high dose / renal failure); SJS/TEN (rare); Kernicterus in neonates
 ci: Severe (anaphylactic) hypersensitivity to cephalosporins or other β-lactams; Hyperbilirubinaemic or premature neonates; Neonates (≤28 days) needing IV calcium-containing solutions
-prec: Penicillin allergy (cross-reactivity ~1–2%; avoid after penicillin anaphylaxis unless specialist advice); History of colitis; Prolonged courses → vitamin K deficiency / coagulopathy
+prec: Penicillin allergy (cross-reactivity ~1–2%, avoid after penicillin anaphylaxis unless specialist advice); History of colitis; Prolonged courses → vitamin K deficiency / coagulopathy
 preg: Considered safe in pregnancy. Compatible with breastfeeding.
 mon: Clinical response and cultures; CBC and LFTs with prolonged therapy; diarrhoea (C. difficile)
-ix: Calcium-containing IV solutions (calcium gluconate, Ringer's lactate) → ceftriaxone–calcium precipitate: never in the same line/syringe; contraindicated in neonates; in adults flush lines between; Warfarin — INR may rise; Aminoglycosides — physically incompatible in the same infusion
+ix: Calcium-containing IV solutions (calcium gluconate, Ringer's lactate) → ceftriaxone–calcium precipitate: never in the same line/syringe, contraindicated in neonates, and in adults flush lines between; Warfarin — INR may rise; Aminoglycosides — physically incompatible in the same infusion
 
 @vancomycin
 frm: Powder for injection 500 mg, 1 g (IV); oral capsules/solution for C. difficile
@@ -349,7 +349,7 @@ dose: IV loading (serious infection): 20–35 mg/kg actual body weight (max 3 g)
 max: Guided by therapeutic drug monitoring (loading dose max 3 g)
 tox: Nephrotoxicity risk ↑ with trough >15–20 mg/L or AUC >600; ototoxicity is rare. Acute overdose: supportive care.
 anti: No antidote; supportive. High-flux haemodialysis enhances clearance.
-ade: Vancomycin infusion reaction ("red man syndrome" — flushing, pruritus, hypotension; rate-related); Phlebitis; Nausea
+ade: Vancomycin infusion reaction ("red man syndrome" — flushing, pruritus, hypotension, rate-related); Phlebitis; Nausea
 sade: Nephrotoxicity (↑ with piperacillin-tazobactam, aminoglycosides, loop diuretics); Ototoxicity; Neutropenia (prolonged therapy); Thrombocytopenia; DRESS; Linear IgA bullous dermatosis; SJS/TEN
 ci: Hypersensitivity to vancomycin
 prec: Renal impairment; Elderly; Concomitant nephrotoxins; Pre-existing hearing loss; Obesity (dose on actual weight, monitor levels)
@@ -371,7 +371,7 @@ ci: Hypersensitivity to carbapenems; Anaphylaxis to any β-lactam
 prec: Seizure disorders / CNS lesions; Renal impairment (adjust dose); Penicillin allergy (cross-reactivity <1%); Antimicrobial stewardship — de-escalate on culture results
 preg: Use if clearly needed (no evidence of harm). Small amounts in milk — acceptable.
 mon: Renal function; CBC; LFTs; seizures; cultures for de-escalation
-ix: Sodium valproate — carbapenems lower valproate levels by 60–100% within 24 h → seizures; avoid the combination (use another antibiotic or antiepileptic); Probenecid ↑ meropenem levels
+ix: Sodium valproate — carbapenems lower valproate levels by 60–100% within 24 h → seizures, avoid the combination (use another antibiotic or antiepileptic); Probenecid ↑ meropenem levels
 
 @piperacillin-tazobactam
 frm: Powder for injection 4.5 g (piperacillin 4 g + tazobactam 0.5 g); 2.25 g

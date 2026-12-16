@@ -82,7 +82,7 @@ ci: ACE inhibitor within the last 36 hours; History of angioedema (with ACEi/ARB
 prec: SBP <100 mmHg; eGFR <30; Renal artery stenosis; Hyperkalaemia; BNP rises with neprilysin inhibition — use NT-proBNP for monitoring
 preg: Contraindicated in pregnancy. Avoid in breastfeeding.
 mon: BP, K⁺ and creatinine 1–2 weeks after starting and after each increase; NT-proBNP (not BNP)
-ix: ACE inhibitors — angioedema (contraindicated; 36-hour washout); Other ARBs or aliskiren — avoid; Potassium-sparing diuretics, MRAs, potassium supplements — hyperkalaemia; NSAIDs — AKI; Lithium — toxicity; Atorvastatin and other statins — raised levels (OATP inhibition); PDE-5 inhibitors — hypotension
+ix: ACE inhibitors — angioedema (contraindicated, 36-hour washout); Other ARBs or aliskiren — avoid; Potassium-sparing diuretics, MRAs, potassium supplements — hyperkalaemia; NSAIDs — AKI; Lithium — toxicity; Atorvastatin and other statins — raised levels (OATP inhibition); PDE-5 inhibitors — hypotension
 pearl: Follow patients with NT-proBNP, not BNP — BNP rises because neprilysin normally breaks it down.
 
 @ticagrelor

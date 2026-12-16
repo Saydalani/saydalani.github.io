@@ -20,7 +20,7 @@ pearl: Use a three-way tap and push the drug and the saline flush together — a
 @adrenaline
 frm: Injection 1 mg/mL (1:1000) ampoules; 0.1 mg/mL (1:10,000) prefilled syringes; auto-injectors 0.15 and 0.3 mg
 moa: Endogenous catecholamine acting on α1 (vasoconstriction), β1 (inotropy, chronotropy) and β2 receptors (bronchodilation, mast-cell stabilisation).
-ind: Anaphylaxis; Cardiac arrest (immediately in asystole/PEA; after the third shock in VF/pVT); Shock (infusion); Symptomatic bradycardia unresponsive to atropine (infusion); Croup (nebulised); Vasoconstrictor with local anaesthetics
+ind: Anaphylaxis; Cardiac arrest (immediately in asystole/PEA, after the third shock in VF/pVT); Shock (infusion); Symptomatic bradycardia unresponsive to atropine (infusion); Croup (nebulised); Vasoconstrictor with local anaesthetics
 dose: Anaphylaxis adult: 0.5 mg IM (0.5 mL of 1 mg/mL) into the anterolateral thigh, repeat every 5 minutes if needed | Anaphylaxis child: 0.01 mg/kg IM (≤6 years 0.15 mg; 6–12 years 0.3 mg; >12 years 0.5 mg) | Cardiac arrest: 1 mg IV/IO every 3–5 minutes (child 10 micrograms/kg) | Infusion (shock, bradycardia): 0.05–0.5 micrograms/kg/min (about 2–10 micrograms/min), titrated | Nebulised for croup: 0.5 mL/kg of 1:1000 (max 5 mL)
 max: Single IM dose 0.5 mg in adults; no ceiling in cardiac arrest
 tox: Severe hypertension, tachyarrhythmias including VF, myocardial ischaemia, pulmonary oedema, cerebral haemorrhage; tissue necrosis after extravasation or accidental digital injection.
@@ -88,7 +88,7 @@ pearl: Dobutamine raises output but can lower BP — in a hypotensive patient co
 @hydralazine
 frm: Powder for injection 20 mg ampoule (Apresoline); tablets 25, 50 mg
 moa: Direct arteriolar smooth-muscle vasodilator (interferes with intracellular calcium release; ↑ NO/cGMP) → ↓ afterload, with reflex tachycardia and fluid retention.
-ind: Severe hypertension in pregnancy or pre-eclampsia (IV); Selected hypertensive emergencies; HFrEF combined with isosorbide dinitrate (oral; Black patients or ACEi/ARB intolerance); Resistant hypertension (oral add-on)
+ind: Severe hypertension in pregnancy or pre-eclampsia (IV); Selected hypertensive emergencies; HFrEF combined with isosorbide dinitrate (oral, Black patients or ACEi/ARB intolerance); Resistant hypertension (oral add-on)
 dose: Severe hypertension in pregnancy: 5–10 mg by slow IV injection, repeat every 20–30 minutes if needed (usual max 20 mg per episode), or infusion per local protocol | Oral hypertension: 25 mg twice daily, increase to 50 mg twice daily | HFrEF: 25 mg three times daily, titrate to 75 mg three times daily with isosorbide dinitrate 20–40 mg three times daily | Renal or hepatic impairment: reduce dose or extend the interval
 max: Oral 200 mg/day for hypertension (higher in heart failure under specialist care); IV per protocol
 tox: Severe hypotension, tachycardia, myocardial ischaemia and shock.

@@ -9,7 +9,7 @@ max: 900 mg/day
 tox: Nausea, vomiting, diarrhoea, dizziness; hypersensitivity is the main danger, not dose toxicity.
 anti: No antidote. Supportive; dialysis removes allopurinol and oxypurinol.
 ade: Rash (stop if any rash appears); Gout flares at the start; Nausea; Diarrhoea; Raised liver enzymes
-sade: Allopurinol hypersensitivity syndrome, SJS/TEN and DRESS (HLA-B*5801 — Han Chinese, Thai, Korean; higher with CKD and high starting doses); Hepatitis; Bone-marrow suppression; Granulomatous hepatitis; Xanthine stones (rare)
+sade: Allopurinol hypersensitivity syndrome, SJS/TEN and DRESS (HLA-B*5801 — Han Chinese, Thai, Korean, higher with CKD and high starting doses); Hepatitis; Bone-marrow suppression; Granulomatous hepatitis; Xanthine stones (rare)
 ci: Previous serious reaction to allopurinol; HLA-B*5801 positive (avoid)
 prec: Do not start during an acute attack (but do not stop if a flare occurs on treatment); Start low in CKD; HLA-B*5801 testing in high-risk ancestry; Stop at the first sign of rash
 preg: Avoid unless no alternative. Compatible with breastfeeding (oxypurinol present; monitor infant).
@@ -146,7 +146,7 @@ tox: Local anaesthetic systemic toxicity (LAST): perioral numbness, tinnitus, me
 anti: Stop injecting; airway, oxygen; benzodiazepines for seizures; lipid emulsion 20% 1.5 mL/kg IV bolus then 0.25 mL/kg/min; CPR as needed.
 ade: Local burning; Numbness; Transient dizziness
 sade: LAST (seizures, cardiac arrest); Methaemoglobinaemia (topical, infants); Allergy (rare with amides — often to preservatives); Bradycardia and hypotension
-ci: Hypersensitivity to amide anaesthetics; Adams–Stokes syndrome, severe heart block (IV); Adrenaline-containing solutions in end-arteries (digits, penis — historically; plain preferred)
+ci: Hypersensitivity to amide anaesthetics; Adams–Stokes syndrome, severe heart block (IV); Adrenaline-containing solutions in end-arteries (digits, penis — historically, plain preferred)
 prec: Aspirate before injecting; Hepatic impairment and heart failure (reduced clearance); Elderly; Epilepsy; Large mucosal areas (rapid absorption)
 preg: Safe as a local anaesthetic. Compatible with breastfeeding.
 mon: ECG and neurological status with IV or large doses; plasma level with prolonged infusions

@@ -3,7 +3,7 @@ EN = r"""
 @amantadine
 frm: Capsules or tablets 100 mg (PK-Merz); infusion 200 mg/500 mL (some markets)
 moa: Weak NMDA-receptor antagonist and enhances dopamine release/blocks reuptake → antiparkinsonian and anti-dyskinetic effects; historical M2 ion-channel blocker of influenza A (resistance now widespread).
-ind: Parkinson's disease (early or adjunct; levodopa-induced dyskinesia); Drug-induced extrapyramidal reactions; Fatigue in multiple sclerosis (off-label); Disorders of consciousness after brain injury (off-label)
+ind: Parkinson's disease (early or adjunct, levodopa-induced dyskinesia); Drug-induced extrapyramidal reactions; Fatigue in multiple sclerosis (off-label); Disorders of consciousness after brain injury (off-label)
 dose: Parkinson's: 100 mg once daily for 1 week, then 100 mg twice daily (morning and early afternoon) | Dyskinesia: up to 300–400 mg/day in divided doses | Elderly >65: 100 mg/day or less | Renal: CrCl 35–50: 100 mg daily; 15–35: 100 mg every 2–3 days; <15: avoid | Timing: last dose before 4 pm (insomnia)
 max: 400 mg/day
 tox: Anticholinergic-like toxicity, agitation, hallucinations, seizures, arrhythmias; risk rises sharply in renal impairment.
@@ -43,7 +43,7 @@ max: 1.6–2 g/day (adults)
 tox: Ataxia, nystagmus, drowsiness, anticholinergic effects, seizures, coma, cardiac conduction delay (QRS widening), hyponatraemia; delayed peaks (erratic absorption).
 anti: No specific antidote. Multiple-dose activated charcoal; supportive care; sodium bicarbonate for QRS widening; haemodialysis or haemoperfusion in severe cases.
 ade: Dizziness and ataxia; Diplopia and blurred vision; Nausea; Drowsiness; Hyponatraemia; Rash (common in first weeks)
-sade: SJS/TEN (HLA-B*1502 in Southeast Asians; HLA-A*3101 for DRESS); Agranulocytosis and aplastic anaemia; Hepatitis; SIADH and severe hyponatraemia; Osteomalacia; Teratogenicity (neural tube defects)
+sade: SJS/TEN (HLA-B*1502 in Southeast Asians, HLA-A*3101 for DRESS); Agranulocytosis and aplastic anaemia; Hepatitis; SIADH and severe hyponatraemia; Osteomalacia; Teratogenicity (neural tube defects)
 ci: AV block; Bone-marrow depression; Acute porphyria; MAO inhibitors within 14 days; With voriconazole, nefazodone
 prec: HLA-B*1502 testing in patients of Han Chinese, Thai or other Asian ancestry; Elderly (hyponatraemia); Hepatic impairment; Women of child-bearing age (contraception failure, teratogenicity); Absence or myoclonic seizures can worsen
 preg: Teratogenic (neural tube defects ~1%) — folic acid 5 mg; do not stop suddenly; specialist review. Compatible with breastfeeding (monitor infant).
@@ -65,7 +65,7 @@ ci: Non-selective MAO inhibitors (within 14 days); Angle-closure glaucoma; Suspi
 prec: Never stop abruptly; High-protein meals reduce absorption — spread protein over the day; Cardiovascular disease; Psychiatric illness; Driving (sudden sleep)
 preg: Limited data — use only if needed. Inhibits lactation (avoid in breastfeeding).
 mon: Motor response, dyskinesia, BP lying and standing, mental state, skin
-ix: Antipsychotics (haloperidol, risperidone) and metoclopramide — block effect (use quetiapine or clozapine; domperidone for nausea); Iron — reduced absorption (separate by 2 hours); Non-selective MAO inhibitors — hypertensive crisis; Pyridoxine (high doses) — reduces plain levodopa but not with carbidopa; Antihypertensives — postural hypotension
+ix: Antipsychotics (haloperidol, risperidone) and metoclopramide — block effect (use quetiapine or clozapine, domperidone for nausea); Iron — reduced absorption (separate by 2 hours); Non-selective MAO inhibitors — hypertensive crisis; Pyridoxine (high doses) — reduces plain levodopa but not with carbidopa; Antihypertensives — postural hypotension
 pearl: Metoclopramide and most antipsychotics block levodopa — use domperidone for nausea and quetiapine for psychosis in Parkinson's.
 
 @cinnarizine

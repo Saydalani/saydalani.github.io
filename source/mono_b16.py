@@ -167,7 +167,7 @@ ci: Hypersensitivity to fusidic acid or lanolin (some ointments)
 prec: Use for no more than 10 days; Avoid repeated courses; Combination steroid creams — avoid on fungal or viral infections; Eye drops contain benzalkonium (contact lenses)
 preg: Topical use compatible. Compatible with breastfeeding (do not apply to the nipple).
 mon: Clinical response after 5–7 days
-ix: No significant interactions with topical use; Systemic fusidic acid + statins — rhabdomyolysis (avoid; stop statin)
+ix: No significant interactions with topical use; Systemic fusidic acid + statins — rhabdomyolysis (avoid, stop statin)
 pearl: Limit fusidic acid cream to 7–10 days — long and repeated courses breed resistant staphylococci.
 
 @contractubex

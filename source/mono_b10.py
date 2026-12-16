@@ -130,7 +130,7 @@ anti: No antidote. Supportive care.
 ade: Headache; Diarrhoea; Abdominal pain; Nausea; Rash
 sade: C. difficile infection; Microscopic colitis; Hypomagnesaemia; B12 deficiency; Fractures with long-term use; Interstitial nephritis
 ci: Hypersensitivity; With atazanavir or nelfinavir
-prec: Lowest effective dose; review need; Rule out malignancy with alarm features; Long-term use (Mg, B12, bone)
+prec: Lowest effective dose, review need; Rule out malignancy with alarm features; Long-term use (Mg, B12, bone)
 preg: Can be used. Compatible with breastfeeding.
 mon: Symptoms; Mg²⁺ with long-term use or with digoxin/diuretics
 ix: Clopidogrel — reduced effect (prefer pantoprazole); Tacrolimus — raised levels; Theophylline — slight reduction; Atazanavir, ketoconazole, itraconazole, iron — reduced absorption; Methotrexate high-dose — raised levels

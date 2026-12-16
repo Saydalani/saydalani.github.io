@@ -14,7 +14,7 @@ ci: CrCl <30; Active clinically significant bleeding; Mechanical prosthetic hear
 prec: Age ≥75, CrCl 30–50, low body weight; Dyspepsia (take with food and a full glass of water); Never open the capsules (bioavailability rises by 75%); Surgery: stop 1–4 days before, depending on CrCl and bleeding risk
 preg: Avoid in pregnancy and breastfeeding (use LMWH).
 mon: CrCl at baseline and at least yearly (more often if elderly or impaired), haemoglobin, bleeding signs; aPTT or dilute thrombin time for a qualitative check
-ix: P-gp inhibitors (verapamil — use 110 mg; amiodarone, quinidine, ticagrelor, clarithromycin) — raised levels; Ketoconazole, ciclosporin, dronedarone — contraindicated; P-gp inducers (rifampicin, carbamazepine, St John's wort) — avoid; Antiplatelets, NSAIDs, SSRIs — bleeding
+ix: P-gp inhibitors (verapamil — use 110 mg, amiodarone, quinidine, ticagrelor, clarithromycin) — raised levels; Ketoconazole, ciclosporin, dronedarone — contraindicated; P-gp inducers (rifampicin, carbamazepine, St John's wort) — avoid; Antiplatelets, NSAIDs, SSRIs — bleeding
 pearl: Keep the capsules in their blister — they absorb moisture and must not go into pill organisers or be opened.
 
 @ferrous-gluconate
@@ -45,7 +45,7 @@ anti: No specific antidote. Supportive care; oral calcium, magnesium or aluminiu
 ade: Headache; Nausea and diarrhoea; Raised ALT; Fatigue; Myalgia; Cataract
 sade: Hepatotoxicity (including decompensation in hepatitis C cirrhosis); Thromboembolism; Bone marrow reticulin fibrosis; Rebound thrombocytopenia after stopping
 ci: Hypersensitivity to eltrombopag
-prec: Hepatic impairment (lower dose; portal vein thrombosis risk); East Asian patients (lower dose); Cataract; Stop gradually
+prec: Hepatic impairment (lower dose, portal vein thrombosis risk); East Asian patients (lower dose); Cataract; Stop gradually
 preg: Avoid in pregnancy (limited data). Avoid in breastfeeding.
 mon: LFTs every 2 weeks during titration, then monthly; CBC weekly until stable, then monthly; eye examinations
 ix: Polyvalent cations (antacids, calcium, iron, zinc, dairy) — absorption falls by up to 70% (take 2 hours before or 4 hours after); Rosuvastatin and other OATP1B1/BCRP substrates — raised levels (reduce the statin dose); Ciclosporin — reduced eltrombopag levels
@@ -145,7 +145,7 @@ max: 10 mg per dose (up to 40 mg/24 h in rare cases)
 tox: Overdose is rarely harmful; hypersensitivity reactions with IV use.
 anti: Not applicable.
 ade: Injection-site reactions; Flushing; Taste disturbance
-sade: Anaphylactoid reactions with IV use (rare; give slowly); Warfarin resistance for up to a week after high doses; Kernicterus with excessive doses in neonates
+sade: Anaphylactoid reactions with IV use (rare, give slowly); Warfarin resistance for up to a week after high doses; Kernicterus with excessive doses in neonates
 ci: Hypersensitivity to phytonadione or its excipients
 prec: Give IV slowly; Patients who must restart warfarin (high doses cause resistance); Neonates (avoid high doses)
 preg: Safe. Compatible with breastfeeding.
@@ -181,7 +181,7 @@ anti: Protamine sulfate partially reverses it: 1 mg per 100 anti-Xa IU (max 50 m
 ade: Injection-site bruising or haematoma; Minor bleeding; Raised transaminases; Rash
 sade: Major bleeding; Heparin-induced thrombocytopenia (HIT); Hyperkalaemia (aldosterone suppression); Spinal or epidural haematoma with neuraxial anaesthesia; Osteoporosis with long-term use
 ci: Active major bleeding or high bleeding risk; Current or previous heparin-induced thrombocytopenia; Acute bacterial endocarditis; Recent haemorrhagic stroke or intracranial bleeding; Neuraxial anaesthesia within the timing window for treatment doses; Hypersensitivity to heparins or pork products
-prec: Elderly with renal impairment; Neuraxial anaesthesia timing (12 hours after a prophylactic dose; 24 hours after a treatment dose); Hyperkalaemia risk (diabetes, CKD, potassium-sparing drugs); Extremes of body weight and pregnancy (dose by weight)
+prec: Elderly with renal impairment; Neuraxial anaesthesia timing (12 hours after a prophylactic dose, 24 hours after a treatment dose); Hyperkalaemia risk (diabetes, CKD, potassium-sparing drugs); Extremes of body weight and pregnancy (dose by weight)
 preg: LMWH is the anticoagulant of choice in pregnancy (does not cross the placenta). Compatible with breastfeeding.
 mon: Platelets at baseline and between days 4–14 if HIT risk; K⁺ with long-term use; renal function; anti-Xa (peak at 4 hours) in renal impairment, obesity or pregnancy
 ix: Antiplatelets, NSAIDs, other anticoagulants — bleeding; ACE inhibitors, ARBs, potassium-sparing diuretics — hyperkalaemia
@@ -220,7 +220,7 @@ ci: CrCl أقل من 30; نزيف نشط مهم سريرياً; صمامات ق�
 prec: العمر 75 وفوق، أو CrCl بين 30 و50، أو وزن قليل; عسر الهضم (خذه مع الأكل وكاسة مي كاملة); لا تفتح الكبسولة أبداً (التوافر بيزيد 75%); العمليات: أوقفه قبل 1–4 أيام حسب CrCl وخطر النزيف
 preg: يُتجنب بالحمل والرضاعة (استعمل الهيبارين منخفض الوزن الجزيئي).
 mon: CrCl قبل البدء وعلى الأقل كل سنة (أكثر عند كبار السن أو القصور)، والهيموغلوبين، وعلامات النزيف؛ وaPTT أو زمن الثرومبين المخفف كفحص نوعي
-ix: مثبطات P-gp (فيراباميل: استعمل 110 ملغ; أميودارون، كينيدين، تيكاغريلور، كلاريثرومايسين): يرتفع المستوى; كيتوكونازول وسيكلوسبورين ودرونيدارون: ممنوع الجمع; محفزات P-gp (ريفامبيسين، كاربامازيبين، نبتة سانت جون): تُتجنب; مضادات الصفائح ومضادات الالتهاب غير الستيرويدية ومثبطات استرداد السيروتونين: نزيف
+ix: مثبطات P-gp (فيراباميل: استعمل 110 ملغ، أميودارون، كينيدين، تيكاغريلور، كلاريثرومايسين): يرتفع المستوى; كيتوكونازول وسيكلوسبورين ودرونيدارون: ممنوع الجمع; محفزات P-gp (ريفامبيسين، كاربامازيبين، نبتة سانت جون): تُتجنب; مضادات الصفائح ومضادات الالتهاب غير الستيرويدية ومثبطات استرداد السيروتونين: نزيف
 pearl: خلّي الكبسولات بشريطها الأصلي، لأنها بتمتص الرطوبة، وما بتنحط بعلب تنظيم الحبوب وما بتنفتح.
 
 @ferrous-gluconate

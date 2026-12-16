@@ -71,7 +71,7 @@ pearl: Cloxacillin covers MSSA, not MRSA — check susceptibility in bacteraemia
 @penicillin-g
 frm: Powder for injection benzylpenicillin 600 mg (1 million units), 1.2 g, 3 g; benzathine penicillin 1.2 MU and 2.4 MU (IM depot)
 moa: Natural penicillin: inhibits cell-wall synthesis → bactericidal; highly active against streptococci, meningococci, Treponema pallidum, Clostridium, Actinomyces; destroyed by β-lactamases.
-ind: Streptococcal infections (cellulitis, endocarditis, necrotising fasciitis with clindamycin); Meningococcal disease (including pre-hospital); Syphilis (benzathine for early; IV for neurosyphilis); Rheumatic fever prophylaxis (benzathine); Diphtheria, tetanus, gas gangrene, leptospirosis
+ind: Streptococcal infections (cellulitis, endocarditis, necrotising fasciitis with clindamycin); Meningococcal disease (including pre-hospital); Syphilis (benzathine for early, IV for neurosyphilis); Rheumatic fever prophylaxis (benzathine); Diphtheria, tetanus, gas gangrene, leptospirosis
 dose: Benzylpenicillin: 1.2–2.4 g IV every 4–6 hours (meningitis 2.4 g every 4 hours) | Suspected meningococcal disease outside hospital: adult 1.2 g IM/IV, child 1–9 years 600 mg, <1 year 300 mg | Early syphilis: benzathine 2.4 MU IM once | Rheumatic fever prophylaxis: benzathine 1.2 MU IM every 3–4 weeks | Renal: reduce dose in CrCl <10 (neurotoxicity)
 max: 14.4 g/day benzylpenicillin (24 MU)
 tox: Seizures (high doses, renal failure); hyperkalaemia or hypernatraemia with potassium/sodium salts; Hoigné syndrome after accidental IV procaine/benzathine.

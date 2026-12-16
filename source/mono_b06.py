@@ -3,7 +3,7 @@ EN = r"""
 @acetazolamide
 frm: Tablets 250 mg; SR capsules 250 mg; powder for injection 500 mg
 moa: Carbonic anhydrase inhibitor → ↓ bicarbonate reabsorption in the proximal tubule (alkaline diuresis, metabolic acidosis), ↓ aqueous humour production and ↓ CSF production.
-ind: Glaucoma (adjunct in open-angle; acute angle-closure before surgery); Idiopathic intracranial hypertension; Prevention of acute mountain sickness; Metabolic alkalosis (e.g., diuretic-induced in heart failure or COPD); Epilepsy (adjunct)
+ind: Glaucoma (adjunct in open-angle, acute angle-closure before surgery); Idiopathic intracranial hypertension; Prevention of acute mountain sickness; Metabolic alkalosis (e.g., diuretic-induced in heart failure or COPD); Epilepsy (adjunct)
 dose: Glaucoma: 250 mg one to four times daily (SR 250–500 mg twice daily); acute angle-closure 500 mg IV then 250 mg every 6 hours | Idiopathic intracranial hypertension: 250–500 mg twice daily, up to 2–4 g/day (specialist) | Mountain sickness: 125 mg twice daily, starting 1 day before ascent | Metabolic alkalosis: 250–500 mg IV or orally once or twice daily | Renal: CrCl 10–50 every 12 hours; avoid if <10
 max: 1 g/day for glaucoma; up to 4 g/day in intracranial hypertension under a specialist
 tox: Metabolic acidosis, hypokalaemia, drowsiness and paraesthesia; CNS depression in renal failure or the elderly.
@@ -31,7 +31,7 @@ ci: Metabolic or respiratory alkalosis; Uncorrected hypocalcaemia; Chloride loss
 prec: Heart failure, oedema, hypertension (sodium load); Hypokalaemia (correct at the same time); Ventilated patients must be able to clear the extra CO₂; Never mix with calcium or catecholamines
 preg: Use if needed. Compatible with breastfeeding.
 mon: Blood gases, Na⁺, K⁺, ionised calcium; ECG (QRS) in poisoning; urine pH
-ix: Calcium salts, adrenaline, noradrenaline, dopamine — incompatible or inactivated; Alkaline urine — faster excretion of salicylates, lithium, methotrexate; slower excretion of amphetamines and quinidine; Oral bicarbonate — reduced absorption of ketoconazole and iron
+ix: Calcium salts, adrenaline, noradrenaline, dopamine — incompatible or inactivated; Alkaline urine — faster excretion of salicylates, lithium, methotrexate, but slower excretion of amphetamines and quinidine; Oral bicarbonate — reduced absorption of ketoconazole and iron
 pearl: In tricyclic overdose, bicarbonate is given for QRS >100 ms even if the pH is normal.
 
 @albumin
@@ -190,7 +190,7 @@ pearl: Store large sterile-water bags away from IV fluids — giving one IV by m
 @hes
 frm: Hydroxyethyl starch 6% (130/0.4) and 10% (200/0.5) in 0.9% sodium chloride, 500 mL (HAES-steril)
 moa: Synthetic colloid: large starch molecules stay in the circulation → plasma volume expansion (about 100% of the infused volume for 6%; about 145% initially for 10%).
-ind: Hypovolaemia from acute blood loss when crystalloids alone are not enough (restricted use; suspended in many countries)
+ind: Hypovolaemia from acute blood loss when crystalloids alone are not enough (restricted use, suspended in many countries)
 dose: Adult: lowest effective dose for no more than 24 hours | Maximum: 30 mL/kg/day (6% 130/0.4); 20 mL/kg/day (10% 200/0.5) | Stop: as soon as haemodynamic targets are reached; never for maintenance
 max: 30 mL/kg/day (6% 130/0.4); 20 mL/kg/day (10%)
 tox: Fluid overload, coagulopathy and AKI.

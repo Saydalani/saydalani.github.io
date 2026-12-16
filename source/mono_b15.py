@@ -179,7 +179,7 @@ max: Cumulative 400,000 IU (400 units)
 tox: Pulmonary fibrosis, idiosyncratic febrile reaction (hypotension, confusion, wheezing), mucocutaneous toxicity.
 anti: No antidote. Stop; corticosteroids for pneumonitis; supportive care.
 ade: Fever and chills (hours after dose); Skin hyperpigmentation (flagellate streaks); Mucositis; Alopecia; Nail changes
-sade: Pulmonary fibrosis and pneumonitis (dose-related; worse with oxygen, smoking, renal impairment, age >70); Idiosyncratic reaction (lymphoma); Raynaud's phenomenon; Thromboembolic events
+sade: Pulmonary fibrosis and pneumonitis (dose-related, worse with oxygen, smoking, renal impairment, age >70); Idiosyncratic reaction (lymphoma); Raynaud's phenomenon; Thromboembolic events
 ci: Acute pulmonary infection or significantly reduced lung function; Hypersensitivity; Ataxia telangiectasia
 prec: Baseline and regular lung function tests (DLCO); Avoid high inspired oxygen during later anaesthesia (tell the anaesthetist — lifelong); Renal impairment; Smoking cessation
 preg: Avoid (contraception). Contraindicated in breastfeeding.

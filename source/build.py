@@ -72,6 +72,8 @@ for block in MONO.strip().split('\n@'):
                 segs.append([lab, txt] if sep else ['', s])
             v = segs
         d[k] = v
+    if gid in M:  # later batch adds or overrides fields of an existing monograph
+        M[gid].update(d); continue
     need = ['frm','moa','ind','dose','max','tox','anti','ade','sade','ci','prec','preg','mon','ix']
     for k in need:
         if k not in d: errs.append(('mono missing', gid, k))
@@ -259,7 +261,7 @@ def parse_mono(txt):
                     segs.append([lab,tx] if sep else ['',sg])
                 v=segs
             d[k]=v
-        res[gid]=d
+        res.setdefault(gid,{}).update(d)
     return res
 MA=parse_mono(MONO_AR)
 for g in gens:

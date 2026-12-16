@@ -28,7 +28,7 @@ anti: No specific antidote. Supportive care; not removed by haemodialysis.
 ade: Abdominal pain, nausea, diarrhoea; Raised transaminases; Reversible rise in serum creatinine; Headache
 sade: Myopathy and rhabdomyolysis (with statins or renal impairment); Pancreatitis; Gallstones; Venous thromboembolism; Hepatitis
 ci: eGFR <30 or dialysis; Hepatic impairment, including biliary cirrhosis or unexplained persistent LFT abnormality; Gallbladder disease; Acute or chronic pancreatitis (unless caused by severe hypertriglyceridaemia); Known photoallergy to fibrates or ketoprofen
-prec: Combining with a statin (fenofibrate is the preferred fibrate; never use gemfibrozil with a statin); Warfarin; Hypothyroidism
+prec: Combining with a statin (fenofibrate is the preferred fibrate, never use gemfibrozil with a statin); Warfarin; Hypothyroidism
 preg: Avoid in pregnancy and breastfeeding (insufficient data).
 mon: Lipids at 4–8 weeks; LFTs every 3 months in the first year; creatinine at baseline and 3 months; CK if muscle symptoms
 ix: Warfarin — raised INR (reduce warfarin by about one third and monitor); Statins — myopathy; Ciclosporin or tacrolimus — nephrotoxicity; Bile acid sequestrants — separate the doses

@@ -78,7 +78,7 @@ tox: CNS depression, coma, hyperammonaemia, metabolic acidosis, hypernatraemia, 
 anti: L-carnitine (100 mg/kg IV loading, then 15 mg/kg every 4 hours) for hyperammonaemia or severe toxicity; haemodialysis in severe overdose; naloxone sometimes partially reverses CNS depression.
 ade: Nausea and dyspepsia; Tremor; Weight gain; Hair loss (regrows curly); Thrombocytopenia; Somnolence
 sade: Hepatotoxicity (children <3 years, polytherapy, mitochondrial disease); Pancreatitis; Hyperammonaemic encephalopathy; Major teratogenicity (neural tube defects ~10%, developmental delay); Polycystic ovaries; Thrombocytopenia and bleeding
-ci: Women and girls of child-bearing potential unless the Pregnancy Prevention Programme conditions are met; Pregnancy (epilepsy unless no alternative; never for bipolar or migraine); Active or family history of severe liver disease; Mitochondrial disorders (POLG mutations); Urea-cycle disorders; Porphyria
+ci: Women and girls of child-bearing potential unless the Pregnancy Prevention Programme conditions are met; Pregnancy (epilepsy unless no alternative, never for bipolar or migraine); Active or family history of severe liver disease; Mitochondrial disorders (POLG mutations); Urea-cycle disorders; Porphyria
 prec: Pregnancy Prevention Programme (annual risk acknowledgement, effective contraception); LFTs before and during the first 6 months; Report abdominal pain (pancreatitis); Men — possible fertility and offspring effects (precautionary advice); Do not stop abruptly
 preg: Contraindicated unless no alternative for epilepsy (≈10% malformations, ≈30–40% neurodevelopmental disorders). Compatible with breastfeeding (monitor infant for jaundice and bruising).
 mon: LFTs and FBC (platelets) before and at intervals in the first 6 months; levels if needed; weight; ammonia if confused; pregnancy status
@@ -96,7 +96,7 @@ anti: No specific antidote. Supportive care; bicarbonate for acidosis; haemodial
 ade: Paraesthesia; Weight loss and anorexia; Cognitive slowing and word-finding difficulty; Fatigue; Taste change (fizzy drinks)
 sade: Acute myopia and secondary angle-closure glaucoma (first month); Metabolic acidosis; Kidney stones; Oligohidrosis and hyperthermia (children); Mood changes and suicidality; Hyperammonaemia with valproate
 ci: Pregnancy for migraine prophylaxis; Women of child-bearing potential for migraine unless highly effective contraception
-prec: Maintain hydration (stones); Report eye pain or blurred vision urgently; Women of child-bearing age (reduces efficacy of oral contraceptives at >200 mg/day; teratogenic — oral clefts, low birth weight); Renal impairment; Taper gradually
+prec: Maintain hydration (stones); Report eye pain or blurred vision urgently; Women of child-bearing age (reduces efficacy of oral contraceptives at >200 mg/day, teratogenic — oral clefts, low birth weight); Renal impairment; Taper gradually
 preg: Avoid (oral clefts, small for gestational age); for epilepsy only if no alternative. Avoid in breastfeeding where possible (monitor infant).
 mon: Bicarbonate, renal function, weight, mood, vision
 ix: Combined oral contraceptives — reduced efficacy (≥200 mg/day); Valproate — hyperammonaemia; Carbamazepine and phenytoin — reduced topiramate levels; Acetazolamide and zonisamide — stones and acidosis; Metformin — acidosis; Lithium — altered levels
@@ -130,7 +130,7 @@ anti: Flumazenil 0.2 mg IV, repeat 0.1 mg every minute (max 1 mg) — caution in
 ade: Drowsiness; Ataxia; Confusion (elderly); Muscle weakness; Amnesia; Thrombophlebitis (IV)
 sade: Respiratory depression and apnoea (rapid IV, with opioids); Dependence and withdrawal seizures; Paradoxical aggression; Falls in the elderly
 ci: Respiratory depression or acute pulmonary insufficiency; Sleep apnoea; Severe hepatic impairment; Myasthenia gravis; Chronic psychosis; Phobic states (as sole therapy)
-prec: Elderly (long half-life — prefer lorazepam or oxazepam); Hepatic impairment; History of drug misuse; IV — resuscitation equipment available; give into a large vein slowly
+prec: Elderly (long half-life — prefer lorazepam or oxazepam); Hepatic impairment; History of drug misuse; IV — resuscitation equipment available, give into a large vein slowly
 preg: Avoid regular use (neonatal withdrawal, floppy infant syndrome); single doses for seizures acceptable. Avoid in breastfeeding (sedation).
 mon: Respiratory rate, SpO₂, BP, consciousness (IV); dependence
 ix: Opioids, alcohol, other CNS depressants — respiratory depression; CYP3A4/2C19 inhibitors (fluconazole, omeprazole, cimetidine, fluvoxamine) — raised levels; Rifampicin and carbamazepine — reduced levels; Phenytoin — variable effect; Clozapine — collapse and respiratory arrest

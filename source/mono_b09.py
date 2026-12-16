@@ -9,7 +9,7 @@ max: 25 mg/day
 tox: Overdose mainly causes glucosuria and diuresis; hypoglycaemia is rare alone.
 anti: No specific antidote. Supportive care, fluids.
 ade: Genital fungal infections; Urinary tract infection; Polyuria and thirst; Volume depletion and postural hypotension; Transient rise in creatinine (expected)
-sade: Euglycaemic diabetic ketoacidosis (glucose may be <14 mmol/L); Fournier's gangrene (necrotising fasciitis of the perineum); Urosepsis and pyelonephritis; Lower-limb amputation (reported with canagliflozin; class caution); Severe dehydration and AKI
+sade: Euglycaemic diabetic ketoacidosis (glucose may be <14 mmol/L); Fournier's gangrene (necrotising fasciitis of the perineum); Urosepsis and pyelonephritis; Lower-limb amputation (reported with canagliflozin, class caution); Severe dehydration and AKI
 ci: Type 1 diabetes (DKA risk); Diabetic ketoacidosis; Dialysis; Hypersensitivity
 prec: Pause 3 days before major surgery and during acute illness ("sick-day rules"); Low-carbohydrate or ketogenic diet, alcohol misuse; Elderly or on loop diuretics (volume depletion); Genital hygiene; Peripheral vascular disease and foot ulcers
 preg: Avoid (2nd–3rd trimester renal effects in animals) — use insulin. Avoid in breastfeeding.
