@@ -39,7 +39,7 @@ frm: Tablets 500 mg; gastro-resistant tablets 500 mg (Salazopyrin EN)
 moa: Prodrug: colonic bacteria split it into 5-ASA (anti-inflammatory in the colon) and sulfapyridine (absorbed; responsible for the antirheumatic effect and most adverse effects).
 ind: Ulcerative colitis (induction and maintenance); Crohn's colitis; Rheumatoid arthritis (DMARD); Seronegative spondyloarthritis with peripheral arthritis
 dose: UC active: 1–2 g four times daily until remission | UC maintenance: 500 mg four times daily (2 g/day) | Rheumatoid arthritis (EN tablets): 500 mg daily, increase by 500 mg weekly to 2–3 g/day in divided doses | Child (UC): 40–60 mg/kg/day in divided doses
-max: 4 g/day maintenance-free acute UC up to 8 g/day short term; RA 3 g/day
+max: Active UC up to 8 g/day short term (usually 4 g/day); maintenance 2 g/day; RA 3 g/day
 tox: Nausea, vomiting, abdominal pain, drowsiness, seizures (high doses); haemolysis; methaemoglobinaemia.
 anti: No specific antidote. Supportive care; methylene blue for severe methaemoglobinaemia (not in G6PD deficiency).
 ade: Nausea and anorexia; Headache; Rash; Orange-yellow urine and tears (stains contact lenses); Reversible oligospermia
@@ -194,7 +194,7 @@ frm: أقراص 500 ملغ؛ أقراص مقاومة للمعدة 500 ملغ (Sa
 moa: دواء أولي: بكتيريا القولون بتقسمه لـ 5-ASA (مضاد التهاب بالقولون) وسلفابيريدين (بينمتص، ومسؤول عن التأثير المضاد للروماتيزم ومعظم الأعراض الجانبية).
 ind: التهاب القولون التقرحي (العلاج والمداومة); التهاب القولون بداء كرون; التهاب المفاصل الروماتويدي (DMARD); اعتلال الفقار سلبي المصل مع التهاب مفاصل طرفية
 dose: التهاب القولون النشط: 1–2 غ 4 مرات يومياً لحد الهدوء | المداومة: 500 ملغ 4 مرات يومياً (2 غ يومياً) | الروماتويد (أقراص EN): 500 ملغ يومياً، وزيد 500 ملغ كل أسبوع لحد 2–3 غ يومياً مقسمة | الأطفال (التهاب القولون): 40–60 ملغ/كغ يومياً مقسمة
-max: 4 غ يومياً بالعادة (لحد 8 غ يومياً لمدة قصيرة بالهجمة الحادة)؛ والروماتويد 3 غ يومياً
+max: الهجمة النشطة لحد 8 غ يومياً لمدة قصيرة (عادة 4 غ يومياً)؛ والمداومة 2 غ يومياً؛ والروماتويد 3 غ يومياً
 tox: غثيان، تقيؤ، ألم بطن، نعاس، تشنجات (جرعات عالية)؛ وانحلال دم؛ وميتهيموغلوبينية الدم.
 anti: لا يوجد ترياق محدد. علاج داعم؛ وأزرق الميثيلين للميتهيموغلوبينية الشديدة (مش بنقص G6PD).
 ade: غثيان وقلة شهية; صداع; طفح جلدي; لون برتقالي أصفر للبول والدموع (بيصبغ العدسات اللاصقة); نقص الحيوانات المنوية (بيرجع)
