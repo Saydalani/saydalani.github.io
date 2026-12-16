@@ -8,7 +8,7 @@
 
 ## الموقع
 
-- الرابط: **https://alameergym-netizen.github.io/saydalani/**
+- الرابط: **https://saydalani.github.io/saydalani/**
 - أي تعديل بينرفع على فرع `main`، GitHub بيبني الموقع وبينشره لحاله على فرع `gh-pages` خلال دقيقتين.
 - إذا الرابط ما اشتغل: ادخل **Settings → Pages**، ومن **Source** اختار **Deploy from a branch**، وبعدين الفرع **gh-pages** والمجلد **/(root)**، واضغط **Save**.
 

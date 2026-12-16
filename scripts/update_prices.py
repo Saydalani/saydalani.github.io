@@ -257,7 +257,7 @@ def ckan_candidates(cfg: dict, http_cfg: dict) -> list[tuple[int, str, str]]:
     return out
 
 
-def get_base(cfg: dict, http_cfg: dict, cache: Path) -> tuple[list[dict], dict]:
+def get_base(cfg: dict, http_cfg: dict, cache: Path, data: dict | None = None) -> tuple[list[dict], dict]:
     base = cfg["base"]
     man = ROOT / base.get("manual_dir", "data/jfda")
     files = sorted([p for p in man.glob("*") if p.suffix.lower() in (".xlsx", ".xls", ".csv")],
@@ -272,6 +272,11 @@ def get_base(cfg: dict, http_cfg: dict, cache: Path) -> tuple[list[dict], dict]:
         if rows:
             return rows, {"kind": "manual", "name": p.name, "rows": len(rows), "columns": note}
         tried.append(p.name)
+    api = base.get("api", {})
+    if api.get("enabled") and data is not None:
+        rows, info = get_api(api, http_cfg, data)
+        if rows:
+            return rows, info
     for url in base.get("urls", []):
         try:
             f = cache_file(http_get(url, http_cfg), url, cache)
@@ -293,6 +298,96 @@ def get_base(cfg: dict, http_cfg: dict, cache: Path) -> tuple[list[dict], dict]:
     if tried:
         warn("no name/price columns found in: " + ", ".join(tried))
     return [], {"kind": "none"}
+
+
+# ----------------------------------------------------------------- JFDA public drug-price search (official, live)
+def api_terms(data: dict) -> list[str]:
+    """One search term per trade name: its first word (two words if the first is very short)."""
+    terms = set()
+    for p in data.get("p", []):
+        n = re.sub(r"\(.*?\)", "", p.get("n", "")).strip()
+        tok = [t for t in re.split(r"[\s/]+", n) if t]
+        if not tok:
+            continue
+        t = tok[0] if len(tok[0]) >= 4 or len(tok) == 1 else tok[0] + " " + tok[1]
+        terms.add(t.lower())
+    return sorted(terms)
+
+
+def api_row(x: dict) -> dict | None:
+    pub = x.get("DRG_TAXED_JORD_CITIZEN_PRICE")
+    hosp = x.get("DRG_TAXED_HOSP_PRICE")
+    pub = to_price(pub) if pub not in (None, 0, "0") else None
+    hosp = to_price(hosp) if hosp not in (None, 0, "0") else None
+    if pub is None and hosp is None:
+        return None
+    r = {
+        "name": clean(x.get("DRG_DESC_L")),
+        "strength": clean(x.get("DRG_CONCENTRATE")),
+        "generic": clean(x.get("INGREDIENTS")),
+        "pack": clean(x.get("DRG_FILLING")),
+        "price": pub if pub is not None else hosp,
+        "kind": "pub" if pub is not None else "hosp",
+        "agent": clean(x.get("STORES_DESC_A")),
+        "agent_en": clean(x.get("STORES_DESC_L")),
+        "maker": clean(x.get("COMPANY_DESC_A")),
+        "country": clean(x.get("COUNTRY_DESC_A")),
+        "mah": clean(x.get("MAH_E")),
+        "atc": clean(x.get("ATCCODE")).replace(" ", ""),
+        "code": x.get("DRG_CODE"),
+    }
+    if pub is not None and hosp is not None:
+        r["hosp"] = hosp
+    # previous price (JFDA keeps the pre-cut public price without tax)
+    try:
+        prv, cur, tax = float(x.get("DRG_PRV_JORD_CITIZEN_PRICE") or 0), float(x.get("DRG_CURRENT_JORD_CITIZEN_PRICE") or 0), float(x.get("DRG_SALES_TAX") or 0)
+        if pub is not None and prv > cur > 0 and prv - cur > 0.01:
+            r["prev"] = round(prv * (1 + tax), 2)
+    except (TypeError, ValueError):
+        pass
+    return r
+
+
+def get_api(api_cfg: dict, http_cfg: dict, data: dict) -> tuple[list[dict], dict]:
+    import requests
+    from concurrent.futures import ThreadPoolExecutor
+
+    url = api_cfg.get("url", "https://drugapplication.jfda.jo/PRep/publicDrugSearch")
+    ses = requests.Session()
+    ses.headers.update({"User-Agent": http_cfg.get("browser_agent") or "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Saydalani-price-updater",
+                        "X-Requested-With": "XMLHttpRequest", "Referer": url})
+    try:
+        ses.get(url, timeout=http_cfg.get("timeout", 60))
+    except Exception as e:  # noqa: BLE001
+        warn(f"JFDA search page not reachable: {e}")
+        return [], {"kind": "none", "api_error": str(e)[:200]}
+    terms = api_terms(data)
+    raw, errors = {}, []
+
+    def one(t):
+        for _ in range(3):
+            try:
+                r = ses.post(url, data={"ing": "", "nam": t, "ingrd": ""}, timeout=http_cfg.get("timeout", 60))
+                r.raise_for_status()
+                return t, r.json().get("data") or []
+            except Exception as e:  # noqa: BLE001
+                err = str(e)
+        errors.append(f"{t}: {err[:80]}")
+        return t, []
+
+    with ThreadPoolExecutor(max_workers=api_cfg.get("workers", 4)) as ex:
+        for t, rows in ex.map(one, terms):
+            for x in rows:
+                if x.get("DRG_CODE") is not None:
+                    raw[x["DRG_CODE"]] = x
+    rows = [r for r in (api_row(x) for x in raw.values()) if r]
+    info = {"kind": "jfda-api", "name": "JFDA – البحث عن معلومات أسعار الأدوية (drugapplication.jfda.jo)",
+            "rows": len(rows), "terms": len(terms), "errors": len(errors)}
+    if errors:
+        warn(f"{len(errors)} JFDA searches failed, e.g. {errors[:3]}")
+    if terms and len(errors) > len(terms) * 0.5:
+        return [], info | {"kind": "none"}
+    return rows, info
 
 
 # ----------------------------------------------------------------- price-cut PDFs
@@ -458,6 +553,30 @@ def candidates(idx, brand: str) -> list[dict]:
     return out
 
 
+def primary_num(text: str) -> float:
+    m = re.search(r"\d+(?:\.\d+)?", clean(text).replace(",", ""))
+    return float(m.group()) if m else 0.0
+
+
+_FACT: dict = {}
+
+
+def unit_factor(prod: dict, rows: list[dict]) -> float | None:
+    """Find a single factor k so that row strength = k × variant strength for 2+ of the brand's variants."""
+    key = prod.get("id")
+    if key in _FACT:
+        return _FACT[key]
+    vnums = sorted({primary_num(v.get("s", "")) for v in prod.get("v", [])} - {0.0})
+    rnums = sorted({primary_num(r.get("strength", "")) for r in rows} - {0.0})
+    best = None
+    for k in (100.0, 1000.0, 0.001, 0.01, 10.0, 0.1):
+        hit = sum(1 for v in vnums if any(abs(rn - v * k) < 0.01 * v * k for rn in rnums))
+        if hit >= 2 and (best is None or hit > best[1]):
+            best = (k, hit)
+    _FACT[key] = best[0] if best else None
+    return _FACT[key]
+
+
 def match_variant(prod: dict, var: dict, idx) -> list[dict]:
     rows = candidates(idx, prod["n"])
     if not rows:
@@ -474,8 +593,39 @@ def match_variant(prod: dict, var: dict, idx) -> list[dict]:
         elif len({x["_n"] for x in rows}) > 1:
             continue
         hits.append(r)
-    # most specific first (fewest extra strengths), then smallest price
-    hits.sort(key=lambda r: (len(r["_s"] - vs), r["price"]))
+    if not hits and vs:
+        # combination labelled by its total (Augmentin 625 mg = 500 + 125 mg; 457 mg/5 ml = 400 + 57 mg/5 ml)
+        vmg = [float(x[:-2]) for x in vs if x.endswith("mg")]
+        vrest = {x for x in vs if not x.endswith("mg")}
+        if len(vmg) == 1:
+            for r in rows:
+                if not compatible(vf, r["_f"]):
+                    continue
+                rmg = [float(x[:-2]) for x in r["_s"] if x.endswith("mg")]
+                if len(rmg) > 1 and abs(sum(rmg) - vmg[0]) < 0.6 and vrest <= r["_s"]:
+                    hits.append(r)
+    if not hits and vs:
+        # same product in other units (enoxaparin 20 mg = 2000 IU): one constant factor for all of the brand's variants
+        k = unit_factor(prod, rows)
+        if k:
+            vnum = primary_num(var.get("s", ""))
+            for r in rows:
+                if compatible(vf, r["_f"]) and vnum and abs(primary_num(r.get("strength", "")) - vnum * k) < 0.01 * vnum * k:
+                    hits.append(r)
+    co = norm(prod.get("co", "")).split(" ")
+    co = [w for w in co if len(w) > 3 and w not in ("pharma", "pharmaceutical", "pharmaceuticals", "group", "ltd", "company")]
+
+    def same_co(r):
+        blob = norm(" ".join(str(r.get(k, "")) for k in ("maker", "mah", "agent_en")))
+        return 0 if any(w in blob for w in co) else 1
+
+    def pack_rank(r):
+        pk = [norm(x) for x in var.get("pk", []) or []]
+        rp = re.sub(r"[^0-9]", "", r.get("pack", "") or "")
+        return 0 if rp and any(re.sub(r"[^0-9]", "", x) == rp for x in pk) else 1
+
+    # own company first, then the pack sold in Jordan, then most specific strength, then cheapest pack
+    hits.sort(key=lambda r: (same_co(r), pack_rank(r), len(r["_s"] - vs), r["price"]))
     return hits
 
 
@@ -490,12 +640,13 @@ def main() -> int:
     http_cfg = cfg.get("http", {})
     if args.offline:
         cfg["base"]["urls"], cfg["base"]["ckan"]["enabled"] = [], False
+        cfg["base"].setdefault("api", {})["enabled"] = False
         cfg["cuts"]["pdf_urls"], cfg["cuts"]["index_pages"] = [], []
     cache = ROOT / "data" / "jfda" / "cache"
     data = json.loads((ROOT / "data.json").read_text("utf-8"))
 
     log("1) base price list")
-    base_rows, base_info = get_base(cfg, http_cfg, cache)
+    base_rows, base_info = get_base(cfg, http_cfg, cache, data)
     log(f"   {base_info}")
     log("2) JFDA price-cut lists")
     cut_rows, cut_info = get_cuts(cfg, http_cfg, cache)
@@ -511,11 +662,12 @@ def main() -> int:
             if hits:
                 h = hits[0]
                 item = {"price": h["price"], "pack": h.get("pack", ""), "name": h["name"], "src": "jfda"}
-                for k in ("agent", "maker", "reg", "barcode"):
-                    if h.get(k):
+                for k in ("agent", "agent_en", "maker", "country", "mah", "atc", "code", "kind", "hosp", "prev", "reg"):
+                    if h.get(k) not in (None, ""):
                         item[k] = h[k]
-                if len(hits) > 1:
-                    item["alts"] = [{"name": x["name"], "pack": x.get("pack", ""), "price": x["price"]} for x in hits[1:4]]
+                same = [x for x in hits[1:] if x["_n"] == h["_n"] and x.get("pack") != h.get("pack")]
+                if same:
+                    item["alts"] = [{"pack": x.get("pack", ""), "price": x["price"]} for x in same[:4]]
             chits = match_variant(p, v, cidx)
             if chits:
                 c = chits[0]

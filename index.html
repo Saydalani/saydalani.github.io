@@ -418,7 +418,7 @@ chkBtn:'افحص التداخلات',cmpBtn:'قارن مع دواء آخر',open
 aMoa:'آلية العمل',aInd:'الاستخدامات',aFrm:'الأشكال الدوائية',aDose:'الجرعات وطريقة الاستعمال',aSafe:'الجرعة القصوى والسمية والترياق',aAde:'الأعراض الجانبية',aCi:'موانع الاستعمال',aPrec:'الاحتياطات والتحذيرات',aIx:'التداخلات الدوائية',aPreg:'الحمل والرضاعة',aMon:'المراقبة',aTrade:'الأسماء التجارية والأسعار',aBash:'في قائمة باطنية البشير',aEx:'صور أمثلة للمادة',exNote:'أمثلة عامة للمادة الفعالة من أسواق مختلفة، للتعرّف على الشكل فقط. مش منتجات معتمدة بالأردن، وما بتمثل عبوة البشير أو تركيزها.',exCap:'مثال عام · مش منتج معتمد',
 forPh:'للصيدلي',max:'الجرعة القصوى',tox:'الجرعة السمية',anti:'الترياق وعلاج التسمم',common:'أعراض شائعة',serious:'أعراض خطيرة',pearl:'ملاحظة للصيدلي',
 known:'تداخلات محددة بقاعدة الفحص',flags:'ملف التداخلات',
-thName:'الاسم التجاري',thVar:'التركيز والشكل',thCo:'الشركة',thWh:'المستودع',thPrice:'سعر JFDA',pending:'قيد الإضافة',jd:'د.أ',
+thName:'الاسم التجاري',thVar:'التركيز والشكل',thCo:'الشركة',thWh:'المستودع',thPrice:'سعر JFDA',pending:'قيد الإضافة',jd:'د.أ',hospP:'سعر مستشفى',kMaker:'الشركة الصانعة',
 priceNote:'الأسماء التجارية الأردنية والمستودعات وأسعار JFDA بتنضاف من بيانات JFDA، والسعر بيتحدث تلقائياً كل شهر بالنسخة المنشورة على الإنترنت.',priceAt:'آخر تحديث للأسعار',
 monoPend:'الصفحة الكاملة لهالدواء (الجرعات، الأعراض الجانبية، الترياق…) جاية بالدفعة الجاية. المعلومات الأساسية وقائمة البشير وفحص التداخلات شغالين من هلأ.',
 combo:'تركيبة',noTrade:'ما في أسماء تجارية مضافة لسا.',warnBox:'المحتوى لأغراض مرجعية وتعليمية، ولا يحل محل الحكم السريري أو النشرة المعتمدة.',
@@ -451,7 +451,7 @@ chkBtn:'Check interactions',cmpBtn:'Compare with another drug',openAll:'Expand a
 aMoa:'Mechanism of action',aInd:'Uses',aFrm:'Dosage forms',aDose:'Dosing & administration',aSafe:'Maximum dose, toxicity & antidote',aAde:'Side effects',aCi:'Contraindications',aPrec:'Precautions & warnings',aIx:'Drug interactions',aPreg:'Pregnancy & breastfeeding',aMon:'Monitoring',aTrade:'Trade names & prices',aBash:'In the Al-Bashir IM list',aEx:'Example photos of this ingredient',exNote:'Generic examples of this active ingredient from various markets, to help recognise the form only. They are not approved Jordanian products and do not show the Al-Bashir pack or strength.',exCap:'Generic example · not an approved product',
 forPh:'For pharmacists',max:'Maximum dose',tox:'Toxic dose',anti:'Antidote & overdose',common:'Common',serious:'Serious',pearl:'Pharmacist note',
 known:'Specific interactions in the checker',flags:'Interaction profile',
-thName:'Trade name',thVar:'Strength & form',thCo:'Company',thWh:'Warehouse',thPrice:'JFDA price',pending:'Pending',jd:'JD',
+thName:'Trade name',thVar:'Strength & form',thCo:'Company',thWh:'Warehouse',thPrice:'JFDA price',pending:'Pending',jd:'JD',hospP:'hospital price',kMaker:'Manufacturer',
 priceNote:'Jordanian brands, warehouses and JFDA prices come from JFDA data; prices refresh automatically every month in the published online version.',priceAt:'Prices last updated',
 monoPend:'The full page for this drug (doses, side effects, antidote…) comes in the next batch. Basic data, the Al-Bashir listing and interaction checks already work.',
 combo:'combination',noTrade:'No trade names added yet.',warnBox:'For reference and study only; it does not replace clinical judgement or the approved leaflet.',
@@ -629,8 +629,11 @@ const firstImg=p=>{for(const v of p.v||[]){const s=imgSrc(v.img);if(s)return s}r
 const thumbCi=(src,icon,c='')=>src?`<span class="ci im"><img src="${src}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('im');this.remove()"></span>`:`<span class="ci${c}">${ico(icon)}</span>`;
 let GAL=[];
 const PI=vid=>PR&&PR.items&&PR.items[vid]||null;
-function priceOf(vid){const it=PI(vid);return it&&it.price!=null?`<span class="price">${esc(Number(it.price).toFixed(2))} ${t('jd')}</span>${it.prev?` <s class="mut" style="font-size:13px">${esc(Number(it.prev).toFixed(2))}</s>`:''}${it.pack?`<div class="mut" style="font-size:13px" dir="ltr">${esc(it.pack)}</div>`:''}`:`<span class="mut">${t('pending')}</span>`}
-const agentOf=vid=>{const it=PI(vid);return it&&it.agent?esc(it.agent):`<span class="mut">${t('pending')}</span>`};
+function priceOf(vid){const it=PI(vid);return it&&it.price!=null?`<span class="price">${esc(Number(it.price).toFixed(2))} ${t('jd')}</span>${it.kind==='hosp'?` <span class="mut" style="font-size:12px">${t('hospP')}</span>`:''}${it.prev?` <s class="mut" style="font-size:13px">${esc(Number(it.prev).toFixed(2))}</s>`:''}${it.pack?`<div class="mut" style="font-size:13px" dir="ltr">${esc(it.pack)}</div>`:''}`:`<span class="mut">${t('pending')}</span>`}
+const agName=it=>it?(lang==='en'&&it.agent_en?it.agent_en:it.agent):'';
+const agentOf=vid=>{const it=PI(vid);return it&&it.agent?esc(agName(it)):`<span class="mut">${t('pending')}</span>`};
+const jfdaFacts=p=>{const its=(p.v||[]).map(v=>PI(v.id)).filter(Boolean);if(!its.length)return '';const u=k=>[...new Set(its.map(i=>i[k]).filter(Boolean))];const mk=u('maker'),ct=u('country'),atc=u('atc'),ag=[...new Set(its.map(agName).filter(Boolean))];return `${mk.length?`<div><dt>${t('kMaker')}</dt><dd dir="auto">${mk.map(esc).join(' · ')}${ct.length?` <span class="mut">(${ct.map(esc).join('، ')})</span>`:''}</dd></div>`:''}${ag.length?`<div><dt>${t('thWh')}</dt><dd dir="auto">${ag.map(esc).join(' · ')}</dd></div>`:''}${atc.length?`<div><dt>ATC</dt><dd dir="ltr">${atc.map(esc).join(' · ')}</dd></div>`:''}`};
+const coOf=pp=>{if(pp.co)return pp.co;for(const v of pp.v||[]){const it=PI(v.id);if(it&&(it.mah||it.maker))return it.mah||it.maker}return ''};
 
 /* ---------- drug page ---------- */
 const isSaved=k=>store.get('sd_saved',[]).includes(k);
@@ -660,7 +663,7 @@ function renderDrug(gid,pid){
     A.push(['preg','aPreg',`<p dir="auto">${esc(m.preg)}</p>`,{}]);
     A.push(['mon','aMon',`<p dir="auto">${esc(m.mon)}</p>`+(m.pearl?`<div class="note"><b>${t('pearl')}</b><span dir="auto">${esc(m.pearl)}</span></div>`:''),{}]);
   }
-  const rows=trades.flatMap(([pp,c])=>(pp.v&&pp.v.length?pp.v:[{id:'',s:'',f:''}]).map(v=>{const im=imgSrc(v.img);return `<tr><td><div class="tn">${im?`<button type="button" class="vth" data-act="zoom" data-src="${esc(im)}" data-cap="${esc(vcap(pp,v))}"><img src="${esc(im)}" alt="" loading="lazy"></button>`:''}<span><a href="#p-${pp.id}">${esc(v.lbl||pp.n)}</a>${c?` <span class="pill p-tr">${t('combo')}</span>`:''}${v.jo?` <span class="pill p-jo">${t('joPill')}</span>`:''}</span></div></td><td><span dir="ltr">${esc([v.s,v.f].filter(Boolean).join(' · '))}</span>${v.pk?`<div class="vpk">${t('jPacks')}: <span dir="ltr">${v.pk.map(esc).join(' · ')}</span></div>`:''}${v.nt?`<div class="vnt" dir="auto">${esc(lang==='ar'?v.na:v.nt)}</div>`:''}${v.jo&&v.rva?`<div class="vpk">${t('joReview')}: ${esc(lang==='ar'?v.rva:v.rv)}</div>`:''}</td><td>${esc(pp.co)||'—'}</td><td>${v.id?agentOf(v.id):`<span class="mut">${t('pending')}</span>`}</td><td>${v.id?priceOf(v.id):`<span class="mut">${t('pending')}</span>`}</td></tr>`}));
+  const rows=trades.flatMap(([pp,c])=>(pp.v&&pp.v.length?pp.v:[{id:'',s:'',f:''}]).map(v=>{const im=imgSrc(v.img);return `<tr><td><div class="tn">${im?`<button type="button" class="vth" data-act="zoom" data-src="${esc(im)}" data-cap="${esc(vcap(pp,v))}"><img src="${esc(im)}" alt="" loading="lazy"></button>`:''}<span><a href="#p-${pp.id}">${esc(v.lbl||pp.n)}</a>${c?` <span class="pill p-tr">${t('combo')}</span>`:''}${v.jo?` <span class="pill p-jo">${t('joPill')}</span>`:''}</span></div></td><td><span dir="ltr">${esc([v.s,v.f].filter(Boolean).join(' · '))}</span>${v.pk?`<div class="vpk">${t('jPacks')}: <span dir="ltr">${v.pk.map(esc).join(' · ')}</span></div>`:''}${v.nt?`<div class="vnt" dir="auto">${esc(lang==='ar'?v.na:v.nt)}</div>`:''}${v.jo&&v.rva?`<div class="vpk">${t('joReview')}: ${esc(lang==='ar'?v.rva:v.rv)}</div>`:''}</td><td>${esc(coOf(pp))||'—'}</td><td>${v.id?agentOf(v.id):`<span class="mut">${t('pending')}</span>`}</td><td>${v.id?priceOf(v.id):`<span class="mut">${t('pending')}</span>`}</td></tr>`}));
   A.push(['trade','aTrade',(rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${t('thName')}</th><th>${t('thVar')}</th><th>${t('thCo')}</th><th>${t('thWh')}</th><th>${t('thPrice')}</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`:`<p class="mut">${t('noTrade')}</p>`)+`<p class="info">${t('priceNote')}${PR&&PR.updated?` ${t('priceAt')}: ${esc(PR.updated)}.`:''}</p>`,{}]);
   if(bl.length)A.push(['bash','aBash',list(bl.map(b=>b.n)),{}]);
   const exs=p?[]:(g.ex||[]).map(([path,f])=>({src:imgSrc(path),f})).filter(x=>x.src);
@@ -681,7 +684,7 @@ function renderDrug(gid,pid){
       ${tchips?`<div class="tchips">${tchips}</div>`:''}
       <div class="pills">${legalPill(g)}${haPill(g)}${bl.length?`<span class="pill p-bs">${t('inBashir')}</span>`:''}${g.m?`<span class="pill p-full">${t('full')}</span>`:''}</div>
       <div class="meta"><span>${ico('shield')}${t('updated')}: ${esc(D.v)}</span></div>
-      <dl class="kv">${p?`<div><dt>${t('kGen')}</dt><dd><a href="#d-${g.id}">${esc(g.n)}</a> · ${esc(g.ar)}</dd></div>`:''}<div><dt>${t('kSys')}</dt><dd>${g.s.map(s=>esc(L(SYS[s]))).join(lang==='ar'?'، ':', ')}</dd></div><div><dt>${t('kForms')}</dt><dd>${g.f.map(f=>esc(L(FORMS[f]))).join(lang==='ar'?'، ':', ')}</dd></div>${p&&p.co?`<div><dt>${t('kCo')}</dt><dd>${esc(p.co)}</dd></div>`:''}</dl>
+      <dl class="kv">${p?`<div><dt>${t('kGen')}</dt><dd><a href="#d-${g.id}">${esc(g.n)}</a> · ${esc(g.ar)}</dd></div>`:''}<div><dt>${t('kSys')}</dt><dd>${g.s.map(s=>esc(L(SYS[s]))).join(lang==='ar'?'، ':', ')}</dd></div><div><dt>${t('kForms')}</dt><dd>${g.f.map(f=>esc(L(FORMS[f]))).join(lang==='ar'?'، ':', ')}</dd></div>${p&&coOf(p)?`<div><dt>${t('kCo')}</dt><dd>${esc(coOf(p))}</dd></div>`:''}${p?jfdaFacts(p):''}</dl>
       <div class="acts"><button class="btn b1" type="button" data-act="chk" data-id="${g.id}">${ico('flask')}${t('chkBtn')}</button><button class="btn b2" type="button" data-act="cmp" data-id="${g.id}">${ico('cols')}${t('cmpBtn')}</button></div>
     </div>
   </div></div>
@@ -778,7 +781,7 @@ function renderBrowse(){
   const groups={sys:Object.keys(SYS).map(k=>[k,L(SYS[k]),D.g.filter(g=>g.s.includes(k))]),form:Object.keys(FORMS).map(k=>[k,L(FORMS[k]),D.g.filter(g=>g.f.includes(k))]),
     legal:[['ctrl',t('gCtrl'),D.g.filter(g=>g.l==='ctrl')],['ha',t('gHa'),D.g.filter(g=>g.fl.includes('ha'))],['rx',t('gRx'),D.g.filter(g=>g.l==='rx')],['otc',t('gOtc'),D.g.filter(g=>g.l==='otc')]]};
   let body='';
-  if(BR.tab==='wh'){const W={};for(const p of D.p)for(const v of p.v||[]){const it=PI(v.id);if(it&&it.agent){(W[it.agent]=W[it.agent]||new Set()).add(p.g)}}
+  if(BR.tab==='wh'){const W={};for(const p of D.p)for(const v of p.v||[]){const it=PI(v.id);if(it&&it.agent){const a=agName(it);(W[a]=W[a]||new Set()).add(p.g)}}
     const ws=Object.keys(W).sort((a,b)=>a.localeCompare(b)),cur=BR.sel&&W[BR.sel];
     if(!ws.length)body=`<div class="card box"><h2 style="font-size:18px;margin-bottom:6px">${t('whT')}</h2><p class="mut" style="margin:0">${t('whP')}</p></div>`;
     else if(cur){const items=[...cur].map(id=>G[id]).sort(byName);body=`<div class="lh"><h2 dir="auto">${esc(BR.sel)}</h2><span class="mut">${items.length} ${t('drugs')}</span><button class="btn b2" type="button" data-act="sel" data-sel="">${t('all')}</button></div><div class="card lst">${items.map(drow).join('')}</div>`}
