@@ -10,8 +10,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -62,17 +60,10 @@ jobs:
           [ -d Jordan_v4 ] && cp -r Jordan_v4 _site/ || true
           touch _site/.nojekyll
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
-  deploy:
-    needs: update
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Publish site (gh-pages branch)
+        run: |
+          cd _site
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="saydalani-bot" -c user.email="saydalani-bot@users.noreply.github.com" commit -q -m "نشر الموقع"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

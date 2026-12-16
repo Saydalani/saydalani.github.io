@@ -6,28 +6,17 @@
 
 ---
 
-## النشر على GitHub Pages (مرة وحدة، تقريباً 10 دقائق)
+## الموقع
 
-1. اعمل حساب على github.com إذا ما عندك.
-2. اضغط **New repository**، سمّيه مثلاً `saydalani`، وخليه **Public**، واضغط **Create repository**.
-3. ارفع الملفات. الحزمة فيها أكثر من 500 صورة، وموقع GitHub بيقبل 100 ملف بكل مرة، فالأسهل:
-   - نزّل برنامج **GitHub Desktop** (مجاني)، واعمل **Clone** للـ repo على جهازك.
-   - فك ضغط الملف وانسخ **كل محتوياته** لمجلد الـ repo، وبعدين **Commit** ثم **Push**.
-   - انتبه: مجلد `.github` مخفي على الماك. اضغط `Cmd + Shift + .` بالـ Finder عشان يبين.
-   - إذا بدك من الموقع نفسه: ارفع الملفات الأساسية أول مرة، وبعدين مجلدات الصور على دفعات (كل دفعة أقل من 100 ملف).
-4. ادخل **Settings → Pages**، ومن **Source** اختار **GitHub Actions**.
-5. ادخل **Settings → Actions → General**، ومن **Workflow permissions** اختار **Read and write permissions** واحفظ.
-6. ادخل تبويب **Actions**، واختار «تحديث الأسعار ونشر الموقع»، واضغط **Run workflow**.
-7. بعد دقيقتين بيصير الموقع على:
-   `https://اسم-حسابك.github.io/saydalani/`
-
-أي ملف بتعدله أو بترفعه بعد هيك، الموقع بيتحدث لحاله خلال دقيقة أو دقيقتين.
+- الرابط: **https://alameergym-netizen.github.io/saydalani/**
+- أي تعديل بينرفع على فرع `main`، GitHub بيبني الموقع وبينشره لحاله على فرع `gh-pages` خلال دقيقتين.
+- إذا الرابط ما اشتغل: ادخل **Settings → Pages**، ومن **Source** اختار **Deploy from a branch**، وبعدين الفرع **gh-pages** والمجلد **/(root)**، واضغط **Save**.
 
 ---
 
 ## تحديث الأسعار الشهري (تلقائي)
 
-- بأول كل شهر الساعة 6:17 الصبح (بتوقيت عمّان)، GitHub بيشغّل `scripts/update_prices.py`.
+- بأول كل شهر الساعة 6:17 الصبح (بتوقيت عمّان)، GitHub بيشغّل `scripts/update_prices.py` وبعدين بينشر الموقع من جديد.
 - السكربت بيدوّر على قائمة أسعار JFDA بهالترتيب:
   1. **ملف إنت بترفعه** (xlsx أو xls أو csv) لمجلد `data/jfda/`. هاي أضمن طريقة. أول ما ترفعه بيشتغل التحديث لحاله.
   2. **رابط مباشر** لملف JFDA تحطه بـ `scripts/price_sources.json` داخل `base.urls`، فبينزل كل شهر تلقائياً.
@@ -78,6 +67,7 @@ python -m http.server 8000                 # وافتح http://localhost:8000
 | `prices.json` | الأسعار، وبتتحدث تلقائياً |
 | `images/manifest.json` | قائمة الصور، وبتتحدث تلقائياً |
 | `data/Saydalani_medicines_list_v2.csv` | القائمة الكاملة للأدوية (نفس المعرّفات) مع العبوات المسجلة بالأردن والتصحيحات ومسار كل صورة |
+| `Jordan_v4/` | صور وأسماء أردنية مقترحة للمراجعة (من حزمة Jordan Photos v4) |
 | `source/` | جداول المصدر وسكربت `build.py` اللي بيبني `data.json`. التصحيحات بـ `src_fixes.py` |
 | `.github/workflows/update-and-deploy.yml` | التحديث الشهري والنشر |
 
