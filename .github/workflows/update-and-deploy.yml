@@ -53,7 +53,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp index.html data.json prices.json _site/
+          cp index.html data.json prices.json manifest.webmanifest apple-touch-icon.png icon-192.png icon-512.png _site/
           mkdir -p _site/images && cp images/manifest.json _site/images/
           [ -d Medicines ] && cp -r Medicines _site/ || true
           [ -d By_scientific_name ] && cp -r By_scientific_name _site/ || true
