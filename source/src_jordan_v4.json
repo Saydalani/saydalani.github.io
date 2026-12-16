@@ -1,0 +1,1465 @@
+[
+{
+"pid": "jo-zyloric",
+"n": "Zyloric",
+"g": "allopurinol",
+"brand": true,
+"co": "Aspen Bad Oldesloe GmbH",
+"vars": [
+{
+"id": "jo-zyloric-100-mg-tab",
+"bid": "bsh-tab-006",
+"s": "100 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "100 mg • 100 tablets",
+"img": "Jordan_v4/Medicines/Zyloric/Zyloric_100-mg_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "الصورة تحمل شعار GSK والدليل يذكر Aspen. راجع تصميم العبوة والشركة قبل الاستخدام.",
+"src": [
+"https://drugcenterjo.net/product/zyloric-100mg-100-tab/",
+"https://monitoreen.com/drugs/258664",
+"https://pharmjordan.com/product/zyloric-100mg-tab-100/"
+]
+},
+{
+"id": "jo-zyloric-300-mg-tab",
+"bid": "bsh-tab-007",
+"s": "300 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "300 mg • 28 tablets",
+"img": "Jordan_v4/Medicines/Zyloric/Zyloric_300-mg_Tablets.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/zyloric-300mg-28-tab/",
+"https://monitoreen.com/drugs/305615",
+"https://pharmjordan.com/product/zyloric-300-mg-tab-28s/"
+]
+}
+]
+},
+{
+"pid": "jo-goutex",
+"n": "Goutex",
+"g": "allopurinol",
+"brand": true,
+"co": "الشركة الأردنية السويدية",
+"vars": [
+{
+"id": "jo-goutex-300-mg-tab",
+"bid": "bsh-tab-007",
+"s": "300 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "300 mg • 30 tablets",
+"img": "Jordan_v4/Medicines/Goutex/Goutex_300-mg_Tablets.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/goutex-300-mg-30-tab/",
+"https://monitoreen.com/drugs/99444",
+"https://dawaorder.com/shop/goutex-300-mg-30-tablet-250332"
+]
+}
+]
+},
+{
+"pid": "jo-penamox",
+"n": "Penamox",
+"g": "amoxicillin",
+"brand": true,
+"co": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"vars": [
+{
+"id": "jo-penamox-500-mg-cap",
+"bid": "bsh-tab-013",
+"s": "500 mg",
+"fc": "cap",
+"f": "Capsules",
+"pk": "500 mg • 20 capsules",
+"img": "Jordan_v4/Medicines/Penamox/Penamox_500-mg_Capsules.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://dawaorder.com/shop/penamox-500-mg-20-capsule-251809",
+"https://monitoreen.com/drugs/797",
+"https://drugcenterjo.net/product/penamox-500mg-20-cap/"
+]
+}
+]
+},
+{
+"pid": "jo-21st-century-c-500",
+"n": "21st Century C-500",
+"g": "ascorbic-acid",
+"brand": true,
+"co": "21st Century",
+"vars": [
+{
+"id": "jo-21st-century-c-500-500-mg-tab",
+"bid": "bsh-tab-014",
+"s": "500 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "500 mg • tablets",
+"img": "Jordan_v4/Medicines/21st-Century-C-500/21st-Century-C-500_500-mg_Tablets.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. مكمّل فيتامين C. يجب تأكيد التركيبة المطلوبة قبل الربط. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/21st-century-vit-c-500-33-tab/"
+]
+}
+]
+},
+{
+"pid": "jo-aspirin-protect",
+"n": "Aspirin Protect",
+"g": "aspirin",
+"brand": true,
+"co": "BAYER PHARMA AG (LEVERKUSEN) /GERMANY",
+"vars": [
+{
+"id": "jo-aspirin-protect-100-mg-tab",
+"bid": "bsh-tab-015",
+"s": "100 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "100 mg • 30 gastro-resistant tablets",
+"img": "Jordan_v4/Medicines/Aspirin-Protect/Aspirin-Protect_100-mg_Tablets.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. مثال مغلّف معويًا. لا يخص طلب الأسبرين المنظّم للحموضة. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://dawaorder.com/shop/aspirin-protect-100-mg-30-tablet-253282",
+"https://monitoreen.com/drugs/23794",
+"https://pharmjordan.com/product/aspirin-protect-30-tab/"
+]
+}
+]
+},
+{
+"pid": "jo-betaserc",
+"n": "Betaserc",
+"g": "betahistine",
+"brand": true,
+"co": "MYLAN LABORATORIES SAS/FRANCE",
+"vars": [
+{
+"id": "jo-betaserc-16-mg-tab",
+"bid": "bsh-tab-022",
+"s": "16 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "16 mg • 60 tablets",
+"img": "Jordan_v4/Medicines/Betaserc/Betaserc_16-mg_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "تتوافق بيانات الصورة الاسمية مع الطلب. رقم الصيدلية يختلف عن رقم الدليل. لا تربطهما تلقائيًا.",
+"src": [
+"https://drugcenterjo.net/product/betaserc-16mg-60-tab/",
+"https://monitoreen.com/drugs/32080",
+"https://pharmjordan.com/product/betaserc-16mg-tab-60s/"
+]
+}
+]
+},
+{
+"pid": "jo-lima",
+"n": "Lima",
+"g": "calcium-carbonate",
+"brand": true,
+"co": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
+"vars": [
+{
+"id": "jo-lima-500-mg-calcium-carbonate-tab",
+"bid": "bsh-tab-026",
+"s": "500 mg calcium carbonate",
+"fc": "tab",
+"f": "Tablets",
+"pk": "500 mg calcium carbonate • 60 chewable tablets",
+"img": "Jordan_v4/Medicines/Lima/Lima_500-mg-calcium-carbonate_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "صورة الشركة لأقراص مضغ. تأكد من قبول هذا الشكل، وراجع المقصود بكمية كربونات الكالسيوم.",
+"src": [
+"https://www.dadgroup.com/gastrointestinal/",
+"https://monitoreen.com/drugs/88042"
+]
+}
+]
+},
+{
+"pid": "jo-carbimazole",
+"n": "Carbimazole",
+"g": "carbimazole",
+"brand": false,
+"co": "",
+"vars": [
+{
+"id": "jo-carbimazole-5-mg-tab",
+"bid": "bsh-tab-032",
+"s": "5 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "5 mg • 100 tablets",
+"img": "Jordan_v4/Medicines/Carbimazole/Carbimazole_5-mg_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "اسم وصفي ظاهر على العبوة. المصنّع غير محسوم. لا تنسب الصورة إلى Neomercazole.",
+"src": [
+"https://drugcenterjo.net/product/carbimazol-5mg-100-tab/",
+"https://pharmjordan.com/product/carbimazole-5mg-tab-100s/"
+]
+}
+]
+},
+{
+"pid": "jo-allerfin",
+"n": "Allerfin",
+"g": "chlorpheniramine",
+"brand": true,
+"co": "The Arab Pharmaceutical Manufacturing PSC/Salt",
+"vars": [
+{
+"id": "jo-allerfin-4-mg-tab",
+"bid": "bsh-tab-037",
+"s": "4 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "4 mg • 30 tablets",
+"img": "Jordan_v4/Medicines/Allerfin/Allerfin_4-mg_Tablets.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/allerfin-4mg-30-tab/",
+"https://monitoreen.com/drugs/60323"
+]
+},
+{
+"id": "jo-allerfin-10-mg-ml-inj",
+"bid": "bsh-inj-024",
+"s": "10 mg/mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "10 mg/mL • 5 ampoules",
+"img": "Jordan_v4/Medicines/Allerfin/Allerfin_10-mg-mL_Injection.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. أمبولات. لا تستخدم صورة أقراص Allerfin لهذا الصف. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/allerfin-10mg-5-inj-amp/",
+"https://monitoreen.com/drugs/34782"
+]
+}
+]
+},
+{
+"pid": "jo-biodal",
+"n": "Biodal",
+"g": "cholecalciferol",
+"brand": true,
+"co": "شركة الحياة للصناعات الدوائية",
+"vars": [
+{
+"id": "jo-biodal-2-000-iu-tab",
+"bid": "bsh-tab-038",
+"s": "2,000 IU",
+"fc": "tab",
+"f": "Tablets",
+"pk": "2,000 IU • 60 tablets",
+"img": "Jordan_v4/Medicines/Biodal/Biodal_2000-IU_Tablets.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. النص الأصلي «50.00» ملتبس. لا يحدّد قوة هذا السجل ولا يعني تلقائيًا 50,000 وحدة. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/biodal-vit-d3-2000-iu-60-tab/",
+"https://monitoreen.com/drugs/57982",
+"https://dawaorder.com/shop/biodal-2000-iu-60-tablet-253700"
+]
+},
+{
+"id": "jo-biodal-50-000-iu-tab",
+"bid": "bsh-tab-039",
+"s": "50,000 IU",
+"fc": "tab",
+"f": "Tablets",
+"pk": "50,000 IU • 20 tablets",
+"img": "Jordan_v4/Medicines/Biodal/Biodal_50000-IU_Tablets.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/biodal-vit-d3-50000-iu-20-tab/",
+"https://monitoreen.com/drugs/54426"
+]
+}
+]
+},
+{
+"pid": "jo-colchiqan",
+"n": "Colchiqan",
+"g": "colchicine",
+"brand": true,
+"co": "MACLEODS PHARMACEUTICALS LTD/INDIA(2)",
+"vars": [
+{
+"id": "jo-colchiqan-1-mg-tab",
+"bid": "bsh-tab-048",
+"s": "1 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "1 mg • 20 tablets",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "الدليل يذكر Colchiqan. الصورة المتاحة في صفحة الكولشيسين العامة لعلامة Capel مختلفة، فاستبعدتها.",
+"src": [
+"https://monitoreen.com/drugs/4258244",
+"https://dawaorder.com/shop/colchiqan-1-mg-20-tablet-253555"
+]
+}
+]
+},
+{
+"pid": "jo-dilzacard",
+"n": "Dilzacard",
+"g": "diltiazem",
+"brand": true,
+"co": "Dar Al Dawa",
+"vars": [
+{
+"id": "jo-dilzacard-60-mg-tab",
+"bid": "bsh-tab-059",
+"s": "60 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "60 mg • 50 tablets",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "الشركة تذكر القوتين. الصورة التي تعرضها تحمل 90 mg، لذلك أبقيت 60 mg بلا صورة.",
+"src": [
+"https://monitoreen.com/drugs/1210",
+"https://www.dadgroup.com/cardiovascular-diabetes/",
+"https://pharmjordan.com/product/dilzacard-60mg-tab-50s/"
+]
+}
+]
+},
+{
+"pid": "jo-dilzacard-retard",
+"n": "Dilzacard Retard",
+"g": "diltiazem",
+"brand": true,
+"co": "Dar Al Dawa",
+"vars": [
+{
+"id": "jo-dilzacard-retard-90-mg-tab",
+"bid": "bsh-tab-060",
+"s": "90 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "90 mg • 30 sustained-release tablets",
+"img": "Jordan_v4/Medicines/Dilzacard-Retard/Dilzacard-Retard_90-mg_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "العبوة ممتدة التحرر. يجب تأكيد نوع التحرر المطلوب في السجل.",
+"src": [
+"https://drugcenterjo.net/product/dilzacard-retard-90-mg-30-tab/",
+"https://monitoreen.com/drugs/955",
+"https://www.dadgroup.com/cardiovascular-diabetes/"
+]
+}
+]
+},
+{
+"pid": "jo-dexamed",
+"n": "Dexamed",
+"g": "dexamethasone",
+"brand": true,
+"co": "ميدوكيمي",
+"vars": [
+{
+"id": "jo-dexamed-0-5-mg-tab",
+"bid": "bsh-tab-061",
+"s": "0.5 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "0.5 mg • 100 tablets",
+"img": "Jordan_v4/Medicines/Dexamed/Dexamed_0-5-mg_Tablets.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/dexamed-0-5mg-100-tab/",
+"https://monitoreen.com/drugs/3844",
+"https://dawaorder.com/shop/dexamed-100-tablet-249494"
+]
+},
+{
+"id": "jo-dexamed-8-mg-2-ml-inj",
+"bid": "bsh-inj-034",
+"s": "8 mg/2 mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "8 mg/2 mL • 10 ampoules",
+"img": "Jordan_v4/Medicines/Dexamed/Dexamed_8-mg-2-mL_Injection.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/dexamed-8mg-iv-im-inj-10-amp-h-p/",
+"https://monitoreen.com/drugs/3803",
+"https://dawaorder.com/shop/dexamed-8-mg-10-ampoule-253799"
+]
+}
+]
+},
+{
+"pid": "jo-famodar",
+"n": "Famodar",
+"g": "famotidine",
+"brand": true,
+"co": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
+"vars": [
+{
+"id": "jo-famodar-40-mg-tab",
+"bid": "bsh-tab-070",
+"s": "40 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "40 mg • 10 film-coated tablets",
+"img": "Jordan_v4/Medicines/Famodar/Famodar_40-mg_Tablets.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/famodar-40mg-10-tab/",
+"https://monitoreen.com/drugs/1491",
+"https://dawaorder.com/shop/famodar-40-mg-10-tablet-249900"
+]
+}
+]
+},
+{
+"pid": "jo-glucofer",
+"n": "Glucofer",
+"g": "ferrous-gluconate",
+"brand": true,
+"co": "",
+"vars": [
+{
+"id": "jo-glucofer-300-mg-ferrous-gluconate-tab",
+"bid": "bsh-tab-072",
+"s": "300 mg ferrous gluconate",
+"fc": "tab",
+"f": "Tablets",
+"pk": "300 mg ferrous gluconate • 60 tablets",
+"img": "Jordan_v4/Medicines/Glucofer/Glucofer_300-mg-ferrous-gluconate_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "الاسم والقوة ظاهران على الصورة. يلزم تأكيد الشركة وعبوة السوق الأردني.",
+"src": [
+"https://dawaorder.com/shop/ferrous-gluconate-300-mg-tablet-249954",
+"https://pharmjordan.com/product/glucofer-ferrous-gluconate-300-mg/"
+]
+}
+]
+},
+{
+"pid": "jo-joriver-folic-acid",
+"n": "Joriver Folic Acid",
+"g": "folic-acid",
+"brand": true,
+"co": "شركة نهر الاردن للصناعات الدوائية",
+"vars": [
+{
+"id": "jo-joriver-folic-acid-5-mg-tab",
+"bid": "bsh-tab-074",
+"s": "5 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "5 mg • 100 tablets",
+"img": "Jordan_v4/Medicines/Joriver-Folic-Acid/Joriver-Folic-Acid_5-mg_Tablets.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://healthboutiquejo.com/products/joriver%C2%AE-folic-acid-5-mg-tablets-100-tablets-vitamin-b9-supplement",
+"https://monitoreen.com/drugs/7900",
+"https://pharmjordan.com/product/folic-acid-5-mg-100-tab-joriver/"
+]
+}
+]
+},
+{
+"pid": "jo-monozide",
+"n": "Monozide",
+"g": "hydrochlorothiazide",
+"brand": true,
+"co": "JORDANIAN.PHARM.MANUFACTURING CO.(JPM)./JORDAN",
+"vars": [
+{
+"id": "jo-monozide-25-mg-tab",
+"bid": "bsh-tab-084",
+"s": "25 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "25 mg • 30 tablets",
+"img": "Jordan_v4/Medicines/Monozide/Monozide_25-mg_Tablets.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/monozide-25mg-30-tab/",
+"https://monitoreen.com/drugs/1375",
+"https://dawaorder.com/shop/monozide-25-mg-30-tablet-251274"
+]
+}
+]
+},
+{
+"pid": "jo-brufen",
+"n": "Brufen",
+"g": "ibuprofen",
+"brand": true,
+"co": "FAMAR S.A ANTHOUSSA/GREECE",
+"vars": [
+{
+"id": "jo-brufen-400-mg-tab",
+"bid": "bsh-tab-087",
+"s": "400 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "400 mg • 30 film-coated tablets",
+"img": "Jordan_v4/Medicines/Brufen/Brufen_400-mg_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "تتوافق بيانات الصورة الاسمية مع الطلب. رقم الصيدلية يختلف عن رقم الدليل. لا تربطهما تلقائيًا.",
+"src": [
+"https://drugcenterjo.net/product/n-1-a-20-2-2025-brufen-400mg-30-tab/",
+"https://monitoreen.com/drugs/307316",
+"https://pharmjordan.com/product/brufen-400mg-tabs-30s/"
+]
+}
+]
+},
+{
+"pid": "jo-indogesic",
+"n": "Indogesic",
+"g": "indomethacin",
+"brand": true,
+"co": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
+"vars": [
+{
+"id": "jo-indogesic-25-mg-cap",
+"bid": "bsh-tab-090",
+"s": "25 mg",
+"fc": "cap",
+"f": "Capsules",
+"pk": "25 mg • 30 capsules",
+"img": "Jordan_v4/Medicines/Indogesic/Indogesic_25-mg_Capsules.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://www.dadgroup.com/analgesic-musculoskeletal/",
+"https://monitoreen.com/drugs/1618",
+"https://pharmjordan.com/product/indogesic-25mg-cap-30/"
+]
+},
+{
+"id": "jo-indogesic-50-mg-supp",
+"bid": "bsh-misc-013",
+"s": "50 mg",
+"fc": "supp",
+"f": "Suppositories",
+"pk": "50 mg • 10 suppositories",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "التركيز غير محدد في الملف. لم أجد صورة للتحاميل. صورة كبسولات Indogesic تخص سجلًا آخر.",
+"src": [
+"https://monitoreen.com/drugs/1586"
+]
+}
+]
+},
+{
+"pid": "jo-indocid",
+"n": "Indocid",
+"g": "indomethacin",
+"brand": true,
+"co": "",
+"vars": [
+{
+"id": "jo-indocid-25-mg-cap",
+"bid": "bsh-tab-090",
+"s": "25 mg",
+"fc": "cap",
+"f": "Capsules",
+"pk": "25 mg • 30 capsules",
+"img": "Jordan_v4/Medicines/Indocid/Indocid_25-mg_Capsules.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "توثيق من صيدلية محلية. يلزم التحقق من الشركة والتسجيل.",
+"src": [
+"https://pharmjordan.com/product/indocid-25mg-caps-30/"
+]
+}
+]
+},
+{
+"pid": "jo-isoket",
+"n": "Isoket",
+"g": "isosorbide-dinitrate",
+"brand": true,
+"co": "Schwarz Pharma AG",
+"vars": [
+{
+"id": "jo-isoket-5-mg-tab",
+"bid": "bsh-tab-091",
+"s": "5 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "5 mg • 50 tablets",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "لم أجد صورة أردنية بقوة 5 mg. صورة 10 mg مستبعدة. تحقّق من طريق الإعطاء في السجل.",
+"src": [
+"https://monitoreen.com/drugs/2597",
+"https://portal.jordan.gov.jo/OD/files/7207.pdf#page=27"
+]
+}
+]
+},
+{
+"pid": "jo-takepron",
+"n": "Takepron",
+"g": "lansoprazole",
+"brand": true,
+"co": "The Arab Pharmaceutical Manufacturing PSC/Salt",
+"vars": [
+{
+"id": "jo-takepron-30-mg-cap",
+"bid": "bsh-tab-096",
+"s": "30 mg",
+"fc": "cap",
+"f": "Capsules",
+"pk": "30 mg • 14 gastro-resistant capsules",
+"img": "Jordan_v4/Medicines/Takepron/Takepron_30-mg_Capsules.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/takepron-30mg-14-cap/",
+"https://monitoreen.com/drugs/3217",
+"https://pharmjordan.com/product/takepron-30mg-caps-14s/"
+]
+}
+]
+},
+{
+"pid": "jo-lansazol",
+"n": "Lansazol",
+"g": "lansoprazole",
+"brand": true,
+"co": "شركة الحياة للصناعات الدوائية",
+"vars": [
+{
+"id": "jo-lansazol-30-mg-cap",
+"bid": "bsh-tab-096",
+"s": "30 mg",
+"fc": "cap",
+"f": "Capsules",
+"pk": "30 mg • 30 capsules",
+"img": "Jordan_v4/Medicines/Lansazol/Lansazol_30-mg_Capsules.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/lansazol-30mg-30-cap/",
+"https://monitoreen.com/drugs/106983"
+]
+}
+]
+},
+{
+"pid": "jo-methotrexate-ebewe",
+"n": "Methotrexate Ebewe",
+"g": "methotrexate",
+"brand": true,
+"co": "Haupt Pharma Amareg GmbH",
+"vars": [
+{
+"id": "jo-methotrexate-ebewe-2-5-mg-tab",
+"bid": "bsh-tab-110",
+"s": "2.5 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "2.5 mg • 50 tablets",
+"img": "Jordan_v4/Medicines/Methotrexate-Ebewe/Methotrexate-Ebewe_2-5-mg_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "تتوافق بيانات الصورة الاسمية مع الطلب. رقم الصيدلية يختلف عن رقم الدليل. لا تربطهما تلقائيًا.",
+"src": [
+"https://drugcenterjo.net/product/methotrexat-2-5mg-50-tab/",
+"https://monitoreen.com/drugs/976495",
+"https://dawaorder.com/shop/methotrexat-2-5-mg-50-tablet-253613"
+]
+}
+]
+},
+{
+"pid": "jo-prednisolone-hikma",
+"n": "Prednisolone Hikma",
+"g": "prednisolone",
+"brand": false,
+"co": "The Arab Pharmaceutical Manufacturing PSC/Salt",
+"vars": [
+{
+"id": "jo-prednisolone-hikma-5-mg-tab",
+"bid": "bsh-tab-127",
+"s": "5 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "5 mg • 100 tablets",
+"img": "Jordan_v4/Medicines/Prednisolone-Hikma/Prednisolone-Hikma_5-mg_Tablets.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/prednisolone-5mg-100-tab/",
+"https://monitoreen.com/drugs/1763",
+"https://dawaorder.com/shop/prednisolone-100-5-tablet-mg-251953"
+]
+}
+]
+},
+{
+"pid": "jo-flatidyl",
+"n": "Flatidyl",
+"g": "simethicone",
+"brand": true,
+"co": "شركة القاهرة للأدوية والصناعات الكيماوية",
+"vars": [
+{
+"id": "jo-flatidyl-40-mg-tab",
+"bid": "bsh-tab-140",
+"s": "40 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "40 mg • 30 chewable tablets",
+"img": "Jordan_v4/Medicines/Flatidyl/Flatidyl_40-mg_Tablets.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. أقراص للمضغ. راجع الشكل المطلوب. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/flatidyl-40mg-30-chew-tab/",
+"https://monitoreen.com/drugs/2986"
+]
+}
+]
+},
+{
+"pid": "jo-deflat",
+"n": "Deflat",
+"g": "simethicone",
+"brand": true,
+"co": "شركة الحياة للصناعات الدوائية",
+"vars": [
+{
+"id": "jo-deflat-120-mg-tab",
+"bid": "bsh-tab-140",
+"s": "120 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "120 mg • 24 chewable tablets",
+"img": "Jordan_v4/Medicines/Deflat/Deflat_120-mg_Tablets.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. أقراص للمضغ بقوة مختلفة عن Flatidyl. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/deflat-120mg-24-chew-tab/",
+"https://monitoreen.com/drugs/4362"
+]
+}
+]
+},
+{
+"pid": "jo-valupak-vitamin-b-complex",
+"n": "Valupak Vitamin B Complex",
+"g": "vitamin-b-complex",
+"brand": true,
+"co": "Valupak",
+"vars": [
+{
+"id": "jo-valupak-vitamin-b-complex-90-tablets-tab",
+"bid": "bsh-tab-159",
+"s": "90 tablets",
+"fc": "tab",
+"f": "Tablets",
+"pk": "90 tablets",
+"img": "Jordan_v4/Medicines/Valupak-Vitamin-B-Complex/Valupak-Vitamin-B-Complex_90-tablets_Tablets.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. مكمّل. يلزم تأكيد أنواع فيتامين B وكمياتها. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/valupak-vit-b-complex-90-tab/"
+]
+}
+]
+},
+{
+"pid": "jo-joswe-zinc",
+"n": "JOSWE Zinc",
+"g": "zinc",
+"brand": true,
+"co": "JOSWE",
+"vars": [
+{
+"id": "jo-joswe-zinc-25-mg-tab",
+"bid": "bsh-tab-162",
+"s": "25 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "25 mg • 30 tablets",
+"img": "Jordan_v4/Medicines/JOSWE-Zinc/JOSWE-Zinc_25-mg_Tablets.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. يلزم تأكيد ملح الزنك والكمية المطلوبة. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/joswe-zinc-25mg-30-tab/"
+]
+}
+]
+},
+{
+"pid": "jo-dexaliv",
+"n": "Dexaliv",
+"g": "dexamethasone",
+"brand": true,
+"co": "Livealth Biopharma",
+"vars": [
+{
+"id": "jo-dexaliv-4-mg-tab",
+"bid": "bsh-tab-165",
+"s": "4 mg",
+"fc": "tab",
+"f": "Tablets",
+"pk": "4 mg • 40 tablets",
+"img": "Jordan_v4/Medicines/Dexaliv/Dexaliv_4-mg_Tablets.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "صورة بصفحة صيدلية أردنية. يلزم تأكيد بيانات الوكيل والتسجيل.",
+"src": [
+"https://drugcenterjo.net/product/dexaliv-4mg-40-tab/",
+"https://pharmjordan.com/product/dexaliv-4-mg-tab/"
+]
+}
+]
+},
+{
+"pid": "jo-amicine",
+"n": "Amicine",
+"g": "amikacin",
+"brand": true,
+"co": "MS PHARMA/JORDAN",
+"vars": [
+{
+"id": "jo-amicine-500-mg-2-ml-inj",
+"bid": "bsh-inj-005",
+"s": "500 mg/2 mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "500 mg/2 mL • 5 vials",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "صفحة الصيدلية بلا صورة منتج. لا تستخدم صورة Selemycin 250 mg.",
+"src": [
+"https://monitoreen.com/drugs/94645",
+"https://drugcenterjo.net/product/amicine-500-mg-iv-im-inj-5-amp/"
+]
+}
+]
+},
+{
+"pid": "jo-pamecil",
+"n": "Pamecil",
+"g": "ampicillin",
+"brand": true,
+"co": "MEDOCHEMIE LTD/FACTORY B/CYPRUS",
+"vars": [
+{
+"id": "jo-pamecil-1-g-inj",
+"bid": "bsh-inj-010",
+"s": "1 g",
+"fc": "inj",
+"f": "Injection",
+"pk": "1 g • 100 vials",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "الصورة على صفحة الأمبيسيلين العامة تعرض AuroMedics وليست Pamecil، فاستبعدتها.",
+"src": [
+"https://monitoreen.com/drugs/3316"
+]
+},
+{
+"id": "jo-pamecil-500-mg-inj",
+"bid": "bsh-inj-011",
+"s": "500 mg",
+"fc": "inj",
+"f": "Injection",
+"pk": "500 mg • 10 vials",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/3417"
+]
+}
+]
+},
+{
+"pid": "jo-atacure",
+"n": "Atacure",
+"g": "atracurium",
+"brand": true,
+"co": "الحكمة فارماسيوتيكل",
+"vars": [
+{
+"id": "jo-atacure-50-mg-5-ml-inj",
+"bid": "bsh-inj-014",
+"s": "50 mg/5 mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "50 mg/5 mL • 5 ampoules",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/26933"
+]
+}
+]
+},
+{
+"pid": "jo-bleocin",
+"n": "Bleocin",
+"g": "bleomycin",
+"brand": true,
+"co": "NIPPON KAYAKU CO .LTD/JAPAN",
+"vars": [
+{
+"id": "jo-bleocin-15-mg-inj",
+"bid": "bsh-inj-016",
+"s": "15 mg",
+"fc": "inj",
+"f": "Injection",
+"pk": "15 mg • 1 vial",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "التركيز غير محدد في الملف. ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/33929"
+]
+}
+]
+},
+{
+"pid": "jo-monoclox",
+"n": "Monoclox",
+"g": "cloxacillin",
+"brand": true,
+"co": "ميدوكيمي",
+"vars": [
+{
+"id": "jo-monoclox-500-mg-inj",
+"bid": "bsh-inj-026",
+"s": "500 mg",
+"fc": "inj",
+"f": "Injection",
+"pk": "500 mg • 10 vials",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/2043"
+]
+}
+]
+},
+{
+"pid": "jo-colistin-hikma",
+"n": "Colistin Hikma",
+"g": "colistimethate",
+"brand": true,
+"co": "Hikma Italia S.P.A",
+"vars": [
+{
+"id": "jo-colistin-hikma-1-million-iu-inj",
+"bid": "bsh-inj-027",
+"s": "1 million IU",
+"fc": "inj",
+"f": "Injection",
+"pk": "1 million IU • 10 vials",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/92098"
+]
+},
+{
+"id": "jo-colistin-hikma-2-million-iu-inj",
+"bid": "bsh-inj-028",
+"s": "2 million IU",
+"fc": "inj",
+"f": "Injection",
+"pk": "2 million IU • 1 vial",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/4271708"
+]
+}
+]
+},
+{
+"pid": "jo-dopamine-fresenius",
+"n": "Dopamine Fresenius",
+"g": "dopamine",
+"brand": true,
+"co": "FRESENIUS KABI AUSTRIA GMBH/AUSTRIA",
+"vars": [
+{
+"id": "jo-dopamine-fresenius-200-mg-5-ml-inj",
+"bid": "bsh-inj-038",
+"s": "200 mg/5 mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "200 mg/5 mL • 1 ampoule",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "التركيز غير محدد في الملف. ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/81634"
+]
+}
+]
+},
+{
+"pid": "jo-dobutamine-hikma",
+"n": "Dobutamine Hikma",
+"g": "dobutamine",
+"brand": true,
+"co": "الحكمة فارماسيوتيكل",
+"vars": [
+{
+"id": "jo-dobutamine-hikma-12-5-mg-ml-inj",
+"bid": "bsh-inj-039",
+"s": "12.5 mg/mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "12.5 mg/mL • 1 × 20 mL",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "التركيز غير محدد في الملف. ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/83234"
+]
+}
+]
+},
+{
+"pid": "jo-gentamed",
+"n": "Gentamed",
+"g": "gentamicin",
+"brand": true,
+"co": "Medochemie Ltd",
+"vars": [
+{
+"id": "jo-gentamed-80-mg-2-ml-inj",
+"bid": "bsh-inj-051",
+"s": "80 mg/2 mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "80 mg/2 mL • 10 ampoules",
+"img": "Jordan_v4/Medicines/Gentamed/Gentamed_80-mg-2-mL_Injection.webp",
+"rv": "pack",
+"rva": "صورة مطابقة للبيانات",
+"na": "الصورة توافق الاسم والتركيز والشكل المذكور. يلزم تأكيد العبوة المحلية قبل النشر.",
+"src": [
+"https://drugcenterjo.net/product/gentamed-80mg-inj-10-amp/",
+"https://monitoreen.com/drugs/4473"
+]
+}
+]
+},
+{
+"pid": "jo-hikma-heparin",
+"n": "Hikma Heparin",
+"g": "heparin",
+"brand": true,
+"co": "الحكمة فارماسيوتيكل",
+"vars": [
+{
+"id": "jo-hikma-heparin-5-000-iu-ml-5-ml-inj",
+"bid": "bsh-inj-054",
+"s": "5,000 IU/mL × 5 mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "5,000 IU/mL × 5 mL • 25,000 IU/vial",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "الكمية الإجمالية 25,000 وحدة في 5 مل. لم أجد صورة مطابقة.",
+"src": [
+"https://monitoreen.com/drugs/5399"
+]
+}
+]
+},
+{
+"pid": "jo-lidocaine-kpi",
+"n": "Lidocaine KPI",
+"g": "lidocaine",
+"brand": true,
+"co": "MS PHARMA/JORDAN",
+"vars": [
+{
+"id": "jo-lidocaine-kpi-2-inj",
+"bid": "bsh-inj-070",
+"s": "2%",
+"fc": "inj",
+"f": "Injection",
+"pk": "2% • 20 mL",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/42085"
+]
+}
+]
+},
+{
+"pid": "jo-noradrenaline-hikma",
+"n": "Noradrenaline Hikma",
+"g": "norepinephrine",
+"brand": true,
+"co": "Hikma Italia S.P.A",
+"vars": [
+{
+"id": "jo-noradrenaline-hikma-4-mg-4-ml-inj",
+"bid": "bsh-inj-083",
+"s": "4 mg/4 mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "4 mg/4 mL • 10 ampoules",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "التركيز غير محدد في الملف. ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/97454"
+]
+}
+]
+},
+{
+"pid": "jo-recofol",
+"n": "Recofol",
+"g": "propofol",
+"brand": true,
+"co": "سانتن اوي",
+"vars": [
+{
+"id": "jo-recofol-10-mg-ml-inj",
+"bid": "bsh-inj-094",
+"s": "10 mg/mL",
+"fc": "inj",
+"f": "Injection",
+"pk": "10 mg/mL • 100 mL",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "التركيز غير محدد في الملف. ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/640"
+]
+}
+]
+},
+{
+"pid": "jo-voxin",
+"n": "Voxin",
+"g": "vancomycin",
+"brand": true,
+"co": "VIANEX S.A /(PLANT-C)/GREECE",
+"vars": [
+{
+"id": "jo-voxin-500-mg-inj",
+"bid": "bsh-inj-100",
+"s": "500 mg",
+"fc": "inj",
+"f": "Injection",
+"pk": "500 mg • 1 vial",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "ورد اسم المنتج في دليل الأدوية الأردني. لم أجد صورة محلية مطابقة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/16477"
+]
+}
+]
+},
+{
+"pid": "jo-neurobion",
+"n": "Neurobion",
+"g": "vitamin-b-complex",
+"brand": true,
+"co": "Cenexi HSC/France",
+"vars": [
+{
+"id": "jo-neurobion-b1-100-mg-b6-100-mg-b12-1-mg-inj",
+"bid": "bsh-inj-101",
+"s": "B1 100 mg + B6 100 mg + B12 1 mg",
+"fc": "inj",
+"f": "Injection",
+"pk": "B1 100 mg + B6 100 mg + B12 1 mg • 3 × 3 mL",
+"img": "Jordan_v4/Medicines/Neurobion/Neurobion_B1-100-mg-B6-100-mg-B12-1-mg_Injection.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. تركيبة B1 وB6 وB12 تحديدًا. راجع المكوّنات والعبوة المطلوبة. الصورة مثال للمراجعة فقط. رقم الصيدلية يختلف عن رقم الدليل. لا تربطهما تلقائيًا.",
+"src": [
+"https://drugcenterjo.net/product/neurobion-inj-3-amp-%d9%85%d8%a8%d8%b1%d8%af/",
+"https://monitoreen.com/drugs/976493",
+"https://pharmjordan.com/product/neurobion-injections-%d9%86%d9%8a%d9%88%d8%b1%d8%a8%d9%8a%d9%88%d9%86-%d8%a7%d8%a8%d8%b1/"
+]
+}
+]
+},
+{
+"pid": "jo-lidogeed",
+"n": "Lidogeed",
+"g": "lidocaine",
+"brand": true,
+"co": "Algadeed Pharmaceutiacl Industries",
+"vars": [
+{
+"id": "jo-lidogeed-2-top",
+"bid": "bsh-misc-015",
+"s": "2%",
+"fc": "top",
+"f": "Topical",
+"pk": "2% • 20 g gel",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "التركيز غير محدد في الملف. الشركة توثّق الجل والتركيز. تعذّر الحصول على صورة واضحة للعبوة.",
+"src": [
+"https://monitoreen.com/drugs/963636",
+"https://algadeed.com/products/lidogeed-gel/",
+"https://dawaorder.com/shop/lidogeed-2-gel-20-g-250953"
+]
+}
+]
+},
+{
+"pid": "jo-avalon-avocaine",
+"n": "Avalon Avocaine",
+"g": "lidocaine",
+"brand": true,
+"co": "MIDDLE EAST PHARMACEUTICAL INDUSTRIES CO.LTD/SAUDI ARABIA",
+"vars": [
+{
+"id": "jo-avalon-avocaine-10-top",
+"bid": "bsh-misc-016",
+"s": "10%",
+"fc": "top",
+"f": "Topical",
+"pk": "10% • 50 mL spray",
+"img": "Jordan_v4/Medicines/Avalon-Avocaine/Avalon-Avocaine_10pct_Spray.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. بخاخ ليدوكايين. استبعدت البخاخ الذي يحتوي أيضًا على Cetrimide. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://dawaorder.com/shop/avalon-avocaine-10-spray-50-ml-248195",
+"https://monitoreen.com/drugs/25129"
+]
+}
+]
+},
+{
+"pid": "jo-bactazon",
+"n": "Bactazon",
+"g": "nitrofurazone",
+"brand": true,
+"co": "MIDDLE EAST PHARMA&CHEMICAL IND/JORDAN",
+"vars": [
+{
+"id": "jo-bactazon-0-2-top",
+"bid": "bsh-misc-022",
+"s": "0.2%",
+"fc": "top",
+"f": "Topical",
+"pk": "0.2% • 30 g ointment",
+"img": "",
+"rv": "name",
+"rva": "اسم بلا صورة",
+"na": "التركيز غير محدد في الملف. لا توجد صورة مؤكدة للأنبوب 30 غ. عبوة 250 غ في الصيدلية تختلف في الحجم.",
+"src": [
+"https://monitoreen.com/drugs/62636",
+"https://pharmjordan.com/product/bactazon-ointment-30gm-tube/"
+]
+}
+]
+},
+{
+"pid": "jo-dextrose-bp-psi",
+"n": "Dextrose BP – PSI",
+"g": "dextrose",
+"brand": false,
+"co": "Pharmaceutical Solutions Industry",
+"vars": [
+{
+"id": "jo-dextrose-bp-psi-5-fluid",
+"bid": "bsh-misc-031",
+"s": "5%",
+"fc": "fluid",
+"f": "IV fluid",
+"pk": "5% • 500 mL IV infusion",
+"img": "Jordan_v4/Medicines/Dextrose-BP-PSI/Dextrose-BP-PSI_5pct_IV-fluid.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "الصفحة أردنية والتصميم المعروض لشركة PSI. راجع الباركود والعبوة المحلية.",
+"src": [
+"https://drugcenterjo.net/product/dextrose-5-solution-500ml/",
+"https://portal.jordan.gov.jo/OD/files/7207.pdf#page=52"
+]
+}
+]
+},
+{
+"pid": "jo-normal-saline",
+"n": "Normal Saline",
+"g": "sodium-chloride",
+"brand": false,
+"co": "",
+"vars": [
+{
+"id": "jo-normal-saline-0-9-fluid",
+"bid": "bsh-misc-037",
+"s": "0.9%",
+"fc": "fluid",
+"f": "IV fluid",
+"pk": "0.9% • 500 mL IV infusion",
+"img": "Jordan_v4/Medicines/Normal-Saline/Normal-Saline_0-9pct_IV-fluid.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "اسم وصفي. الحجم من عنوان صفحة الصيدلية، ويحتاج إلى تحقق من الملصق.",
+"src": [
+"https://drugcenterjo.net/product/normal-saline-sodium-chlorid-i-v-solution-500ml/",
+"https://pharmjordan.com/product/normal-saline-0-9-500ml/"
+]
+}
+]
+},
+{
+"pid": "jo-water-for-injection-usp",
+"n": "Water for Injection USP",
+"g": "sterile-water",
+"brand": false,
+"co": "",
+"vars": [
+{
+"id": "jo-water-for-injection-usp-5-ml-fluid",
+"bid": "bsh-misc-040",
+"s": "5 mL",
+"fc": "fluid",
+"f": "IV fluid",
+"pk": "5 mL • ampoule",
+"img": "Jordan_v4/Medicines/Water-for-Injection-USP/Water-for-Injection-USP_5-mL_IV-fluid.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "الحجم من صفحة الصيدلية ولا يتضح على ملصق الأمبولة. لا تعتمدها قبل فحص العبوة.",
+"src": [
+"https://drugcenterjo.net/product/water-for-injection-5ml-50-amp-h-p/",
+"https://portal.jordan.gov.jo/OD/files/7207.pdf#page=54"
+]
+}
+]
+},
+{
+"pid": "jo-ringer-lactate-psi",
+"n": "Ringer Lactate – PSI",
+"g": "ringer-lactate",
+"brand": false,
+"co": "Pharmaceutical Solutions Industry",
+"vars": [
+{
+"id": "jo-ringer-lactate-psi-500-ml-iv-infusion-fluid",
+"bid": "bsh-misc-042",
+"s": "500 mL IV infusion",
+"fc": "fluid",
+"f": "IV fluid",
+"pk": "500 mL IV infusion",
+"img": "Jordan_v4/Medicines/Ringer-Lactate-PSI/Ringer-Lactate-PSI_500-mL-IV-infusion_IV-fluid.webp",
+"rv": "example",
+"rva": "مثال لتركيز غير محدد",
+"na": "التركيز غير محدد في الملف. محلول رينجر اللاكتاتي. الحجم الظاهر 500 مل. الصورة مثال للمراجعة فقط.",
+"src": [
+"https://drugcenterjo.net/product/ringer-lactate-solution-500ml/"
+]
+}
+]
+},
+{
+"pid": "jo-water-for-injections-bp-demo",
+"n": "Water for Injections BP – DEMO",
+"g": "sterile-water",
+"brand": false,
+"co": "DEMO S.A.",
+"vars": [
+{
+"id": "jo-water-for-injections-bp-demo-10-ml-fluid",
+"bid": "bsh-misc-043",
+"s": "10 mL",
+"fc": "fluid",
+"f": "IV fluid",
+"pk": "10 mL • 50 ampoules",
+"img": "Jordan_v4/Medicines/Water-for-Injections-BP-DEMO/Water-for-Injections-BP-DEMO_10-mL_IV-fluid.webp",
+"rv": "review",
+"rva": "صورة تحتاج تدقيق",
+"na": "الحجم ظاهر على الصورة وعلى صفحة الصيدلية. يلزم تأكيد إصدار العبوة في الأردن.",
+"src": [
+"https://drugcenterjo.net/product/water-for-injection-10ml-50-amp-h-p/",
+"https://portal.jordan.gov.jo/OD/files/7207.pdf#page=54"
+]
+}
+]
+}
+]

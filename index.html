@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صيدلاني – الدليل الدوائي الأردني</title>
+<meta name="claude:search" content="A bilingual Arabic/English drug guide for pharmacists, pharmacy students and patients in Jordan. Search medicines by trade or scientific name, open calm drug pages with collapsible sections for mechanism, uses, doses, side effects, interactions, toxic dose and antidote, save drugs, compare two drugs and check interactions. Browse by body system, dosage form and A–Z, plus a hospital internal-medicine formulary list. Warm ivory and deep green design with Arabic calligraphic headings.">
+<meta name="theme-color" content="#232b5c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%233a4a8f'/%3E%3Cg transform='rotate(-40 20 21)'%3E%3Crect x='8.5' y='16' width='23' height='10' rx='5' fill='%23fdfbf8'/%3E%3Cpath d='M20 16h6.5a5 5 0 0 1 0 10H20z' fill='%23e3a68a'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f5fa,#10121b);--card:light-dark(#ffffff,#171a26);--ink:light-dark(#1c2033,#e6e8f2);--mute:light-dark(#666b80,#9a9fb5);--line:light-dark(#e3e5ef,#272b3c);--br:light-dark(#3a4a8f,#aab6f2);--br2:light-dark(#2b3872,#c3ccf7);--brs:light-dark(#eceefa,#1e2339);--acc:light-dark(#b5603f,#eaa184);--accs:light-dark(#fbece5,#35241d);--red:light-dark(#b8322a,#ff8f84);--reds:light-dark(#fdecea,#371c1a);--amb:light-dark(#94650f,#f0c06a);--ambs:light-dark(#fcf3df,#342a19);--sh:0 1px 2px #1c20330a,0 6px 20px #1c20330f;--ar:"Nunito","IBM Plex Sans Arabic",system-ui,sans-serif;--disp:"Amiri","IBM Plex Sans Arabic",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[lang=en]{--disp:"Nunito","IBM Plex Sans Arabic",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--ar);overflow-x:clip;padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+h1,h2,h3{line-height:1.35;margin:0;font-weight:700}
+a{color:inherit}button,input{font:inherit;color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left))}
+.scroll{overflow-x:auto}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--br) 55%,transparent);outline-offset:2px}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes drop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media(min-width:900px){body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:7.5em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mute);font-weight:500}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.ahdr{display:none;position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--card) 94%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+@media(min-width:900px){.ahdr{display:block}}
+.abar{display:flex;align-items:center;gap:14px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:38px;height:38px;flex:none}
+.logo b{display:block;font:700 23px/1.1 var(--disp);color:var(--br)}
+.logo small{display:block;font-size:12px;color:var(--mute);line-height:1.2}
+.anav{display:flex;gap:2px;margin-inline-start:auto}
+.anav a{padding:7px 14px;border-radius:999px;text-decoration:none;color:var(--mute);font-weight:500;font-size:15px;transition:background .2s,color .2s}
+.anav a:hover{color:var(--br)}.anav a.on{color:#fff;background:var(--br)}
+:root:not([data-theme=light]) .anav a.on{color:light-dark(#fff,#10121b)}
+.ib{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink);text-decoration:none;transition:background .2s,border-color .2s;flex:none}
+.ib:hover{background:var(--brs)}.ib svg{width:21px;height:21px}
+.ib.tx{width:auto;border-radius:999px;padding:0 14px;font-weight:600;font-size:14.5px}
+.ib.on{color:var(--acc)}.ib.on svg{fill:currentColor}
+.view{display:none}.view.on{display:block;animation:up .35s cubic-bezier(.2,.7,.2,1)}
+.phd{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+@media(min-width:900px){.phd{top:64px}}
+.phdi{display:flex;align-items:center;gap:12px;min-height:76px;padding-block:10px}
+.phd h1{font:700 clamp(25px,5.6vw,32px)/1.6 var(--disp)}
+.phd .sub{color:var(--mute);font-size:14px;line-height:1.5}
+.phd .tt{flex:1}
+.phd .dn{font:700 20px/1.35 var(--ar)}
+.bk svg{width:20px;height:20px}[dir=rtl] .bk svg{transform:scaleX(-1)}
+.mut{color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;box-shadow:var(--sh)}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;padding:2px 11px;border-radius:999px;white-space:nowrap;line-height:1.7}
+.pill svg{width:14px;height:14px}
+.p-otc{background:var(--brs);color:var(--br)}.p-rx{background:color-mix(in srgb,var(--line) 60%,transparent);color:var(--mute)}.p-ctrl{background:var(--reds);color:var(--red)}.p-ha{background:var(--ambs);color:var(--amb)}.p-full{background:var(--accs);color:var(--acc)}.p-bs{background:var(--brs);color:var(--br)}.p-tr{background:var(--bg);color:var(--mute);border:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid transparent;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s,transform .15s}
+.btn:active{transform:scale(.97)}.btn svg{width:19px;height:19px}
+.b1{background:var(--br);color:#fff}.b1:hover{background:var(--br2)}
+:root:not([data-theme=light]) .b1{color:light-dark(#fff,#10121b)}
+.b2{background:var(--card);color:var(--br);border-color:var(--line)}.b2:hover{background:var(--brs)}
+.toast{position:fixed;inset-inline:0;bottom:calc(96px + env(safe-area-inset-bottom));margin:auto;width:max-content;max-width:90vw;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:500;font-size:14.5px;z-index:90;opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s;pointer-events:none}
+.toast.show{opacity:1;transform:none}
+</style>
+<header class="ahdr">
+  <div class="wrap abar">
+    <a class="logo" href="#home" aria-label="Saydalani"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#3a4a8f"/><g transform="rotate(-40 20 21)"><rect x="8.5" y="16" width="23" height="10" rx="5" fill="#fdfbf8"/><path d="M20 16h6.5a5 5 0 0 1 0 10H20z" fill="#e3a68a"/></g><path d="M31.00 4.60L31.74 6.67L33.81 5.96L32.66 7.82L34.51 9.00L32.33 9.26L32.56 11.44L31.00 9.90L29.44 11.44L29.67 9.26L27.49 9.00L29.34 7.82L28.19 5.96L30.26 6.67Z" fill="#e3a68a"/></svg><span><b data-t="app">صيدلاني</b><small data-t="appSub">الدليل الدوائي الأردني</small></span></a>
+    <nav class="anav" aria-label="main">
+      <a href="#home" data-nav="home" data-t="nHome">الرئيسية</a><a href="#search" data-nav="search" data-t="nSearch">بحث</a><a href="#browse" data-nav="browse" data-t="nBrowse">التصنيفات</a><a href="#check" data-nav="check" data-t="nCheck">التداخلات</a><a href="#compare" data-nav="compare" data-t="nCompare">المقارنة</a><a href="#saved" data-nav="saved" data-t="nSaved">المحفوظات</a><a href="#bashir" data-nav="bashir" data-t="nBashirS">البشير</a>
+    </nav>
+    <button class="ib tx" type="button" data-act="lang" data-lang>EN</button>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;color:#fbf8f4;background:linear-gradient(180deg,#1b2048 0%,#283270 48%,#3d3f86 78%,#57438a 100%);padding:calc(14px + env(safe-area-inset-top)) 0 40px;overflow:hidden;isolation:isolate}
+.hart{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+@media(min-width:900px){.hero{border-radius:0 0 34px 34px}}
+.htop{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.htop .ib{background:#ffffff14;border-color:#ffffff2e;color:#fdfbf8}
+.hlogo{display:flex;align-items:center;gap:8px;color:#e6e2f0;font-size:14px}
+.hlogo svg{width:30px;height:30px}
+@media(min-width:900px){.htop{display:none}}
+.badge{display:inline-flex;align-items:center;gap:7px;margin:26px auto 0;padding:5px 16px;border-radius:999px;border:1.5px solid #f0b89d80;background:#ffffff0d;color:#f3c7b1;font-size:14px;font-weight:500}
+.badge svg{width:16px;height:16px}
+.hin{text-align:center;position:relative;z-index:1}
+.hero h1{font:700 clamp(44px,11.5vw,66px)/1.42 var(--disp);margin-top:12px}
+.hero h1 span{display:block}
+.hero h1 span+span{color:#f0b89d}
+.hero p{color:#d9dcf0;margin:8px auto 0;max-width:46ch;font-size:16px}
+.sbx{position:relative;margin:24px auto 0;max-width:640px}
+.sbx input{width:100%;height:60px;border-radius:999px;border:1.5px solid #ffffff3d;background:#ffffff;color:#1c2033;font-size:16.5px;padding:0 22px;padding-inline-start:54px;box-shadow:0 10px 26px #0000002e;-webkit-appearance:none;transition:border-color .2s}
+.sbx input:focus{outline:none;border-color:#f0b89d}
+.sbx svg{position:absolute;inset-inline-start:20px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:#4a5384;pointer-events:none}
+.qt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.qt a{display:grid;justify-items:center;gap:8px;padding:16px 4px 14px;text-decoration:none;text-align:center;font-weight:600;font-size:14.5px;overflow-wrap:anywhere;line-height:1.35;transition:transform .2s,border-color .2s;animation:up .4s both;animation-delay:calc(var(--i,0)*50ms)}
+.qt a:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--br) 30%,var(--line))}
+.ci{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--brs);color:var(--br);flex:none}
+.ci svg{width:25px;height:25px}.ci.a{background:var(--accs);color:var(--acc)}
+.lbl{margin-top:34px;color:var(--mute);font-size:13.5px;letter-spacing:.12em}
+.hd2{font:700 clamp(28px,6.5vw,38px)/1.65 var(--disp);margin-top:0}
+.feat{position:relative;margin-top:16px;padding:22px;border-radius:30px;color:#fdfbf8;background:linear-gradient(125deg,#232b5e 0%,#34407e 60%,#50438a 100%);display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;text-decoration:none;box-shadow:0 12px 30px #2b38702e;overflow:hidden;isolation:isolate}
+.feat .ci{width:64px;height:64px;background:#ffffff12;color:#f0b89d;border:1.5px solid #f0b89d88}
+.feat h3{font:700 28px/1.6 var(--disp)}
+.feat p{margin:0;color:#d9dcf0;font-size:15px}
+.feat .go{display:inline-flex;align-items:center;gap:6px;margin-top:6px;color:#f0b89d;font-weight:600}
+.feat .go svg,.lnk svg{width:18px;height:18px}[dir=ltr] .feat .go svg,[dir=ltr] .lnk svg{transform:scaleX(-1)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.tile{display:grid;gap:4px;align-content:start;padding:20px;text-decoration:none;transition:transform .2s,border-color .2s;animation:up .4s both;animation-delay:calc(var(--i,0)*40ms)}
+.tile:hover{transform:translateY(-2px)}
+.tile .ci{margin-bottom:10px}
+.tile b{font-size:17px}.tile span{color:var(--mute);font-size:14.5px;line-height:1.6}
+.tile.wide{grid-column:1/-1}
+.tile.acc{background:var(--accs);border-color:color-mix(in srgb,var(--acc) 30%,var(--line))}.tile.acc .ci{background:var(--card)}
+.blk{margin-top:12px;padding:20px}
+.blk h2{font-size:17px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{padding:5px 15px;border-radius:999px;background:var(--brs);color:var(--br);text-decoration:none;font-weight:600;font-size:14.5px;transition:background .2s,color .2s}
+.chips a:hover{background:var(--br);color:#fff}
+.disc{display:flex;gap:12px;align-items:flex-start;margin-top:16px;padding:16px 18px;border-radius:24px;border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--card));color:var(--mute);font-size:14.5px;line-height:1.75}
+.disc svg{width:22px;height:22px;flex:none;margin-top:3px}
+.disc.w{background:var(--ambs);border-color:color-mix(in srgb,var(--amb) 35%,transparent);color:var(--ink)}
+.foot{text-align:center;color:var(--mute);font-size:13.5px;padding:26px 0 10px;line-height:1.9}
+.credit{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:var(--brs);color:var(--br);font-weight:600;font-size:14.5px}
+.credit svg{width:17px;height:17px}
+</style>
+<main>
+<section class="view" id="v-home">
+  <div class="hero"><svg class="hart" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g id="stars" fill="#fff"></g><path d="M0 285C140 250 260 262 380 280C520 300 610 240 760 238C900 236 1000 282 1200 262V420H0Z" fill="#f0b89d" fill-opacity=".07"/><path d="M0 330C160 300 300 312 430 330C580 352 700 292 860 300C1000 307 1100 338 1200 320V420H0Z" fill="#f0b89d" fill-opacity=".09"/><path d="M0 382C200 352 380 360 560 378C760 398 900 352 1200 368V420H0Z" fill="#f0b89d" fill-opacity=".12"/><path d="M430 330C580 352 700 292 860 300C1000 307 1100 338 1200 320" fill="none" stroke="#f6d2bf" stroke-opacity=".3" stroke-width="1.2"/><path d="M380 280C520 300 610 240 760 238C900 236 1000 282 1200 262" fill="none" stroke="#f6d2bf" stroke-opacity=".18" stroke-width="1"/></svg>
+    <div class="wrap">
+      <div class="htop"><span class="hlogo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#ffffff1f"/><g transform="rotate(-40 20 21)"><rect x="8.5" y="16" width="23" height="10" rx="5" fill="#fdfbf8"/><path d="M20 16h6.5a5 5 0 0 1 0 10H20z" fill="#e3a68a"/></g></svg><span data-t="app">صيدلاني</span></span><button class="ib tx" type="button" data-act="lang" data-lang>EN</button></div>
+      <div class="hin">
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12.00 3.20L13.91 8.44L19.19 6.66L16.29 11.42L20.97 14.45L15.44 15.14L15.99 20.69L12.00 16.80L8.01 20.69L8.56 15.14L3.03 14.45L7.71 11.42L4.81 6.66L10.09 8.44Z"/></svg><span data-t="badge">مرجع دوائي أردني</span></span>
+        <h1><span data-t="h1a">الدليل الدوائي</span><span data-t="h1b">الأردني</span></h1>
+        <p data-t="heroL">مرجع للأدوية بالعربي والإنجليزي، للصيادلة والطلاب: الجرعات، التداخلات، آلية العمل والترياق.</p>
+        <div class="sbx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="hq" type="search" autocomplete="off" spellcheck="false" data-tp="searchPh" placeholder="ابحث عن دواء، اسم تجاري أو علمي…" aria-label="search"></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap" id="home"></div>
+</section>
+
+<style>
+.sin{position:relative;margin:14px 0 0}
+.sin input{width:100%;height:58px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:16.5px;padding:0 22px;padding-inline-start:52px;box-shadow:var(--sh);-webkit-appearance:none;transition:border-color .2s,box-shadow .2s}
+.sin input:focus{outline:none;border-color:color-mix(in srgb,var(--br) 50%,var(--line));box-shadow:0 0 0 4px color-mix(in srgb,var(--br) 12%,transparent)}
+.sin svg{position:absolute;inset-inline-start:19px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:var(--mute);pointer-events:none}
+.rlist{margin-top:12px;overflow:hidden}
+.rrow{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 18px;border-top:1px solid var(--line);cursor:pointer;transition:background .15s;animation:up .3s both;animation-delay:calc(var(--i,0)*14ms)}
+.rrow:first-child{border-top:0}.rrow:hover,.rrow:focus-visible{background:var(--brs)}
+.rrow .ci{width:48px;height:48px}.rrow .ci svg{width:24px;height:24px}
+.rn{font-weight:700;font-size:17px;line-height:1.5}
+.rn mark{background:var(--brs);color:var(--br);border-radius:6px;padding:0 2px}
+.rs{color:var(--mute);font-size:14px;line-height:1.6}
+.trs{display:flex;flex-wrap:wrap;gap:0 10px;margin-top:2px;font-size:14px;line-height:1.6}
+.trs a{text-decoration:none;color:var(--br);font-weight:600}
+.rb{display:flex;flex-direction:column;gap:4px;align-items:flex-end}
+@media(max-width:560px){.rrow{grid-template-columns:44px minmax(0,1fr)}.rrow .ci{width:44px;height:44px}.rb{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:center}}
+.empty{padding:28px 18px;color:var(--mute);text-align:center}
+</style>
+<section class="view" id="v-search">
+  <div class="phd"><div class="wrap phdi"><div class="tt"><h1 data-t="sT">البحث في الأدوية</h1><div class="sub" data-t="sS">فوري · عربي وإنجليزي · تجاري وعلمي</div></div><button class="ib tx" type="button" data-act="lang" data-lang>EN</button></div></div>
+  <div class="wrap">
+    <div class="sin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" autocomplete="off" spellcheck="false" data-tp="searchPh" placeholder="ابحث عن دواء…" aria-label="search"></div>
+    <div id="results"></div>
+  </div>
+</section>
+
+<style>
+.sumc{margin-top:14px;padding:20px}
+.picw{margin-bottom:16px}
+.pic{position:relative;border-radius:20px;background:var(--brs);height:210px;display:grid;place-items:center;overflow:hidden;color:var(--br)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:10px;cursor:zoom-in}
+.pcap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;margin-top:8px;font-size:13px;line-height:1.5}
+.pcap b{font-weight:700;font-size:13.5px}.pcap span{color:var(--mute)}
+.thumbs{display:flex;gap:8px;overflow-x:auto;margin-top:10px;padding-bottom:4px;scrollbar-width:thin}
+.th{flex:none;width:58px;height:58px;border-radius:14px;border:1.5px solid var(--line);background:#fff;padding:3px;cursor:pointer;transition:border-color .2s}
+.th img{width:100%;height:100%;object-fit:contain;border-radius:10px}
+.th.on{border-color:var(--br)}
+.tn{display:flex;align-items:center;gap:10px}
+.vth{flex:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:#fff;padding:2px;cursor:zoom-in}
+.vth img{width:100%;height:100%;object-fit:contain;border-radius:9px}
+.vpk{font-size:13px;color:var(--mute);margin-top:3px;line-height:1.55}
+.vnt{font-size:13px;color:var(--amb);font-weight:600;margin-top:3px;line-height:1.55}
+.ci.im{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;padding:2px}
+.ci.im img{width:100%;height:100%;object-fit:contain}
+.exg{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin-top:12px}
+.exi{display:grid;gap:4px;padding:6px;border-radius:16px;border:1px solid var(--line);background:#fff;cursor:zoom-in;color:#666b80;font-size:12px;line-height:1.4}
+.exi img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:10px}
+:root[lang=en] .hd2,:root[lang=en] .phd h1,:root[lang=en] .feat h3,:root[lang=en] .lh h2{line-height:1.3}:root[lang=en] .hero h1{line-height:1.18}
+.p-jo{background:var(--accs);color:var(--acc)}.bnote.jo{color:var(--acc)}.pend.jo{background:var(--accs);color:var(--ink)}.pend.jo b{color:var(--acc)}.pend.jo a{color:var(--br);font-weight:600}
+.lb{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:#0c0e1ae6;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:up .2s both}
+.lb[hidden]{display:none}
+.lb figure{margin:0;max-width:min(92vw,720px);display:grid;gap:10px;justify-items:center}
+.lb img{max-width:100%;max-height:72vh;border-radius:18px;background:#fff;padding:10px;object-fit:contain}
+.lb figcaption{color:#e6e8f2;font-size:14px;text-align:center;line-height:1.6}
+.lb button{position:absolute;top:calc(14px + env(safe-area-inset-top));inset-inline-end:14px;width:44px;height:44px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font-size:22px;cursor:pointer}
+.pic .fi{width:84px;height:84px;opacity:.85}
+.pic .add,.pic .rm{position:absolute;top:10px;inset-inline-end:10px;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:var(--card);color:var(--br);font-size:13.5px;font-weight:600;cursor:pointer;border:1px solid var(--line)}
+.pic .rm{inset-inline-end:auto;inset-inline-start:10px;color:var(--red)}
+.pic .add svg{width:16px;height:16px}
+.pic .nl{position:absolute;bottom:8px;inset-inline:0;text-align:center;font-size:13px;color:var(--mute)}
+@media(min-width:760px){.sumg{display:grid;grid-template-columns:280px minmax(0,1fr);gap:24px;align-items:start}.picw{margin:0}.pic{height:250px}}
+.nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.nm h2{font:700 clamp(26px,6vw,32px)/1.3 var(--ar)}
+.nm .en{color:var(--mute);font-size:19px;font-weight:500}
+.clsl{color:var(--mute);font-size:15px;margin-top:4px;line-height:1.6}
+.comp{font-weight:600;font-size:16px;margin-top:6px}
+.tchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tchips a{padding:4px 15px;border-radius:999px;background:var(--brs);color:var(--br);text-decoration:none;font-weight:600;font-size:14.5px;transition:background .2s,color .2s}
+.tchips a:hover{background:var(--br);color:#fff}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:12px;color:var(--mute);font-size:14px}
+.meta span{display:inline-flex;align-items:center;gap:6px}.meta svg{width:17px;height:17px;color:var(--br)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.kv{margin:14px 0 0;display:grid;gap:10px;padding-top:14px;border-top:1px solid var(--line)}
+@media(min-width:560px){.kv{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.kv dt{font-weight:600;font-size:14px}.kv dd{margin:0;color:var(--mute);font-size:14.5px;line-height:1.6}
+.kv dd a{color:var(--br);font-weight:600;text-decoration:none}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ctrl{display:flex;justify-content:flex-end;margin-top:14px}
+.ctrl button{background:none;border:0;color:var(--br);font-weight:600;font-size:14.5px;cursor:pointer;padding:6px 4px;min-height:40px}
+.acc{margin-top:12px;border-radius:26px;background:var(--card);border:1.5px solid var(--line);box-shadow:var(--sh);overflow:hidden;animation:up .35s both;animation-delay:calc(var(--i,0)*25ms)}
+.acc.r{border-color:color-mix(in srgb,var(--red) 40%,var(--line))}.acc.y{border-color:color-mix(in srgb,var(--amb) 45%,var(--line))}
+.acc summary{list-style:none;display:flex;align-items:center;gap:10px;padding:18px 20px;cursor:pointer;font-weight:700;font-size:17.5px;min-height:64px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .t{flex:1}
+.acc summary .chev{width:20px;height:20px;color:var(--mute);transition:transform .25s;flex:none}
+.acc[open] summary .chev{transform:rotate(180deg)}
+.acc[open] summary{border-bottom:1px solid var(--line)}
+.tag{font-size:12px;font-weight:600;padding:1px 10px;border-radius:999px;background:var(--accs);color:var(--acc)}
+.accb{padding:16px 20px 20px;animation:drop .25s both}
+.accb p{margin:0;max-width:76ch}
+.ls{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.ls li{position:relative;padding-inline-start:20px;max-width:76ch;line-height:1.75}
+.ls li::before{content:"";position:absolute;inset-inline-start:3px;top:.78em;width:7px;height:7px;border-radius:50%;background:var(--br)}
+.r .ls li::before{background:var(--red)}
+.dl{display:grid;gap:10px}
+.dl>div{padding:12px 16px;border-radius:18px;background:var(--bg)}
+.dl b{display:block;font-weight:700;font-size:15px;margin-bottom:2px;color:var(--br)}
+.safe{display:grid;gap:10px}
+.safe>div{border-radius:20px;padding:14px 16px}
+.safe h3{display:flex;align-items:center;gap:7px;font-size:16px;margin-bottom:4px}.safe h3 svg{width:19px;height:19px}
+.sx{background:var(--ambs)}.sx h3{color:var(--amb)}.st{background:var(--reds)}.st h3{color:var(--red)}.sa{background:var(--brs)}.sa h3{color:var(--br)}
+.two{display:grid;gap:16px}@media(min-width:700px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.two h3{font-size:16px;margin-bottom:8px}.two .bad h3{color:var(--red)}.two .bad .ls li::before{background:var(--red)}
+.note{margin-top:14px;padding:14px 16px;border-radius:18px;background:var(--accs)}
+.note b{display:block;color:var(--acc)}
+.pend{margin-top:12px;padding:16px 18px;border-radius:22px;background:var(--ambs);color:var(--amb);font-size:15px;line-height:1.75}
+table{width:100%;border-collapse:collapse}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{font-size:13.5px;color:var(--mute);font-weight:500}
+td a{color:var(--br);font-weight:700;text-decoration:none}
+.price{font-weight:700;color:var(--br);white-space:nowrap}
+.kx{display:grid;gap:8px;margin-top:12px}
+.kx a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:start;text-decoration:none;padding:11px 14px;border-radius:18px;background:var(--bg);transition:background .2s}
+.kx a:hover{background:var(--brs)}.kx small{grid-column:2;color:var(--mute);font-size:14px;line-height:1.65}
+.sev{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 10px;border-radius:999px;white-space:nowrap;line-height:1.8}
+.s-ci{background:var(--reds);color:var(--red)}.s-major{background:color-mix(in srgb,#d9480f 14%,transparent);color:light-dark(#b8410e,#ff9a70)}.s-moderate{background:var(--ambs);color:var(--amb)}.s-minor{background:color-mix(in srgb,var(--line) 70%,transparent);color:var(--mute)}
+.flags{display:flex;flex-wrap:wrap;gap:6px}.flag{padding:2px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13.5px}
+.h3s{font-size:16px;margin:18px 0 0}
+.info{color:var(--mute);font-size:14.5px;margin-top:12px;line-height:1.75}
+</style>
+<section class="view" id="v-drug"></section>
+
+<style>
+.box{margin-top:14px;padding:20px}
+.pk{position:relative}
+.pk input{width:100%;height:54px;font-size:16.5px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);-webkit-appearance:none;transition:border-color .2s,background .2s}
+.pk input:focus{outline:none;border-color:color-mix(in srgb,var(--br) 50%,var(--line));background:var(--card)}
+.pkl{position:absolute;inset-inline:0;top:calc(100% + 8px);background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 44px #1c203326;z-index:30;max-height:340px;overflow:auto;padding:6px;animation:drop .18s both}
+.pkl button{display:grid;width:100%;text-align:start;padding:8px 14px;border:0;background:none;border-radius:16px;min-height:48px;cursor:pointer;line-height:1.5}
+.pkl button:hover,.pkl button.hi{background:var(--brs)}
+.pkl b{font-weight:700}.pkl span{color:var(--mute);font-size:13.5px}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 5px;padding-inline-start:15px;border-radius:999px;background:var(--brs);color:var(--br);font-weight:700;animation:up .25s both}
+.chip button{width:32px;height:32px;border-radius:50%;border:0;background:var(--card);color:var(--br);cursor:pointer;font-size:18px;line-height:1}
+.cpick{display:grid;gap:12px}
+@media(min-width:720px){.cpick{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end}}
+.cpick label{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
+.swap{justify-self:center}
+.cmp{margin-top:12px;overflow:hidden}
+.crow{display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line);animation:up .3s both;animation-delay:calc(var(--i,0)*12ms)}
+.crow:first-child{border-top:0}
+.crow>div{padding:12px 16px;font-size:15px;line-height:1.75}
+.crow .lab{font-weight:700;background:var(--bg)}
+.crow.head>div{font-weight:700;font-size:17px;color:var(--br)}.crow.head a{text-decoration:none}
+.crow .ls{gap:3px}
+@media(max-width:720px){.crow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.crow .lab{grid-column:1/-1;padding:7px 16px;font-size:14px}.crow>div:nth-child(3){border-inline-start:1px solid var(--line)}.crow.head .lab{display:none}}
+.verd{margin-top:12px;padding:18px}
+.verd>b{display:block;margin-bottom:8px}
+.ixl{display:grid;gap:12px;margin-top:12px}
+.ix{padding:18px 20px;display:grid;gap:6px;animation:up .3s both;animation-delay:calc(var(--i,0)*30ms)}
+.verd .ix{box-shadow:none;background:var(--bg);border:0}
+.ixh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ixh h3{font-size:17px}.ixh h3 a{text-decoration:none;color:var(--br)}
+.ix p{margin:0;line-height:1.75}.ix .man{font-weight:600;padding:9px 14px;border-radius:16px;background:var(--bg)}
+.verd .ix .man{background:var(--card)}
+.ix ul{margin:0;padding-inline-start:20px;color:var(--mute);font-size:14.5px}
+.kind{font-size:13px;color:var(--mute);font-weight:600}
+.sum{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}.sum .sev{font-size:14px;padding:4px 14px}
+.fp{display:flex;gap:8px;overflow-x:auto;margin-top:14px;padding-bottom:4px;scrollbar-width:none}
+.fp::-webkit-scrollbar{display:none}
+.fp button{flex:none;padding:7px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:600;font-size:15px;min-height:44px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.fp button.on{background:var(--br);border-color:var(--br);color:#fff}
+:root:not([data-theme=light]) .fp button.on{color:light-dark(#fff,#10121b)}
+.gl{display:grid;gap:12px;margin-top:14px}
+@media(min-width:700px){.gl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gc{display:grid;gap:4px;padding:20px;text-align:start;cursor:pointer;transition:transform .2s;animation:up .3s both;animation-delay:calc(var(--i,0)*25ms)}
+.gc:hover{transform:translateY(-2px)}
+.gtag{justify-self:start;font-size:13px;font-weight:600;padding:2px 12px;border-radius:999px;background:var(--accs);color:var(--acc)}
+.gc b{font-size:19px;margin-top:6px}.gc small{color:var(--mute);font-size:14.5px;line-height:1.6}
+.lnk{display:inline-flex;align-items:center;gap:6px;color:var(--br);font-weight:600;font-size:14.5px;margin-top:6px}
+.lst{margin-top:12px;overflow:hidden}
+.lh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:18px}
+.lh h2{font:700 26px/1.6 var(--disp)}
+.lh .btn{margin-inline-start:auto;min-height:40px;padding:4px 16px}
+.dr{display:grid;grid-template-columns:46px minmax(0,1fr) auto;align-items:center;gap:12px;padding:13px 18px;border-top:1px solid var(--line);cursor:pointer;transition:background .15s;animation:up .26s both;animation-delay:calc(var(--i,0)*8ms)}
+.dr:first-child{border-top:0}.dr:hover,.dr:focus-visible{background:var(--brs)}
+.dr .ci{width:46px;height:46px}.dr .ci svg{width:23px;height:23px}
+.dr .t{font-weight:700;font-size:16px;line-height:1.5}.dr .s{color:var(--mute);font-size:14px;line-height:1.55}
+.dr .b{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;align-items:center}
+.dr .x{width:40px;height:40px}
+@media(max-width:560px){.dr{grid-template-columns:42px minmax(0,1fr)}.dr .ci{width:42px;height:42px}.dr .b{grid-column:2;justify-content:flex-start}}
+.az{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.az button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;transition:background .2s,color .2s}
+.az button.on,.az button:hover:not(:disabled){background:var(--br);color:#fff;border-color:var(--br)}
+.az button:disabled{opacity:.35;cursor:default}
+.segw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:14px;padding:5px;border-radius:999px;background:color-mix(in srgb,var(--line) 55%,var(--bg))}
+.segw button{border:0;background:none;border-radius:999px;min-height:46px;font-weight:600;font-size:14.5px;cursor:pointer;color:var(--mute);transition:background .2s,color .2s,box-shadow .2s;line-height:1.3}
+.segw button b{font-weight:700}
+.segw button.on{background:var(--card);color:var(--ink);box-shadow:0 2px 8px #1c203317}
+.filt{margin-top:12px}
+.filt input{width:100%;height:52px;font-size:16px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);-webkit-appearance:none}
+.filt input:focus{outline:none;border-color:color-mix(in srgb,var(--br) 50%,var(--line))}
+.bnote{display:block;font-size:13px;font-weight:600;margin-top:3px;line-height:1.55}
+.bnote.q{color:var(--amb)}.bnote.w{color:var(--red)}
+</style>
+<section class="view" id="v-compare"></section>
+<section class="view" id="v-check"></section>
+<section class="view" id="v-browse"></section>
+<section class="view" id="v-bashir"></section>
+<section class="view" id="v-saved"></section>
+<div class="wrap"><footer class="foot" id="foot"></footer></div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true"><button type="button" data-act="lbclose" aria-label="close">×</button><figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure></div>
+
+<style>
+.tabbar{position:fixed;inset-inline:0;bottom:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:color-mix(in srgb,var(--card) 95%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:50}
+.tabbar a{position:relative;display:grid;justify-items:center;gap:2px;padding:10px 0 8px;text-decoration:none;color:var(--mute);font-weight:500;font-size:12px;text-align:center;line-height:1.3;transition:color .2s}
+.tabbar a::before{content:"";position:absolute;top:-1px;inset-inline:22%;height:3px;border-radius:0 0 3px 3px;background:var(--br);transform:scaleX(0);transition:transform .25s}
+.tabbar svg{width:23px;height:23px}
+.tabbar a.on{color:var(--br);font-weight:700}.tabbar a.on::before{transform:none}
+@media(min-width:900px){.tabbar{display:none}}
+</style>
+<nav class="tabbar" aria-label="main">
+  <a href="#home" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg><span data-t="nHome">الرئيسية</span></a>
+  <a href="#search" data-nav="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span data-t="nSearch">بحث</span></a>
+  <a href="#browse" data-nav="browse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span data-t="nBrowse">التصنيفات</span></a>
+  <a href="#check" data-nav="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 3h6M10 3v6L5 18.5A1.7 1.7 0 0 0 6.5 21h11a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg><span data-t="nCheck">التداخلات</span></a>
+  <a href="#saved" data-nav="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4-6 4z"/></svg><span data-t="nSaved">المحفوظات</span></a>
+  <a href="#bashir" data-nav="bashir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 21V8l8-5 8 5v13z"/><path d="M12 9v6M9 12h6M10 21v-3h4v3"/></svg><span data-t="nBashirS">البشير</span></a>
+</nav>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* night sky over Wadi Rum: a few faint stars above the dunes */
+{const g=document.getElementById('stars');let x=7,h='';const rnd=()=>(x=(x*16807)%2147483647)/2147483647;
+for(let i=0;i<46;i++){const cx=rnd()*1200,cy=rnd()*230,r=.6+rnd()*.9,o=.18+rnd()*.45;h+=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(2)}" opacity="${o.toFixed(2)}"/>`}g.innerHTML=h}
+
+
+const T={ar:{
+app:'صيدلاني',appSub:'الدليل الدوائي الأردني',badge:'مرجع دوائي أردني',h1a:'الدليل الدوائي',h1b:'الأردني',heroL:'مرجع للأدوية بالعربي والإنجليزي، للصيادلة والطلاب: الجرعات، التداخلات، آلية العمل والترياق.',searchPh:'ابحث عن دواء، اسم تجاري أو علمي…',
+nHome:'الرئيسية',nSearch:'بحث',nBrowse:'التصنيفات',nCheck:'التداخلات',nCompare:'المقارنة',nSaved:'المحفوظات',nBashirS:'البشير',
+qDrugs:'الأدوية',qCheck:'التداخلات',qCompare:'المقارنة',qBashir:'البشير',
+tools:'الأدوات',toolsH:'كل ما تحتاجه في مكان واحد',featT:'باطنية البشير',featP:'334 صنف من قوائم قسم الباطنية، مرتبة ومربوطة بصفحاتها.',explore:'استكشف',
+tBrowse:'التصنيفات',dBrowse:'حسب الجهاز والشكل الصيدلاني والحرف وتصنيف JFDA.',tSaved:'المحفوظات',dSaved:'الأدوية اللي حفظتها للرجوع السريع.',tCompare:'المقارنة',dCompare:'دوائين جنب بعض، بند ببند.',tPrices:'أسعار JFDA',dPrices:'الأسعار الرسمية والأسماء الأردنية، وبتتحدث تلقائياً كل شهر.',soon:'قريباً',
+monoT:'الصفحات الكاملة بهالدفعة',recentT:'آخر ما فتحت',
+discT:'أداة تعليمية مساعدة، لا تُغني عن النشرة المعتمدة أو الحكم السريري. تحقق من كل معلومة قبل اتخاذ قرار علاجي.',credit:'عمل الطالب محمد ابولوز',copy:'© 2026 صيدلاني – الدليل الدوائي الأردني',
+sT:'البحث في الأدوية',sS:'فوري · عربي وإنجليزي · تجاري وعلمي',stG:'مادة فعالة',stP:'اسم تجاري',stB:'صنف بقائمة البشير',
+trade:'تجاري',more:'كمان',noRes:'ما في نتيجة. تأكد من الإملاء أو جرّب الاسم العلمي.',typeHint:'اكتب اسم الدواء بالعربي أو بالإنجليزي، والنتائج بتطلع فوراً.',
+full:'صفحة كاملة',inBashir:'البشير',hiAlert:'عالي الخطورة',otc:'بدون وصفة',rx:'بوصفة طبية',ctrl:'مراقب',
+back:'رجوع',save:'احفظ',saved:'محفوظ',share:'مشاركة',copied:'انحفظ',linkCopied:'تم نسخ الرابط',addPhoto:'أضف صورة',rmPhoto:'احذف',noPhoto:'ما في صورة لسا',
+updated:'آخر تحديث',joPill:'اسم أردني مقترح',joSug:'متوفر بالأردن (مقترح)',joReview:'حالة المراجعة',source:'مصدر',joNote:'اسم وصورة من مصادر أردنية للمراجعة. مش بالضرورة الماركة اللي بتوصل لمستشفى البشير، ومش بديل علاجي معتمد. تأكد من العبوة ومن JFDA.',refImg:'صورة مرجعية · قد تختلف عن عبوة الأردن',myPhoto:'صورتك',jPacks:'عبوات مسجّلة بالأردن (مرجع)',kGen:'الاسم العلمي',kSys:'الجهاز',kForms:'الأشكال الصيدلانية',kCo:'الشركة',kBashir:'قائمة البشير',
+chkBtn:'افحص التداخلات',cmpBtn:'قارن مع دواء آخر',openAll:'افتح الكل',closeAll:'سكّر الكل',
+aMoa:'آلية العمل',aInd:'الاستخدامات',aFrm:'الأشكال الدوائية',aDose:'الجرعات وطريقة الاستعمال',aSafe:'الجرعة القصوى والسمية والترياق',aAde:'الأعراض الجانبية',aCi:'موانع الاستعمال',aPrec:'الاحتياطات والتحذيرات',aIx:'التداخلات الدوائية',aPreg:'الحمل والرضاعة',aMon:'المراقبة',aTrade:'الأسماء التجارية والأسعار',aBash:'في قائمة باطنية البشير',aEx:'صور أمثلة للمادة',exNote:'أمثلة عامة للمادة الفعالة من أسواق مختلفة، للتعرّف على الشكل فقط. مش منتجات معتمدة بالأردن، وما بتمثل عبوة البشير أو تركيزها.',exCap:'مثال عام · مش منتج معتمد',
+forPh:'للصيدلي',max:'الجرعة القصوى',tox:'الجرعة السمية',anti:'الترياق وعلاج التسمم',common:'أعراض شائعة',serious:'أعراض خطيرة',pearl:'ملاحظة للصيدلي',
+known:'تداخلات محددة بقاعدة الفحص',flags:'ملف التداخلات',
+thName:'الاسم التجاري',thVar:'التركيز والشكل',thCo:'الشركة',thWh:'المستودع',thPrice:'سعر JFDA',pending:'قيد الإضافة',jd:'د.أ',
+priceNote:'الأسماء التجارية الأردنية والمستودعات وأسعار JFDA بتنضاف من بيانات JFDA، والسعر بيتحدث تلقائياً كل شهر بالنسخة المنشورة على الإنترنت.',priceAt:'آخر تحديث للأسعار',
+monoPend:'الصفحة الكاملة لهالدواء (الجرعات، الأعراض الجانبية، الترياق…) جاية بالدفعة الجاية. المعلومات الأساسية وقائمة البشير وفحص التداخلات شغالين من هلأ.',
+combo:'تركيبة',noTrade:'ما في أسماء تجارية مضافة لسا.',warnBox:'المحتوى لأغراض مرجعية وتعليمية، ولا يحل محل الحكم السريري أو النشرة المعتمدة.',
+cT:'المقارنة',cS:'دوائين جنب بعض مع أي تداخل بينهم',drugA:'الدواء الأول',drugB:'الدواء الثاني',pickPh:'اكتب اسم الدواء…',swap:'بدّل',cmpNone:'ما في تداخل بين هالدوائين بقاعدة البيانات.',cmpIx:'التداخل بينهم',cmpHint:'اختار دوائين عشان تشوف المقارنة.',
+rClass:'الفئة الدوائية',rSys:'الجهاز',rLegal:'التصنيف القانوني',rForms:'الأشكال الصيدلانية',rMoa:'آلية العمل',rInd:'الاستخدامات',rDose:'الجرعات',rMax:'الجرعة القصوى',rTox:'الجرعة السمية',rAnti:'الترياق',rAde:'أعراض شائعة',rSade:'أعراض خطيرة',rCi:'موانع الاستعمال',rPreg:'الحمل والرضاعة',rMon:'المراقبة',rIx:'أهم التداخلات',rTrade:'الأسماء التجارية',rPrice:'سعر JFDA',
+kT:'فحص التداخلات',kS:'أضف دوائين أو أكثر · تداخلات محددة وتأثيرات مجموعات',addDrug:'أضف دواء…',clear:'امسح الكل',needTwo:'أضف دوائين على الأقل للفحص.',noIx:'ما لقينا تداخل بين هالأدوية بقاعدة البيانات.',
+spec:'تداخل محدد',cls:'تأثير مجموعة',dup:'تكرار علاج',also:'كمان',pairs:'زوج انفحص',chkNote:'بيغطي الأدوية الموجودة بالتطبيق: تداخلات محددة، وتكرار العلاج، وتأثيرات المجموعات (QT، النزيف، البوتاسيوم، CYP3A4…). أداة دراسة وفحص أولي، مش بديل كامل عن Lexicomp أو Micromedex.',
+ci:'ممنوع الجمع',major:'خطير',moderate:'متوسط',minor:'بسيط',
+bT:'التصنيفات',bS:'حسب الجهاز والشكل والحرف وتصنيف JFDA',tSys:'حسب الجهاز',tForm:'حسب الشكل',tAz:'أبجدياً',tLegal:'تصنيف JFDA',tWh:'حسب المستودع',all:'كل المجموعات',drugs:'دواء',open:'افتح القائمة',
+legalNote:'تصنيف مبدئي، ورح يتطابق مع قوائم JFDA.',whT:'المستودعات جاية مع بيانات JFDA',whP:'كل اسم تجاري رح ينربط بالمستودع أو الوكيل الأردني تبعه (مثل الحكمة، دار الدواء، …) من بيانات تسجيل JFDA. لحد هداك الوقت القسم فاضي بدل ما نحط تخمينات.',
+gCtrl:'أدوية مراقبة (مخدرات ومؤثرات)',gHa:'أدوية عالية الخطورة',gRx:'بوصفة طبية',gOtc:'بدون وصفة (OTC)',
+hT:'باطنية البشير',hS:'أدوية قسم الباطنية · مستشفى البشير',bTab:'حبوب',bInj:'حقن',bMisc:'متفرقات',filter:'ابحث بهالقائمة…',confirm:'يحتاج تأكيد',warn:'تنبيه',
+svT:'المحفوظات',svS:'الأدوية اللي حفظتها',svEmpty:'لسا ما حفظت أي دواء. افتح صفحة أي دواء واضغط على أيقونة الحفظ.',rm:'احذف',
+loadErr:'ما قدرنا نحمّل قاعدة الأدوية. حدّث الصفحة وجرّب مرة ثانية.',loading:'جاري تحميل قاعدة الأدوية…',
+dupBoth:'الدوائين فيهم {x}، فبصير تكرار للعلاج وخطر جرعة زائدة.',dupMan:'تجنب التكرار واحسب الجرعة اليومية الكلية من كل المستحضرات.',dupCls:'تكرار علاجي: الدوائين من نفس الفئة ({x}).',dupClsMan:'عادة يُتجنب استعمال دوائين من نفس الفئة مع بعض.'
+},en:{
+app:'Saydalani',appSub:'Jordan drug guide',badge:'A Jordanian drug reference',h1a:'The Jordan',h1b:'Drug Guide',heroL:'A bilingual drug reference for pharmacists and students: doses, interactions, mechanism of action and antidotes.',searchPh:'Search a drug, trade or scientific name…',
+nHome:'Home',nSearch:'Search',nBrowse:'Browse',nCheck:'Interactions',nCompare:'Compare',nSaved:'Saved',nBashirS:'Al-Bashir',
+qDrugs:'Drugs',qCheck:'Interactions',qCompare:'Compare',qBashir:'Al-Bashir',
+tools:'TOOLS',toolsH:'Everything you need in one place',featT:'Al-Bashir IM list',featP:'334 items from the internal-medicine ward lists, sorted and linked to their pages.',explore:'Explore',
+tBrowse:'Browse',dBrowse:'By system, dosage form, A–Z and JFDA status.',tSaved:'Saved',dSaved:'Drugs you saved for quick access.',tCompare:'Compare',dCompare:'Two drugs side by side, row by row.',tPrices:'JFDA prices',dPrices:'Official prices and Jordanian brands, refreshed automatically every month.',soon:'Coming soon',
+monoT:'Full drug pages in this batch',recentT:'Recently viewed',
+discT:'A study aid. It does not replace the approved leaflet or clinical judgement. Verify every detail before a treatment decision.',credit:'Made by student محمد ابولوز',copy:'© 2026 Saydalani – Jordan drug guide',
+sT:'Search medicines',sS:'Instant · Arabic & English · trade & scientific',stG:'active ingredients',stP:'trade names',stB:'Al-Bashir items',
+trade:'Trade',more:'more',noRes:'No match. Check the spelling or try the scientific name.',typeHint:'Type a drug name in English or Arabic; results appear instantly.',
+full:'Full page',inBashir:'Al-Bashir',hiAlert:'High-alert',otc:'OTC',rx:'Prescription',ctrl:'Controlled',
+back:'Back',save:'Save',saved:'Saved',share:'Share',copied:'Saved',linkCopied:'Link copied',addPhoto:'Add photo',rmPhoto:'Remove',noPhoto:'No photo yet',
+updated:'Last updated',joPill:'Suggested Jordan brand',joSug:'In Jordan (suggested)',joReview:'Review status',source:'Source',joNote:'Name and photo from Jordanian sources, for review. Not necessarily the brand supplied to Al-Bashir and not an approved substitute. Check the pack and JFDA.',refImg:'Reference photo · may differ from the Jordan pack',myPhoto:'Your photo',jPacks:'Jordan packs (reference)',kGen:'Scientific name',kSys:'System',kForms:'Dosage forms',kCo:'Company',kBashir:'Al-Bashir list',
+chkBtn:'Check interactions',cmpBtn:'Compare with another drug',openAll:'Expand all',closeAll:'Collapse all',
+aMoa:'Mechanism of action',aInd:'Uses',aFrm:'Dosage forms',aDose:'Dosing & administration',aSafe:'Maximum dose, toxicity & antidote',aAde:'Side effects',aCi:'Contraindications',aPrec:'Precautions & warnings',aIx:'Drug interactions',aPreg:'Pregnancy & breastfeeding',aMon:'Monitoring',aTrade:'Trade names & prices',aBash:'In the Al-Bashir IM list',aEx:'Example photos of this ingredient',exNote:'Generic examples of this active ingredient from various markets, to help recognise the form only. They are not approved Jordanian products and do not show the Al-Bashir pack or strength.',exCap:'Generic example · not an approved product',
+forPh:'For pharmacists',max:'Maximum dose',tox:'Toxic dose',anti:'Antidote & overdose',common:'Common',serious:'Serious',pearl:'Pharmacist note',
+known:'Specific interactions in the checker',flags:'Interaction profile',
+thName:'Trade name',thVar:'Strength & form',thCo:'Company',thWh:'Warehouse',thPrice:'JFDA price',pending:'Pending',jd:'JD',
+priceNote:'Jordanian brands, warehouses and JFDA prices come from JFDA data; prices refresh automatically every month in the published online version.',priceAt:'Prices last updated',
+monoPend:'The full page for this drug (doses, side effects, antidote…) comes in the next batch. Basic data, the Al-Bashir listing and interaction checks already work.',
+combo:'combination',noTrade:'No trade names added yet.',warnBox:'For reference and study only; it does not replace clinical judgement or the approved leaflet.',
+cT:'Compare',cS:'Two drugs side by side, plus any interaction',drugA:'First drug',drugB:'Second drug',pickPh:'Type a drug name…',swap:'Swap',cmpNone:'No interaction found between these two in this database.',cmpIx:'Interaction between them',cmpHint:'Pick two drugs to see the comparison.',
+rClass:'Drug class',rSys:'System',rLegal:'Legal status',rForms:'Dosage forms',rMoa:'Mechanism',rInd:'Uses',rDose:'Dosing',rMax:'Maximum dose',rTox:'Toxic dose',rAnti:'Antidote',rAde:'Common side effects',rSade:'Serious side effects',rCi:'Contraindications',rPreg:'Pregnancy & lactation',rMon:'Monitoring',rIx:'Key interactions',rTrade:'Trade names',rPrice:'JFDA price',
+kT:'Interaction checker',kS:'Two or more drugs · specific interactions & class effects',addDrug:'Add a drug…',clear:'Clear all',needTwo:'Add at least two drugs to check.',noIx:'No interactions found between these drugs in this database.',
+spec:'Specific interaction',cls:'Class effect',dup:'Duplicate therapy',also:'Also',pairs:'pairs checked',chkNote:'Covers the drugs in this app: specific interactions, duplicate therapy and class effects (QT, bleeding, potassium, CYP3A4…). A study and screening aid, not a full replacement for Lexicomp or Micromedex.',
+ci:'Contraindicated',major:'Major',moderate:'Moderate',minor:'Minor',
+bT:'Browse',bS:'By system, form, A–Z and JFDA status',tSys:'By system',tForm:'By form',tAz:'A–Z',tLegal:'JFDA status',tWh:'By warehouse',all:'All groups',drugs:'drugs',open:'Open list',
+legalNote:'Initial classification — it will be matched to JFDA lists.',whT:'Warehouses come with the JFDA data',whP:'Each trade name will be linked to its Jordanian warehouse/agent (e.g., Hikma, Dar Al Dawa, …) from JFDA registration data. Until then this view stays empty rather than showing guesses.',
+gCtrl:'Controlled (narcotic & psychotropic)',gHa:'High-alert medications',gRx:'Prescription-only',gOtc:'OTC (no prescription)',
+hT:'Al-Bashir IM',hS:'Internal Medicine drugs · Al-Bashir Hospital',bTab:'Tablets',bInj:'Injections',bMisc:'Misc.',filter:'Search this list…',confirm:'Needs confirmation',warn:'Warning',
+svT:'Saved',svS:'Drugs you saved',svEmpty:'Nothing saved yet. Open any drug page and tap the bookmark icon.',rm:'Remove',
+loadErr:'Could not load the drug database. Refresh the page to try again.',loading:'Loading the drug database…',
+dupBoth:'Both contain {x} → duplicate therapy / overdose risk.',dupMan:'Avoid duplication; count the total daily dose from all products.',dupCls:'Therapeutic duplication — both are {x}.',dupClsMan:'Usually avoid using two drugs of the same class together.'
+}};
+let lang=store.get('sd_lang','ar');
+const t=k=>(T[lang]&&T[lang][k])||T.en[k]||k;
+const L=a=>a[lang==='ar'?1:0];
+const SYS={cvs:['Cardiovascular','القلب والأوعية الدموية'],resp:['Respiratory','الجهاز التنفسي'],cns:['Nervous system','الجهاز العصبي'],gi:['Gastrointestinal & liver','الجهاز الهضمي والكبد'],endo:['Endocrine & metabolic','الغدد والسكري والاستقلاب'],inf:['Infections','الالتهابات والمضادات الحيوية'],heme:['Blood & coagulation','الدم والتخثر'],renal:['Renal, fluids & electrolytes','الكلى والسوائل والأملاح'],msk:['Pain & musculoskeletal','الألم والعضلات والمفاصل'],immuno:['Immunology & transplant','المناعة وزراعة الأعضاء'],onco:['Oncology','الأورام'],derm:['Skin','الجلدية'],nutr:['Vitamins & nutrition','الفيتامينات والتغذية'],anes:['Anaesthesia & critical care','التخدير والعناية الحثيثة'],gu:['Urology','المسالك البولية']};
+const FORMS={tab:['Tablets','حبوب'],cap:['Capsules','كبسولات'],inj:['Injections','حقن'],fluid:['IV fluids','محاليل وريدية'],syr:['Syrups & oral liquids','شراب وسوائل فموية'],inh:['Inhalers & nebulisers','بخاخات واستنشاق'],top:['Creams, gels & ointments','كريمات وجل ومراهم'],supp:['Suppositories','تحاميل'],sach:['Sachets','أكياس']};
+const FLAG={qt:['QT prolongation','إطالة QT'],bleed:['Bleeding risk','خطر النزيف'],ac:['Anticoagulant','مضاد تخثر'],hyperk:['Hyperkalaemia','ارتفاع البوتاسيوم'],hypok:['Hypokalaemia','نقص البوتاسيوم'],cns:['CNS depression','تثبيط الجهاز العصبي'],sero:['Serotonergic','سيروتونيني'],maoi:['MAO inhibition','تثبيط MAO'],brady:['Bradycardia','بطء القلب'],nephro:['Nephrotoxic','سام للكلى'],oto:['Ototoxic','سام للسمع'],hypogly:['Hypoglycaemia','هبوط السكر'],myelo:['Myelosuppression','تثبيط نخاع العظم'],'3a4i':['CYP3A4 inhibitor','مثبط CYP3A4'],'3a4s':['CYP3A4 substrate','ركيزة CYP3A4'],ind:['Enzyme inducer','محفز إنزيمات'],pgpi:['P-gp inhibitor','مثبط P-gp'],pgps:['P-gp substrate','ركيزة P-gp'],pgpind:['P-gp inducer','محفز P-gp'],chel:['Binds other drugs (cations)','يرتبط بأدوية أخرى (كاتيونات)'],chels:['Absorption ↓ by cations','امتصاصه يقل مع الكاتيونات'],raas:['RAAS blocker','حاصر RAAS'],nsaid:['NSAID','مضاد التهاب غير ستيرويدي'],steroid:['Corticosteroid','كورتيكوستيرويد'],fq:['Fluoroquinolone','فلوروكينولون'],bb:['β-blocker','حاصر بيتا'],ndccb:['Rate-limiting CCB','حاصر كالسيوم مبطئ للنبض'],alpha:['α1-blocker','حاصر ألفا-1'],nitrate:['Nitrate','نترات'],da:['Dopamine antagonist','مضاد دوبامين'],dopa:['Dopaminergic','دوباميني'],carb:['Carbapenem','كاربابينيم'],valp:['Valproate','فالبروات'],'1a2i':['CYP1A2 inhibitor','مثبط CYP1A2'],'1a2s':['CYP1A2 substrate','ركيزة CYP1A2'],c19i:['CYP2C19 inhibitor','مثبط CYP2C19'],c19s:['CYP2C19-activated prodrug','يتنشط عبر CYP2C19'],dig:['Cardiac glycoside','غليكوزيد قلبي'],ksupp:['Potassium supplement','مكمل بوتاسيوم'],ksparing:['K⁺-sparing','حافظ للبوتاسيوم']};
+const RULES=[
+['qt','qt','major','qt','Additive QT prolongation → torsades de pointes risk. Avoid if possible; otherwise check baseline ECG, K⁺ and Mg²⁺ and monitor QTc.','إطالة QT إضافية مع خطر Torsades de pointes. تجنب الجمع إن أمكن، وإلا افحص التخطيط والبوتاسيوم والمغنيسيوم وراقب QTc.'],
+['ac','ac','major','bleed','Two anticoagulants together → high bleeding risk. Avoid, except during a planned switch or bridging protocol.','مضادا تخثر معاً يرفعان خطر النزيف بشدة. يُتجنب إلا خلال التبديل أو العلاج الجسري المخطط.'],
+['ac','bleed','major','bleed','Anticoagulant + antiplatelet/NSAID → increased bleeding risk. Use only when clearly indicated; consider PPI cover and monitor for bleeding.','مضاد تخثر مع مضاد صفائح أو مضاد التهاب يزيد خطر النزيف. يُستعمل فقط عند وجود استطباب واضح، مع حماية للمعدة ومراقبة النزيف.'],
+['bleed','bleed','moderate','bleed','Additive antiplatelet/bleeding effect. Confirm the indication (e.g., DAPT), consider gastroprotection and monitor for bleeding.','تأثير إضافي مضاد للصفائح ويزيد النزيف. تأكد من الاستطباب (مثل DAPT)، وفكر بحماية المعدة وراقب النزيف.'],
+['raas','raas','major','raas','Dual RAAS blockade (ACEi/ARB/ARNI) → hyperkalaemia, hypotension and AKI. Avoid.','حصر مزدوج لنظام RAAS (ACEi/ARB/ARNI) يسبب ارتفاع البوتاسيوم وهبوط الضغط وقصوراً كلوياً. يُتجنب.'],
+['ksupp','ksparing','major','k','Potassium supplement + K⁺-sparing diuretic → severe hyperkalaemia. Avoid routine combination; monitor K⁺ closely if essential.','مكمل بوتاسيوم مع مدر حافظ للبوتاسيوم يسبب ارتفاع بوتاسيوم شديد. يُتجنب روتينياً، وإذا لزم راقب البوتاسيوم عن قرب.'],
+['hyperk','hyperk','moderate','k','Additive hyperkalaemia risk. Monitor K⁺ and renal function, especially in CKD, diabetes and the elderly.','خطر إضافي لارتفاع البوتاسيوم. راقب البوتاسيوم ووظائف الكلى، خاصة مع القصور الكلوي والسكري وكبار السن.'],
+['nsaid','raas','moderate','nr','NSAIDs blunt the antihypertensive effect and raise AKI risk ("triple whammy" with diuretics). Avoid regular use; monitor creatinine and BP.','مضادات الالتهاب تضعف خفض الضغط وتزيد خطر القصور الكلوي (الضربة الثلاثية مع المدرات). تجنب الاستعمال المنتظم وراقب الكرياتينين والضغط.'],
+['nsaid','steroid','moderate','gi','Higher risk of GI ulceration and bleeding. Add PPI cover if the combination is needed.','خطر أعلى للقرحة والنزيف الهضمي. أضف PPI إذا لزم الجمع.'],
+['hypok','dig','major','hd','Drug-induced hypokalaemia/hypomagnesaemia increases digoxin toxicity. Monitor K⁺, Mg²⁺ and digoxin level.','نقص البوتاسيوم أو المغنيسيوم الدوائي يزيد سمية الديجوكسين. راقب البوتاسيوم والمغنيسيوم ومستوى الديجوكسين.'],
+['hypok','qt','moderate','hq','Drug-induced hypokalaemia increases the risk of QT prolongation and torsades. Monitor and correct K⁺/Mg²⁺.','نقص البوتاسيوم الدوائي يزيد خطر إطالة QT وTorsades. راقب وصحح البوتاسيوم والمغنيسيوم.'],
+['cns','cns','moderate','cns','Additive CNS depression (sedation, impaired psychomotor function, respiratory depression). Use the lowest doses and monitor.','تثبيط إضافي للجهاز العصبي (نعاس، ضعف التركيز والحركة، تثبيط تنفسي). استعمل أقل الجرعات وراقب.'],
+['maoi','sero','major','sero','MAO inhibition (linezolid) + serotonergic drug → serotonin syndrome risk. Avoid; if unavoidable monitor for agitation, hyperthermia and clonus.','تثبيط MAO (لينزوليد) مع دواء سيروتونيني يسبب خطر متلازمة السيروتونين. يُتجنب، وإذا لزم راقب الهياج والحرارة والرمع.'],
+['sero','sero','moderate','sero','Additive serotonergic effect → serotonin syndrome risk. Monitor.','تأثير سيروتونيني إضافي مع خطر متلازمة السيروتونين. راقب.'],
+['bb','ndccb','major','brady','β-blocker + verapamil/diltiazem → severe bradycardia, AV block, hypotension, heart failure. Avoid (especially IV); otherwise monitor ECG closely.','حاصر بيتا مع فيراباميل أو ديلتيازيم يسبب بطء قلب شديد وإحصاراً وهبوط ضغط وقصور قلب. يُتجنب (خاصة الوريدي)، وإلا راقب التخطيط عن قرب.'],
+['brady','brady','moderate','brady','Additive bradycardia / AV-conduction delay. Monitor heart rate and ECG.','بطء قلب إضافي وتأخر التوصيل الأذيني البطيني. راقب النبض والتخطيط.'],
+['nephro','nephro','moderate','nephro','Additive nephrotoxicity. Monitor creatinine and urine output; use drug levels where available; keep the patient hydrated.','سمية كلوية إضافية. راقب الكرياتينين وكمية البول، واستعمل مستويات الدواء إن توفرت، وحافظ على إماهة المريض.'],
+['oto','oto','moderate','oto','Additive ototoxicity. Avoid rapid high-dose IV loop diuretics; monitor hearing and drug levels.','سمية سمعية إضافية. تجنب الجرعات الوريدية السريعة والعالية من المدرات العروية، وراقب السمع ومستويات الدواء.'],
+['hypogly','hypogly','moderate','glu','Additive hypoglycaemia risk. Adjust doses and monitor blood glucose.','خطر إضافي لهبوط السكر. عدّل الجرعات وراقب السكر.'],
+['bb','hypogly','moderate','bg','β-blockers can mask hypoglycaemia warning signs (tremor, palpitations) and delay recovery. Educate the patient; monitor glucose.','حاصرات بيتا تخفي علامات هبوط السكر (الرجفة والخفقان) وتؤخر التعافي. ثقّف المريض وراقب السكر.'],
+['fq','hypogly','moderate','fg','Fluoroquinolones can cause severe dysglycaemia with antidiabetic drugs. Monitor glucose closely.','الفلوروكينولونات قد تسبب اضطراب سكر شديداً مع أدوية السكري. راقب السكر عن قرب.'],
+['fq','steroid','moderate','tendon','Higher risk of tendinitis and tendon rupture, especially over 60 years. Avoid if possible; stop at the first tendon pain.','خطر أعلى لالتهاب وتمزق الأوتار، خاصة فوق 60 سنة. تجنب إن أمكن، وأوقف عند أول ألم بالوتر.'],
+['myelo','myelo','moderate','myelo','Additive bone-marrow suppression. Monitor CBC closely.','تثبيط إضافي لنخاع العظم. راقب صورة الدم عن قرب.'],
+['ind','3a4s','moderate','ind','Enzyme inducer lowers levels of this CYP3A4 substrate → risk of reduced effect or treatment failure. Avoid, or adjust the dose with monitoring.','محفز الإنزيمات يخفض مستوى ركيزة CYP3A4 فتضعف الفعالية أو يفشل العلاج. تجنب الجمع أو عدّل الجرعة مع المراقبة.'],
+['pgpind','pgps','moderate','pind','P-gp induction lowers levels of P-gp substrates (DOACs, digoxin, colchicine) → reduced effect.','تحفيز P-gp يخفض مستويات ركائزه (مضادات التخثر الفموية، الديجوكسين، الكولشيسين) فتقل الفعالية.'],
+['3a4i','3a4s','moderate','3a4','CYP3A4 inhibitor raises levels of a sensitive CYP3A4 substrate → toxicity risk. Check product guidance; reduce the dose or monitor levels/effects.','مثبط CYP3A4 يرفع مستوى ركيزة حساسة فيزيد خطر السمية. راجع نشرة المستحضر، وخفّض الجرعة أو راقب المستويات والتأثير.'],
+['pgpi','pgps','moderate','pgp','P-gp inhibitor raises levels of a P-gp substrate (digoxin, DOACs, colchicine). Reduce the dose or monitor.','مثبط P-gp يرفع مستوى ركائزه (الديجوكسين، مضادات التخثر الفموية، الكولشيسين). خفّض الجرعة أو راقب.'],
+['chel','chels','moderate','chel','Calcium, iron, zinc or antacids bind the drug and reduce its absorption. Separate doses (affected drug ≥2 h before or 4–6 h after).','الكالسيوم والحديد والزنك ومضادات الحموضة ترتبط بالدواء وتقلل امتصاصه. افصل بين الجرعات (الدواء المتأثر قبلها بساعتين أو بعدها بـ 4–6 ساعات).'],
+['carb','valp','major','valp','Carbapenems cut valproate levels by 60–100% within a day → breakthrough seizures; raising the valproate dose does not overcome it. Avoid — use a non-carbapenem antibiotic or another antiepileptic.','الكاربابينيمات تخفض الفالبروات 60–100% خلال يوم فتعود التشنجات، ورفع جرعة الفالبروات لا يفيد. يُتجنب، واستعمل مضاداً حيوياً آخر أو مضاد صرع آخر.'],
+['1a2i','1a2s','major','1a2','CYP1A2 inhibition raises theophylline levels → nausea, arrhythmias, seizures. Avoid, or cut the theophylline dose by ~30–50% and monitor levels.','تثبيط CYP1A2 يرفع الثيوفيلين فيسبب غثياناً واضطراب نظم وتشنجات. يُتجنب أو تُخفض جرعة الثيوفيلين ~30–50% مع مراقبة المستوى.'],
+['c19i','c19s','moderate','c19','CYP2C19 inhibition reduces activation of clopidogrel → weaker antiplatelet effect. Prefer pantoprazole/famotidine or an alternative.','تثبيط CYP2C19 يقلل تنشيط الكلوبيدوجريل فيضعف تأثيره. يُفضل البانتوبرازول أو الفاموتيدين أو بديل آخر.'],
+['da','dopa','major','da','Dopamine antagonist opposes dopaminergic therapy → worsening Parkinsonism. Avoid (domperidone is preferred for nausea in Parkinson\'s).','مضاد الدوبامين يعاكس العلاج الدوباميني فيتفاقم الباركنسون. يُتجنب (الدومبيريدون أفضل للغثيان عند مرضى باركنسون).'],
+['da','da','major','da2','Additive dopamine blockade → extrapyramidal reactions and neuroleptic malignant syndrome. Avoid.','حصر دوباميني إضافي يسبب أعراضاً خارج هرمية والمتلازمة الخبيثة. يُتجنب.'],
+['alpha','alpha','major','alpha','Duplicate α1-blockade → severe postural hypotension and syncope. Avoid.','تكرار حصر ألفا-1 يسبب هبوط ضغط انتصابي شديد وإغماء. يُتجنب.'],
+['nitrate','nitrate','minor','nit','Duplicate nitrates → additive hypotension/headache and tolerance. Usually avoid duplicating long-acting nitrates.','تكرار النترات يسبب هبوط ضغط وصداعاً إضافياً وتحملاً. عادة يُتجنب تكرار النترات طويلة المفعول.']
+];
+const SEV={ci:4,major:3,moderate:2,minor:1};
+const IC={
+tab:'<ellipse cx="12" cy="9.5" rx="8.5" ry="5"/><path d="M3.5 9.5V13c0 2.8 3.8 5 8.5 5s8.5-2.2 8.5-5V9.5M8.5 9.5h7"/>',
+cap:'<g transform="rotate(-38 12 12)"><rect x="3" y="8.5" width="18" height="7" rx="3.5"/><path d="M12 8.5v7"/></g>',
+inj:'<path d="M9.5 2.5h5M10.5 2.5v3h3v-3M8 7.5h8l-.6 12.2a1.4 1.4 0 0 1-1.4 1.3H10a1.4 1.4 0 0 1-1.4-1.3zM8.3 12.5h7.4"/>',
+fluid:'<path d="M7 2.5h10v11a5 5 0 0 1-10 0zM12 18.5v3M7 7h4M7 10h3"/>',
+syr:'<path d="M10 2.5h4v3h-4zM9 5.5h6l1.2 3.2V21H7.8V8.7zM8 12h8"/>',
+inh:'<path d="M8 2.5h5v9h3.5v4.5a5 5 0 0 1-5 5H9a1 1 0 0 1-1-1zM8 11.5h5"/>',
+top:'<path d="M6 3h12l-2.2 11.5H8.2zM9 14.5h6v3H9zM10.3 17.5h3.4v3h-3.4z"/>',
+supp:'<path d="M12 2.5c3.2 3 4.2 6.2 4.2 9.3V20a1 1 0 0 1-1 1H8.8a1 1 0 0 1-1-1v-8.2c0-3.1 1-6.3 4.2-9.3z"/>',
+sach:'<rect x="5" y="4" width="14" height="17" rx="1.5"/><path d="M5 8h14M8.5 4l1-1.5M15.5 4l-1-1.5"/>',
+search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>',
+flask:'<path d="M9 3h6M10 3v6L5 18.5A1.7 1.7 0 0 0 6.5 21h11a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/>',
+cols:'<rect x="3.5" y="4" width="7" height="16" rx="2"/><rect x="13.5" y="4" width="7" height="16" rx="2"/>',
+hosp:'<path d="M4 21V8l8-5 8 5v13z"/><path d="M12 9v6M9 12h6M10 21v-3h4v3"/>',
+grid:'<rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/>',
+bm:'<path d="M6 3.5h12v17l-6-4-6 4z"/>',
+share:'<circle cx="17.5" cy="5.5" r="2.5"/><circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="18.5" r="2.5"/><path d="M8.7 10.8l6.6-4M8.7 13.2l6.6 4"/>',
+coin:'<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>',
+arrow:'<path d="M19 12H5M11 6l-6 6 6 6"/>',
+back:'<path d="M15 5l-7 7 7 7"/>',
+chev:'<path d="M6 9l6 6 6-6"/>',
+cam:'<path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
+shield:'<path d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6z"/><path d="M9 12l2 2 4-4"/>',
+warn:'<path d="M12 3 2.5 20h19z"/><path d="M12 10v4.5M12 17.5h.01"/>',
+skull:'<path d="M12 3a7.5 7.5 0 0 0-4 13.8V20h8v-3.2A7.5 7.5 0 0 0 12 3z"/><circle cx="9.3" cy="11" r="1.4"/><circle cx="14.7" cy="11" r="1.4"/><path d="M10.5 20v-2M13.5 20v-2"/>',
+gauge:'<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/>',
+x:'<path d="M6 6l12 12M18 6 6 18"/>'
+};
+const ico=(f,c='')=>`<svg${c?` class="${c}"`:''} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[f]||IC.tab}</svg>`;
+
+let G={},P={},PBYG={},COMBO={},XP={},IDX=[],BSET={},D=null,IMGS=null,IMAP={},PR=null;
+const norm=s=>String(s||'').toLowerCase().replace(/β/g,'beta').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[ً-ٟـ]/g,'').replace(/[^a-z0-9ء-ي]+/g,'');
+const words=s=>String(s||'').split(/[^A-Za-z0-9؀-ۿÀ-ɏ]+/).map(norm).filter(w=>w.length>1);
+function lev(a,b){if(a===b)return 0;const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p=Array.from({length:n+1},(_,i)=>i);for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
+const cls=g=>lang==='ar'&&g.ca?g.ca:g.c;
+const mono=g=>lang==='ar'&&g.ma?g.ma:g.m;
+const toast=m=>{const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove('show'),1800)};
+
+function init(d){
+  D=d;
+  for(const g of d.g){G[g.id]=g;for(const p of g.parts||[])(COMBO[p]=COMBO[p]||[]).push(g.id)}
+  for(const p of d.p){P[p.id]=p;(PBYG[p.g]=PBYG[p.g]||[]).push(p)}
+  for(const x of d.x)XP[[x[0],x[1]].sort().join('|')]=x;
+  for(const b of d.b)(BSET[b.id]=BSET[b.id]||[]).push(b);
+  IDX=[...d.g.map(g=>({t:'g',id:g.id,c:g.n.includes('/'),keys:[norm(g.n),norm(g.ar)],aka:(g.aka||[]).map(norm),w:[...words(g.n),...words(g.ar),...(g.aka||[]).flatMap(words)]})),
+       ...d.p.map(p=>({t:'p',id:p.id,keys:[norm(p.n)],aka:[],w:words(p.n)}))];
+  applyLang();
+}
+function score(it,q){
+  let s=0;
+  for(const k of it.keys){if(!k)continue;if(k===q)s=Math.max(s,100);else if(k.startsWith(q))s=Math.max(s,92-Math.min(12,(k.length-q.length)*.5));else if(k.includes(q))s=Math.max(s,62)}
+  for(const k of it.aka){if(!k)continue;if(k===q)s=Math.max(s,95);else if(k.startsWith(q))s=Math.max(s,86-Math.min(10,(k.length-q.length)*.5));else if(k.includes(q))s=Math.max(s,58)}
+  for(const w of it.w)if(w.startsWith(q))s=Math.max(s,84-Math.min(10,(w.length-q.length)*.5));
+  if(s&&it.c&&s<100)s-=9;
+  if(!s&&q.length>=3){const al=q.length<5?1:q.length<9?2:3;for(const w of [...it.w,...it.keys,...it.aka]){if(!w)continue;let d=lev(q,w.slice(0,q.length));if(Math.abs(w.length-q.length)<=al)d=Math.min(d,lev(q,w));if(d<=al)s=Math.max(s,48-d*8)}}
+  if(s&&it.t==='p')s-=2;
+  return s;
+}
+const nameOf=it=>it.t==='g'?G[it.id].n:P[it.id].n;
+function search(q,lim=40){const n=norm(q);if(!n)return[];const out=[];for(const it of IDX){const s=score(it,n);if(s>0)out.push([s,it])}out.sort((a,b)=>b[0]-a[0]||nameOf(a[1]).localeCompare(nameOf(b[1])));return out.slice(0,lim).map(x=>x[1])}
+function hl(name,q){const n=String(name),qq=q.trim(),i=qq?n.toLowerCase().indexOf(qq.toLowerCase()):-1;if(i<0)return esc(n);return esc(n.slice(0,i))+'<mark>'+esc(n.slice(i,i+qq.length))+'</mark>'+esc(n.slice(i+qq.length))}
+const legalPill=g=>`<span class="pill p-${g.l}">${t(g.l)}</span>`;
+const haPill=g=>g.fl.includes('ha')?`<span class="pill p-ha">${ico('warn')}${t('hiAlert')}</span>`:'';
+const lb=g=>(g.l!=='rx'?legalPill(g):'')+haPill(g)+(g.m?`<span class="pill p-full">${t('full')}</span>`:'');
+function tradesFor(gid){return (PBYG[gid]||[]).map(p=>[p,false]).concat((COMBO[gid]||[]).flatMap(c=>(PBYG[c]||[]).map(p=>[p,true])))}
+const list=a=>a&&a.length?`<ul class="ls">${a.map(x=>`<li dir="auto">${esc(x)}</li>`).join('')}</ul>`:'';
+const phd=(title,sub,back,extra='')=>`<div class="phd"><div class="wrap phdi">${back?`<button class="ib bk" type="button" data-act="back" aria-label="${t('back')}">${ico('back')}</button>`:''}<div class="tt"><h1>${title}</h1>${sub?`<div class="sub">${sub}</div>`:''}</div>${extra}<button class="ib tx" type="button" data-act="lang" data-lang>${lang==='ar'?'EN':'ع'}</button></div></div>`;
+const disc=(k='discT',w)=>`<div class="disc${w?' w':''}">${ico(w?'warn':'shield')}<span>${t(k)}</span></div>`;
+
+/* ---------- home ---------- */
+function renderHome(){
+  const mono=D.g.filter(g=>g.m).sort((a,b)=>a.n.localeCompare(b.n));
+  const rec=store.get('sd_recent',[]).map(h=>{const k=h[0],id=h.slice(2),o=k==='d'?G[id]:P[id];return o?`<a href="#${h}">${esc(o.n)}</a>`:''}).join('');
+  const qt=[['#search','search','qDrugs'],['#check','flask','qCheck'],['#compare','cols','qCompare'],['#bashir','hosp','qBashir']];
+  $('#home').innerHTML=`<div class="qt">${qt.map(([h,i,k],n)=>`<a class="card" style="--i:${n}" href="${h}"><span class="ci">${ico(i)}</span>${t(k)}</a>`).join('')}</div>
+  <div class="lbl">${t('tools')}</div><h2 class="hd2">${t('toolsH')}</h2>
+  <a class="feat" href="#bashir"><svg class="hart" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150C120 128 220 136 330 152C440 168 520 126 600 134V200H0Z" fill="#f0b89d" fill-opacity=".10"/><path d="M0 176C150 160 300 166 420 178C500 186 560 172 600 168V200H0Z" fill="#f0b89d" fill-opacity=".12"/></svg><span class="ci">${ico('hosp')}</span><div><h3>${t('featT')}</h3><p>${t('featP')}</p><span class="go">${t('explore')} ${ico('arrow')}</span></div></a>
+  <div class="g2">
+    <a class="card tile wide" style="--i:0" href="#browse"><span class="ci">${ico('grid')}</span><b>${t('tBrowse')}</b><span>${t('dBrowse')}</span></a>
+    <a class="card tile" style="--i:1" href="#compare"><span class="ci">${ico('cols')}</span><b>${t('tCompare')}</b><span>${t('dCompare')}</span></a>
+    <a class="card tile" style="--i:2" href="#saved"><span class="ci">${ico('bm')}</span><b>${t('tSaved')}</b><span>${t('dSaved')}</span></a>
+    <div class="card tile wide acc" style="--i:3"><span class="ci a">${ico('coin')}</span><b>${t('tPrices')} <span class="pill p-full" style="margin-inline-start:6px">${t('soon')}</span></b><span>${t('dPrices')}</span></div>
+  </div>
+  ${rec?`<div class="card blk"><h2>${t('recentT')}</h2><div class="chips">${rec}</div></div>`:''}
+  <div class="card blk"><h2>${t('monoT')}</h2><div class="chips">${mono.map(g=>`<a href="#d-${g.id}">${esc(lang==='ar'?g.ar:g.n)}</a>`).join('')}</div></div>
+  ${disc()}`;
+}
+
+/* ---------- search ---------- */
+function renderResults(){
+  const q=$('#q').value,box=$('#results');
+  if(!q.trim()){box.innerHTML=`<div class="card rlist"><p class="empty">${t('typeHint')}<br><span style="font-size:14px">${D.g.length} ${t('stG')} · ${D.p.length} ${t('stP')} · ${D.b.length} ${t('stB')}</span></p></div>`;return}
+  const r=search(q);
+  if(!r.length){box.innerHTML=`<div class="card rlist"><p class="empty">${t('noRes')}</p></div>`;return}
+  box.innerHTML=`<div class="card rlist">${r.map((it,i)=>{
+    if(it.t==='g'){const g=G[it.id],tr=tradesFor(g.id);
+      return `<div class="rrow" style="--i:${i}" data-go="#d-${g.id}" tabindex="0"><span class="ci">${ico(g.f[0]||'tab')}</span><div><div class="rn" dir="ltr" style="text-align:start">${hl(g.n,q)}</div><div class="rs">${esc(g.ar)} · ${esc(cls(g))}</div>${tr.length?`<div class="trs" dir="ltr">${tr.slice(0,5).map(([p])=>`<a href="#p-${p.id}">${esc(p.n)}</a>`).join('<span class="mut">·</span>')}${tr.length>5?`<span class="mut">+${tr.length-5}</span>`:''}</div>`:''}</div><div class="rb">${lb(g)}</div></div>`}
+    const p=P[it.id],g=G[p.g];
+    return `<div class="rrow" style="--i:${i}" data-go="#p-${p.id}" tabindex="0">${thumbCi(firstImg(p),p.f[0]||g.f[0]||'tab',' a')}<div><div class="rn" dir="ltr" style="text-align:start">${hl(p.n,q)}</div><div class="rs" dir="ltr" style="text-align:start">${esc(p.comp)}</div><div class="rs">${esc(g.ar)} · ${esc(cls(g))}</div></div><div class="rb"><span class="pill ${p.jo?'p-jo':'p-tr'}">${t(p.jo?'joPill':'trade')}</span></div></div>`;
+  }).join('')}</div>`;
+}
+
+/* ---------- images & prices ---------- */
+const imgSrc=path=>{if(!path)return null;const real=IMAP[path]||(IMGS&&IMGS.has(path)?path:null);return real?real.split('/').map(encodeURIComponent).join('/'):null};
+const vcap=(pp,v)=>`${v.lbl||pp.n} ${v.s||''}`.trim();
+function gallery(g,p){
+  const out=[],seen=new Set(),own=store.get('sd_img_'+(p?'p-'+p.id:'d-'+g.id),null);
+  if(own)out.push({src:own,cap:t('myPhoto'),own:1});
+  const add=(path,cap)=>{const s=imgSrc(path);if(s&&!seen.has(s)){seen.add(s);out.push({src:s,cap})}};
+  if(p)(p.v||[]).forEach(v=>add(v.img,vcap(p,v)));
+  else{tradesFor(g.id).filter(x=>!x[1]).forEach(([pp])=>(pp.v||[]).forEach(v=>add(v.img,vcap(pp,v))));(BSET[g.id]||[]).forEach(b=>add(b.img,b.n))}
+  return out;
+}
+const firstImg=p=>{for(const v of p.v||[]){const s=imgSrc(v.img);if(s)return s}return null};
+const thumbCi=(src,icon,c='')=>src?`<span class="ci im"><img src="${src}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('im');this.remove()"></span>`:`<span class="ci${c}">${ico(icon)}</span>`;
+let GAL=[];
+const PI=vid=>PR&&PR.items&&PR.items[vid]||null;
+function priceOf(vid){const it=PI(vid);return it&&it.price!=null?`<span class="price">${esc(Number(it.price).toFixed(2))} ${t('jd')}</span>${it.prev?` <s class="mut" style="font-size:13px">${esc(Number(it.prev).toFixed(2))}</s>`:''}${it.pack?`<div class="mut" style="font-size:13px" dir="ltr">${esc(it.pack)}</div>`:''}`:`<span class="mut">${t('pending')}</span>`}
+const agentOf=vid=>{const it=PI(vid);return it&&it.agent?esc(it.agent):`<span class="mut">${t('pending')}</span>`};
+
+/* ---------- drug page ---------- */
+const isSaved=k=>store.get('sd_saved',[]).includes(k);
+function pairsOf(gid){return D.x.filter(x=>x[0]===gid||x[1]===gid).map(x=>({o:x[0]===gid?x[1]:x[0],sev:x[2],eff:lang==='ar'?x[5]:x[3]})).sort((a,b)=>SEV[b.sev]-SEV[a.sev])}
+function renderDrug(gid,pid){
+  const g=G[gid];if(!g){location.hash='#home';return}
+  const p=pid?P[pid]:null,m=mono(g),key=p?'p-'+p.id:'d-'+g.id;
+  let rec=store.get('sd_recent',[]).filter(h=>h!==key);rec.unshift(key);store.set('sd_recent',rec.slice(0,8));
+  const arN=p?p.n:g.ar,enN=p?'':g.n;
+  const gal=gallery(g,p),img=gal[0]||null;GAL=gal;const trades=p?[[p,false]]:tradesFor(g.id),kx=pairsOf(g.id),fl=g.fl.filter(f=>FLAG[f]),bl=BSET[g.id]||[];
+  const A=[];
+  if(m){
+    A.push(['moa','aMoa',`<p dir="auto">${esc(m.moa)}</p>`,{ph:1,open:1}]);
+    A.push(['ind','aInd',list(m.ind),{open:1}]);
+    A.push(['dose','aDose',`<div class="dl">${m.dose.map(([l,x])=>`<div>${l?`<b dir="auto">${esc(l)}</b>`:''}<span dir="auto">${esc(x)}</span></div>`).join('')}</div>`,{}]);
+    A.push(['frm','aFrm',`<p dir="auto">${esc(m.frm)}</p>`,{}]);
+    A.push(['ade','aAde',`<div class="two"><div><h3>${t('common')}</h3>${list(m.ade)}</div><div class="bad"><h3>${t('serious')}</h3>${list(m.sade)}</div></div>`,{}]);
+    A.push(['ci','aCi',list(m.ci),{c:'r'}]);
+    A.push(['prec','aPrec',list(m.prec),{c:'y'}]);
+  }
+  A.push(['ix','aIx',(m?list(m.ix):'')+
+    (kx.length?`<h3 class="h3s">${t('known')}</h3><div class="kx">${kx.map(k=>`<a href="#d-${k.o}"><span class="sev s-${k.sev}">${t(k.sev)}</span><b dir="ltr" style="text-align:start">${esc(G[k.o].n)}</b><small dir="auto">${esc(k.eff)}</small></a>`).join('')}</div>`:'')+
+    (fl.length?`<h3 class="h3s" style="margin-bottom:8px">${t('flags')}</h3><div class="flags">${fl.map(f=>`<span class="flag">${esc(L(FLAG[f]))}</span>`).join('')}</div>`:'')+
+    `<div style="margin-top:14px"><button class="btn b2" type="button" data-act="chk" data-id="${g.id}">${ico('flask')}${t('chkBtn')}</button></div>`,{c:'y',open:!m}]);
+  if(m){
+    A.push(['safe','aSafe',`<div class="safe"><div class="sx"><h3>${ico('gauge')}${t('max')}</h3><p dir="auto">${esc(m.max)}</p></div><div class="st"><h3>${ico('skull')}${t('tox')}</h3><p dir="auto">${esc(m.tox)}</p></div><div class="sa"><h3>${ico('shield')}${t('anti')}</h3><p dir="auto">${esc(m.anti)}</p></div></div>`,{ph:1,c:'r'}]);
+    A.push(['preg','aPreg',`<p dir="auto">${esc(m.preg)}</p>`,{}]);
+    A.push(['mon','aMon',`<p dir="auto">${esc(m.mon)}</p>`+(m.pearl?`<div class="note"><b>${t('pearl')}</b><span dir="auto">${esc(m.pearl)}</span></div>`:''),{}]);
+  }
+  const rows=trades.flatMap(([pp,c])=>(pp.v&&pp.v.length?pp.v:[{id:'',s:'',f:''}]).map(v=>{const im=imgSrc(v.img);return `<tr><td><div class="tn">${im?`<button type="button" class="vth" data-act="zoom" data-src="${esc(im)}" data-cap="${esc(vcap(pp,v))}"><img src="${esc(im)}" alt="" loading="lazy"></button>`:''}<span><a href="#p-${pp.id}">${esc(v.lbl||pp.n)}</a>${c?` <span class="pill p-tr">${t('combo')}</span>`:''}${v.jo?` <span class="pill p-jo">${t('joPill')}</span>`:''}</span></div></td><td><span dir="ltr">${esc([v.s,v.f].filter(Boolean).join(' · '))}</span>${v.pk?`<div class="vpk">${t('jPacks')}: <span dir="ltr">${v.pk.map(esc).join(' · ')}</span></div>`:''}${v.nt?`<div class="vnt" dir="auto">${esc(lang==='ar'?v.na:v.nt)}</div>`:''}${v.jo&&v.rva?`<div class="vpk">${t('joReview')}: ${esc(lang==='ar'?v.rva:v.rv)}</div>`:''}</td><td>${esc(pp.co)||'—'}</td><td>${v.id?agentOf(v.id):`<span class="mut">${t('pending')}</span>`}</td><td>${v.id?priceOf(v.id):`<span class="mut">${t('pending')}</span>`}</td></tr>`}));
+  A.push(['trade','aTrade',(rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${t('thName')}</th><th>${t('thVar')}</th><th>${t('thCo')}</th><th>${t('thWh')}</th><th>${t('thPrice')}</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`:`<p class="mut">${t('noTrade')}</p>`)+`<p class="info">${t('priceNote')}${PR&&PR.updated?` ${t('priceAt')}: ${esc(PR.updated)}.`:''}</p>`,{}]);
+  if(bl.length)A.push(['bash','aBash',list(bl.map(b=>b.n)),{}]);
+  const exs=p?[]:(g.ex||[]).map(([path,f])=>({src:imgSrc(path),f})).filter(x=>x.src);
+  if(exs.length)A.push(['ex','aEx',`<p class="info" style="margin-top:0">${t('exNote')}</p><div class="exg">${exs.map(x=>`<button type="button" class="exi" data-act="zoom" data-src="${esc(x.src)}" data-cap="${esc(g.n+(x.f?' · '+x.f:''))} · ${esc(t('exCap'))}"><img src="${esc(x.src)}" alt="" loading="lazy"><span>${esc(x.f)}</span></button>`).join('')}</div>`,{}]);
+  const sv=isSaved(key);
+  const extra=`<button class="ib${sv?' on':''}" type="button" data-act="save" data-key="${key}" aria-label="${t('save')}" aria-pressed="${sv}">${ico('bm')}</button><button class="ib" type="button" data-act="share" aria-label="${t('share')}">${ico('share')}</button>`;
+  const head=`<div class="phd"><div class="wrap phdi"><button class="ib bk" type="button" data-act="back" aria-label="${t('back')}">${ico('back')}</button><div class="tt"><div class="dn"><bdi>${esc(lang==='ar'?arN:(p?p.n:g.n))}</bdi></div><div class="sub">${esc(p?g.n:(lang==='ar'?g.n:g.ar))}</div></div>${extra}</div></div>`;
+  const tchips=(p?[]:trades).slice(0,8).map(([pp])=>`<a href="#p-${pp.id}">${esc(pp.n)}</a>`).join('');
+  $('#v-drug').innerHTML=head+`<div class="wrap">
+  <div class="card sumc"><div class="sumg">
+    <div class="picw"><div class="pic">${img?`<img id="pimg" src="${esc(img.src)}" alt="${esc(img.cap)}" data-act="zoomMain" onerror="this.remove()">`:`${ico(g.f[0]||'tab','fi')}<span class="nl">${t('noPhoto')}</span>`}<label class="add">${ico('cam')}${t('addPhoto')}<input type="file" accept="image/*" data-img="${key}" hidden></label>${img&&img.own?`<button class="rm" type="button" data-act="rmimg" data-key="${key}">${t('rmPhoto')}</button>`:''}</div>
+    ${img?`<div class="pcap"><b id="pcap" dir="ltr">${esc(img.cap)}</b><span id="pref">${img.own?'':t('refImg')}</span></div>`:''}
+    ${gal.length>1?`<div class="thumbs">${gal.slice(0,14).map((x,i)=>`<button type="button" class="th${i?'':' on'}" data-act="thumb" data-i="${i}" aria-label="${esc(x.cap)}"><img src="${esc(x.src)}" alt="" loading="lazy"></button>`).join('')}</div>`:''}</div>
+    <div>
+      <div class="nm"><h2 dir="auto">${esc(p?p.n:(lang==='ar'?g.ar:g.n))}</h2>${p?'':`<span class="en" dir="auto">${esc(lang==='ar'?g.n:g.ar)}</span>`}</div>
+      ${p?`<div class="comp" dir="ltr" style="text-align:start">${esc(p.comp)}</div>`:''}
+      <div class="clsl">${esc(cls(g))}</div>${lang==='ar'?`<div class="clsl" dir="ltr" style="font-size:14px;margin-top:0">${esc(g.c)}</div>`:''}
+      ${tchips?`<div class="tchips">${tchips}</div>`:''}
+      <div class="pills">${legalPill(g)}${haPill(g)}${bl.length?`<span class="pill p-bs">${t('inBashir')}</span>`:''}${g.m?`<span class="pill p-full">${t('full')}</span>`:''}</div>
+      <div class="meta"><span>${ico('shield')}${t('updated')}: ${esc(D.v)}</span></div>
+      <dl class="kv">${p?`<div><dt>${t('kGen')}</dt><dd><a href="#d-${g.id}">${esc(g.n)}</a> · ${esc(g.ar)}</dd></div>`:''}<div><dt>${t('kSys')}</dt><dd>${g.s.map(s=>esc(L(SYS[s]))).join(lang==='ar'?'، ':', ')}</dd></div><div><dt>${t('kForms')}</dt><dd>${g.f.map(f=>esc(L(FORMS[f]))).join(lang==='ar'?'، ':', ')}</dd></div>${p&&p.co?`<div><dt>${t('kCo')}</dt><dd>${esc(p.co)}</dd></div>`:''}</dl>
+      <div class="acts"><button class="btn b1" type="button" data-act="chk" data-id="${g.id}">${ico('flask')}${t('chkBtn')}</button><button class="btn b2" type="button" data-act="cmp" data-id="${g.id}">${ico('cols')}${t('cmpBtn')}</button></div>
+    </div>
+  </div></div>
+  ${p&&p.jo?`<div class="pend jo"><b>${t('joPill')}</b> · ${t('joNote')}${p.v.map(v=>`<div style="margin-top:6px"><span dir="ltr">${esc(v.s)} · ${esc((v.pk||[]).join(' '))}</span> — ${esc(lang==='ar'?v.rva:v.rv)}${v.na&&lang==='ar'?`<br>${esc(v.na)}`:''}${(v.src||[]).length?`<br>${v.src.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t('source')} ${i+1}</a>`).join(' · ')}`:''}</div>`).join('')}</div>`:''}
+  ${m?'':`<div class="pend">${t('monoPend')}</div>`}
+  <div class="ctrl"><button type="button" data-act="toggleall">${t('openAll')}</button></div>
+  ${A.map((s,i)=>`<details class="acc${s[3].c?' '+s[3].c:''}" style="--i:${i}" id="s-${s[0]}"${s[3].open?' open':''}><summary><span class="t">${t(s[1])}</span>${s[3].ph?`<span class="tag">${t('forPh')}</span>`:''}${ico('chev','chev')}</summary><div class="accb">${s[2]}</div></details>`).join('')}
+  ${disc('warnBox',1)}</div>`;
+}
+
+/* ---------- interactions ---------- */
+const ing=g=>g.parts&&g.parts.length?g.parts:[g.id];
+function pairCheck(a,b){
+  const A=G[a],B=G[b],hits=[];
+  const x=XP[[a,b].sort().join('|')];
+  if(x)hits.push({k:'spec',sev:x[2],eff:lang==='ar'?x[5]:x[3],man:lang==='ar'?x[6]:x[4]});
+  const ia=ing(A),ib=ing(B),sh=ia.filter(i=>ib.includes(i));
+  if(sh.length&&!x)hits.push({k:'dup',sev:'major',eff:t('dupBoth').replace('{x}',sh.map(i=>G[i].n).join('، ')),man:t('dupMan')});
+  else if(!sh.length&&A.c===B.c)hits.push({k:'dup',sev:'moderate',eff:t('dupCls').replace('{x}',cls(A)),man:t('dupClsMan')});
+  const fa=new Set(A.fl),fb=new Set(B.fl),used=new Set();
+  for(const r of RULES){const [f1,f2,sev,grp]=r;if(used.has(grp))continue;if((fa.has(f1)&&fb.has(f2))||(fa.has(f2)&&fb.has(f1))){used.add(grp);hits.push({k:'cls',sev,eff:lang==='ar'?r[5]:r[4]})}}
+  if(!hits.length)return null;
+  return{a,b,sev:hits.reduce((m,h)=>SEV[h.sev]>SEV[m]?h.sev:m,'minor'),hits};
+}
+function ixCard(r,i){
+  const main=r.hits.filter(h=>h.k!=='cls'),cl=r.hits.filter(h=>h.k==='cls'),first=main[0]||cl.shift();
+  return `<div class="card ix" style="--i:${i}"><div class="ixh"><span class="sev s-${r.sev}">${t(r.sev)}</span><h3 dir="ltr"><a href="#d-${r.a}">${esc(G[r.a].n)}</a> + <a href="#d-${r.b}">${esc(G[r.b].n)}</a></h3></div>
+  <span class="kind">${t(first.k)}</span><p dir="auto">${esc(first.eff)}</p>${first.man?`<p class="man" dir="auto">${esc(first.man)}</p>`:''}
+  ${main.slice(1).map(h=>`<p dir="auto"><span class="kind">${t(h.k)}:</span> ${esc(h.eff)}</p>`).join('')}
+  ${cl.length?`<span class="kind">${t(main.length?'also':'cls')}</span><ul>${cl.map(h=>`<li dir="auto">${esc(h.eff)}</li>`).join('')}</ul>`:''}</div>`;
+}
+const pickerHTML=(id,ph)=>`<div class="pk" data-pk="${id}"><input type="search" autocomplete="off" spellcheck="false" placeholder="${esc(ph)}" aria-label="${esc(ph)}"><div class="pkl" hidden></div></div>`;
+function pickerList(inp){
+  const box=inp.nextElementSibling,q=inp.value;
+  if(!q.trim()){box.hidden=true;return}
+  const r=search(q,8);
+  box.innerHTML=r.length?r.map((it,i)=>{if(it.t==='g'){const g=G[it.id];return `<button type="button" class="${i?'':'hi'}" data-pick="${g.id}"><b>${esc(g.n)} <span>${esc(g.ar)}</span></b><span>${esc(cls(g))}</span></button>`}const p=P[it.id];return `<button type="button" class="${i?'':'hi'}" data-pick="${p.g}"><b>${esc(p.n)}</b><span dir="ltr" style="text-align:start">${esc(p.comp)}</span></button>`}).join(''):`<div class="mut" style="padding:10px 14px">${t('noRes')}</div>`;
+  box.hidden=false;
+}
+
+/* ---------- compare ---------- */
+let CMP=store.get('sd_cmp',[null,null]).map(x=>x&&G[x]?x:null);
+const dash='<span class="mut">—</span>';
+function cv(g,f){const m=mono(g);switch(f){
+case 'rClass':return esc(cls(g));
+case 'rSys':return g.s.map(s=>esc(L(SYS[s]))).join(lang==='ar'?'، ':', ');
+case 'rLegal':return legalPill(g)+' '+haPill(g);
+case 'rForms':return g.f.map(f=>esc(L(FORMS[f]))).join(lang==='ar'?'، ':', ');
+case 'rTrade':{const tr=tradesFor(g.id);return tr.length?tr.slice(0,6).map(([p])=>`<a href="#p-${p.id}" style="color:var(--br);text-decoration:none;font-weight:600">${esc(p.n)}</a>`).join('، '):dash}
+case 'rPrice':{const ps=tradesFor(g.id).filter(x=>!x[1]).flatMap(([p])=>(p.v||[]).map(v=>[p,v,PI(v.id)])).filter(x=>x[2]);return ps.length?ps.slice(0,4).map(([p,v,it])=>`<div><b>${esc(p.n)}</b> <span dir="ltr">${esc(v.s)}</span>: <span class="price">${Number(it.price).toFixed(2)} ${t('jd')}</span></div>`).join(''):`<span class="mut">${t('pending')}</span>`}}
+if(!m)return dash;
+const map={rMoa:m.moa,rDose:m.dose&&m.dose.map(([l,x])=>(l?l+': ':'')+x),rMax:m.max,rTox:m.tox,rAnti:m.anti,rInd:m.ind,rAde:m.ade,rSade:m.sade,rCi:m.ci,rPreg:m.preg,rMon:m.mon,rIx:m.ix};
+const v=map[f];if(!v)return dash;return Array.isArray(v)?list(v):`<span dir="auto">${esc(v)}</span>`}
+function renderCompare(){
+  store.set('sd_cmp',CMP);
+  const [a,b]=CMP;
+  const slot=(i,lab)=>`<div><label>${t(lab)}</label>${CMP[i]?`<div class="sel" style="margin:0"><span class="chip">${esc(G[CMP[i]].n)}<button type="button" data-act="rmcmp" data-i="${i}" aria-label="remove">×</button></span></div>`:pickerHTML('c'+i,t('pickPh'))}</div>`;
+  let body='';
+  if(a&&b){
+    const r=pairCheck(a,b);
+    body+=`<div class="card verd"><b>${t('cmpIx')}</b>${r?ixCard(r,0):`<p class="mut" style="margin:0">${t('cmpNone')}</p>`}</div>`;
+    const rows=['rClass','rSys','rLegal','rForms','rMoa','rInd','rDose','rMax','rTox','rAnti','rAde','rSade','rCi','rPreg','rMon','rIx','rTrade','rPrice'];
+    body+=`<div class="card cmp"><div class="crow head"><div class="lab"></div><div><a href="#d-${a}">${esc(G[a].n)}</a></div><div><a href="#d-${b}">${esc(G[b].n)}</a></div></div>${rows.map((f,i)=>`<div class="crow" style="--i:${i}"><div class="lab">${t(f)}</div><div>${cv(G[a],f)}</div><div>${cv(G[b],f)}</div></div>`).join('')}</div>`;
+    if(!G[a].m||!G[b].m)body+=`<p class="info">${t('monoPend')}</p>`;
+  } else body=`<div class="card box"><p class="empty" style="padding:6px">${t('cmpHint')}</p></div>`;
+  $('#v-compare').innerHTML=phd(t('cT'),t('cS'))+`<div class="wrap"><div class="card box"><div class="cpick">${slot(0,'drugA')}<button class="btn b2 swap" type="button" data-act="swap">⇄ ${t('swap')}</button>${slot(1,'drugB')}</div></div>${body}</div>`;
+}
+
+/* ---------- checker ---------- */
+let CHK=store.get('sd_chk',[]).filter(x=>G[x]);
+function renderCheck(){
+  store.set('sd_chk',CHK);
+  let res='';
+  if(CHK.length<2)res=`<div class="card box"><p class="empty" style="padding:6px">${t('needTwo')}</p></div>`;
+  else{
+    const out=[];let n=0;
+    for(let i=0;i<CHK.length;i++)for(let j=i+1;j<CHK.length;j++){n++;const r=pairCheck(CHK[i],CHK[j]);if(r)out.push(r)}
+    out.sort((x,y)=>SEV[y.sev]-SEV[x.sev]);
+    const cnt={ci:0,major:0,moderate:0,minor:0};out.forEach(r=>cnt[r.sev]++);
+    res=`<div class="sum">${['ci','major','moderate','minor'].filter(k=>cnt[k]).map(k=>`<span class="sev s-${k}">${cnt[k]} · ${t(k)}</span>`).join('')}<span class="mut" style="font-size:14px">${n} ${t('pairs')}</span></div>`+(out.length?`<div class="ixl">${out.map(ixCard).join('')}</div>`:`<div class="card box"><p class="empty" style="padding:6px">${t('noIx')}</p></div>`);
+  }
+  $('#v-check').innerHTML=phd(t('kT'),t('kS'))+`<div class="wrap"><div class="card box">${pickerHTML('chk',t('addDrug'))}
+  <div class="sel">${CHK.map(id=>`<span class="chip">${esc(G[id].n)}<button type="button" data-act="rmchk" data-id="${id}" aria-label="remove">×</button></span>`).join('')}${CHK.length?`<button class="btn b2" style="min-height:40px;padding:4px 16px" type="button" data-act="clrchk">${t('clear')}</button>`:''}</div></div>
+  ${res}${disc('chkNote')}</div>`;
+}
+
+/* ---------- browse ---------- */
+let BR=store.get('sd_br',{tab:'sys',sel:null});
+const byName=(a,b)=>a.n.localeCompare(b.n);
+const drow=(g,i)=>`<div class="dr" style="--i:${Math.min(i,30)}" data-go="#d-${g.id}" tabindex="0"><span class="ci">${ico(g.f[0]||'tab')}</span><div><div class="t" dir="ltr" style="text-align:start">${esc(g.n)}</div><div class="s">${esc(g.ar)} · ${esc(cls(g))}</div></div><div class="b">${lb(g)}</div></div>`;
+function renderBrowse(){
+  store.set('sd_br',BR);
+  const tabs=[['sys','tSys'],['form','tForm'],['az','tAz'],['legal','tLegal'],['wh','tWh']];
+  const groups={sys:Object.keys(SYS).map(k=>[k,L(SYS[k]),D.g.filter(g=>g.s.includes(k))]),form:Object.keys(FORMS).map(k=>[k,L(FORMS[k]),D.g.filter(g=>g.f.includes(k))]),
+    legal:[['ctrl',t('gCtrl'),D.g.filter(g=>g.l==='ctrl')],['ha',t('gHa'),D.g.filter(g=>g.fl.includes('ha'))],['rx',t('gRx'),D.g.filter(g=>g.l==='rx')],['otc',t('gOtc'),D.g.filter(g=>g.l==='otc')]]};
+  let body='';
+  if(BR.tab==='wh'){const W={};for(const p of D.p)for(const v of p.v||[]){const it=PI(v.id);if(it&&it.agent){(W[it.agent]=W[it.agent]||new Set()).add(p.g)}}
+    const ws=Object.keys(W).sort((a,b)=>a.localeCompare(b)),cur=BR.sel&&W[BR.sel];
+    if(!ws.length)body=`<div class="card box"><h2 style="font-size:18px;margin-bottom:6px">${t('whT')}</h2><p class="mut" style="margin:0">${t('whP')}</p></div>`;
+    else if(cur){const items=[...cur].map(id=>G[id]).sort(byName);body=`<div class="lh"><h2 dir="auto">${esc(BR.sel)}</h2><span class="mut">${items.length} ${t('drugs')}</span><button class="btn b2" type="button" data-act="sel" data-sel="">${t('all')}</button></div><div class="card lst">${items.map(drow).join('')}</div>`}
+    else body=`<div class="gl">${ws.map((w,i)=>`<button class="card gc" type="button" style="--i:${i}" data-act="sel" data-sel="${esc(w)}"><span class="gtag">${W[w].size} ${t('drugs')}</span><b dir="auto">${esc(w)}</b><span class="lnk">${t('open')} ${ico('arrow')}</span></button>`).join('')}</div>`}
+  else if(BR.tab==='az'){
+    const fl=g=>norm(g.n).charAt(0).toUpperCase(),has=new Set(D.g.map(fl));
+    const sel=BR.sel&&has.has(BR.sel)?BR.sel:[...has].sort()[0],items=D.g.filter(g=>fl(g)===sel).sort(byName);
+    body=`<div class="az" dir="ltr">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l=>`<button type="button" class="${l===sel?'on':''}" data-act="sel" data-sel="${l}" ${has.has(l)?'':'disabled'}>${l}</button>`).join('')}</div>
+    <div class="lh"><h2>${sel}</h2><span class="mut">${items.length} ${t('drugs')}</span></div><div class="card lst">${items.map(drow).join('')}</div>`;
+  } else {
+    const gs=groups[BR.tab].filter(x=>x[2].length),cur=gs.find(x=>x[0]===BR.sel);
+    if(cur)body=`<div class="lh"><h2>${esc(cur[1])}</h2><span class="mut">${cur[2].length} ${t('drugs')}</span><button class="btn b2" type="button" data-act="sel" data-sel="">${t('all')}</button></div>${BR.tab==='legal'?`<p class="info" style="margin-top:4px">${t('legalNote')}</p>`:''}<div class="card lst">${cur[2].slice().sort(byName).map(drow).join('')}</div>`;
+    else body=`<div class="gl">${gs.map((x,i)=>`<button class="card gc" type="button" style="--i:${i}" data-act="sel" data-sel="${x[0]}"><span class="gtag">${x[2].length} ${t('drugs')}</span><b>${esc(x[1])}</b><small dir="ltr" style="text-align:start">${esc(x[2].slice().sort(byName).slice(0,4).map(g=>g.n).join(', '))}…</small><span class="lnk">${t('open')} ${ico('arrow')}</span></button>`).join('')}</div>${BR.tab==='legal'?`<p class="info">${t('legalNote')}</p>`:''}`;
+  }
+  $('#v-browse').innerHTML=phd(t('bT'),t('bS'))+`<div class="wrap"><div class="fp" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" class="${BR.tab===k?'on':''}" aria-selected="${BR.tab===k}" data-act="tab" data-tab="${k}">${t(l)}</button>`).join('')}</div>${body}</div>`;
+  $('#v-browse .fp .on')?.scrollIntoView({inline:'nearest',block:'nearest'});
+}
+
+/* ---------- Al-Bashir ---------- */
+let BS={sec:store.get('sd_bs','tab'),q:''};
+function renderBashirList(){
+  const q=norm(BS.q);
+  const items=D.b.filter(b=>b.sec===BS.sec&&(!q||norm(b.n).includes(q)||norm(G[b.id].n).includes(q)||norm(G[b.id].ar).includes(q)));
+  $('#bsl').innerHTML=items.length?items.map((b,i)=>{const g=G[b.id];return `<div class="dr" style="--i:${Math.min(i,30)}" data-go="#d-${g.id}" tabindex="0">${thumbCi(imgSrc(b.img)||(b.jp||[]).map(id=>P[id]&&firstImg(P[id])).find(Boolean),b.f)}<div><div class="t" dir="ltr" style="text-align:start">${esc(b.n)}</div><div class="s">${esc(g.ar)} · ${esc(cls(g))}</div>${b.jp?`<span class="bnote jo" dir="auto">${t('joSug')}: <bdi>${b.jp.map(id=>esc(P[id].n)).join('، ')}</bdi></span>`:''}${b.note?`<span class="bnote ${b.nk}" dir="auto">${t(b.nk==='w'?'warn':'confirm')}: ${esc(lang==='ar'?b.na:b.note)}</span>`:''}</div><div class="b">${lb(g)}</div></div>`}).join(''):`<p class="empty">${t('noRes')}</p>`;
+}
+function renderBashir(){
+  store.set('sd_bs',BS.sec);
+  const c=k=>D.b.filter(b=>b.sec===k).length;
+  $('#v-bashir').innerHTML=phd(t('hT'),t('hS'))+`<div class="wrap"><div class="segw">${[['tab','bTab'],['inj','bInj'],['misc','bMisc']].map(([k,l])=>`<button type="button" class="${BS.sec===k?'on':''}" data-act="bsec" data-sec="${k}">${t(l)} <b>${c(k)}</b></button>`).join('')}</div>
+  <div class="filt"><input id="bsq" type="search" autocomplete="off" value="${esc(BS.q)}" placeholder="${t('filter')}" aria-label="${t('filter')}"></div><div class="card lst" id="bsl"></div></div>`;
+  renderBashirList();
+}
+
+/* ---------- saved ---------- */
+function renderSaved(){
+  const ks=store.get('sd_saved',[]).filter(k=>(k[0]==='d'?G:P)[k.slice(2)]);
+  $('#v-saved').innerHTML=phd(t('svT'),t('svS'))+`<div class="wrap">${ks.length?`<div class="card lst">${ks.map((k,i)=>{const isP=k[0]==='p',o=isP?P[k.slice(2)]:G[k.slice(2)],g=isP?G[o.g]:o;return `<div class="dr" style="--i:${i}" data-go="#${k}" tabindex="0">${thumbCi(isP?firstImg(o):null,(isP?o.f[0]:g.f[0])||'tab',isP?' a':'')}<div><div class="t" dir="ltr" style="text-align:start">${esc(o.n)}</div><div class="s">${esc(isP?o.comp:g.ar+' · '+cls(g))}</div></div><div class="b"><button class="ib x" type="button" data-act="unsave" data-key="${k}" aria-label="${t('rm')}">${ico('x')}</button></div></div>`}).join('')}</div>`:`<div class="card box"><p class="empty" style="padding:6px">${t('svEmpty')}</p></div>`}</div>`;
+}
+
+/* ---------- routing ---------- */
+let curView='';
+function show(v){
+  for(const el of document.querySelectorAll('.view')){if(el.id==='v-'+v){el.classList.remove('on');void el.offsetWidth;el.classList.add('on')}else el.classList.remove('on')}
+  const nv=v==='drug'?'':v;
+  for(const a of document.querySelectorAll('[data-nav]'))a.classList.toggle('on',a.dataset.nav===nv);
+  curView=v;
+}
+function route(keep){
+  if(!D){show('home');return}
+  const h=decodeURIComponent(location.hash.slice(1))||'home';let v=h;
+  if(h.startsWith('d-')){v='drug';renderDrug(h.slice(2))}
+  else if(h.startsWith('p-')){v='drug';const p=P[h.slice(2)];if(p)renderDrug(p.g,p.id);else{location.hash='#home';return}}
+  else if(h==='search')renderResults();
+  else if(h==='browse')renderBrowse();
+  else if(h==='compare')renderCompare();
+  else if(h==='check')renderCheck();
+  else if(h==='bashir')renderBashir();
+  else if(h==='saved')renderSaved();
+  else{v='home';renderHome()}
+  show(v);
+  if(!keep)window.scrollTo(0,0);
+  if(v==='search'&&!keep&&matchMedia('(min-width:900px)').matches)setTimeout(()=>$('#q').focus(),50);
+}
+function applyLang(){
+  const r=document.documentElement;r.lang=lang;r.dir=lang==='ar'?'rtl':'ltr';
+  document.title=lang==='ar'?'صيدلاني – الدليل الدوائي الأردني':'Saydalani – Jordan drug guide';
+  for(const e of document.querySelectorAll('[data-t]'))e.textContent=t(e.dataset.t);
+  for(const e of document.querySelectorAll('[data-tp]'))e.placeholder=t(e.dataset.tp);
+  for(const e of document.querySelectorAll('[data-lang]')){e.textContent=lang==='ar'?'EN':'ع';e.setAttribute('aria-label',lang==='ar'?'English':'العربية')}
+  $('#foot').innerHTML=`<span class="credit">${ico('shield')}${t('credit')}</span><br>${t('copy')}`;
+  if(D)route(true);
+}
+
+/* ---------- events ---------- */
+addEventListener('hashchange',()=>route(false));
+$('#q').addEventListener('input',renderResults);
+$('#hq').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#q').value=e.target.value;location.hash='#search'}});
+$('#hq').addEventListener('input',e=>{if(e.target.value.trim().length>=2){$('#q').value=e.target.value;e.target.value='';location.hash='#search';setTimeout(()=>{const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)},40)}});
+document.addEventListener('click',e=>{
+  const pk=e.target.closest('[data-pick]');if(pk){const host=pk.closest('[data-pk]').dataset.pk,id=pk.dataset.pick;
+    if(host==='chk'){if(!CHK.includes(id))CHK.push(id);renderCheck();$('[data-pk="chk"] input')?.focus()}
+    else{CMP[+host.slice(1)]=id;renderCompare();$('[data-pk] input')?.focus()}return}
+  if(e.target.id==='lb'||e.target.closest('#lb figure')){$('#lb').hidden=true;return}
+  if(e.target.closest('a'))return;
+  const ac=e.target.closest('[data-act]');
+  if(ac){const a=ac.dataset.act;
+    if(a==='lang'){lang=lang==='ar'?'en':'ar';store.set('sd_lang',lang);applyLang()}
+    else if(a==='back'){if(history.length>1)history.back();else location.hash='#home'}
+    else if(a==='cmp'){const id=ac.dataset.id;if(CMP[0]&&CMP[0]!==id&&!CMP[1])CMP[1]=id;else if(!CMP.includes(id))CMP=[id,null];location.hash='#compare'}
+    else if(a==='chk'){const id=ac.dataset.id;if(!CHK.includes(id))CHK.push(id);location.hash='#check'}
+    else if(a==='rmchk'){CHK=CHK.filter(x=>x!==ac.dataset.id);renderCheck()}
+    else if(a==='clrchk'){CHK=[];renderCheck()}
+    else if(a==='rmcmp'){CMP[+ac.dataset.i]=null;renderCompare()}
+    else if(a==='swap'){CMP=[CMP[1],CMP[0]];renderCompare()}
+    else if(a==='tab'){BR={tab:ac.dataset.tab,sel:null};renderBrowse()}
+    else if(a==='sel'){BR.sel=ac.dataset.sel||null;renderBrowse();window.scrollTo(0,0)}
+    else if(a==='bsec'){BS.sec=ac.dataset.sec;renderBashir()}
+    else if(a==='rmimg'){try{localStorage.removeItem('sd_img_'+ac.dataset.key)}catch(err){}route(true)}
+    else if(a==='save'){const k=ac.dataset.key;let s=store.get('sd_saved',[]);const on=!s.includes(k);s=on?[k,...s]:s.filter(x=>x!==k);store.set('sd_saved',s);ac.classList.toggle('on',on);ac.setAttribute('aria-pressed',on);toast(on?t('copied'):'✓')}
+    else if(a==='unsave'){store.set('sd_saved',store.get('sd_saved',[]).filter(x=>x!==ac.dataset.key));renderSaved()}
+    else if(a==='share'){const url=location.href,title=document.querySelector('#v-drug .dn')?.textContent||'';
+      const copy=()=>navigator.clipboard?navigator.clipboard.writeText(url).then(()=>toast(t('linkCopied'))).catch(()=>toast(url)):toast(url);
+      if(navigator.share)navigator.share({title,url}).catch(err=>{if(err&&err.name!=='AbortError')copy()});else copy()}
+    else if(a==='thumb'){const x=GAL[+ac.dataset.i];if(x){const im=$('#pimg');if(im){im.src=x.src;im.alt=x.cap}$('#pcap').textContent=x.cap;$('#pref').textContent=x.own?'':t('refImg');document.querySelectorAll('.th').forEach(b=>b.classList.toggle('on',b===ac))}}
+    else if(a==='zoom'||a==='zoomMain'){const src=a==='zoom'?ac.dataset.src:ac.getAttribute('src'),cap=a==='zoom'?ac.dataset.cap:($('#pcap')?.textContent||'');$('#lbimg').src=src;$('#lbcap').textContent=a==='zoom'&&ac.classList.contains('exi')?cap:cap+(cap?' · ':'')+t('refImg');$('#lb').hidden=false}
+    else if(a==='lbclose'){$('#lb').hidden=true}
+    else if(a==='toggleall'){const ds=[...document.querySelectorAll('#v-drug details.acc')],open=!ds.every(d=>d.open);ds.forEach(d=>d.open=open);ac.textContent=t(open?'closeAll':'openAll')}
+    return}
+  const go=e.target.closest('[data-go]');if(go)location.hash=go.dataset.go;
+});
+document.addEventListener('mousedown',e=>{if(e.target.closest('.pkl'))e.preventDefault()});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.id==='q'){const f=$('#results [data-go]');if(f){location.hash=f.dataset.go;return}}
+  if(e.key==='Enter'){const go=e.target.closest&&e.target.closest('[data-go]');if(go&&e.target===go){location.hash=go.dataset.go;return}
+    const pk=e.target.closest&&e.target.closest('[data-pk]');if(pk&&e.target.tagName==='INPUT'){e.preventDefault();pk.querySelector('.pkl button')?.click()}}
+  if(e.key==='Escape'&&!$('#lb').hidden){$('#lb').hidden=true;return}
+  if(e.key==='Escape'){const l=e.target.closest&&e.target.closest('[data-pk]');if(l)l.querySelector('.pkl').hidden=true}
+});
+document.addEventListener('input',e=>{
+  if(e.target.closest('[data-pk]')&&e.target.tagName==='INPUT')pickerList(e.target);
+  if(e.target.id==='bsq'){BS.q=e.target.value;renderBashirList()}
+});
+document.addEventListener('focusout',e=>{const pk=e.target.closest&&e.target.closest('[data-pk]');if(pk)setTimeout(()=>{if(!pk.contains(document.activeElement))pk.querySelector('.pkl').hidden=true},150)});
+document.addEventListener('change',e=>{
+  const inp=e.target.closest('input[data-img]');if(!inp||!inp.files[0])return;
+  const key=inp.dataset.img,fr=new FileReader();
+  fr.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,720/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);store.set('sd_img_'+key,c.toDataURL('image/jpeg',.82));route(true)};im.src=fr.result};
+  fr.readAsDataURL(inp.files[0]);
+});
+
+applyLang();
+$('#home').innerHTML=`<p class="empty">${t('loading')}</p>`;
+show('home');
+const opt=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all([fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),opt('prices.json'),opt('images/manifest.json')])
+.then(([d,pr,im])=>{PR=pr;IMGS=im&&Array.isArray(im.files)&&im.files.length?new Set(im.files):null;IMAP=(im&&im.map)||{};init(d)})
+.catch(()=>{$('#home').innerHTML=`<p class="empty">${t('loadErr')}</p>`});
+}
+</script>
+</body>
+</html>

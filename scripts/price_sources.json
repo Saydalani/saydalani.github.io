@@ -1,0 +1,34 @@
+{
+  "_help": "إعدادات مصادر الأسعار. الأولوية: ملف تضعه بنفسك في data/jfda ← روابط مباشرة لملف JFDA ← البوابة الأردنية للبيانات المفتوحة. بعدها تُطبّق قوائم التخفيض (PDF).",
+
+  "base": {
+    "manual_dir": "data/jfda",
+    "urls": [],
+    "ckan": {
+      "enabled": true,
+      "api": "https://opendata.gov.jo/api/3/action/package_search",
+      "queries": ["أسعار الأدوية", "drug prices"],
+      "publisher_contains": ["food and drug", "الغذاء والدواء", "jfda"],
+      "min_year": 0,
+      "_min_year_help": "0 = السنة الحالية ناقص 1 تلقائياً. البيانات الأقدم تُتجاهل حتى لا تظهر أسعار قديمة على أنها حالية."
+    }
+  },
+
+  "cuts": {
+    "pdf_urls": [
+      "https://jfda.jo/EchoBusV3.0/SystemAssets/PDF/AR/الأدوية التي تم تخفيض أسعارها2507.pdf"
+    ],
+    "index_pages": [],
+    "link_keywords": ["تخفيض", "المخفضة", "خفض", "reduc"]
+  },
+
+  "safety": {
+    "max_drop_ratio": 0.5,
+    "_help": "إذا نقص عدد الأسعار المطابقة أكثر من 50% عن آخر مرة، ما بنكتب فوق الملف القديم وبنطلع تحذير."
+  },
+
+  "http": {
+    "timeout": 60,
+    "user_agent": "Saydalani-price-updater/1.0 (+GitHub Actions)"
+  }
+}

@@ -1,0 +1,323 @@
+import json, re, sys, pathlib
+OUT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from src_generics import GEN
+from src_bashir import BASHIR
+from src_mono import MONO
+from src_products import PROD, PAIRS
+
+def rows(txt):
+    return [l for l in txt.strip().split('\n') if l.strip()]
+
+errs = []
+G = {}
+order = []
+for l in rows(GEN):
+    p = l.split('|')
+    if len(p) != 10:
+        errs.append(('gen cols', len(p), l)); continue
+    gid, name, ar, cls, sys_, forms, legal, flags, aka, parts = p
+    if gid in G: errs.append(('dup id', gid))
+    G[gid] = dict(id=gid, n=name, ar=ar, c=cls,
+                  s=[x for x in sys_.split(',') if x],
+                  f=[x for x in forms.split(',') if x],
+                  l=legal,
+                  fl=[x for x in flags.split(',') if x],
+                  aka=[x.strip() for x in aka.split(',') if x.strip()],
+                  parts=[x for x in parts.split(',') if x])
+    order.append(gid)
+
+for g in G.values():
+    for p in g['parts']:
+        if p not in G: errs.append(('part missing', g['id'], p))
+# combos inherit flags of their parts
+for g in G.values():
+    fl = set(g['fl'])
+    for p in g['parts']:
+        if p in G: fl |= set(G[p]['fl'])
+    g['fl'] = sorted(fl)
+
+B = []
+for l in rows(BASHIR):
+    p = l.split('|')
+    if len(p) != 5: errs.append(('bashir cols', l)); continue
+    sec, label, gid, form, note = p
+    if gid not in G: errs.append(('bashir id', gid, label)); continue
+    B.append(dict(sec=sec, n=label, id=gid, f=form, note=note))
+    if form not in G[gid]['f']:
+        G[gid]['f'].append(form)
+
+M = {}
+for block in MONO.strip().split('\n@'):
+    block = block.lstrip('@')
+    lines = block.split('\n')
+    gid = lines[0].strip()
+    if gid not in G: errs.append(('mono id', gid)); continue
+    d = {}
+    for ln in lines[1:]:
+        if not ln.strip(): continue
+        k, _, v = ln.partition(': ')
+        if not _: errs.append(('mono line', gid, ln[:40])); continue
+        v = v.strip()
+        if k in ('ind', 'ade', 'sade', 'ci', 'prec', 'ix'):
+            v = [x.strip() for x in v.split('; ') if x.strip()]
+        elif k == 'dose':
+            segs = []
+            for s in v.split(' | '):
+                lab, sep, txt = s.partition(': ')
+                segs.append([lab, txt] if sep else ['', s])
+            v = segs
+        d[k] = v
+    need = ['frm','moa','ind','dose','max','tox','anti','ade','sade','ci','prec','preg','mon','ix']
+    for k in need:
+        if k not in d: errs.append(('mono missing', gid, k))
+    M[gid] = d
+
+def slug(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+
+P = []
+seen = set()
+for l in rows(PROD):
+    p = l.split('|')
+    if len(p) != 5: errs.append(('prod cols', l)); continue
+    name, gid, comp, forms, co = p
+    if gid not in G: errs.append(('prod id', gid, name)); continue
+    pid = slug(name)
+    if pid in seen: errs.append(('dup prod', pid))
+    seen.add(pid)
+    P.append(dict(id=pid, n=name, g=gid, comp=comp, f=[x for x in forms.split(',') if x], co=co))
+
+X = []
+for l in rows(PAIRS):
+    p = l.split('|')
+    if len(p) != 5: errs.append(('pair cols', l)); continue
+    a, b, sev, eff, man = p
+    for z in (a, b):
+        if z not in G: errs.append(('pair id', z))
+    if sev not in ('ci', 'major', 'moderate', 'minor'): errs.append(('sev', sev))
+    X.append([a, b, sev, eff, man])
+
+if errs:
+    for e in errs: print('ERR', e)
+    sys.exit(1)
+
+gens = []
+for gid in order:
+    g = G[gid]
+    if gid in M: g['m'] = M[gid]
+    if not g['parts']: del g['parts']
+    if not g['aka']: del g['aka']
+    gens.append(g)
+
+data = dict(v='2026-12-15', g=gens, p=P, b=B, x=X)
+out = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+open(OUT/'data.json', 'w', encoding='utf-8').write(out)
+print('generics', len(gens), 'monographs', len(M), 'products', len(P), 'bashir', len(B),
+      'pairs', len(X), 'bytes', len(out.encode()))
+from collections import Counter
+print(Counter(b['sec'] for b in B))
+
+# ---------- variants (one row per strength/form) ----------
+from src_variants import VAR, BASHIR_BRANDS
+import csv
+def idslug(x):
+    x = x.split('(')[0].strip().lower().replace('%','pct').replace('/','-').replace('.','_')
+    x = re.sub(r'\s+','',x); x = re.sub(r'[^a-z0-9_\-]','',x)
+    return x or 'na'
+def fcode(form):
+    f=form.lower()
+    for k,c in [('suppositor','supp'),('sachet','sach'),('granules','sach'),('inhal','inh'),('nebul','inh'),('inhaler','inh'),('cream','top'),('gel','top'),('ointment','top'),('emulgel','top'),
+                ('suspension for injection','inj'),('oral suspension','syr'),('oral solution','syr'),('syrup','syr'),('oral','syr'),('infusion','inj'),('injection','inj'),('pen','inj'),('syringe','inj'),('vial','inj'),
+                ('capsule','cap'),('tablet','tab')]:
+        if k in f: return c
+    return 'other'
+def fileform(form):
+    f=form.lower()
+    for k,c in [('iv fluid','IVFluid'),('spray','Spray'),('oral gel','OralGel'),('emulgel','Gel'),('gel','Gel'),('cream','Cream'),('ointment','Ointment'),('suppositor','Suppositories'),('granules','Sachets'),('nebuliser suspension','Nebules'),('nebuliser solution','Nebules'),('nebules','Nebules'),
+                ('inhalation capsules','InhalationCapsules'),('inhalation powder','Inhaler'),('inhaler','Inhaler'),('oral suspension','Suspension'),('oral solution','Syrup'),('syrup','Syrup'),('pen','Pen'),('syringe','Syringe'),('vial','Vial'),
+                ('infusion','Infusion'),('injection','Injection'),('capsule','Capsules'),('tablet','Tablets'),('oral','Oral')]:
+        if k in f: return c
+    return 'Other'
+def fstr(s):
+    s=s.split('(')[0].strip() if not s.startswith('(') else s
+    s=s.replace(' ','').replace('/','-')
+    return re.sub(r'[^A-Za-z0-9.\-%]','',s).replace('%','pct')
+def fname(s):
+    s=re.sub(r'\s*/\s*','-',s.strip()); s=re.sub(r'\s+','-',s)
+    return re.sub(r'[^A-Za-z0-9\-]','',s)[:60] or 'Unknown'
+FORMLAB={'tab':'Tablets','cap':'Capsules','inj':'Injection','fluid':'IV fluid','syr':'Oral liquid','inh':'Inhalation','top':'Topical','supp':'Suppositories','sach':'Sachets'}
+
+PV={}
+for l in rows(VAR):
+    pid, _, rest = l.partition(': ')
+    pid=pid.strip()
+    if pid not in seen: errs.append(('variant pid', pid)); continue
+    vs=[]
+    for chunk in rest.split('; '):
+        parts=chunk.split('|')
+        st=parts[0].strip(); fo=parts[1].strip(); ai=parts[2].strip() if len(parts)>2 else ''
+        vs.append([st,fo,ai])
+    PV[pid]=vs
+for p in P:
+    if p['id'] not in PV: errs.append(('no variants', p['id']))
+if errs:
+    for e in errs: print('ERR', e)
+    sys.exit(1)
+
+rows_out=[]; ids=set()
+GN={g['id']:g for g in gens}
+for p in P:
+    g=GN[p['g']]; out=[]
+    for st,fo,ai in PV[p['id']]:
+        vid=f"{p['id']}-{idslug(st) if st else 'std'}-{fcode(fo)}"
+        n=2
+        base=vid
+        while vid in ids: vid=f"{base}-{n}"; n+=1
+        ids.add(vid)
+        if not ai: ai=f"{g['n'].split(' (')[0]} {st}".strip()
+        img=f"Medicines/{fname(p['n'])}/{fname(p['n'])}_{fstr(st) or 'Std'}_{fileform(fo)}.webp"
+        out.append(dict(id=vid,s=st,f=fo,a=ai,img=img))
+        rows_out.append([vid,g['id'],'Brand product',p['n'],g['n'],ai,st,fo,'',p['co'],'International / originator brand (Jordan availability to be confirmed)','','','',img])
+    p['v']=out
+# ---------- audit corrections + Jordan pack references (IDs and image paths unchanged) ----------
+from src_fixes import FIX
+JP={}
+for r in json.load(open(pathlib.Path(__file__).resolve().parent/'src_jordan_packs.json', encoding='utf-8')):
+    JP.setdefault(r['id'],[]).append(r)
+def packs(vid):
+    out=[]
+    for r in JP.get(vid,[]):
+        k=re.sub(r'\s+',' ',str(r['pack'] or '')).strip()
+        if k and k not in out: out.append(k)
+    return out
+def maker(vid):
+    for r in JP.get(vid,[]):
+        if r.get('manufacturer'): return re.sub(r'\s+',' ',r['manufacturer']).strip()
+    return ''
+ROWIDX={r[0]:r for r in rows_out}
+used=set()
+for p in P:
+    for v in p['v']:
+        fx=FIX.get(v['id'],{}); used.add(v['id']) if fx else None
+        for k in ('s','a','f','lbl','nt','na'):
+            if k in fx: v[k]=fx[k]
+        pk=packs(v['id']); mk=maker(v['id'])
+        if pk: v['pk']=pk
+        if mk: v['mk']=mk
+        r=ROWIDX[v['id']]
+        r[5]=v['a']; r[6]=v['s']; r[7]=v['f']; r[8]=' / '.join(pk)
+        if not r[9] and mk: r[9]=mk
+        if pk: r[10]='Jordan – listed in pack reference data (to be confirmed)'
+        r.append(v.get('lbl','')); r.append(v.get('nt',''))
+missing=set(FIX)-used
+assert not missing, missing
+for i,b in enumerate(B):
+    sec=b['sec']; k=sum(1 for x in B[:i] if x['sec']==sec)+1
+    bid=f"bsh-{sec}-{k:03d}"; b['bid']=bid
+    g=GN[b['id']]
+    brand=next((v for kk,v in BASHIR_BRANDS.items() if kk.lower() in b['n'].lower()),'')
+    m=re.findall(r'(\d[\d.,]*\s*(?:mg|mcg|g|IU|units/mL|million IU|%|mL|MU)(?:\s*/\s*\d[\d.,]*\s*(?:mg|mcg|g|mL|%))?)', b['n'])
+    st=' / '.join(m)
+    L=b['n'].lower()
+    fo=next((v for kk,v in [('oral gel','Oral gel'),('cream','Cream'),('gel','Gel'),('spray','Spray'),('ointment','Ointment'),('inhalation capsules','Inhalation capsules'),('nebuliser','Nebuliser suspension/solution'),('nebules','Nebuliser solution'),('inhaler','Pressurised inhaler'),('suppositor','Suppositories'),('sachet','Granules in sachets'),('syrup','Syrup')] if kk in L), FORMLAB.get(b['f'],b['f']))
+    tag=' '.join(x for x in ['Buffered' if 'buffered' in L else '','Chrono' if 'chrono' in L else '','MR' if ' mr' in L else '','SR' if ' sr' in L else ''] if x)
+    folder=fname(brand or g['n'].split(' (')[0])
+    img=f"Medicines/{folder}/{folder}_{(fstr(st) or 'Std')+(('-'+tag.replace(' ','-')) if tag else '')}_{fileform(fo)}.webp"
+    b['img']=img
+    rows_out.append([bid,g['id'],'Al-Bashir hospital item',brand,g['n'],(g['n'] if not g.get('aka') or '/' not in g['n'] else g['n']),st,fo,'','','Jordan – Al-Bashir Hospital, Internal Medicine list','','','',img,'',b.get('note','')])
+    ids.add(bid)
+assert len(ids)==len(rows_out)
+hdr=['Unique Drug ID','Generic ID (database)','Record Type','Brand Name','Generic Name','Active Ingredients','Strength','Dosage Form','Pack Size','Manufacturer','Country / Market','Barcode','Registration Number','Official Product URL','Image File Path','Local Trade Label','Notes']
+with open(OUT/'data'/'Saydalani_medicines_list_v2.csv','w',newline='',encoding='utf-8-sig') as fh:
+    w=csv.writer(fh); w.writerow(hdr); w.writerows(rows_out)
+print('csv rows', len(rows_out))
+
+# ---------- Arabic ----------
+from src_classes_ar import CLS_AR
+from src_mono_ar import MONO_AR
+from src_pairs_ar import PAIRS_AR
+def parse_mono(txt):
+    res={}
+    for block in txt.strip().split('\n@'):
+        block=block.lstrip('@'); lines=block.split('\n'); gid=lines[0].strip(); d={}
+        for ln in lines[1:]:
+            if not ln.strip(): continue
+            k,_,v=ln.partition(': ')
+            if not _: errs.append(('mono-ar line',gid,ln[:30])); continue
+            v=v.strip()
+            if k in ('ind','ade','sade','ci','prec','ix'): v=[x.strip() for x in v.split('; ') if x.strip()]
+            elif k=='dose':
+                segs=[]
+                for sg in v.split(' | '):
+                    lab,sep,tx=sg.partition(': ')
+                    segs.append([lab,tx] if sep else ['',sg])
+                v=segs
+            d[k]=v
+        res[gid]=d
+    return res
+MA=parse_mono(MONO_AR)
+for g in gens:
+    if g['c'] not in CLS_AR: errs.append(('class ar missing', g['c']))
+    else: g['ca']=CLS_AR[g['c']]
+    if 'm' in g:
+        if g['id'] not in MA: errs.append(('mono ar missing', g['id']))
+        else:
+            for k in g['m']:
+                if k not in MA[g['id']]: errs.append(('mono ar key', g['id'], k))
+            if len(MA[g['id']]['dose'])!=len(g['m']['dose']): errs.append(('dose seg mismatch', g['id'], len(MA[g['id']]['dose']), len(g['m']['dose'])))
+            g['ma']=MA[g['id']]
+PA={}
+for l in rows(PAIRS_AR):
+    a,b,e,m=l.split('|'); PA[(a,b)]=(e,m)
+for x in X:
+    k=(x[0],x[1])
+    if k not in PA: errs.append(('pair ar missing',k))
+    else: x.extend(PA[k])
+NOTE_AR={
+'Form not specified in the source list – likely suppository or enema':'الشكل غير محدد بالقائمة الأصلية، غالباً تحاميل أو حقنة شرجية',
+'Hypertonic dextrose (≥20%) – high-alert':'دكستروز عالي التركيز (≥20%)، دواء عالي الخطورة',
+'Hypertonic saline – high-alert':'محلول ملحي عالي التركيز، دواء عالي الخطورة',
+'Large-volume sterile water is hypotonic – never infuse directly (haemolysis)':'الماء المعقم بحجم كبير ناقص التوتر، لا يُسرّب مباشرة أبداً (يسبب انحلال الدم)',
+'Strength as written in the source list (.1 mcg) – verify actual strength':'التركيز مكتوب بالقائمة الأصلية (.1 mcg)، تأكد من التركيز الفعلي',
+'Strength as written in the source list (.3 mcg) – verify actual strength':'التركيز مكتوب بالقائمة الأصلية (.3 mcg)، تأكد من التركيز الفعلي',
+'Strength unclear in the source list (written "50.00") – verify':'التركيز غير واضح بالقائمة الأصلية (مكتوب "50.00")، يحتاج تأكيد',
+'Written "Glargine 300 mg" in the source list – the product strength is 300 units/mL':'مكتوب "Glargine 300 mg" بالقائمة، والتركيز الصحيح 300 وحدة/مل',
+'Written "Isosorbide 20" – assumed mononitrate (ISMN); confirm':'مكتوب "Isosorbide 20"، وافترضت أنه أحادي النترات (ISMN)؛ يحتاج تأكيد',
+'Written "Isosorbide 40" – assumed mononitrate (ISMN); confirm':'مكتوب "Isosorbide 40"، وافترضت أنه أحادي النترات (ISMN)؛ يحتاج تأكيد',
+'Written "Procto supp" – interpreted as Procto-Glyvenol (tribenoside/lidocaine); could also be Proctosedyl – please confirm':'مكتوب "Procto supp"، وفسرته Procto-Glyvenol (تريبينوسيد/ليدوكائين)، وممكن يكون Proctosedyl؛ يحتاج تأكيد',
+'Written "Sopa k" in the source list':'مكتوب "Sopa k" بالقائمة الأصلية',
+'Written "Tenofovir 25" – the 25 mg strength is tenofovir alafenamide (Vemlidy)':'مكتوب "Tenofovir 25"، وتركيز 25 ملغ هو تينوفوفير ألافيناميد (Vemlidy)',
+'Written "foricort" in the source list – interpreted as Foracort Rotacaps; please confirm':'مكتوب "foricort"، وفسرته Foracort Rotacaps؛ يحتاج تأكيد',
+'Written "heas" in the source list – interpreted as HAES (hydroxyethyl starch)':'مكتوب "heas"، وفسرته HAES (نشا الهيدروكسي إيثيل)',
+'Written "sarotin" – interpreted as Saroten (amitriptyline); please confirm':'مكتوب "sarotin"، وفسرته Saroten (أميتريبتيلين)؛ يحتاج تأكيد',
+}
+for b in B:
+    if b['note']:
+        if b['note'] not in NOTE_AR: errs.append(('note ar', b['note']))
+        b['na']=NOTE_AR.get(b['note'],'')
+        b['nk']='w' if ('high-alert' in b['note'] or 'hypotonic' in b['note']) else 'q'
+if errs:
+    for e in errs: print('ERR', e)
+    sys.exit(1)
+JO=json.load(open(pathlib.Path(__file__).resolve().parent/'src_jordan_v4.json', encoding='utf-8'))
+GN={g['id']:g for g in gens}; BB={b['bid']:b for b in B}; PIDS={p['id'] for p in P}
+for e in JO:
+    assert e['pid'] not in PIDS and e['g'] in GN, e['pid']
+    vs=[]
+    for x in e['vars']:
+        v=dict(id=x['id'],s=x['s'],f=x['f'],a=GN[e['g']]['n']+(' '+x['s'] if x['s'] else ''),img=x['img'],jo=1,rv=x['rv'],rva=x['rva'])
+        if x['pk']: v['pk']=[x['pk']]
+        if x['na']: v['na']=x['na']
+        if x['src']: v['src']=x['src']
+        vs.append(v)
+        BB[x['bid']].setdefault('jp',[]).append(e['pid'])
+    P.append(dict(id=e['pid'],n=e['n'],g=e['g'],comp=GN[e['g']]['n']+' '+' / '.join(sorted({x['s'] for x in e['vars'] if x['s']})),f=sorted({x['fc'] for x in e['vars']}),co=e['co'],jo=1,v=vs))
+EX=json.load(open(pathlib.Path(__file__).resolve().parent/'src_examples.json', encoding='utf-8'))
+for g in gens:
+    if g['id'] in EX: g['ex']=EX[g['id']]
+assert set(EX)<=set(g['id'] for g in gens)
+data = dict(v='2026-12-15', g=gens, p=P, b=B, x=X)
+out = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+open(OUT/'data.json', 'w', encoding='utf-8').write(out)
+print('data bytes', len(out.encode()))

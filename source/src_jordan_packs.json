@@ -1,0 +1,1794 @@
+[
+{
+"id": "panadol-500mg-tab",
+"pack": "96",
+"manufacturer": "GlaxoSmithKline Dungarvan Ltd",
+"product": "Panadol 500 Tab",
+"status": "candidate"
+},
+{
+"id": "panadol-500mg-tab",
+"pack": "24",
+"manufacturer": "GlaxoSmithKline Dungarvan Ltd",
+"product": "Panadol 500 Tab",
+"status": "candidate"
+},
+{
+"id": "norgesic-35-450mg-tab",
+"pack": "48",
+"manufacturer": "3 م فارماسيوتيكل",
+"product": "Norgesic Tab",
+"status": "candidate"
+},
+{
+"id": "exforge-5-80mg-tab",
+"pack": "28",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Exforge",
+"status": "candidate"
+},
+{
+"id": "exforge-5-160mg-tab",
+"pack": "28",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Exforge",
+"status": "candidate"
+},
+{
+"id": "exforge-10-160mg-tab",
+"pack": "28",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Exforge",
+"status": "candidate"
+},
+{
+"id": "caduet-5-10mg-tab",
+"pack": "30",
+"manufacturer": "Pfizer Manufacturing Deutschland GmbH/Germany",
+"product": "Caduet",
+"status": "candidate"
+},
+{
+"id": "caduet-10-10mg-tab",
+"pack": "30",
+"manufacturer": "Pfizer Manufacturing Deutschland GmbH/Germany",
+"product": "Caduet",
+"status": "no_barcode"
+},
+{
+"id": "lipitor-10mg-tab",
+"pack": "30",
+"manufacturer": "viatris Pharmaceuticals LLC\t",
+"product": "Lipitor",
+"status": "candidate"
+},
+{
+"id": "lipitor-20mg-tab",
+"pack": "30",
+"manufacturer": "viatris Pharmaceuticals LLC\t",
+"product": "Lipitor",
+"status": "candidate"
+},
+{
+"id": "lipitor-40mg-tab",
+"pack": "30",
+"manufacturer": "viatris Pharmaceuticals LLC\t",
+"product": "Lipitor",
+"status": "candidate"
+},
+{
+"id": "lipitor-80mg-tab",
+"pack": "30 Tab",
+"manufacturer": "viatris Pharmaceuticals LLC\t",
+"product": "Lipitor 80mg",
+"status": "candidate"
+},
+{
+"id": "concor-2_5mg-tab",
+"pack": "30",
+"manufacturer": "MERCK Healthcare KGaA/GERMANY",
+"product": "Concor Cor Tab",
+"status": "candidate"
+},
+{
+"id": "concor-5mg-tab",
+"pack": "30",
+"manufacturer": "MERCK Healthcare KGaA/GERMANY",
+"product": "Concor 5mg tablet",
+"status": "candidate"
+},
+{
+"id": "concor-10mg-tab",
+"pack": "30",
+"manufacturer": "MERCK Healthcare KGaA/GERMANY",
+"product": "Concor 10mg tab",
+"status": "candidate"
+},
+{
+"id": "lasix-40mg-tab",
+"pack": "20",
+"manufacturer": "Sanofi winthrop industrie (compiegne)/France",
+"product": "Lasix Tabs",
+"status": "candidate"
+},
+{
+"id": "lasix-20mg-2ml-inj",
+"pack": "5 Amp X 2ml",
+"manufacturer": "Delpharm Dijon/France",
+"product": "Lasix Amps",
+"status": "candidate"
+},
+{
+"id": "aldactone-25mg-tab",
+"pack": "20",
+"manufacturer": "PIRAMAL HEALTHCARE LIMITED/UK",
+"product": "Aldactone Tablets",
+"status": "candidate"
+},
+{
+"id": "aldactone-100mg-tab",
+"pack": "10",
+"manufacturer": "PIRAMAL HEALTHCARE LIMITED/UK",
+"product": "Aldactone Tablets",
+"status": "candidate"
+},
+{
+"id": "xarelto-2_5mg-tab",
+"pack": "56",
+"manufacturer": "Bayer AG\t",
+"product": "Xarelto 2.5mg",
+"status": "no_barcode"
+},
+{
+"id": "xarelto-10mg-tab",
+"pack": "10 Tab",
+"manufacturer": "Bayer AG\t",
+"product": "Xarelto",
+"status": "no_barcode"
+},
+{
+"id": "xarelto-15mg-tab",
+"pack": "28",
+"manufacturer": "Bayer Pharma AG",
+"product": "Xarelto 15mg Tab",
+"status": "no_barcode"
+},
+{
+"id": "xarelto-15mg-tab",
+"pack": "42",
+"manufacturer": "Bayer Pharma AG",
+"product": "Xarelto 15mg Tab",
+"status": "no_barcode"
+},
+{
+"id": "xarelto-20mg-tab",
+"pack": "28",
+"manufacturer": "Bayer Pharma AG",
+"product": "Xarelto 20mg tab",
+"status": "candidate"
+},
+{
+"id": "pradaxa-75mg-cap",
+"pack": "60 Caps",
+"manufacturer": "Boehringer Ingelheim Pharma GmbH & Co KG/(Rhein)/Germany",
+"product": "Pradaxa",
+"status": "candidate"
+},
+{
+"id": "pradaxa-75mg-cap",
+"pack": "30 Caps",
+"manufacturer": "Boehringer Ingelheim Pharma GmbH & Co KG/(Rhein)/Germany",
+"product": "Pradaxa",
+"status": "candidate"
+},
+{
+"id": "pradaxa-110mg-cap",
+"pack": "30 Capsule",
+"manufacturer": "Boehringer Ingelheim Pharma GmbH & Co KG/(Rhein)/Germany",
+"product": "Pradaxa",
+"status": "candidate"
+},
+{
+"id": "pradaxa-110mg-cap",
+"pack": "60 Cap",
+"manufacturer": "Boehringer Ingelheim Pharma GmbH & Co KG/(Rhein)/Germany",
+"product": "Pradaxa",
+"status": "candidate"
+},
+{
+"id": "pradaxa-150mg-cap",
+"pack": "60",
+"manufacturer": "Boehringer Ingelheim Pharma Gmbh & Co. KG",
+"product": "Pradaxa 150mg",
+"status": "candidate"
+},
+{
+"id": "plavix-75mg-tab",
+"pack": "28",
+"manufacturer": "Sanofi Winthrop Industrie (Ambares )/France",
+"product": "PLAVIX TAB",
+"status": "candidate"
+},
+{
+"id": "brilinta-90mg-tab",
+"pack": "56",
+"manufacturer": "ASTRA ZENECA AB/SWEDEN",
+"product": "Brilinta 90mg Tab",
+"status": "candidate"
+},
+{
+"id": "lanoxin-0_25mg-tab",
+"pack": "100",
+"manufacturer": "Aspen Bad Oldesloe GmbH",
+"product": "Lanoxin Tablets",
+"status": "candidate"
+},
+{
+"id": "cordarone-200mg-tab",
+"pack": "30",
+"manufacturer": "سانوفي ونثرو اندستري",
+"product": "CORDARONE TAB",
+"status": "candidate"
+},
+{
+"id": "cordarone-150mg-3ml-inj",
+"pack": "6",
+"manufacturer": "Sanofi S.r.l / Italy",
+"product": "CORDARONE AMP",
+"status": "candidate"
+},
+{
+"id": "glucophage-500mg-tab",
+"pack": "50 Tab",
+"manufacturer": "MERCK SANTE S.A.S(SEMOY)/FRANCE",
+"product": "GLUCOPHAGE 500MG",
+"status": "candidate"
+},
+{
+"id": "glucophage-850mg-tab",
+"pack": "30 Tab",
+"manufacturer": "MERCK SANTE S.A.S(SEMOY)/FRANCE",
+"product": "GLUCOPHAGE 850MG TAB",
+"status": "candidate"
+},
+{
+"id": "glucophage-1000mg-tab",
+"pack": "30",
+"manufacturer": "MERCK SANTE S.A.S(SEMOY)/FRANCE",
+"product": "Glucophage Tab",
+"status": "candidate"
+},
+{
+"id": "lantus-100units-ml-inj",
+"pack": "5 pre-filled pens of 3ml",
+"manufacturer": "SANOFI AVENTIS DEUTSCHLAND GMBH/GERMANY",
+"product": "Lantus Solostar",
+"status": "candidate"
+},
+{
+"id": "toujeo-300units-ml-inj",
+"pack": "5 PFP X 1.5ml",
+"manufacturer": "Sanofi-Aventis Deutschland GmbH",
+"product": "Toujeo 300 IU/ml Solution for Inj in PFP",
+"status": "no_barcode"
+},
+{
+"id": "toujeo-300units-ml-inj",
+"pack": "3 PFP X 1.5ml",
+"manufacturer": "Sanofi-Aventis Deutschland GmbH",
+"product": "Toujeo 300 IU/ml Solution for Inj in PFP",
+"status": "check_ai01"
+},
+{
+"id": "diamicron-mr-60mg-tab",
+"pack": "30",
+"manufacturer": "LES.LAB.SERVIER INDUSTRIE/FRANCE",
+"product": "Diamicron MR 60mg",
+"status": "candidate"
+},
+{
+"id": "amaryl-1mg-tab",
+"pack": "30",
+"manufacturer": "Sanofi S.r.l / Italy",
+"product": "Amaryl",
+"status": "candidate"
+},
+{
+"id": "amaryl-2mg-tab",
+"pack": "30 Tab",
+"manufacturer": "Sanofi S.r.l / Italy",
+"product": "Amaryl",
+"status": "candidate"
+},
+{
+"id": "amaryl-3mg-tab",
+"pack": "30",
+"manufacturer": "Sanofi S.r.l / Italy",
+"product": "Amaryl",
+"status": "candidate"
+},
+{
+"id": "amaryl-4mg-tab",
+"pack": "30",
+"manufacturer": "Sanofi S.r.l / Italy",
+"product": "Amaryl",
+"status": "candidate"
+},
+{
+"id": "euthyrox-25mcg-tab",
+"pack": "100",
+"manufacturer": "Merck Healthcare KGaA",
+"product": "Euthyrox",
+"status": "candidate"
+},
+{
+"id": "euthyrox-50mcg-tab",
+"pack": "100",
+"manufacturer": "Merck Healthcare KGaA",
+"product": "Euthyrox 50mcg tab",
+"status": "candidate"
+},
+{
+"id": "euthyrox-100mcg-tab",
+"pack": "100",
+"manufacturer": "Merck Healthcare KGaA",
+"product": "Euthyrox 100mcg tab",
+"status": "candidate"
+},
+{
+"id": "euthyrox-150mcg-tab",
+"pack": "100",
+"manufacturer": "Merck Healthcare KGaA",
+"product": "Euthyrox",
+"status": "candidate"
+},
+{
+"id": "nexium-20mg-tab",
+"pack": "28",
+"manufacturer": "AstraZeneca AB/sweden",
+"product": "Nexium Tablet",
+"status": "candidate"
+},
+{
+"id": "nexium-40mg-tab",
+"pack": "28",
+"manufacturer": "AstraZeneca AB/sweden",
+"product": "Nexium Tablet",
+"status": "candidate"
+},
+{
+"id": "primperan-10mg-tab",
+"pack": "20",
+"manufacturer": "Delpharm Dijon/France",
+"product": "PRIMPERAN TAB",
+"status": "candidate"
+},
+{
+"id": "duphalac-3_3g-5ml-syr",
+"pack": "300 ml/Bottle",
+"manufacturer": "Abbott Biologicals B.V",
+"product": "Duphalac Oral Solution",
+"status": "candidate"
+},
+{
+"id": "duphalac-3_3g-5ml-syr",
+"pack": "20 Sachets each sachet 15ml",
+"manufacturer": "Abbott Biologicals B.V",
+"product": "Duphalac Oral Solution",
+"status": "no_barcode"
+},
+{
+"id": "rocephin-1g-inj",
+"pack": "1 Vial + 1 Amp X 10ml SOLV.",
+"manufacturer": "F.Hoffmann La- Roche",
+"product": "Rocephin IV",
+"status": "candidate"
+},
+{
+"id": "rocephin-1g-inj",
+"pack": "1 Vial + 1 Amp X 3.5ML SOLV.",
+"manufacturer": "F.Hoffmann La- Roche",
+"product": "Rocephin IM",
+"status": "candidate"
+},
+{
+"id": "meronem-500mg-inj",
+"pack": "10 vials X 20ml",
+"manufacturer": "Facta Farmaceutici S.p.A",
+"product": "Meronem 500mg Injection",
+"status": "candidate"
+},
+{
+"id": "ciprobay-250mg-tab",
+"pack": "10",
+"manufacturer": "Bayer AG\t",
+"product": "CIPROBAY 250MG TABS",
+"status": "candidate"
+},
+{
+"id": "ciprobay-500mg-tab",
+"pack": "10",
+"manufacturer": "Bayer Health Manufacturing S.R.L",
+"product": "CIPROBAY 500 MG TABS",
+"status": "candidate"
+},
+{
+"id": "clexane-20mg-0_2ml-inj",
+"pack": "2",
+"manufacturer": "Sanofi Winthrop Industrie",
+"product": "Clexane 2000PFS",
+"status": "candidate"
+},
+{
+"id": "clexane-40mg-0_4ml-inj",
+"pack": "2",
+"manufacturer": "Sanofi Winthrop Industrie",
+"product": "Clexane 4000PFS",
+"status": "candidate"
+},
+{
+"id": "clexane-60mg-0_6ml-inj",
+"pack": "2",
+"manufacturer": "سانوفي - وينثروب انداستري",
+"product": "Clexane 6000PFS",
+"status": "candidate"
+},
+{
+"id": "clexane-80mg-0_8ml-inj",
+"pack": "2",
+"manufacturer": "سانوفي - وينثروب انداستري",
+"product": "Clexane 8000PFS",
+"status": "candidate"
+},
+{
+"id": "ventolin-100mcg-dose-inh",
+"pack": "200 Actuations",
+"manufacturer": "GLAXO WELLCOME PRODUCTION/FRANCE",
+"product": "Ventolin Evohaler",
+"status": "candidate"
+},
+{
+"id": "symbicort-turbuhaler-160-4_5mcg-inh",
+"pack": "60 dose",
+"manufacturer": "AstraZeneca",
+"product": "Symbicort Turbuhaler",
+"status": "candidate"
+},
+{
+"id": "symbicort-turbuhaler-160-4_5mcg-inh",
+"pack": "120 Dose",
+"manufacturer": "AstraZeneca",
+"product": "Symbicort Turbuhaler",
+"status": "candidate"
+},
+{
+"id": "dormicum-15mg-3ml-inj",
+"pack": "5",
+"manufacturer": "CENEXI SAS -FONTENAY/FRANCE",
+"product": "DORMICUM IV,IM AMP",
+"status": "candidate"
+},
+{
+"id": "augmentin-625mg-tab",
+"pack": "20",
+"manufacturer": "SmithKline Beecham  LTD/UK (Trading as SmithKline Beecham Pharmaceutical /UK)",
+"product": "Augmentin Tab",
+"status": "candidate"
+},
+{
+"id": "augmentin-1g-tab",
+"pack": "14 TAB /1 BOX",
+"manufacturer": "SmithKline Beecham  LTD/UK (Trading as SmithKline Beecham Pharmaceutical /UK)",
+"product": "Augmentin 1 gm FC Tablet",
+"status": "candidate"
+},
+{
+"id": "augmentin-457mg-5ml-syr",
+"pack": "70ml",
+"manufacturer": "Glaxo Wellcome Production (Mayenne)/France",
+"product": "Augmentin 457 Susp.",
+"status": "candidate"
+},
+{
+"id": "amoclan-625mg-tab",
+"pack": "12",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan Forte Tablets",
+"status": "candidate"
+},
+{
+"id": "amoclan-625mg-tab",
+"pack": "20",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan Forte Tablets",
+"status": "candidate"
+},
+{
+"id": "amoclan-625mg-tab",
+"pack": "15",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan Forte Tablets",
+"status": "candidate"
+},
+{
+"id": "amoclan-1g-tab",
+"pack": "14",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan BID Tablets",
+"status": "candidate"
+},
+{
+"id": "amoclan-1g-tab",
+"pack": "10",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan BID Tablets",
+"status": "candidate"
+},
+{
+"id": "amoclan-457mg-5ml-syr",
+"pack": "35 ml",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan BID 400mg Suspension",
+"status": "candidate"
+},
+{
+"id": "amoclan-457mg-5ml-syr",
+"pack": "70 ml",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan BID 400mg Suspension",
+"status": "candidate"
+},
+{
+"id": "amoclan-312mg-5ml-syr",
+"pack": "100  ml",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan Forte Suspension",
+"status": "candidate"
+},
+{
+"id": "amoclan-312mg-5ml-syr",
+"pack": "60  ml",
+"manufacturer": "HIKMA PHARMACEUTICALS.IND/JORDAN",
+"product": "Amoclan Forte Suspension",
+"status": "candidate"
+},
+{
+"id": "diovan-160mg-tab",
+"pack": "28",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Diovan Tab",
+"status": "candidate"
+},
+{
+"id": "co-diovan-80-12_5mg-tab",
+"pack": "28",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Co-Diovan Tab",
+"status": "candidate"
+},
+{
+"id": "co-diovan-160-12_5mg-tab",
+"pack": "28",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Co-Diovan Tab",
+"status": "candidate"
+},
+{
+"id": "co-diovan-160-25mg-tab",
+"pack": "28",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Co-Diovan Tab",
+"status": "candidate"
+},
+{
+"id": "entresto-24-26mg-tab",
+"pack": "28",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Entresto",
+"status": "candidate"
+},
+{
+"id": "entresto-49-51mg-tab",
+"pack": "28 film",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Entresto 100mg",
+"status": "candidate"
+},
+{
+"id": "entresto-49-51mg-tab",
+"pack": "56",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Entresto 100mg",
+"status": "candidate"
+},
+{
+"id": "entresto-97-103mg-tab",
+"pack": "56 Tab",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Entresto 200 mg",
+"status": "candidate"
+},
+{
+"id": "atacand-8mg-tab",
+"pack": "28",
+"manufacturer": "ASTRA ZENECA AB/SWEDEN",
+"product": "Atacand Tablet",
+"status": "candidate"
+},
+{
+"id": "atacand-16mg-tab",
+"pack": "28 Tab",
+"manufacturer": "ASTRA ZENECA AB/SWEDEN",
+"product": "ATACAND TAB",
+"status": "candidate"
+},
+{
+"id": "natrilix-sr-1_5mg-tab",
+"pack": "30",
+"manufacturer": "LES.LAB.SERVIER INDUSTRIE/FRANCE",
+"product": "Natrilix SR Tab",
+"status": "candidate"
+},
+{
+"id": "tenormin-50mg-tab",
+"pack": "28",
+"manufacturer": "Corden Pharma GmbH",
+"product": "Tenormin Tablet",
+"status": "candidate"
+},
+{
+"id": "tenormin-100mg-tab",
+"pack": "14",
+"manufacturer": "Corden Pharma GmbH",
+"product": "TENORMIN TAB",
+"status": "candidate"
+},
+{
+"id": "dilatrend-25mg-tab",
+"pack": "30",
+"manufacturer": "Delpharm Milano S.r.l/Italy",
+"product": "DILATREND TAB",
+"status": "candidate"
+},
+{
+"id": "procoralan-5mg-tab",
+"pack": "56",
+"manufacturer": "Servier Ireland Industries",
+"product": "Procoralan",
+"status": "candidate"
+},
+{
+"id": "procoralan-7_5mg-tab",
+"pack": "56",
+"manufacturer": "Servier Ireland Industries",
+"product": "Procoralan",
+"status": "candidate"
+},
+{
+"id": "vastarel-mr-35mg-tab",
+"pack": "60 Tablet",
+"manufacturer": "LES.LAB.SERVIER INDUSTRIE/FRANCE",
+"product": "Vastarel MR",
+"status": "candidate"
+},
+{
+"id": "isoptin-80mg-tab",
+"pack": "20",
+"manufacturer": "ABBVIE DEUTSCHLAND GMBH & CO.,KG/GERMANY",
+"product": "ISOPTIN 80MG TAB",
+"status": "candidate"
+},
+{
+"id": "isoptin-240mg-tab",
+"pack": "20",
+"manufacturer": "PHARMALINE S.A.L/LEBANON",
+"product": "ISOPTIN SR TAB",
+"status": "candidate"
+},
+{
+"id": "lescol-xl-80mg-tab",
+"pack": "28",
+"manufacturer": "Siegfried Barbera S.L\t",
+"product": "Lescol XL Tab",
+"status": "candidate"
+},
+{
+"id": "galvus-50mg-tab",
+"pack": "28 Tablet",
+"manufacturer": "Novartis Pharmaceuticals Manufacturing LLC ",
+"product": "Galvus 50mg",
+"status": "candidate"
+},
+{
+"id": "trajenta-5mg-tab",
+"pack": "30",
+"manufacturer": "Dragenopharm Apotheker Plusch1 GmbH",
+"product": "Trajenta 5mg",
+"status": "candidate"
+},
+{
+"id": "jardiance-10mg-tab",
+"pack": "30 Tab",
+"manufacturer": "Rottendorf Pharma GmbH",
+"product": "Jardiance 10mg",
+"status": "candidate"
+},
+{
+"id": "jardiance-25mg-tab",
+"pack": "30 Tab",
+"manufacturer": "Rottendorf Pharma GmbH",
+"product": "Jardiance 25 mg",
+"status": "candidate"
+},
+{
+"id": "novorapid-100units-ml-inj",
+"pack": "5 X 3ml Pre-Filled Pens",
+"manufacturer": "Novo Nordisk Production SAS",
+"product": "NovoRapid Flexpen",
+"status": "candidate"
+},
+{
+"id": "novomix-30-100units-ml-inj",
+"pack": "5X3ml",
+"manufacturer": "Novo Nordisk Production SAS",
+"product": "Novomix 30 flexpen",
+"status": "candidate"
+},
+{
+"id": "tresiba-100units-ml-inj",
+"pack": "5 PFP  X 3ml",
+"manufacturer": "Novo Nordisk A/S (Bagsvaerd)",
+"product": "Tresiba Flextouch 100IU/ML",
+"status": "no_barcode"
+},
+{
+"id": "mimpara-30mg-tab",
+"pack": "28",
+"manufacturer": "PATHEON INC/CANADA",
+"product": "Mimpara F.C Tab 30mg",
+"status": "candidate"
+},
+{
+"id": "mimpara-60mg-tab",
+"pack": "28",
+"manufacturer": "PATHEON INC/CANADA",
+"product": "Mimpara F.C Tab 60mg",
+"status": "candidate"
+},
+{
+"id": "one-alpha-0_25mcg-cap",
+"pack": "30 caps",
+"manufacturer": "ليو فارما برودكتس",
+"product": "One-Alpha caps.",
+"status": "candidate"
+},
+{
+"id": "one-alpha-1mcg-cap",
+"pack": "100 Cap",
+"manufacturer": "Leo Pharma A/S /Denmark",
+"product": "One-Alpha caps.",
+"status": "candidate"
+},
+{
+"id": "creon-10000units-cap",
+"pack": "100",
+"manufacturer": "Abbott laboratories GmbH",
+"product": "Creon",
+"status": "candidate"
+},
+{
+"id": "creon-25000units-cap",
+"pack": "100",
+"manufacturer": "Abbott laboratories GmbH",
+"product": "Creon 25,000",
+"status": "no_barcode"
+},
+{
+"id": "hepa-merz-3g-sach",
+"pack": "10 Sachet X 5g",
+"manufacturer": "اورسا فارما ارزنيميتيد ج م ب اتش",
+"product": "Hepa-Merz Granules",
+"status": "candidate"
+},
+{
+"id": "hepa-merz-5g-10ml-inj",
+"pack": "5 Amp x10ml",
+"manufacturer": "B.Braun Melsungen AG",
+"product": "Hepa-Merz Infusion concentrate",
+"status": "candidate"
+},
+{
+"id": "duspatalin-135mg-tab",
+"pack": "50",
+"manufacturer": "MYLAN LABORATORIES SAS/FRANCE",
+"product": "Duspatalin Tab",
+"status": "candidate"
+},
+{
+"id": "duspatalin-200mg-cap",
+"pack": "30",
+"manufacturer": "MYLAN LABORATORIES SAS/FRANCE",
+"product": "Duspatalin Ret",
+"status": "candidate"
+},
+{
+"id": "motilium-10mg-tab",
+"pack": "30",
+"manufacturer": "LUSOMEDICAMENTA-SOCIEDADE TECNICA FARMACEUTICA S.A/PORTUGAL",
+"product": "Motilium Tabs",
+"status": "candidate"
+},
+{
+"id": "buscopan-10mg-tab",
+"pack": "20 Tab",
+"manufacturer": "Delpharm Remis S.A.S",
+"product": "BUSCOPAN Tab.",
+"status": "candidate"
+},
+{
+"id": "buscopan-20mg-ml-inj",
+"pack": "6",
+"manufacturer": "Boehringer Ingelheim Pharma Gmbh & Co. KG",
+"product": "BUSCOPAN Amp.",
+"status": "candidate"
+},
+{
+"id": "dulcolax-5mg-tab",
+"pack": "40 Tab",
+"manufacturer": "Delpharm Remis S.A.S",
+"product": "Dulcolax Tab",
+"status": "candidate"
+},
+{
+"id": "dulcolax-5mg-tab",
+"pack": "100 Tab",
+"manufacturer": "Delpharm Remis S.A.S",
+"product": "DULCOLAX Tab.",
+"status": "candidate"
+},
+{
+"id": "pentasa-500mg-tab",
+"pack": "100",
+"manufacturer": "FERRING INTERNATIONAL CENTER S.A(FICSA)/SWI",
+"product": "Pentasa Prolonged Release tab.",
+"status": "candidate"
+},
+{
+"id": "pentasa-1g-tab",
+"pack": "60",
+"manufacturer": "FERRING INTERNATIONAL CENTER S.A(FICSA)/SWI",
+"product": "Pentasa Prolonged Release tab.",
+"status": "candidate"
+},
+{
+"id": "pentasa-1g-supp",
+"pack": "28",
+"manufacturer": "FERRING INTERNATIONAL CENTER S.A(FICSA)/SWI",
+"product": "Pentasa supp.",
+"status": "candidate"
+},
+{
+"id": "zofran-8mg-tab",
+"pack": "10",
+"manufacturer": "Aspen Bad Oldesloe GmbH",
+"product": "Zofran Tablets",
+"status": "candidate"
+},
+{
+"id": "zofran-4mg-2ml-inj",
+"pack": "5 Amp X  2ml",
+"manufacturer": "GLAXOSMITHKLINE MANUFACTURING S.P.A(PARMA)/ITALY",
+"product": "Zofran Inj",
+"status": "candidate"
+},
+{
+"id": "zofran-8mg-4ml-inj",
+"pack": "5 Ampoules",
+"manufacturer": "GLAXOSMITHKLINE MANUFACTURING S.P.A(PARMA)/ITALY",
+"product": "Zofran Inj",
+"status": "candidate"
+},
+{
+"id": "sandostatin-0_1mg-ml-inj",
+"pack": "5 Amp X 1ml",
+"manufacturer": "Delpharm Dijon/France",
+"product": "Sandostatin 100 mcg/ml Solution for Injection",
+"status": "candidate"
+},
+{
+"id": "zinnat-250mg-tab",
+"pack": "10",
+"manufacturer": "Sandoz GMbH KundI / Austria ",
+"product": "Zinnat Tablets",
+"status": "candidate"
+},
+{
+"id": "zinnat-250mg-tab",
+"pack": "10",
+"manufacturer": "Glaxo Operations UK Ltd",
+"product": "Zinnat Tablets",
+"status": "candidate"
+},
+{
+"id": "zinnat-500mg-tab",
+"pack": "10",
+"manufacturer": "Sandoz GMbH KundI / Austria ",
+"product": "Zinnat Tablet",
+"status": "candidate"
+},
+{
+"id": "zinnat-500mg-tab",
+"pack": "10",
+"manufacturer": "Glaxo Wellcome Operations/Barnard Castle",
+"product": "Zinnat Tablet",
+"status": "candidate"
+},
+{
+"id": "zinacef-750mg-inj",
+"pack": "5",
+"manufacturer": "ACS Dobfar S.P.A / Italy ",
+"product": "Zinacef Inj.",
+"status": "candidate"
+},
+{
+"id": "zinacef-750mg-inj",
+"pack": "1",
+"manufacturer": "ACS Dobfar S.P.A / Italy ",
+"product": "Zinacef Inj.",
+"status": "candidate"
+},
+{
+"id": "zinacef-1_5g-inj",
+"pack": "1",
+"manufacturer": "ACS Dobfar S.P.A (Previous Facta)",
+"product": "Zinacef Inj",
+"status": "candidate"
+},
+{
+"id": "klacid-250mg-tab",
+"pack": "14 Tab",
+"manufacturer": "AbbVie S.r.l/Italy",
+"product": "Klacid Tab 250",
+"status": "candidate"
+},
+{
+"id": "klacid-500mg-tab",
+"pack": "14",
+"manufacturer": "Aesica Quen Borough Ltd",
+"product": "Klacid  Tab",
+"status": "candidate"
+},
+{
+"id": "klacid-500mg-tab",
+"pack": "20",
+"manufacturer": "Aesica Quen Borough Ltd",
+"product": "Klacid Tab",
+"status": "candidate"
+},
+{
+"id": "zithromax-250mg-cap",
+"pack": "6",
+"manufacturer": "Haupt Pharma Latina S.R.L",
+"product": "ZITHROMAX CAPS",
+"status": "candidate"
+},
+{
+"id": "zithromax-200mg-5ml-syr",
+"pack": "22.5 ml",
+"manufacturer": "Haupt Pharma Latina S.R.L",
+"product": "ZITHROMAX  powder for o.s.",
+"status": "candidate"
+},
+{
+"id": "zithromax-200mg-5ml-syr",
+"pack": "30 ml",
+"manufacturer": "Haupt Pharma Latina S.R.L",
+"product": "ZITHROMAX  powder for o.s.",
+"status": "candidate"
+},
+{
+"id": "zithromax-200mg-5ml-syr",
+"pack": "15 ml",
+"manufacturer": "Haupt Pharma Latina S.R.L",
+"product": "ZITHROMAX powder for o.s.",
+"status": "candidate"
+},
+{
+"id": "dalacin-c-150mg-cap",
+"pack": "16 Caps",
+"manufacturer": "Fareva Amboise S.A",
+"product": "DALACIN C CAPSULES",
+"status": "candidate"
+},
+{
+"id": "dalacin-c-300mg-cap",
+"pack": "16 Caps",
+"manufacturer": "Fareva Amboise S.A",
+"product": "DALACIN C CAPSULES",
+"status": "candidate"
+},
+{
+"id": "dalacin-c-300mg-2ml-inj",
+"pack": "2 ml AMP",
+"manufacturer": "PFIZER MANUFACTURING BELGIUM N.V/BELGIUM",
+"product": "DALACIN C INJ 300MG 2ML",
+"status": "candidate"
+},
+{
+"id": "tavanic-500mg-tab",
+"pack": "7 Tab",
+"manufacturer": "Sanofi Winthrop Industrie",
+"product": "Tavanic 500mg Tab",
+"status": "candidate"
+},
+{
+"id": "tavanic-500mg-100ml-inj",
+"pack": "1 Vial X 100ml",
+"manufacturer": "Sanofi-Aventis Deutschland GmbH",
+"product": "Tavanic I.V Sol for Inf.",
+"status": "candidate"
+},
+{
+"id": "flagyl-250mg-tab",
+"pack": "20",
+"manufacturer": "SANOFI AVENTIS S.A/SPAIN",
+"product": "Flagyl Oral Tabs",
+"status": "check_ai01"
+},
+{
+"id": "flagyl-500mg-tab",
+"pack": "14",
+"manufacturer": "SANOFI AVENTIS S.A/SPAIN",
+"product": "Flagyl Tabs",
+"status": "candidate"
+},
+{
+"id": "diflucan-150mg-cap",
+"pack": "1",
+"manufacturer": "FAREVA AMBOISE/FRANCE",
+"product": "DIFLUCAN CAPS",
+"status": "candidate"
+},
+{
+"id": "diflucan-200mg-100ml-inj",
+"pack": "1 Vial of 100ml",
+"manufacturer": "FAREVA AMBOISE/FRANCE",
+"product": "DIFLUCAN",
+"status": "candidate"
+},
+{
+"id": "vfend-50mg-tab",
+"pack": "30",
+"manufacturer": "Pfizer Italia s.r.l Ascoli",
+"product": "Vfend Film Coated Tab",
+"status": "candidate"
+},
+{
+"id": "cresemba-100mg-cap",
+"pack": "14 CAPSULE/1 BOX",
+"manufacturer": "SWISS CO.SERVICES AG/SWI",
+"product": "Cresemba",
+"status": "no_barcode"
+},
+{
+"id": "cresemba-200mg-inj",
+"pack": "1 VIAL/1 BOX",
+"manufacturer": "BAXTER PHARMACEUTICAL SOLUTION LLC/USA (Bloomington)\t",
+"product": "Cresemba",
+"status": "no_barcode"
+},
+{
+"id": "zovirax-200mg-tab",
+"pack": "25",
+"manufacturer": "Glaxo Wellcome",
+"product": "Zovirax Tablets",
+"status": "candidate"
+},
+{
+"id": "zovirax-800mg-tab",
+"pack": "35",
+"manufacturer": "Glaxo Wellcome",
+"product": "Zovirax Tablets",
+"status": "candidate"
+},
+{
+"id": "zovirax-5pct-top",
+"pack": "2 g",
+"manufacturer": "GLAXO WELLCOME OPERATIONS (Barnard Castle)/UK",
+"product": "Zovirax Cream",
+"status": "candidate"
+},
+{
+"id": "zovirax-5pct-top",
+"pack": "10 g",
+"manufacturer": "GLAXO WELLCOME OPERATIONS (Barnard Castle)/UK",
+"product": "Zovirax Cream",
+"status": "candidate"
+},
+{
+"id": "valcyte-450mg-tab",
+"pack": "60",
+"manufacturer": "باثيون",
+"product": "Valcyte F.C.Tablet",
+"status": "candidate"
+},
+{
+"id": "tamiflu-75mg-cap",
+"pack": "10",
+"manufacturer": "Delpharm Milano S.r.l/Italy",
+"product": "Tamiflu Cap",
+"status": "candidate"
+},
+{
+"id": "fluvir-75mg-cap",
+"pack": "10 Caps",
+"manufacturer": "Hetero Drug Limited Company",
+"product": "Fluvir 75mg Cap",
+"status": "candidate"
+},
+{
+"id": "baraclude-0_5mg-tab",
+"pack": "30",
+"manufacturer": "PATHEON INC/CANADA",
+"product": "Baraclude",
+"status": "candidate"
+},
+{
+"id": "baraclude-1mg-tab",
+"pack": "30",
+"manufacturer": "PATHEON INC/CANADA",
+"product": "Baraclude",
+"status": "candidate"
+},
+{
+"id": "zeffix-100mg-tab",
+"pack": "28",
+"manufacturer": "Delpharma Ponzan Spolka Akcyjna",
+"product": "Zeffix Tablet",
+"status": "candidate"
+},
+{
+"id": "vemlidy-25mg-tab",
+"pack": "30 TABLET",
+"manufacturer": "PATHEON INC/CANADA",
+"product": "Vemlidy",
+"status": "no_barcode"
+},
+{
+"id": "veklury-100mg-inj",
+"pack": "one vial",
+"manufacturer": "الحكمة فارماسيوتيكل",
+"product": "Veklury",
+"status": "no_barcode"
+},
+{
+"id": "fortum-1g-inj",
+"pack": "1Vial",
+"manufacturer": "Glaxo smithKline Manufacturing S.P.A Verona\t",
+"product": "Fortum Inj. IV/ IM",
+"status": "candidate"
+},
+{
+"id": "tienam-500-500mg-inj",
+"pack": "1 vial(  20ml)",
+"manufacturer": "Merck Sharp & Dohme Corp",
+"product": "Tienam for IV Infusion",
+"status": "candidate"
+},
+{
+"id": "zerbaxa-1g-0_5g-inj",
+"pack": "10 VIAL",
+"manufacturer": "Steri-Pharma LLC",
+"product": "Zerbaxa Powder for Concentrate for Solution for Infusion",
+"status": "candidate"
+},
+{
+"id": "zavicefta-2g-0_5g-inj",
+"pack": "10 VIAL /1 PKG",
+"manufacturer": "ACS Dobfar S.p.A (Verona)/Italy",
+"product": "Zavicefta",
+"status": "candidate"
+},
+{
+"id": "targocid-200mg-inj",
+"pack": "1 Vial Powder + 1 Amp of 3ml Solvent",
+"manufacturer": "Sanofi S.P.A /Italy ",
+"product": "Targocid Vial",
+"status": "candidate"
+},
+{
+"id": "targocid-400mg-inj",
+"pack": "1vial + 1ampoule water for inj",
+"manufacturer": "Gruppo Lepetit S.r.L",
+"product": "Targocid",
+"status": "candidate"
+},
+{
+"id": "zyvox-600mg-tab",
+"pack": "20",
+"manufacturer": "PFIZER PHARMACEUTICALS LLC/PR-USA",
+"product": "Zyvox 600mg Tab",
+"status": "no_barcode"
+},
+{
+"id": "zyvox-600mg-300ml-inj",
+"pack": "1 Bag of 300ml",
+"manufacturer": "FRESENIUS KABI NORGE AS/NORWAY",
+"product": "Zyvox",
+"status": "no_barcode"
+},
+{
+"id": "mycamine-50mg-inj",
+"pack": "1 Vial",
+"manufacturer": "Astellas Pharma Tech Co.Ltd",
+"product": "Mycamine 50 Vial",
+"status": "candidate"
+},
+{
+"id": "ecalta-100mg-inj",
+"pack": "1 Vial",
+"manufacturer": "Pharmacia and Upjohn Company LLC, Kalamazoo/ USA (A wholly owned subsidiary of Pfizer Inc.)",
+"product": "Ecalta",
+"status": "no_barcode"
+},
+{
+"id": "ambisome-50mg-inj",
+"pack": "1 Vial",
+"manufacturer": "GILEAD SCIENCES INC/USA",
+"product": "Ambisome 50mg",
+"status": "no_barcode"
+},
+{
+"id": "imuran-50mg-tab",
+"pack": "100",
+"manufacturer": "Aspen SA Operations (Pty) Ltd/ South Africa\t",
+"product": "Imuran Tablet",
+"status": "candidate"
+},
+{
+"id": "myfortic-360mg-tab",
+"pack": "120 Tab",
+"manufacturer": "NOVARTIS PHARMA PRODUKTIONS GMBH(WEHR)/GERMANY",
+"product": "Myfortic Tab",
+"status": "candidate"
+},
+{
+"id": "prograf-0_5mg-cap",
+"pack": "100 Caps",
+"manufacturer": "Astellas Ireland",
+"product": "Prograf 0.5mg  Capsules",
+"status": "candidate"
+},
+{
+"id": "prograf-1mg-cap",
+"pack": "100",
+"manufacturer": "Astellas Ireland",
+"product": "Prograf 1mg Capsules",
+"status": "candidate"
+},
+{
+"id": "prograf-5mg-cap",
+"pack": "100 Caps",
+"manufacturer": "Astellas Ireland",
+"product": "Prograf 5mg Capsules",
+"status": "candidate"
+},
+{
+"id": "advagraf-0_5mg-cap",
+"pack": "100",
+"manufacturer": "Astellas Ireland",
+"product": "Advagraf 0.5 mg Cap",
+"status": "no_barcode"
+},
+{
+"id": "advagraf-1mg-cap",
+"pack": "100 cap",
+"manufacturer": "Astellas Ireland",
+"product": "Advagraf 1mg Cap",
+"status": "no_barcode"
+},
+{
+"id": "advagraf-3mg-cap",
+"pack": "100",
+"manufacturer": "Astellas Ireland",
+"product": "Advagraf 3mg Caps",
+"status": "no_barcode"
+},
+{
+"id": "advagraf-5mg-cap",
+"pack": "100",
+"manufacturer": "Astellas Ireland",
+"product": "Advagraf 5mg Cap",
+"status": "no_barcode"
+},
+{
+"id": "sandimmun-neoral-25mg-cap",
+"pack": "50",
+"manufacturer": "CATALENT GERMANY EBERBACH GMBH/GERMANY",
+"product": "SANDIMMUN NEORAL Cap",
+"status": "candidate"
+},
+{
+"id": "sandimmun-neoral-50mg-cap",
+"pack": "50",
+"manufacturer": "CATALENT GERMANY EBERBACH GMBH/GERMANY",
+"product": "SANDIMMUN NEORAL Cap",
+"status": "candidate"
+},
+{
+"id": "sandimmun-neoral-100mg-cap",
+"pack": "50",
+"manufacturer": "CATALENT GERMANY EBERBACH GMBH/GERMANY",
+"product": "SANDIMMUN NEORAL Cap",
+"status": "candidate"
+},
+{
+"id": "rapamune-1mg-tab",
+"pack": "30",
+"manufacturer": "PFIZER IRELAND PHARMACEUTICALS (Connell) /IRELAND",
+"product": "Rapamune Tab",
+"status": "candidate"
+},
+{
+"id": "revolade-25mg-tab",
+"pack": "28",
+"manufacturer": "Novartis Pharmaceuticals Manufacturing LLC ",
+"product": "Revolade 25mg Tab",
+"status": "no_barcode"
+},
+{
+"id": "tegretol-200mgcr-tab",
+"pack": "50",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Tegretol CR Tablet",
+"status": "candidate"
+},
+{
+"id": "tegretol-400mgcr-tab",
+"pack": "30",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Tegretol CR 400mg Tab",
+"status": "candidate"
+},
+{
+"id": "depakine-200mg-tab",
+"pack": "40",
+"manufacturer": "SANOFI AVENTIS S.A/SPAIN",
+"product": "DEPAKINE TAB",
+"status": "candidate"
+},
+{
+"id": "depakine-500mg-tab",
+"pack": "40",
+"manufacturer": "SANOFI AVENTIS S.A/SPAIN",
+"product": "DEPAKINE TAB",
+"status": "candidate"
+},
+{
+"id": "depakine-400mg-inj",
+"pack": "4 Vials Of Powder + 4Amp of Solvent (WFI) (Each 1 Vial + 1 Amp in separate box)",
+"manufacturer": "Sanofi S.P.A /Italy ",
+"product": "Depakine Inj",
+"status": "candidate"
+},
+{
+"id": "depakine-chrono-500mg-tab",
+"pack": "30",
+"manufacturer": "سانوفي ونثرو اندستري",
+"product": "DEPAKINE CHRONO",
+"status": "candidate"
+},
+{
+"id": "topamax-25mg-tab",
+"pack": "60",
+"manufacturer": "CILAG AG ,HOCHSTRASSE/SWI",
+"product": "Topamax 25 Tab",
+"status": "candidate"
+},
+{
+"id": "topamax-50mg-tab",
+"pack": "60",
+"manufacturer": "CILAG AG ,HOCHSTRASSE/SWI",
+"product": "Topamax 50 Tab",
+"status": "candidate"
+},
+{
+"id": "topamax-100mg-tab",
+"pack": "60",
+"manufacturer": "CILAG AG ,HOCHSTRASSE/SWI",
+"product": "Topamax 100 Tablet",
+"status": "candidate"
+},
+{
+"id": "neurontin-300mg-cap",
+"pack": "50",
+"manufacturer": "PFIZER PHARMACEUTICALS LLC/PR-USA",
+"product": "Neurontin (GABAPENTIN)",
+"status": "candidate"
+},
+{
+"id": "neurontin-400mg-cap",
+"pack": "50",
+"manufacturer": "PFIZER PHARMACEUTICALS LLC/PR-USA",
+"product": "Neurontin (GABAPENTIN)",
+"status": "candidate"
+},
+{
+"id": "rivotril-0_5mg-tab",
+"pack": "50",
+"manufacturer": "Recipharm Leganes S.L.U/Spain",
+"product": "Rivotril Tablet",
+"status": "candidate"
+},
+{
+"id": "rivotril-2mg-tab",
+"pack": "30",
+"manufacturer": "Recipharm Leganes S.L.U/Spain",
+"product": "Rivotril Tablet",
+"status": "candidate"
+},
+{
+"id": "valium-10mg-2ml-inj",
+"pack": "10",
+"manufacturer": "CENEXI SAS -FONTENAY/FRANCE",
+"product": "VALIUM Amp",
+"status": "candidate"
+},
+{
+"id": "epanutin-100mg-cap",
+"pack": "100",
+"manufacturer": "Pfizer Manufacturing Deutschland GmbH/Germany",
+"product": "Epanutin (PHENYTOIN)",
+"status": "candidate"
+},
+{
+"id": "haldol-5mg-tab",
+"pack": "25",
+"manufacturer": "LUSOMEDICAMENTA-SOCIEDADE TECNICA FARMACEUTICA S.A/PORTUGAL",
+"product": "Haldol tabs",
+"status": "candidate"
+},
+{
+"id": "sinemet-25-250mg-tab",
+"pack": "20",
+"manufacturer": "الغوريثم اس ا ل",
+"product": "Sinemet 25/250 mg",
+"status": "candidate"
+},
+{
+"id": "pk-merz-100mg-tab",
+"pack": "100",
+"manufacturer": "KLOCKE PHARMA SERVICE GMBH/GERMANY",
+"product": "PK-Merz Tab",
+"status": "candidate"
+},
+{
+"id": "pulmicort-respules-0_5mg-ml-inh",
+"pack": "20 DOSE X2ml",
+"manufacturer": "ASTRA ZENECA AB/SWEDEN",
+"product": "Pulmicort Susp.",
+"status": "candidate"
+},
+{
+"id": "foradil-12mcg-inh",
+"pack": "30 Dry Powder Caps + 1 Inhaler",
+"manufacturer": "Novartis Pharma Stein AG",
+"product": "Foradil Cap",
+"status": "candidate"
+},
+{
+"id": "seretide-diskus-50-100mcg-inh",
+"pack": "60 Dose",
+"manufacturer": "GLAXO WELLCOME PRODUCTION/FRANCE",
+"product": "Seretide Diskus",
+"status": "candidate"
+},
+{
+"id": "fucidin-2pct-top",
+"pack": "15g",
+"manufacturer": "Leo Laboratories Ltd",
+"product": "FUCIDIN  CREAM",
+"status": "candidate"
+},
+{
+"id": "fucidin-2pct-top-2",
+"pack": "15g",
+"manufacturer": "Leo Laboratories Ltd",
+"product": "FUCIDIN OINT 2%",
+"status": "candidate"
+},
+{
+"id": "daktarin-2pct-top",
+"pack": "15 g",
+"manufacturer": "JANSSEN PHARMACEUTICA N.V/BELGIUM",
+"product": "Daktarin cream",
+"status": "candidate"
+},
+{
+"id": "daktarin-2pct-top-2",
+"pack": "40 g",
+"manufacturer": "JANSSEN PHARMACEUTICA N.V/BELGIUM",
+"product": "Daktarin Oral gel",
+"status": "candidate"
+},
+{
+"id": "flamazine-1pct-top",
+"pack": "250g",
+"manufacturer": "RECIPHARM PARETS SL/SPAIN",
+"product": "Flamazine cream 1%",
+"status": "candidate"
+},
+{
+"id": "flamazine-1pct-top",
+"pack": "500 g",
+"manufacturer": "RECIPHARM PARETS SL/SPAIN",
+"product": "Flamazine cream 1%",
+"status": "candidate"
+},
+{
+"id": "flamazine-1pct-top",
+"pack": "50 g",
+"manufacturer": "الرياض فارما",
+"product": "Flamazine cream 1%",
+"status": "candidate"
+},
+{
+"id": "contractubex-gel-top",
+"pack": "20 g",
+"manufacturer": "MERZ PHARMA GMBH & CO.KGaA /GERMANY",
+"product": "Contractubex Gel",
+"status": "candidate"
+},
+{
+"id": "contractubex-gel-top",
+"pack": "50 g",
+"manufacturer": "MERZ PHARMA GMBH & CO.KGaA /GERMANY",
+"product": "Contractubex Gel",
+"status": "candidate"
+},
+{
+"id": "voltaren-50mg-tab",
+"pack": "20 Tab.",
+"manufacturer": "NOVARTIS SAGLIK GIDA VE TARIM URUNLERI SAN VE TIC.A.S (Kurtkoy) /TUR",
+"product": "Voltaren 50mg Tablet.",
+"status": "candidate"
+},
+{
+"id": "voltaren-100mg-tab",
+"pack": "10",
+"manufacturer": "NOVARTIS FARMA S.P.A(TORRE)/ITALY",
+"product": "Voltaren Retard  Tab",
+"status": "candidate"
+},
+{
+"id": "procto-glyvenol-400-40mg-supp",
+"pack": "10",
+"manufacturer": "Delpharm Huningue S.A.S",
+"product": "PROCTO-GLYVENOL SUPP",
+"status": "candidate"
+},
+{
+"id": "sopa-k-std-syr",
+"pack": "200 ml",
+"manufacturer": "IASIS PHARMACEUTICALS HELLAS S.A/Greece",
+"product": "Sopa-K Syrup",
+"status": "candidate"
+},
+{
+"id": "konakion-10mg-ml-inj",
+"pack": "5",
+"manufacturer": "CENEXI SAS -FONTENAY/FRANCE",
+"product": "Konakion MM Amp",
+"status": "candidate"
+},
+{
+"id": "neupogen-30mu-inj",
+"pack": "1",
+"manufacturer": "Amgen Manufacturing Limited",
+"product": "Neupogen PFS",
+"status": "candidate"
+},
+{
+"id": "neupogen-30mu-inj",
+"pack": "1",
+"manufacturer": "F.Hoffmann La- Roche",
+"product": "NEUPOGEN PFS",
+"status": "candidate"
+},
+{
+"id": "aranesp-10mcg-inj",
+"pack": "4PFS",
+"manufacturer": "Amgen Manufacturing Limited",
+"product": "Aranesp Solution for injection in pre-filled syring",
+"status": "candidate"
+},
+{
+"id": "aranesp-20mcg-inj",
+"pack": "4PFS",
+"manufacturer": "AMGEN MANUFACTURING LIMITED/USA",
+"product": "Aranesp Solution for injection in pre-filled syringe",
+"status": "candidate"
+},
+{
+"id": "aranesp-30mcg-inj",
+"pack": "4PFS",
+"manufacturer": "AMGEN MANUFACTURING LIMITED/USA",
+"product": "Aranesp Solution for injection in pre-filled syringe",
+"status": "candidate"
+},
+{
+"id": "aranesp-40mcg-inj",
+"pack": "4PFS",
+"manufacturer": "AMGEN MANUFACTURING LIMITED/USA",
+"product": "Aranesp Solution for injection in pre-filled syringe",
+"status": "candidate"
+},
+{
+"id": "aranesp-60mcg-inj",
+"pack": "4PFS",
+"manufacturer": "AMGEN MANUFACTURING LIMITED/USA",
+"product": "Aranesp Solution for injection in pre-filled syringe",
+"status": "candidate"
+},
+{
+"id": "aranesp-100mcg-inj",
+"pack": "4PFS",
+"manufacturer": "AMGEN MANUFACTURING LIMITED/USA",
+"product": "Aranesp Solution for injection in pre-filled syringe",
+"status": "candidate"
+},
+{
+"id": "aranesp-300mcg-inj",
+"pack": "1PFS",
+"manufacturer": "AMGEN MANUFACTURING LIMITED/USA",
+"product": "Aranesp Solution for injection in pre-filled syringe",
+"status": "candidate"
+},
+{
+"id": "desferal-500mg-inj",
+"pack": "10 Vial",
+"manufacturer": "Wasserburger Arzneimittelwerk GmbH",
+"product": "Desferal Vial",
+"status": "candidate"
+},
+{
+"id": "cosmofer-100mg-2ml-inj",
+"pack": "5 Amp X 2ml",
+"manufacturer": "Pharmacosmos A/S/Denmark",
+"product": "Cosmofer 50mg/ml Solution For Injection",
+"status": "candidate"
+},
+{
+"id": "innohep-4500iu-inj",
+"pack": "10PFSX0.45ml",
+"manufacturer": "LABORATORIES LEO/FRANCE",
+"product": "INNOHEP 4500 IU/0.45ML",
+"status": "candidate"
+},
+{
+"id": "innohep-10000iu-inj",
+"pack": "2PFSX0.5ml",
+"manufacturer": "LABORATORIES LEO/FRANCE",
+"product": "INNOHEP IU/0.5ML",
+"status": "candidate"
+},
+{
+"id": "innohep-10000iu-inj",
+"pack": "10 PFSX0.5ml",
+"manufacturer": "LABORATORIES LEO/FRANCE",
+"product": "INNOHEP IU/0.5ML",
+"status": "no_barcode"
+},
+{
+"id": "innohep-14000iu-inj",
+"pack": "10 PFSX0.7ml",
+"manufacturer": "LABORATORIES LEO/FRANCE",
+"product": "INNOHEP IU/0.7ML",
+"status": "no_barcode"
+},
+{
+"id": "innohep-18000iu-inj",
+"pack": "10 PFSX0.9ml",
+"manufacturer": "LABORATORIES LEO/FRANCE",
+"product": "INNOHEP IU/0.9 ML",
+"status": "no_barcode"
+},
+{
+"id": "innohep-20000iu-ml-inj",
+"pack": "10 Vails X 2ml",
+"manufacturer": "Leo Pharma A/S /Denmark",
+"product": "INNOHEP Vial IU/ML",
+"status": "candidate"
+},
+{
+"id": "hibor-2500iu-inj",
+"pack": "2",
+"manufacturer": "Rovi Pharma Industrial Services SA/ Spain",
+"product": "Hibor 2500 IU Inj",
+"status": "candidate"
+},
+{
+"id": "hibor-3500iu-inj",
+"pack": "2",
+"manufacturer": "Rovi Pharma Industrial Services SA/ Spain",
+"product": "Hibor 3500 IU",
+"status": "candidate"
+},
+{
+"id": "hibor-5000iu-inj",
+"pack": "2",
+"manufacturer": "Rovi Pharma Industrial Services SA/ Spain",
+"product": "Hibor 5000 IU",
+"status": "candidate"
+},
+{
+"id": "hibor-7500iu-inj",
+"pack": "2",
+"manufacturer": "Rovi Pharma Industrial Services SA/ Spain",
+"product": "Hibor 7500 IU",
+"status": "candidate"
+},
+{
+"id": "hibor-10000iu-inj",
+"pack": "2",
+"manufacturer": "Rovi Pharma Industrial Services SA/ Spain",
+"product": "Hibor 10000 IU",
+"status": "candidate"
+},
+{
+"id": "solu-medrol-40mg-inj",
+"pack": "1 ml",
+"manufacturer": "Pfizer Manufacturing Belgium NV",
+"product": "Solu Medrol",
+"status": "candidate"
+},
+{
+"id": "solu-medrol-500mg-inj",
+"pack": "1 Vial +7.8ml Diluent Vial",
+"manufacturer": "Pfizer Manufacturing Belgium NV",
+"product": "Solu Medrol",
+"status": "candidate"
+},
+{
+"id": "solu-medrol-1g-inj",
+"pack": "1 Vial +15.6ml",
+"manufacturer": "Pfizer Manufacturing Belgium NV",
+"product": "Solu Medrol",
+"status": "candidate"
+},
+{
+"id": "solu-cortef-100mg-inj",
+"pack": "2 ml",
+"manufacturer": "فارماسيا",
+"product": "SOLU-CORTEF A.O.V INJ",
+"status": "candidate"
+},
+{
+"id": "bsh-tab-164",
+"pack": "30",
+"manufacturer": "BIOCODEX/FRANCE\t",
+"product": "Floratil 200mg",
+"status": "candidate"
+},
+{
+"id": "bsh-tab-164",
+"pack": "10",
+"manufacturer": "BIOCODEX/FRANCE\t",
+"product": "Floratil 200mg",
+"status": "candidate"
+},
+{
+"id": "bsh-misc-003",
+"pack": "200 Dose",
+"manufacturer": "CHIESI FARMACEUTICAL S.P.A (San Leonardo)/ITALY",
+"product": "Clenil",
+"status": "candidate"
+},
+{
+"id": "bsh-misc-012",
+"pack": "200 metered dose (10 ml)",
+"manufacturer": "Boehringer Ingelheim Pharma Gmbh & Co. KG",
+"product": "Atrovent Comp HFA 20mcg/50mcg",
+"status": "candidate"
+}
+]
