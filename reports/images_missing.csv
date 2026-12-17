@@ -7,6 +7,9 @@ bsh-tab-003,Acyclovir 400 mg,Medicines/Acyclovir/Acyclovir_400mg_Tablets.webp
 bsh-misc-001,Acyclovir cream,Medicines/Acyclovir/Acyclovir_Std_Cream.webp
 bsh-inj-002,Adenosine 3 mg/mL,Medicines/Adenosine/Adenosine_3mg_Injection.webp
 bsh-inj-003,Adrenaline 1 mg,Medicines/Adrenaline/Adrenaline_1mg_Injection.webp
+aerius-0_5mg-ml-syr,Aerius,Medicines/Aerius/Aerius_0.5mg-mL_Syrup.webp
+aerius-5mg-tab,Aerius,Medicines/Aerius/Aerius_5mg_Tablets.webp
+afrin-0_05pct-nas,Afrin,Medicines/Afrin/Afrin_0.05pct_Spray.webp
 bsh-tab-004,Alfacalcidol 0.25 mcg,Medicines/Alfacalcidol/Alfacalcidol_0.25mcg_Capsules.webp
 bsh-tab-005,Alfacalcidol 1 mcg,Medicines/Alfacalcidol/Alfacalcidol_1mcg_Capsules.webp
 bsh-tab-006,Allopurinol 100 mg,Medicines/Allopurinol/Allopurinol_100mg_Tablets.webp
@@ -36,7 +39,10 @@ bsh-inj-014,Atracurium 50 mg,Medicines/Atracurium/Atracurium_50mg_Injection.webp
 bsh-inj-015,Atropine sulfate 1 mg,Medicines/Atropine/Atropine_1mg_Injection.webp
 bsh-tab-020,Azathioprine 50 mg,Medicines/Azathioprine/Azathioprine_50mg_Tablets.webp
 bsh-tab-021,Azithromycin 250 mg,Medicines/Azithromycin/Azithromycin_250mg_Tablets.webp
+bactroban-2pct-top,Bactroban,Medicines/Bactroban/Bactroban_2pct_Ointment.webp
+benadryl-12_5mg-5ml-syr,Benadryl,Medicines/Benadryl/Benadryl_12.5mg-5mL_Syrup.webp
 bsh-inj-093,Benzylpenicillin (Penicillin G),Medicines/Benzylpenicillin/Benzylpenicillin_Std_Injection.webp
+bepanthen-5pct-top,Bepanthen,Medicines/Bepanthen/Bepanthen_5pct_Ointment.webp
 bsh-tab-022,Betahistine 16 mg,Medicines/Betahistine/Betahistine_16mg_Tablets.webp
 bsh-misc-002,Betamethasone cream,Medicines/Betamethasone/Betamethasone_Std_Cream.webp
 bsh-tab-023,Bisacodyl 5 mg,Medicines/Bisacodyl/Bisacodyl_5mg_Tablets.webp
@@ -46,6 +52,8 @@ bsh-inj-016,Bleomycin,Medicines/Bleomycin/Bleomycin_Std_Injection.webp
 bsh-tab-026,Calcium carbonate 500 mg,Medicines/Calcium-carbonate/Calcium-carbonate_500mg_Tablets.webp
 bsh-inj-017,Calcium gluconate 10%,Medicines/Calcium-gluconate/Calcium-gluconate_10pct_Injection.webp
 bsh-tab-027,Candesartan 16 mg,Medicines/Candesartan/Candesartan_16mg_Tablets.webp
+canesten-1pct-top,Canesten,Medicines/Canesten/Canesten_1pct_Cream.webp
+canesten-500mg-top,Canesten,Medicines/Canesten/Canesten_500mg_Tablets.webp
 bsh-tab-028,Captopril 50 mg,Medicines/Captopril/Captopril_50mg_Tablets.webp
 bsh-tab-029,Carbamazepine 200 mg,Medicines/Carbamazepine/Carbamazepine_200mg_Tablets.webp
 bsh-tab-030,Carbamazepine 400 mg,Medicines/Carbamazepine/Carbamazepine_400mg_Tablets.webp
@@ -62,6 +70,8 @@ bsh-inj-021,Ceftriaxone 1 g,Medicines/Ceftriaxone/Ceftriaxone_1g_Injection.webp
 bsh-inj-022,Cefuroxime sodium 1.5 g,Medicines/Cefuroxime/Cefuroxime_1.5g_Injection.webp
 bsh-tab-035,Cefuroxime 500 mg,Medicines/Cefuroxime/Cefuroxime_500mg_Tablets.webp
 bsh-inj-023,Cefuroxime sodium 750 mg,Medicines/Cefuroxime/Cefuroxime_750mg_Injection.webp
+celebrex-100mg-cap,Celebrex,Medicines/Celebrex/Celebrex_100mg_Capsules.webp
+celebrex-200mg-cap,Celebrex,Medicines/Celebrex/Celebrex_200mg_Capsules.webp
 bsh-tab-036,Chlordiazepoxide 5 mg / Clidinium 2.5 mg,Medicines/Chlordiazepoxide-Clidinium/Chlordiazepoxide-Clidinium_5mg-2.5mg_Capsules.webp
 bsh-tab-037,Chlorpheniramine 4 mg,Medicines/Chlorpheniramine/Chlorpheniramine_4mg_Tablets.webp
 bsh-inj-024,Chlorpheniramine,Medicines/Chlorpheniramine/Chlorpheniramine_Std_Injection.webp
@@ -74,7 +84,10 @@ bsh-tab-168,Cinacalcet,Medicines/Cinacalcet/Cinacalcet_Std_Tablets.webp
 bsh-tab-041,Cinnarizine 75 mg,Medicines/Cinnarizine/Cinnarizine_75mg_Capsules.webp
 bsh-tab-042,Ciprofloxacin 250 mg,Medicines/Ciprofloxacin/Ciprofloxacin_250mg_Tablets.webp
 bsh-tab-043,Ciprofloxacin 500 mg,Medicines/Ciprofloxacin/Ciprofloxacin_500mg_Tablets.webp
+circadin-2mg-tab,Circadin,Medicines/Circadin/Circadin_2mg_Tablets.webp
 bsh-tab-044,Clarithromycin 500 mg,Medicines/Clarithromycin/Clarithromycin_500mg_Tablets.webp
+claritin-10mg-tab,Claritin,Medicines/Claritin/Claritin_10mg_Tablets.webp
+claritin-5mg-5ml-syr,Claritin,Medicines/Claritin/Claritin_5mg-5mL_Syrup.webp
 bsh-tab-045,Clindamycin 150 mg,Medicines/Clindamycin/Clindamycin_150mg_Capsules.webp
 bsh-tab-046,Clonazepam,Medicines/Clonazepam/Clonazepam_Std_Tablets.webp
 bsh-tab-047,Clopidogrel,Medicines/Clopidogrel/Clopidogrel_Std_Tablets.webp
@@ -84,8 +97,18 @@ bsh-inj-027,Colistimethate 1 million IU,Medicines/Colistimethate-sodium/Colistim
 bsh-inj-028,Colistimethate 2 million IU,Medicines/Colistimethate-sodium/Colistimethate-sodium_2millionIU_Injection.webp
 bsh-misc-027,Salbutamol / Ipratropium nebules (Combivent),Medicines/Combivent/Combivent_Std_Nebules.webp
 bsh-misc-010,Heparin / Allium cepa / Allantoin gel (Contractubex),Medicines/Contractubex/Contractubex_Std_Gel.webp
+controloc-20mg-tab,Controloc,Medicines/Controloc/Controloc_20mg_Tablets.webp
+controloc-40mg-tab,Controloc,Medicines/Controloc/Controloc_40mg_Tablets.webp
+controloc-40mg-inj,Controloc,Medicines/Controloc/Controloc_40mg_Vial.webp
+corsodyl-0_2pct-top,Corsodyl,Medicines/Corsodyl/Corsodyl_0.2pct_Other.webp
+cozaar-100mg-tab,Cozaar,Medicines/Cozaar/Cozaar_100mg_Tablets.webp
+cozaar-50mg-tab,Cozaar,Medicines/Cozaar/Cozaar_50mg_Tablets.webp
 bsh-tab-040,Creon (Pancrelipase),Medicines/Creon/Creon_Std_Capsules.webp
 bsh-inj-114,Isavuconazole (Cresemba),Medicines/Cresemba/Cresemba_Std_Injection.webp
+crestor-10mg-tab,Crestor,Medicines/Crestor/Crestor_10mg_Tablets.webp
+crestor-20mg-tab,Crestor,Medicines/Crestor/Crestor_20mg_Tablets.webp
+crestor-40mg-tab,Crestor,Medicines/Crestor/Crestor_40mg_Tablets.webp
+crestor-5mg-tab,Crestor,Medicines/Crestor/Crestor_5mg_Tablets.webp
 bsh-tab-053,Dabigatran 110 mg,Medicines/Dabigatran/Dabigatran_110mg_Capsules.webp
 bsh-tab-054,Dabigatran 150 mg,Medicines/Dabigatran/Dabigatran_150mg_Capsules.webp
 bsh-tab-052,Dabigatran 75 mg,Medicines/Dabigatran/Dabigatran_75mg_Capsules.webp
@@ -117,6 +140,7 @@ bsh-tab-056,Domperidone,Medicines/Domperidone/Domperidone_Std_Tablets.webp
 bsh-inj-038,Dopamine,Medicines/Dopamine/Dopamine_Std_Injection.webp
 bsh-tab-063,Doxazosin,Medicines/Doxazosin/Doxazosin_Std_Tablets.webp
 bsh-tab-058,Doxycycline,Medicines/Doxycycline/Doxycycline_Std_Capsules.webp
+dramamine-50mg-tab,Dramamine,Medicines/Dramamine/Dramamine_50mg_Tablets.webp
 bsh-tab-065,Enalapril 10 mg,Medicines/Enalapril/Enalapril_10mg_Tablets.webp
 bsh-tab-066,Enalapril 20 mg,Medicines/Enalapril/Enalapril_20mg_Tablets.webp
 bsh-tab-064,Enalapril 5 mg,Medicines/Enalapril/Enalapril_5mg_Tablets.webp
@@ -135,11 +159,14 @@ bsh-tab-072,Ferrous gluconate 300 mg,Medicines/Ferrous-gluconate/Ferrous-glucona
 bsh-inj-047,Filgrastim 0.3 mg (30 MU),Medicines/Filgrastim/Filgrastim_0.3mg-30MU_Injection.webp
 bsh-tab-073,Fluconazole 150 mg,Medicines/Fluconazole/Fluconazole_150mg_Capsules.webp
 bsh-inj-048,Fluconazole 200 mg,Medicines/Fluconazole/Fluconazole_200mg_Injection.webp
+fluimucil-200mg-sach,Fluimucil,Medicines/Fluimucil/Fluimucil_200mg_Sachets.webp
+fluimucil-600mg-tab,Fluimucil,Medicines/Fluimucil/Fluimucil_600mg_Tablets.webp
 bsh-inj-049,Flumazenil,Medicines/Flumazenil/Flumazenil_Std_Injection.webp
 bsh-tab-068,Fluvastatin 80 mg,Medicines/Fluvastatin/Fluvastatin_80mg_Tablets.webp
 bsh-tab-163,Fluvir (Oseltamivir),Medicines/Fluvir/Fluvir_Std_Capsules.webp
 bsh-tab-074,Folic acid 5 mg,Medicines/Folic-acid/Folic-acid_5mg_Tablets.webp
 bsh-tab-075,Foracort (Budesonide / Formoterol inhalation capsules),Medicines/Foracort/Foracort_Std_InhalationCapsules.webp
+forlax-10g-sach,Forlax,Medicines/Forlax/Forlax_10g_Syrup.webp
 bsh-misc-006,Formoterol 12 mcg inhalation capsules,Medicines/Formoterol/Formoterol_12mcg_InhalationCapsules.webp
 bsh-inj-050,Furosemide 20 mg,Medicines/Furosemide/Furosemide_20mg_Injection.webp
 bsh-tab-076,Furosemide 40 mg,Medicines/Furosemide/Furosemide_40mg_Tablets.webp
@@ -147,6 +174,8 @@ bsh-misc-008,Fusidic acid cream,Medicines/Fusidic-acid/Fusidic-acid_Std_Cream.we
 bsh-misc-017,Fucidin gel (Fusidic acid),Medicines/Fusidic-acid/Fusidic-acid_Std_Gel.webp
 bsh-tab-078,Gabapentin 300 mg,Medicines/Gabapentin/Gabapentin_300mg_Capsules.webp
 bsh-tab-079,Gabapentin 400 mg,Medicines/Gabapentin/Gabapentin_400mg_Capsules.webp
+gaviscon-250-133_5-80mg-tab,Gaviscon,Medicines/Gaviscon/Gaviscon_250-133.5-80mg_Tablets.webp
+gaviscon-500-267-160mgper10ml-syr,Gaviscon,Medicines/Gaviscon/Gaviscon_500-267-160mgper10mL_Suspension.webp
 bsh-inj-051,Gentamicin 80 mg,Medicines/Gentamicin/Gentamicin_80mg_Injection.webp
 bsh-tab-077,Glibenclamide,Medicines/Glibenclamide/Glibenclamide_Std_Tablets.webp
 bsh-tab-080,Gliclazide 60 mg MR,Medicines/Gliclazide/Gliclazide_60mg-MR_Tablets.webp
@@ -170,6 +199,7 @@ bsh-inj-059,Hyoscine butylbromide 20 mg,Medicines/Hyoscine-butylbromide/Hyoscine
 bsh-tab-087,Ibuprofen 400 mg,Medicines/Ibuprofen/Ibuprofen_400mg_Tablets.webp
 imdur-60mg-tab,Imdur,Medicines/Imdur/Imdur_60mg_Tablets.webp
 bsh-inj-025,Imipenem / Cilastatin,Medicines/Imipenem-Cilastatin/Imipenem-Cilastatin_Std_Injection.webp
+imodium-2mg-cap,Imodium,Medicines/Imodium/Imodium_2mg_Capsules.webp
 bsh-tab-088,Indapamide 1.5 mg SR,Medicines/Indapamide/Indapamide_1.5mg-SR_Tablets.webp
 bsh-tab-090,Indomethacin 25 mg,Medicines/Indomethacin/Indomethacin_25mg_Capsules.webp
 bsh-misc-013,Indomethacin suppository,Medicines/Indomethacin/Indomethacin_Std_Suppositories.webp
@@ -178,10 +208,18 @@ bsh-tab-091,Isosorbide dinitrate 5 mg,Medicines/Isosorbide-dinitrate/Isosorbide-
 bsh-tab-092,Isosorbide 20 mg,Medicines/Isosorbide-mononitrate/Isosorbide-mononitrate_20mg_Tablets.webp
 bsh-tab-093,Isosorbide 40 mg,Medicines/Isosorbide-mononitrate/Isosorbide-mononitrate_40mg_Tablets.webp
 bsh-tab-094,Ivabradine 5 mg,Medicines/Ivabradine/Ivabradine_5mg_Tablets.webp
+januvia-100mg-tab,Januvia,Medicines/Januvia/Januvia_100mg_Tablets.webp
+januvia-50mg-tab,Januvia,Medicines/Januvia/Januvia_50mg_Tablets.webp
+keflex-125mg-5ml-syr,Keflex,Medicines/Keflex/Keflex_125mg-5mL_Suspension.webp
+keflex-250mg-5ml-syr,Keflex,Medicines/Keflex/Keflex_250mg-5mL_Suspension.webp
+keflex-250mg-cap,Keflex,Medicines/Keflex/Keflex_250mg_Capsules.webp
+keflex-500mg-cap,Keflex,Medicines/Keflex/Keflex_500mg_Capsules.webp
 bsh-inj-108,Ketamine,Medicines/Ketamine/Ketamine_Std_Injection.webp
 bsh-inj-071,L-ornithine L-aspartate,Medicines/L-ornithine-L-aspartate/L-ornithine-L-aspartate_Std_Injection.webp
 bsh-inj-066,Labetalol 10 mg,Medicines/Labetalol/Labetalol_10mg_Injection.webp
 bsh-misc-014,Lactulose,Medicines/Lactulose/Lactulose_Std_Oral.webp
+lamisil-1pct-top,Lamisil,Medicines/Lamisil/Lamisil_1pct_Cream.webp
+lamisil-250mg-tab,Lamisil,Medicines/Lamisil/Lamisil_250mg_Tablets.webp
 bsh-tab-095,Lamivudine 100 mg,Medicines/Lamivudine/Lamivudine_100mg_Tablets.webp
 bsh-tab-098,Lamotrigine 100 mg,Medicines/Lamotrigine/Lamotrigine_100mg_Tablets.webp
 bsh-tab-097,Lamotrigine 50 mg,Medicines/Lamotrigine/Lamotrigine_50mg_Tablets.webp
@@ -201,6 +239,8 @@ bsh-misc-015,Lidocaine gel,Medicines/Lidocaine/Lidocaine_Std_Gel.webp
 bsh-misc-016,Lidocaine spray,Medicines/Lidocaine/Lidocaine_Std_Spray.webp
 bsh-tab-104,Linagliptin,Medicines/Linagliptin/Linagliptin_Std_Tablets.webp
 bsh-inj-067,Linezolid,Medicines/Linezolid/Linezolid_Std_Injection.webp
+maalox-225-200mgper5ml-syr,Maalox,Medicines/Maalox/Maalox_225-200mgper5mL_Suspension.webp
+maalox-400-400mg-tab,Maalox,Medicines/Maalox/Maalox_400-400mg_Tablets.webp
 bsh-inj-072,Magnesium sulfate,Medicines/Magnesium-sulfate/Magnesium-sulfate_Std_Injection.webp
 bsh-inj-073,Mannitol 20%,Medicines/Mannitol-20/Mannitol-20_20pct_IVFluid.webp
 maxipime-2g-inj,Maxipime,Medicines/Maxipime/Maxipime_2g_Injection.webp
@@ -226,10 +266,20 @@ bsh-misc-020,Miconazole cream,Medicines/Miconazole/Miconazole_Std_Cream.webp
 bsh-misc-021,Miconazole oral gel,Medicines/Miconazole/Miconazole_Std_OralGel.webp
 bsh-inj-080,Midazolam,Medicines/Midazolam/Midazolam_Std_Injection.webp
 bsh-inj-062,Insulin isophane / regular 70/30 (Mixtard),Medicines/Mixtard/Mixtard_Std_Injection.webp
+movicol-13_7g-sach,Movicol,Medicines/Movicol/Movicol_13.7g_Syrup.webp
 bsh-tab-115,Moxonidine 0.4 mg,Medicines/Moxonidine/Moxonidine_0.4mg_Tablets.webp
+mucosolvan-15mg-5ml-syr,Mucosolvan,Medicines/Mucosolvan/Mucosolvan_15mg-5mL_Syrup.webp
+mucosolvan-30mg-5ml-syr,Mucosolvan,Medicines/Mucosolvan/Mucosolvan_30mg-5mL_Syrup.webp
+mucosolvan-30mg-tab,Mucosolvan,Medicines/Mucosolvan/Mucosolvan_30mg_Tablets.webp
 bsh-tab-116,Mycophenolate mofetil 500 mg,Medicines/Mycophenolate-mofetil/Mycophenolate-mofetil_500mg_Tablets.webp
 bsh-tab-117,Mycophenolic acid 360 mg,Medicines/Mycophenolic-acid/Mycophenolic-acid_360mg_Tablets.webp
+mycostatin-100000units-ml-syr,Mycostatin,Medicines/Mycostatin/Mycostatin_100000units-mL_Suspension.webp
+naprosyn-250mg-tab,Naprosyn,Medicines/Naprosyn/Naprosyn_250mg_Tablets.webp
+naprosyn-500mg-tab,Naprosyn,Medicines/Naprosyn/Naprosyn_500mg_Tablets.webp
 bsh-tab-119,Nebivolol 5 mg,Medicines/Nebivolol/Nebivolol_5mg_Tablets.webp
+nicorette-15mg-16h-top,Nicorette,Medicines/Nicorette/Nicorette_15mg-16h_Other.webp
+nicorette-2mg-tab,Nicorette,Medicines/Nicorette/Nicorette_2mg_Other.webp
+nicorette-4mg-tab,Nicorette,Medicines/Nicorette/Nicorette_4mg_Other.webp
 bsh-tab-118,Nifedipine 20 mg,Medicines/Nifedipine/Nifedipine_20mg_Tablets.webp
 bsh-tab-171,Nimodipine 30 mg,Medicines/Nimodipine/Nimodipine_30mg_Tablets.webp
 bsh-misc-022,Nitrofurazone ointment,Medicines/Nitrofurazone/Nitrofurazone_Std_Ointment.webp
@@ -238,10 +288,14 @@ bsh-inj-083,Norepinephrine,Medicines/Norepinephrine/Norepinephrine_Std_Injection
 bsh-inj-064,Biphasic insulin aspart 30 (NovoMix),Medicines/NovoMix/NovoMix_Std_Injection.webp
 bsh-inj-060,Insulin aspart (NovoRapid),Medicines/NovoRapid/NovoRapid_Std_Injection.webp
 bsh-inj-085,Octreotide,Medicines/Octreotide/Octreotide_Std_Injection.webp
+omacor-1g-cap,Omacor,Medicines/Omacor/Omacor_1g_Capsules.webp
 bsh-tab-123,Omeprazole 20 mg,Medicines/Omeprazole/Omeprazole_20mg_Capsules.webp
 bsh-inj-086,Omeprazole 40 mg,Medicines/Omeprazole/Omeprazole_40mg_Injection.webp
 bsh-inj-087,Ondansetron 8 mg,Medicines/Ondansetron/Ondansetron_8mg_Injection.webp
 bsh-tab-124,Orphenadrine 35 mg / Paracetamol 450 mg,Medicines/Orphenadrine-Paracetamol/Orphenadrine-Paracetamol_35mg-450mg_Tablets.webp
+otrivin-0_05pct-nas,Otrivin,Medicines/Otrivin/Otrivin_0.05pct_Other.webp
+otrivin-0_1pct-nas,Otrivin,Medicines/Otrivin/Otrivin_0.1pct_Spray.webp
+panoxyl-5pct-top,PanOxyl,Medicines/PanOxyl/PanOxyl_5pct_Gel.webp
 bsh-inj-088,Paracetamol 1 g,Medicines/Paracetamol/Paracetamol_1g_Injection.webp
 bsh-tab-125,Paracetamol 500 mg,Medicines/Paracetamol/Paracetamol_500mg_Tablets.webp
 bsh-tab-173,Paromomycin 250 mg,Medicines/Paromomycin/Paromomycin_250mg_Capsules.webp
@@ -249,6 +303,9 @@ bsh-tab-126,Phenytoin 100 mg,Medicines/Phenytoin/Phenytoin_100mg_Capsules.webp
 bsh-inj-089,Phenytoin 100,Medicines/Phenytoin/Phenytoin_Std_Injection.webp
 bsh-inj-090,Phytonadione (Vitamin K1),Medicines/Phytonadione/Phytonadione_Std_Injection.webp
 bsh-inj-091,Piperacillin / Tazobactam 4.5 g,Medicines/Piperacillin-Tazobactam/Piperacillin-Tazobactam_4.5g_Injection.webp
+ponstan-250mg-cap,Ponstan,Medicines/Ponstan/Ponstan_250mg_Capsules.webp
+ponstan-500mg-tab,Ponstan,Medicines/Ponstan/Ponstan_500mg_Tablets.webp
+ponstan-50mg-5ml-syr,Ponstan,Medicines/Ponstan/Ponstan_50mg-5mL_Suspension.webp
 bsh-inj-092,Potassium chloride 10%,Medicines/Potassium-chloride/Potassium-chloride_10pct_Injection.webp
 bsh-tab-127,Prednisolone 5 mg,Medicines/Prednisolone/Prednisolone_5mg_Tablets.webp
 bsh-misc-023,Procto suppositories (Procto-Glyvenol),Medicines/Procto-Glyvenol/Procto-Glyvenol_Std_Suppositories.webp
@@ -261,14 +318,20 @@ bsh-inj-084,Remdesivir,Medicines/Remdesivir/Remdesivir_Std_Injection.webp
 bsh-tab-121,RHZE (Rifampicin / Isoniazid / Pyrazinamide / Ethambutol),Medicines/Rifampicin-Isoniazid-Pyrazinamide-Ethambutol/Rifampicin-Isoniazid-Pyrazinamide-Ethambutol_Std_Tablets.webp
 bsh-tab-122,Rifampicin,Medicines/Rifampicin/Rifampicin_Std_Capsules.webp
 bsh-misc-042,Ringer's lactate,Medicines/Ringers-lactate/Ringers-lactate_Std_IVFluid.webp
+robitussin-100mg-5ml-syr,Robitussin,Medicines/Robitussin/Robitussin_100mg-5mL_Syrup.webp
 bsh-tab-135,Sacubitril 24.3 mg / Valsartan 25.7 mg,Medicines/Sacubitril-Valsartan/Sacubitril-Valsartan_24.3mg-25.7mg_Tablets.webp
 bsh-tab-136,Sacubitril 48.6 mg / Valsartan 51.4 mg,Medicines/Sacubitril-Valsartan/Sacubitril-Valsartan_48.6mg-51.4mg_Tablets.webp
 bsh-misc-025,Salbutamol inhaler,Medicines/Salbutamol/Salbutamol_Std_Inhaler.webp
 bsh-misc-026,Salbutamol nebuliser solution,Medicines/Salbutamol/Salbutamol_Std_Nebules.webp
 bsh-tab-134,Saroten (Amitriptyline),Medicines/Saroten/Saroten_Std_Tablets.webp
+senokot-7_5mg-tab,Senokot,Medicines/Senokot/Senokot_7.5mg_Tablets.webp
 bsh-misc-028,Salmeterol / Fluticasone 50/250 (Seretide Diskus),Medicines/Seretide/Seretide_Std_Other.webp
 bsh-misc-029,Silver sulfadiazine cream,Medicines/Silver-sulfadiazine/Silver-sulfadiazine_Std_Cream.webp
 bsh-tab-140,Simethicone,Medicines/Simethicone/Simethicone_Std_Tablets.webp
+singulair-10mg-tab,Singulair,Medicines/Singulair/Singulair_10mg_Tablets.webp
+singulair-4mg-sach,Singulair,Medicines/Singulair/Singulair_4mg_Sachets.webp
+singulair-4mg-tab,Singulair,Medicines/Singulair/Singulair_4mg_Tablets.webp
+singulair-5mg-tab,Singulair,Medicines/Singulair/Singulair_5mg_Tablets.webp
 bsh-tab-166,Sirolimus,Medicines/Sirolimus/Sirolimus_Std_Tablets.webp
 bsh-inj-095,Sodium bicarbonate,Medicines/Sodium-bicarbonate/Sodium-bicarbonate_Std_Injection.webp
 bsh-tab-141,Sodium bicarbonate,Medicines/Sodium-bicarbonate/Sodium-bicarbonate_Std_Tablets.webp
@@ -283,14 +346,19 @@ bsh-tab-139,Spironolactone 50 mg,Medicines/Spironolactone/Spironolactone_50mg_Ta
 bsh-misc-043,Sterile water 10 mL,Medicines/Sterile-water-for-injection/Sterile-water-for-injection_10mL_IVFluid.webp
 bsh-misc-039,Sterile (distilled) water 500 mL,Medicines/Sterile-water-for-injection/Sterile-water-for-injection_500mL_IVFluid.webp
 bsh-misc-040,Sterile water 5 mL,Medicines/Sterile-water-for-injection/Sterile-water-for-injection_5mL_IVFluid.webp
+sudafed-60mg-tab,Sudafed,Medicines/Sudafed/Sudafed_60mg_Tablets.webp
 bsh-tab-142,Sulfamethoxazole 400 mg / Trimethoprim 80 mg,Medicines/Sulfamethoxazole-Trimethoprim/Sulfamethoxazole-Trimethoprim_400mg-80mg_Tablets.webp
 bsh-tab-143,Sulfasalazine 500 mg,Medicines/Sulfasalazine/Sulfasalazine_500mg_Tablets.webp
+suprax-100mg-5ml-syr,Suprax,Medicines/Suprax/Suprax_100mg-5mL_Suspension.webp
+suprax-200mg-cap,Suprax,Medicines/Suprax/Suprax_200mg_Capsules.webp
 bsh-misc-007,Budesonide / Formoterol 160/4.5 (Symbicort),Medicines/Symbicort/Symbicort_Std_Other.webp
 bsh-tab-144,Tacrolimus 1 mg,Medicines/Tacrolimus/Tacrolimus_1mg_Capsules.webp
 bsh-tab-145,Tacrolimus 3 mg,Medicines/Tacrolimus/Tacrolimus_3mg_Capsules.webp
 bsh-tab-146,Tamiflu (Oseltamivir),Medicines/Tamiflu/Tamiflu_Std_Capsules.webp
 bsh-tab-147,Tamsulosin 0.4 mg,Medicines/Tamsulosin/Tamsulosin_0.4mg_Capsules.webp
 bsh-inj-097,Teicoplanin 200 mg,Medicines/Teicoplanin/Teicoplanin_200mg_Injection.webp
+telfast-120mg-tab,Telfast,Medicines/Telfast/Telfast_120mg_Tablets.webp
+telfast-180mg-tab,Telfast,Medicines/Telfast/Telfast_180mg_Tablets.webp
 bsh-tab-167,Tenofovir alafenamide 25 mg,Medicines/Tenofovir-alafenamide/Tenofovir-alafenamide_25mg_Tablets.webp
 bsh-tab-148,Theophylline 300 mg,Medicines/Theophylline/Theophylline_300mg_Tablets.webp
 bsh-tab-149,Ticagrelor 90 mg,Medicines/Ticagrelor/Ticagrelor_90mg_Tablets.webp
@@ -313,11 +381,21 @@ bsh-tab-154,Valsartan 160 mg,Medicines/Valsartan/Valsartan_160mg_Tablets.webp
 bsh-inj-100,Vancomycin 500 mg,Medicines/Vancomycin/Vancomycin_500mg_Injection.webp
 bsh-tab-157,Verapamil 240 mg,Medicines/Verapamil/Verapamil_240mg_Tablets.webp
 bsh-tab-156,Verapamil 80 mg,Medicines/Verapamil/Verapamil_80mg_Tablets.webp
+vermox-100mg-5ml-syr,Vermox,Medicines/Vermox/Vermox_100mg-5mL_Suspension.webp
+vermox-100mg-tab,Vermox,Medicines/Vermox/Vermox_100mg_Tablets.webp
+vermox-500mg-tab,Vermox,Medicines/Vermox/Vermox_500mg_Tablets.webp
 bsh-tab-158,Vildagliptin 50 mg,Medicines/Vildagliptin/Vildagliptin_50mg_Tablets.webp
 bsh-inj-101,Vitamin B complex,Medicines/Vitamin-B-complex/Vitamin-B-complex_Std_Injection.webp
 bsh-tab-159,Vitamin B complex,Medicines/Vitamin-B-complex/Vitamin-B-complex_Std_Tablets.webp
 bsh-inj-102,Vitamin B12,Medicines/Vitamin-B12/Vitamin-B12_Std_Injection.webp
 bsh-tab-160,Voriconazole,Medicines/Voriconazole/Voriconazole_Std_Tablets.webp
 bsh-tab-161,Warfarin 5 mg,Medicines/Warfarin/Warfarin_5mg_Tablets.webp
+xyzal-0_5mg-ml-syr,Xyzal,Medicines/Xyzal/Xyzal_0.5mg-mL_Syrup.webp
+xyzal-5mg-tab,Xyzal,Medicines/Xyzal/Xyzal_5mg_Tablets.webp
 bsh-inj-113,Ceftazidime / Avibactam (Zavicefta),Medicines/Zavicefta/Zavicefta_Std_Injection.webp
+zentel-200mg-5ml-syr,Zentel,Medicines/Zentel/Zentel_200mg-5mL_Suspension.webp
+zentel-400mg-tab,Zentel,Medicines/Zentel/Zentel_400mg_Tablets.webp
 bsh-tab-162,Zinc,Medicines/Zinc/Zinc_Std_Tablets.webp
+zyrtec-10mg-ml-syr,Zyrtec,Medicines/Zyrtec/Zyrtec_10mg-mL_Oral.webp
+zyrtec-10mg-tab,Zyrtec,Medicines/Zyrtec/Zyrtec_10mg_Tablets.webp
+zyrtec-5mg-5ml-syr,Zyrtec,Medicines/Zyrtec/Zyrtec_5mg-5mL_Syrup.webp

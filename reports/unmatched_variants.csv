@@ -350,6 +350,84 @@ haes-steril-10pct-inj,HAES-steril,10%,Solution for infusion
 aminoven-10pct-inj,Aminoven,10%,Solution for infusion
 omnic-0_4mg-cap,Omnic,0.4 mg,Modified-release capsules
 mestinon-60mg-tab,Mestinon,60 mg,Tablets
+suprax-200mg-cap,Suprax,200 mg,Capsules
+suprax-100mg-5ml-syr,Suprax,100 mg/5 mL,Powder for oral suspension
+keflex-250mg-cap,Keflex,250 mg,Capsules
+keflex-500mg-cap,Keflex,500 mg,Capsules
+keflex-125mg-5ml-syr,Keflex,125 mg/5 mL,Powder for oral suspension
+keflex-250mg-5ml-syr,Keflex,250 mg/5 mL,Powder for oral suspension
+mycostatin-100000units-ml-syr,Mycostatin,"100,000 units/mL",Oral suspension
+zyrtec-10mg-tab,Zyrtec,10 mg,Film-coated tablets
+zyrtec-5mg-5ml-syr,Zyrtec,5 mg/5 mL,Oral solution
+zyrtec-10mg-ml-syr,Zyrtec,10 mg/mL,Oral drops
+xyzal-5mg-tab,Xyzal,5 mg,Film-coated tablets
+xyzal-0_5mg-ml-syr,Xyzal,0.5 mg/mL,Oral solution
+claritin-10mg-tab,Claritin,10 mg,Tablets
+claritin-5mg-5ml-syr,Claritin,5 mg/5 mL,Syrup
+aerius-5mg-tab,Aerius,5 mg,Film-coated tablets
+aerius-0_5mg-ml-syr,Aerius,0.5 mg/mL,Oral solution
+telfast-120mg-tab,Telfast,120 mg,Film-coated tablets
+telfast-180mg-tab,Telfast,180 mg,Film-coated tablets
+benadryl-12_5mg-5ml-syr,Benadryl,12.5 mg/5 mL,Syrup
+singulair-10mg-tab,Singulair,10 mg,Film-coated tablets
+singulair-5mg-tab,Singulair,5 mg,Chewable tablets
+singulair-4mg-tab,Singulair,4 mg,Chewable tablets
+singulair-4mg-sach,Singulair,4 mg,Oral granules (sachet)
+sudafed-60mg-tab,Sudafed,60 mg,Tablets
+otrivin-0_1pct-nas,Otrivin,0.1%,Nasal spray
+otrivin-0_05pct-nas,Otrivin,0.05%,Nasal drops (children)
+afrin-0_05pct-nas,Afrin,0.05%,Nasal spray
+robitussin-100mg-5ml-syr,Robitussin,100 mg/5 mL,Syrup
+mucosolvan-30mg-tab,Mucosolvan,30 mg,Tablets
+mucosolvan-15mg-5ml-syr,Mucosolvan,15 mg/5 mL,Syrup
+mucosolvan-30mg-5ml-syr,Mucosolvan,30 mg/5 mL,Syrup
+fluimucil-200mg-sach,Fluimucil,200 mg,Granules (sachet)
+fluimucil-600mg-tab,Fluimucil,600 mg,Effervescent tablets
+imodium-2mg-cap,Imodium,2 mg,Capsules
+maalox-225-200mgper5ml-syr,Maalox,225/200 mg per 5 mL,Oral suspension
+maalox-400-400mg-tab,Maalox,400/400 mg,Chewable tablets
+gaviscon-500-267-160mgper10ml-syr,Gaviscon,500/267/160 mg per 10 mL,Oral suspension
+gaviscon-250-133_5-80mg-tab,Gaviscon,250/133.5/80 mg,Chewable tablets
+controloc-20mg-tab,Controloc,20 mg,Gastro-resistant tablets
+controloc-40mg-tab,Controloc,40 mg,Gastro-resistant tablets
+controloc-40mg-inj,Controloc,40 mg,Powder for solution for injection (vial)
+senokot-7_5mg-tab,Senokot,7.5 mg,Tablets
+forlax-10g-sach,Forlax,10 g,Powder for oral solution (sachet)
+movicol-13_7g-sach,Movicol,13.7 g,Powder for oral solution (sachet)
+dramamine-50mg-tab,Dramamine,50 mg,Tablets
+vermox-100mg-tab,Vermox,100 mg,Chewable tablets
+vermox-500mg-tab,Vermox,500 mg,Chewable tablets
+vermox-100mg-5ml-syr,Vermox,100 mg/5 mL,Oral suspension
+zentel-400mg-tab,Zentel,400 mg,Chewable tablets
+zentel-200mg-5ml-syr,Zentel,200 mg/5 mL,Oral suspension
+naprosyn-250mg-tab,Naprosyn,250 mg,Tablets
+naprosyn-500mg-tab,Naprosyn,500 mg,Tablets
+ponstan-250mg-cap,Ponstan,250 mg,Capsules
+ponstan-500mg-tab,Ponstan,500 mg,Film-coated tablets
+ponstan-50mg-5ml-syr,Ponstan,50 mg/5 mL,Oral suspension
+celebrex-100mg-cap,Celebrex,100 mg,Capsules
+celebrex-200mg-cap,Celebrex,200 mg,Capsules
+canesten-1pct-top,Canesten,1%,Cream
+canesten-500mg-top,Canesten,500 mg,Vaginal tablet
+lamisil-1pct-top,Lamisil,1%,Cream
+lamisil-250mg-tab,Lamisil,250 mg,Tablets
+panoxyl-5pct-top,PanOxyl,5%,Gel
+bepanthen-5pct-top,Bepanthen,5%,Ointment
+bactroban-2pct-top,Bactroban,2%,Ointment
+corsodyl-0_2pct-top,Corsodyl,0.2%,Mouthwash
+nicorette-2mg-tab,Nicorette,2 mg,Medicated chewing gum
+nicorette-4mg-tab,Nicorette,4 mg,Medicated chewing gum
+nicorette-15mg-16h-top,Nicorette,15 mg/16 h,Transdermal patch
+circadin-2mg-tab,Circadin,2 mg,Prolonged-release tablets
+omacor-1g-cap,Omacor,1 g,Soft capsules
+crestor-5mg-tab,Crestor,5 mg,Film-coated tablets
+crestor-10mg-tab,Crestor,10 mg,Film-coated tablets
+crestor-20mg-tab,Crestor,20 mg,Film-coated tablets
+crestor-40mg-tab,Crestor,40 mg,Film-coated tablets
+cozaar-50mg-tab,Cozaar,50 mg,Film-coated tablets
+cozaar-100mg-tab,Cozaar,100 mg,Film-coated tablets
+januvia-50mg-tab,Januvia,50 mg,Film-coated tablets
+januvia-100mg-tab,Januvia,100 mg,Film-coated tablets
 jo-zyloric-100-mg-tab,Zyloric,100 mg,Tablets
 jo-zyloric-300-mg-tab,Zyloric,300 mg,Tablets
 jo-goutex-300-mg-tab,Goutex,300 mg,Tablets
@@ -411,3 +489,30 @@ jo-normal-saline-0-9-fluid,Normal Saline,0.9%,IV fluid
 jo-water-for-injection-usp-5-ml-fluid,Water for Injection USP,5 mL,IV fluid
 jo-ringer-lactate-psi-500-ml-iv-infusion-fluid,Ringer Lactate – PSI,500 mL IV infusion,IV fluid
 jo-water-for-injections-bp-demo-10-ml-fluid,Water for Injections BP – DEMO,10 mL,IV fluid
+jo-finallerg-10mg-tab,Finallerg,10 mg,Film-coated tablets
+jo-finallerg-5mg-5ml-syr,Finallerg,5 mg/5 mL,Oral solution
+jo-layal-5mg-tab,Layal,5 mg,Tablets
+jo-loradad-10mg-tab,Loradad,10 mg,Tablets
+jo-rina-5mg-tab,Rina,5 mg,Film-coated tablets
+jo-exofen-120mg-tab,Exofen,120 mg,Film-coated tablets
+jo-exofen-180mg-tab,Exofen,180 mg,Film-coated tablets
+jo-lukast-10mg-tab,Lukast,10 mg,Film-coated tablets
+jo-lukast-5mg-tab,Lukast,5 mg,Chewable tablets
+jo-lukast-4mg-tab,Lukast,4 mg,Chewable tablets
+jo-motrinex-10mg-tab,Motrinex,10 mg,Film-coated tablets
+jo-mixif-100mg-5ml-syr,Mixif,100 mg/5 mL,Powder for oral suspension
+jo-ambolar-15mg-5ml-syr,Ambolar,15 mg/5 mL,Syrup
+jo-razon-20mg-tab,Razon,20 mg,Gastro-resistant tablets
+jo-razon-40mg-tab,Razon,40 mg,Gastro-resistant tablets
+jo-pantover-40mg-tab,Pantover,40 mg,Gastro-resistant tablets
+jo-flamex-200mg-cap,Flamex,200 mg,Capsules
+jo-flamex-400mg-cap,Flamex,400 mg,Capsules
+jo-lacine-50mg-tab,Lacine,50 mg,Film-coated tablets
+jo-robust-std-tab,Robust,,Tablets
+jo-lanzotec-15mg-cap,Lanzotec,15 mg,Capsules
+jo-lanzotec-30mg-cap,Lanzotec,30 mg,Capsules
+jo-andesart-16mg-tab,Andesart,16 mg,Tablets
+jo-blopress-16mg-tab,Blopress,16 mg,Tablets
+jo-amlodar-5mg-cap,Amlodar,5 mg,Capsules
+jo-amogine-100mg-tab,Amogine,100 mg,Tablets
+jo-mycoheal-2pct-top,Mycoheal,2%,Oral gel
