@@ -11,8 +11,8 @@ pioglitazone-metformin|Pioglitazone / Metformin|بيوغليتازون / ميت�
 lasmiditan|Lasmiditan|لاسميديتان|Analgesic|cns|tab|||N02CC08|
 nefopam|Nefopam|نيفوبام|Analgesic|cns|inj|||N02BG06|
 benzoyl-peroxide-adapalene|Benzoyl Peroxide / Adapalene|بنزويل بيروكسيد / ادابلين|Anti-acne preparation|derm|top|||D10AD53|
-tadalafil|Tadalafil|تادلافيل|Urological|gu|tab|||G04BE08|
-sildenafil|Sildenafil|سيلدينافيل|Urological|gu|tab,top|||G04BE03,G04BE04|
+tadalafil|Tadalafil|تادلافيل|PDE5 inhibitor|gu|tab|rx|pde5,3a4s|G04BE08|
+sildenafil|Sildenafil|سيلدينافيل|PDE5 inhibitor|gu|tab,top|rx|pde5,3a4s|G04BE03,G04BE04|
 febuxostat|Febuxostat|فيبوكسوستات|Antigout|msk|tab|||M04AA03|
 paracetamol-caffeine|Paracetamol / Caffeine|باراسيتامول / كافيين|Analgesic|cns|tab|||N02BE01,N02BE51|
 ibuprofen-pseudoephedrine|Ibuprofen / Pseudoephedrine|ايبوبروفين / سودوافدرين|Nasal preparation|ent|tab|||R01BA52|
@@ -20,7 +20,6 @@ lauromacrogol|Lauromacrogol|لوروماكروجول.|Vasoprotective (haemorrhoi
 ispaghula-husk-tinnevelly-senna-pods-ispaghula-seeds|Ispaghula Husk / Tinnevelly Senna Pods / Ispaghula Seeds|قشر وبذور لسان الحمل / قرون السنا|Laxative|gi|sach|||A06AB06|
 aceclofenac|Aceclofenac|أسيكلوفيناك|Anti-inflammatory / antirheumatic|msk|tab|||M01AB16|
 niraparib-abiratrone|Niraparib / Abiratrone|نيراباريب / أبيراتيرون|Antineoplastic|onco|tab|||L01XK52|
-trihexphenidyl|Trihexyphenidyl|تراي هيكسي فينيديل|Antiparkinsonian|cns|tab|||N04AA01|
 trifarotene|Trifarotene|تريفاروتين|Anti-acne preparation|derm|top|||D10AD06|
 palonosetron-netupitant|Palonosetron / Netupitant|بالونوسيترون / نيتوبيتانت|Antiemetic|gi|cap|||A04AA55|
 policresulen|Policresulen|بوليكرسيون|Gynaecological anti-infective|obs|top|||G01AX03|
@@ -132,7 +131,6 @@ acalabrutinib|Acalabrutinib|اكالابروتينيب|Antineoplastic|onco|cap,t
 mavacamten|Mavacamten|مافاكامتن|Cardiac therapy|cvs|cap|||C01EB24|
 captopril-hydrochlorothiazide|Captopril / Hydrochlorothiazide|كابتوبريل / هيدروكلوروثيزايد|Renin–angiotensin system drug|cvs|tab|||C09BA01|
 carglumic-acid|Carglumic Acid|حمض كارجلوميك|Other alimentary and metabolism product|endo|tab|||A16AA05|
-chloride-chloride-hexahydrate-procaine|Cardioplegia solution (with procaine)|محلول شلّ القلب (مع بروكايين)|IV solution / blood substitute|renal|inj|||B05XA16|
 hydrochlorothiazide-bisoprolol|Hydrochlorothiazide / Bisoprolol|هيدروكلوروثيزايد / بزوبرولول|β-blocker|cvs|tab|||C07BB07|
 carmustine|Carmustine|كارموستين|Antineoplastic|onco|inj|||L01AD01|
 cefadroxil|Cefadroxil|سيفادروكسيل|Antibacterial|inf|cap,syr,tab|||J01DB05|
@@ -140,9 +138,8 @@ calamine-phenol-zinc-oxide|Calamine / Phenol / Zinc Oxide|الكلامين / ف�
 paracetamol-pseudoephedrine|Paracetamol / Pseudoephedrine|باراسيتامول / سودوافدرين|Nasal preparation|ent|tab|||N02BE51,R01BA52|
 cetrorelix|Cetrorelix|سيتروليكس|Pituitary / hypothalamic hormone|endo|inj|||H01CC02|
 abrocitinib|Abrocitinib|أبروسيتينيب|Other dermatological preparation|derm|tab|||D11AH08|
-escitalopram|Escitalopram|اسيتالوبرام|Psychoanaleptic (antidepressant, stimulant, antidementia)|cns|tab|||N06AB10|
+escitalopram|Escitalopram|اسيتالوبرام|Selective serotonin reuptake inhibitor (SSRI)|cns|tab|rx|sero,qt,bleed|N06AB10|
 cimetidine|Cimetidine|سيميتيدين|Drug for acid-related disorders|gi|syr,tab|||A02BA01|
-escitalopram-oxalate|Escitalopram|إسيتالوبرام|Psychoanaleptic (antidepressant, stimulant, antidementia)|cns|tab|||N06AB10|
 pentoxifylline|Pentoxifylline|بنتوكسيفيلين|Peripheral vasodilator|cvs|tab|||C04AD03|
 silymarin|Silymarin|سيليمارين|Medicine||other||||
 dry-extract-of-valerian-root-dry-extract-of-hop-catkins|Dry Extract Of Valerian Root / Dry Extract Of Hop Catkins|خلاصة الناردين / حشيشة الدينار|Psycholeptic (antipsychotic, anxiolytic, hypnotic)|cns|tab|||N05CP51|
@@ -212,7 +209,6 @@ parecoxib|Parecoxib|باريكوكسيب|Anti-inflammatory / antirheumatic|msk|i
 recombinant-human-epidermal-growth-factor|Recombinant Human Epidermal Growth Factor|عامل نمو البشرة المؤتلف|Wound and ulcer preparation|derm|nas|||D03AX06|
 chlorpheniramine-pseudoephedrine|Chlorpheniramine / Pseudoephedrine|كلورفينرامين / سودوافدرين|Systemic antihistamine|resp|cap|||R06AB54|
 ulipristal|Ulipristal|أسيتات الوليبرستال|Sex hormone|obs|tab|||G03AD02|
-econazole-nitrate|Econazole|إيكونازول|Gynaecological anti-infective|obs|top|||D01AC03,G01AF05|
 azilsartan|Azilsartan|أزيلسارتان ميدوكسوميل|Renin–angiotensin system drug|cvs|tab|||C09CA09|
 chlorthalidone-azilsartan|Chlorthalidone / Azilsartan|كلورثاليدون / أزيلسارتان ميدوكسوميل|Renin–angiotensin system drug|cvs|tab|||C09CA09|
 tetrahydrozoline-fluorometholone|Tetrahydrozoline / Fluorometholone|تيتراهيدروزولين / فلوروميثالون|Ophthalmological|eye|syr|||S01BB03|
@@ -285,9 +281,7 @@ hedera-helix-dry-leaf-extract|Hedera Helix Dry Leaf Extract|مسخلص أورا�
 chloride-water-for-inj-benzyl-alcohol-heparin|Chloride / Water For Inj / Benzyl Alcohol / Heparin|هيبارين (محلول للقساطر)|Antithrombotic|heme|inj|||B01AB01|
 tocopherol-nicotinate|Tocopherol Nicotinate|نيكوتينات التوكوفيرول|Vitamin|nutr|cap|||A11HA03|
 chondroitin-polysulfate|Chondroitin Polysulfate|متعدد كبريتات الكوندرويتين|Vasoprotective (haemorrhoids, varicose veins)|cvs|top|||C05BA01|
-promethazine-equivalent-to-promethazine|Promethazine|بروميثازين|Systemic antihistamine|resp|syr|||R06AD02|
-promethazine|Promethazine|بروميثازين|Systemic antihistamine|resp|inj,tab|||R06AD02|
-perindopril-tert-butylamine|Perindopril|بيريندوبريل|Renin–angiotensin system drug|cvs|other|||C09AA04|
+promethazine|Promethazine|بروميثازين|Systemic antihistamine|resp|inj,syr,tab|||R06AD02|
 tenofovir-disoproxil|Tenofovir Disoproxil|تينوفوفير ديسوبروكسيل|Antiviral|inf|tab|||J05AF07|
 chloride-purified-water-up-to-dihydrogen-l-proline-l-glycine|Chloride / Purified Water Up To / Dihydrogen / L-Proline / L-Glycine / Hyaluronic Acid Salt / Dibasic / L-Lysine Chlorhydrate / L- Leucine|هيالورونات مع أحماض أمينية|Medicine||syr||||
 purified-water-up-to-l-proline-l-glycine-hyaluronic-acid-sal|Purified Water Up To / L-Proline / L-Glycine / Hyaluronic Acid Salt / Dibasic / Monobasic / Chloride / L- Leucine / L-Lysine Chlorhydrate|هيالورونات مع أحماض أمينية|Medicine||top||||
@@ -333,7 +327,7 @@ lincomycin|Lincomycin|لينكومايسين|Antibacterial|inf|cap,inj|||J01FF02
 lenvatinib|Lenvatinib|لينفاتينيب|Antineoplastic|onco|cap|||L01XE29|
 telmisartan|Telmisartan|تلمسارتان|Renin–angiotensin system drug|cvs|tab|||C09CA07|
 dexamethasone-levofloxacin-hemihydrate|Dexamethasone / Levofloxacin Hemihydrate|ديكساميثازون / ليفوفلوكساسين|Ophthalmological|eye|other|||S01CA01|
-vardenafil|Vardenafil|فاردينافيل|Urological|gu|tab|||G04BE09|
+vardenafil|Vardenafil|فاردينافيل|PDE5 inhibitor|gu|tab|rx|pde5,3a4s,qt|G04BE09|
 piperonyl-butoxide-bioallethrin|Piperonyl Butoxide / Bioallethrin|بيبيرونيل بيوتوكسايد / بيو أليثرين|Ectoparasiticide (scabies, lice)|derm|other|||P03AC52|
 cetrimide-lidocaine|Cetrimide / Lidocaine|سيتريميد / ليدوكايين|Antipruritic|derm|other|||D04AB01|
 iloprost|Iloprost|الوبروست|Antithrombotic|heme|inj|||B01AC11|
@@ -362,7 +356,6 @@ piracetam|Piracetam|بيراسيتام|Psychoanaleptic (antidepressant, stimulan
 beclomethasone-neomycin|Beclomethasone / Neomycin|بكلوميثازون / نيوميسِين|Topical corticosteroid|derm|top|||D07CC04|
 donepezil-memantine|Donepezil / Memantine|دونيبيزيل / ميمانتين|Psychoanaleptic (antidepressant, stimulant, antidementia)|cns|cap|||N06DA52|
 metformin-alogliptin|Metformin / Alogliptin|ميتفورمين / الوجلبتين|Drug used in diabetes|endo|tab|||A10BD13,A10BD13METFORMINANDALOGLIPTIN|
-metformin-alogliptin-benzoate|Alogliptin / Metformin|ألوغليبتين / ميتفورمين|Drug used in diabetes|endo|tab|||A10BD13METFORMINANDALOGLIPTIN|
 hydrochlorothiazide-telmisartan|Hydrochlorothiazide / Telmisartan|هيدروكلوروثيزايد / تلمسارتان|Renin–angiotensin system drug|cvs|tab|||C09DA07|
 ethinylestradiol-levonorgestrel|Ethinylestradiol / Levonorgestrel|ايثنيل استراديول / ليفونورجيستريل|Sex hormone|obs|tab|||G03AA07|
 propiverine|Propiverine|بروبيفيرين|Urological|gu|cap,tab|||G04BD06|
@@ -372,8 +365,6 @@ fluorescein-lidocaine|Fluorescein / Lidocaine|فلورسين / ليدوكايي�
 perphenazine-amitriptyline|Perphenazine / Amitriptyline|بيرفينازين / اميتربتالين|Psychoanaleptic (antidepressant, stimulant, antidementia)|cns|tab|||N06CA01|
 insulin-human-insulin-isophane|Insulin Human / Insulin Isophane|هيومان انسولين (المنتظم) / انسولين ايزوفان|Drug used in diabetes|endo|other|||A10AD01|
 mucopolysaccharide-polysulphate-salicylic-acid|Mucopolysaccharide Polysulphate / Salicylic Acid|متعدد كبريتات عديد السكاريد المخاطي / حمض الساليسيليك|Topical for joint and muscle pain|msk|other|||M02AC|
-sildenafil-sildenafil|Sildenafil|سيلدينافيل|Urological|gu|tab|||G04BE03|
-sildenafil-sildenafil-citrate100|Sildenafil|سيلدينافيل|Urological|gu|tab|||G04BE03|
 citicoline|Citicoline|سيتيكولين|Psychoanaleptic (antidepressant, stimulant, antidementia)|cns|inj,syr|||N06BX06|
 poly-p-dioxanone|Poly(P-Dioxanone|خيوط جراحية قابلة للامتصاص|Medicine||other||||
 fosfomycin|Fosfomycin|فوسفومايسين|Antibacterial|inf|sach|||J01XX01|
@@ -471,7 +462,7 @@ lutropin-alfa-follitropin-alfa|Lutropin Alfa / Follitropin Alfa|لوتروبين
 cyproheptadine|Cyproheptadine|سيبروهيبتادين|Systemic antihistamine|resp|tab|||R06AX02|
 chloride-lactate|Chloride / Lactate|كلوريد صوديومِ / لاكتات الصوديوم|Medicine||other||||
 fluocinolone-acetonide-neomycin|Fluocinolone Acetonide / Neomycin|اسيتونايد الفلوسينولون / نيوميسِين|Topical corticosteroid|derm|top|||D07CC02|
-econazole|Econazole|إيكونازول|Antifungal for skin|derm|other|||D01AC03|
+econazole|Econazole|إيكونازول|Antifungal for skin|derm|top|||D01AC03,G01AF05|
 rutoside-nicotinamide-pantothenate-vitamin-c-vitamin-d-vitam|Rutoside / Nicotinamide / Pantothenate / Vitamin C / Vitamin D / Vitamin B2 / Retinol Palmitate / Vitamin B12 / Calcium / Zinc / Iron / Copper / All-Rac-Alpha-Tocopherol / Ginseng Extract / Manganese / Thiamine Mononitrate / Lecithinum / Vitamin B6 / Deanol / Phosphorus / Flouride|فيتامينات ومعادن مع جينسنغ|Vitamin|nutr|cap|||A11AA03|
 hydroquinone-glycolic-acid|Hydroquinone / Glycolic Acid|هيدروكينون / حمض الجليكوليك|Other dermatological preparation|derm|top|||D11AX11|
 phloroglucinol-trimethylphloroglucinol|Phloroglucinol / Trimethylphloroglucinol|فلوروغلوسينول|Drug for functional GI disorders|gi|inj|||A03AX12|
@@ -551,7 +542,7 @@ teprenone|Teprenone|تيبرينون.|Antidote / other therapeutic product|tox|c
 acrivastine|Acrivastine|أكريفاستين.|Systemic antihistamine|resp|cap|||R06AX18|
 nonoxynol|Nonoxynol|نونوكسينول|Other gynaecological|obs|supp|||G02BB|
 cetylpyridinium-chloride-benzydamine|Cetylpyridinium Chloride / Benzydamine|كلوريد سيتيل البيريدينيوم / هيدروكلورايد البينزيدامين|Throat preparation|ent|tab|||R02AA20|
-sertraline|Sertraline|سيرترالين|Psychoanaleptic (antidepressant, stimulant, antidementia)|cns|tab|||N06AB06|
+sertraline|Sertraline|سيرترالين|Selective serotonin reuptake inhibitor (SSRI)|cns|tab|rx|sero,bleed|N06AB06|
 serratiopeptidase|Serratiopeptidase|سيراتيوبيبتيديز .|Other musculoskeletal drug|msk|tab|||M09AB|
 turmeric-extract|Turmeric Extract|خلاصة الكركم|Medicine||syr||||
 flunarizine|Flunarizine|فلونارزين|Other nervous-system drug|cns|tab|||N07CA03|
@@ -605,7 +596,6 @@ aprotinin-human-fibrinogen-chloride-dihydrated-thrombin|Aprotinin / Human Fibrin
 spectinomycin|Spectinomycin|سبكتينومايسين|Antibacterial|inf|inj|||J01XX04|
 fluocinonide|Fluocinonide|فلوسينونايد.|Topical corticosteroid|derm|other|||D07AC08|
 tq-pcv-vax|Tq-Pcv Vax|مطعوم المكورات الرئوية|Vaccine|vacc|syr|||J07AL02|
-psyllium-hemicellulose|Psyllium (ispaghula)|السيليوم (قشر بذور لسان الحمل)|Laxative|gi|sach|||A06AC06|
 diclofenac-deanol|Diclofenac Deanol|ديكلوفيناك|Topical for joint and muscle pain|msk|top|||M02AA15|
 trazodone|Trazodone|ترازودون|Psychoanaleptic (antidepressant, stimulant, antidementia)|cns|tab|||N06AX05|
 tretinoin-hydroquinone|Tretinoin / Hydroquinone|تريتينوين / هيدروكينون|Other dermatological preparation|derm|other|||D11AX11|
@@ -662,6 +652,11 @@ vemurafenib|Vemurafenib|فيمورافينيب|Antineoplastic|onco|tab|||L01XE15
 lisinopril-hydrochlorothiazide|Lisinopril / Hydrochlorothiazide|ليسينوبريل / هيدروكلوروثيزايد|Renin–angiotensin system drug|cvs|tab|||C09BA03|
 tobramycin-loteprednol-etabonate|Tobramycin / Loteprednol Etabonate|توبرامايسين / لوتيبرادنول ايتابونات|Ophthalmological|eye|other|||S01|
 fluoride|Fluoride|فلوريد الصوديوم|Mineral supplement|nutr|tab|||A12CD01|
+perindopril|Perindopril|بيريندوبريل|ACE inhibitor|cvs|other|rx|raas,hyperk|C09AA04|
+trihexyphenidyl|Trihexyphenidyl|تراي هيكسي فينيديل|Antimuscarinic antiparkinsonian|cns|tab|rx||N04AA01|
+alogliptin-metformin|Alogliptin / Metformin|ألوغليبتين / ميتفورمين|Drug used in diabetes|endo|tab|||A10BD13METFORMINANDALOGLIPTIN|
+psyllium|Psyllium (ispaghula)|السيليوم (قشر بذور لسان الحمل)|Laxative|gi|sach|||A06AC06|
+cardioplegia-solution|Cardioplegia solution (with procaine)|محلول شلّ القلب (مع بروكايين)|IV solution / blood substitute|renal|inj|||B05XA16|
 """
 
 CLS_AR = {
@@ -673,14 +668,13 @@ CLS_AR = {
 "Medicine": "دواء",
 "Drug used in diabetes": "دواء للسكري",
 "Analgesic": "مسكّن",
-"Urological": "دواء للمسالك البولية",
+"PDE5 inhibitor": "مثبط PDE5",
 "Antigout": "مضاد النقرس",
 "Nasal preparation": "مستحضر للأنف",
 "Vasoprotective (haemorrhoids, varicose veins)": "واقي للأوعية (البواسير والدوالي)",
 "Laxative": "ملين",
 "Anti-inflammatory / antirheumatic": "مضاد التهاب وروماتيزم",
 "Antineoplastic": "مضاد للأورام",
-"Antiparkinsonian": "مضاد باركنسون",
 "Antiemetic": "مضاد إقياء",
 "Gynaecological anti-infective": "مضاد التهابات نسائية",
 "Topical antibiotic / chemotherapeutic": "مضاد حيوي موضعي",
@@ -701,6 +695,7 @@ CLS_AR = {
 "Drug for obstructive airway disease": "دواء لأمراض انسداد المجاري التنفسية",
 "Lipid-modifying agent": "معدّل للدهون",
 "Antiviral": "مضاد فيروسات",
+"Urological": "دواء للمسالك البولية",
 "Other nervous-system drug": "دواء آخر للجهاز العصبي",
 "Topical corticosteroid": "كورتيزون موضعي",
 "Vitamin": "فيتامين",
@@ -716,11 +711,13 @@ CLS_AR = {
 "Cardiac therapy": "علاج للقلب",
 "Other alimentary and metabolism product": "مستحضر آخر للهضم والاستقلاب",
 "Pituitary / hypothalamic hormone": "هرمون نخامي / وطائي",
+"Selective serotonin reuptake inhibitor (SSRI)": "مثبط انتقائي لإعادة امتصاص السيروتونين (SSRI)",
 "Peripheral vasodilator": "موسّع أوعية طرفية",
 "Digestive enzymes": "إنزيمات هاضمة",
 "Calcium channel blocker": "حاصر قنوات الكالسيوم",
 "Systemic corticosteroid": "كورتيزون جهازي",
 "Antiepileptic": "مضاد صرع",
+"Antiparkinsonian": "مضاد باركنسون",
 "Antiseptic and disinfectant": "مطهر",
 "Anabolic agent": "منشّط بنائي",
 "Muscle relaxant": "مرخّي عضلات",
@@ -742,5 +739,7 @@ CLS_AR = {
 "Antipsoriatic": "علاج الصدفية",
 "Throat preparation": "مستحضر للحلق",
 "Antihaemorrhagic": "مضاد نزيف",
-"Emollient and protective": "مرطب وواقي للجلد"
+"Emollient and protective": "مرطب وواقي للجلد",
+"ACE inhibitor": "مثبط الإنزيم المحوّل للأنجيوتنسين (ACEi)",
+"Antimuscarinic antiparkinsonian": "مضاد باركنسون مضاد للكولين"
 }

@@ -90,3 +90,22 @@ AR = {
 'folic-acid-cyanocobalamin-nicotinamide-biotin-betacarotene-v':'فيتامينات ومعادن متعددة','folic-acid-pantothenate-vitamin-c-vitamin-e-vitamin-b1-vitam':'فيتامينات ومعادن متعددة',
 'chloride-soyabean-oil-glucose-olive-oil-chloride-dihydrated-':'تغذية وريدية ثلاثية (دهون / جلوكوز / أحماض أمينية)','diclofenac-deanol':'ديكلوفيناك',
 }
+
+# cleaner page ids (several source ids collapse into one page)
+RENAME = {
+'escitalopram-oxalate':'escitalopram','sildenafil-sildenafil':'sildenafil','sildenafil-sildenafil-citrate100':'sildenafil',
+'perindopril-tert-butylamine':'perindopril','trihexphenidyl':'trihexyphenidyl','promethazine-equivalent-to-promethazine':'promethazine',
+'econazole-nitrate':'econazole','metformin-alogliptin-benzoate':'alogliptin-metformin','psyllium-hemicellulose':'psyllium',
+'chloride-chloride-hexahydrate-procaine':'cardioplegia-solution',
+}
+
+# better class / legal status / interaction flags for pages that got a full monograph: id -> (class EN, class AR, legal, flags)
+CLSFIX = {
+'sertraline': ('Selective serotonin reuptake inhibitor (SSRI)', 'مثبط انتقائي لإعادة امتصاص السيروتونين (SSRI)', 'rx', 'sero,bleed'),
+'escitalopram': ('Selective serotonin reuptake inhibitor (SSRI)', 'مثبط انتقائي لإعادة امتصاص السيروتونين (SSRI)', 'rx', 'sero,qt,bleed'),
+'sildenafil': ('PDE5 inhibitor', 'مثبط PDE5', 'rx', 'pde5,3a4s'),
+'perindopril': ('ACE inhibitor', 'مثبط الإنزيم المحوّل للأنجيوتنسين (ACEi)', 'rx', 'raas,hyperk'),
+'tadalafil': ('PDE5 inhibitor', 'مثبط PDE5', 'rx', 'pde5,3a4s'),
+'vardenafil': ('PDE5 inhibitor', 'مثبط PDE5', 'rx', 'pde5,3a4s,qt'),
+'trihexyphenidyl': ('Antimuscarinic antiparkinsonian', 'مضاد باركنسون مضاد للكولين', 'rx', ''),
+}
