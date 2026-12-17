@@ -4766,8 +4766,8 @@ mo-ezetrol-10mg-tab,Ezetrol,10 mg,Tablets
 mo-eziflo-0_4mg-other,Eziflo,0.4 mg,Other
 mo-ezlorg-160mg-tab,Ezlorg,160 mg + 5 mg,Tablets
 mo-ezura-std-other,Ezura,,Other
-mo-ezura-escitalopram-10mg-tab,Ezura,10 mg,Tablets
-mo-ezura-escitalopram-20mg-tab,Ezura,20 mg,Tablets
+mo-ezura-10mg-tab,Ezura,10 mg,Tablets
+mo-ezura-20mg-tab,Ezura,20 mg,Tablets
 mo-farinox-subcutaneous-or-intravenous-100mg-1_0ml-inj,Farinox Subcutaneous OR Intravenous,100 mg/1.0 mL,Injection
 mo-farinox-subcutaneous-or-intravenous-20mg-0_2ml-syr,Farinox Subcutaneous OR Intravenous,20 mg/0.2 mL,Syrup
 mo-farinox-subcutaneous-or-intravenous-40mg-0_4ml-syr,Farinox Subcutaneous OR Intravenous,40 mg/0.4 mL,Syrup
@@ -5111,7 +5111,7 @@ mo-histacare-0_5mg-1ml-syr,Histacare,0.5 mg/1 mL,Syrup
 mo-histafen-20mg-other,Histafen,20 mg,Other
 mo-histal-syr-5mg-5ml-syr,Histal SYR,5 mg/5 mL,Syrup
 mo-histazin-5mg-5ml-syr,Histazin,5 mg/5 mL,Syrup
-mo-histazin-promethazine-25mg-tab,Histazin,25 mg,Tablets
+mo-histazin-25mg-tab,Histazin,25 mg,Tablets
 mo-hiten-4mg-other,Hiten,4 mg,Other
 mo-hiten-8mg-other,Hiten,8 mg,Other
 mo-hivera-300_000mg-tab,Hivera,300.000 mg,Tablets
@@ -5732,7 +5732,7 @@ mo-metlept-6_25mg-tab,Metlept,6.25 mg,Tablets
 mo-metlept-12_5mg-tab,Metlept,12.5 mg,Tablets
 mo-metlept-25mg-tab,Metlept,25 mg,Tablets
 mo-metlept-m-500mg-tab,Metlept M,500 mg + 12.5 mg,Tablets
-mo-metlept-m-metformin-alogliptin-benzoate-1000mg-tab,Metlept M,1000 mg + 12.5 mg,Tablets
+mo-metlept-m-alogliptin-metformin-1000mg-tab,Metlept M,1000 mg + 12.5 mg,Tablets
 mo-metoclop-5mg-other,Metoclop,5 mg,Other
 mo-metoclopramide-s-a-l-f-10mg-2ml-inj,Metoclopramide S.A.L.F,10 mg/2 mL,Injection
 mo-metomac-100mg-tab,Metomac,100 mg,Tablets
@@ -5816,7 +5816,7 @@ mo-mojomen-50mg-top,Mojomen,50 mg,Gel
 mo-moksilox-400mg-250ml-other,moksilox,400 mg/250 mL,Other
 mo-momint-25mg-tab,Momint,25 mg,Tablets
 mo-momint-chew-100mg-tab,Momint Chew,100 mg,Tablets
-mo-momint-chew-sildenafil-sildenafil-50mg-tab,Momint Chew,50 mg,Tablets
+mo-momint-chew-50mg-tab,Momint Chew,50 mg,Tablets
 mo-momizal-100mg-ml-syr,Momizal,100 mg/mL,Solution
 mo-monkasta-10mg-tab,monkasta,10 mg,Tablets
 mo-monofix-pdo-size-std-other,MONOFIX PDO Size,,Other
