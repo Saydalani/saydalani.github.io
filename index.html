@@ -699,17 +699,18 @@ function renderResults(){
 }
 
 /* ---------- images & prices ---------- */
-const imgSrc=path=>{if(!path)return null;const real=IMAP[path]||(IMGS&&IMGS.has(path)?path:null);return real?real.split('/').map(encodeURIComponent).join('/'):null};
+const imgSrc=path=>{if(!path)return null;if(path.startsWith('Photos/'))return path.split('/').map(encodeURIComponent).join('/');const real=IMAP[path]||(IMGS&&IMGS.has(path)?path:null);return real?real.split('/').map(encodeURIComponent).join('/'):null};
 const vcap=(pp,v)=>`${v.lbl||pp.n} ${v.s||''}`.trim();
 function gallery(g,p){
   const out=[],seen=new Set(),own=store.get('sd_img_'+(p?'p-'+p.id:'d-'+g.id),null);
   if(own)out.push({src:own,cap:t('myPhoto'),own:1});
   const add=(path,cap)=>{const s=imgSrc(path);if(s&&!seen.has(s)){seen.add(s);out.push({src:s,cap})}};
-  if(p)(p.v||[]).forEach(v=>add(v.img,vcap(p,v)));
-  else{tradesFor(g.id).filter(x=>!x[1]).forEach(([pp])=>(pp.v||[]).forEach(v=>add(v.img,vcap(pp,v))));(BSET[g.id]||[]).forEach(b=>add(b.img,b.n))}
+  const addP=pp=>(pp.ph||[]).forEach(x=>{const s=imgSrc(x[0]);if(s&&!seen.has(s)){seen.add(s);out.push({src:s,cap:`${x[3]||pp.n} · ${x[1]}`,url:x[2]})}});
+  if(p){(p.v||[]).forEach(v=>add(v.img,vcap(p,v)));addP(p)}
+  else{tradesFor(g.id).filter(x=>!x[1]).forEach(([pp])=>(pp.v||[]).forEach(v=>add(v.img,vcap(pp,v))));tradesFor(g.id).filter(x=>!x[1]).forEach(([pp])=>addP(pp));(BSET[g.id]||[]).forEach(b=>add(b.img,b.n))}
   return out;
 }
-const firstImg=p=>{for(const v of p.v||[]){const s=imgSrc(v.img);if(s)return s}return null};
+const firstImg=p=>{for(const v of p.v||[]){const s=imgSrc(v.img);if(s)return s}if(p.ph&&p.ph.length)return imgSrc(p.ph[0][0]);return null};
 const thumbCi=(src,icon,c='')=>src?`<span class="ci im"><img src="${src}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('im');this.remove()"></span>`:`<span class="ci${c}">${ico(icon)}</span>`;
 let GAL=[];
 const PI=vid=>PR&&PR.items&&PR.items[vid]||null;
@@ -763,7 +764,7 @@ function renderDrug(gid,pid){
   $('#v-drug').innerHTML=head+`<div class="wrap">
   <div class="card sumc"><div class="sumg">
     <div class="picw"><div class="pic">${img?`<img id="pimg" src="${esc(img.src)}" alt="${esc(img.cap)}" data-act="zoomMain" onerror="this.remove()">`:`${ico(g.f[0]||'tab','fi')}<span class="nl">${t('noPhoto')}</span>`}<label class="add">${ico('cam')}${t('addPhoto')}<input type="file" accept="image/*" data-img="${key}" hidden></label>${img&&img.own?`<button class="rm" type="button" data-act="rmimg" data-key="${key}">${t('rmPhoto')}</button>`:''}</div>
-    ${img?`<div class="pcap"><b id="pcap" dir="ltr">${esc(img.cap)}</b><span id="pref">${img.own?'':t('refImg')}</span></div>`:''}
+    ${img?`<div class="pcap"><b id="pcap" dir="ltr">${esc(img.cap)}</b><span id="pref">${img.own?'':t('refImg')+(img.url?` · <a href="${esc(img.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>`:'')}</span></div>`:''}
     ${gal.length>1?`<div class="thumbs">${gal.slice(0,14).map((x,i)=>`<button type="button" class="th${i?'':' on'}" data-act="thumb" data-i="${i}" aria-label="${esc(x.cap)}"><img src="${esc(x.src)}" alt="" loading="lazy"></button>`).join('')}</div>`:''}</div>
     <div>
       <div class="nm"><h2 dir="auto">${esc(p?p.n:(lang==='ar'?g.ar:g.n))}</h2>${p?'':`<span class="en" dir="auto">${esc(lang==='ar'?g.n:g.ar)}</span>`}</div>
@@ -1207,7 +1208,7 @@ document.addEventListener('click',e=>{
     else if(a==='share'){const url=location.href,title=document.querySelector('#v-drug .dn')?.textContent||'';
       const copy=()=>navigator.clipboard?navigator.clipboard.writeText(url).then(()=>toast(t('linkCopied'))).catch(()=>toast(url)):toast(url);
       if(navigator.share)navigator.share({title,url}).catch(err=>{if(err&&err.name!=='AbortError')copy()});else copy()}
-    else if(a==='thumb'){const x=GAL[+ac.dataset.i];if(x){const im=$('#pimg');if(im){im.src=x.src;im.alt=x.cap}$('#pcap').textContent=x.cap;$('#pref').textContent=x.own?'':t('refImg');document.querySelectorAll('.th').forEach(b=>b.classList.toggle('on',b===ac))}}
+    else if(a==='thumb'){const x=GAL[+ac.dataset.i];if(x){const im=$('#pimg');if(im){im.src=x.src;im.alt=x.cap}$('#pcap').textContent=x.cap;$('#pref').innerHTML=x.own?'':t('refImg')+(x.url?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>`:'');document.querySelectorAll('.th').forEach(b=>b.classList.toggle('on',b===ac))}}
     else if(a==='zoom'||a==='zoomMain'){const src=a==='zoom'?ac.dataset.src:ac.getAttribute('src'),cap=a==='zoom'?ac.dataset.cap:($('#pcap')?.textContent||'');$('#lbimg').src=src;$('#lbcap').textContent=a==='zoom'&&ac.classList.contains('exi')?cap:cap+(cap?' · ':'')+t('refImg');$('#lb').hidden=false}
     else if(a==='lbclose'){$('#lb').hidden=true}
     else if(a==='toggleall'){const ds=[...document.querySelectorAll('#v-drug details.acc')],open=!ds.every(d=>d.open);ds.forEach(d=>d.open=open);ac.textContent=t(open?'closeAll':'openAll')}

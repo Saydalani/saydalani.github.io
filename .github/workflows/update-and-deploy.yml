@@ -58,6 +58,7 @@ jobs:
           [ -d Medicines ] && cp -r Medicines _site/ || true
           [ -d By_scientific_name ] && cp -r By_scientific_name _site/ || true
           [ -d Jordan_v4 ] && cp -r Jordan_v4 _site/ || true
+          [ -d Photos ] && cp -r Photos _site/ || true
           touch _site/.nojekyll
 
       - name: Publish site (gh-pages branch)

@@ -437,6 +437,32 @@ for p_ in P:
     ar_ = BA.get(_bn(p_['n']))
     if ar_: p_['ar'] = ar_
 print('monitoreen records', len(MR), 'products now', len(P), 'new mo', sum(1 for p_ in P if p_['id'].startswith('mo-')), 'arabic brand names', sum(1 for p_ in P if p_.get('ar')))
+# ---------- reference photos (Drug Center pharmacy catalogue, Altibbi) ----------
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from mon_import import base_brand
+PH = json.load(open(pathlib.Path(__file__).resolve().parent/'src_photos.json', encoding='utf-8'))
+PBN = {}
+for p_ in P: PBN.setdefault(_bn(p_['n']), []).append(p_)
+MID2P = {}
+for r, m in zip(MO['rows'], MR): MID2P[r['id']] = m[0]
+PIDX = {p_['id']: p_ for p_ in P}
+def _norm(x): return re.sub(r'[^a-z0-9]', '', (x or '').lower())
+nph = 0
+for kind, path, page, name, tag, mid in PH:
+    pp = None
+    if mid and mid in MID2P: pp = PIDX.get(MID2P[mid])
+    if pp is None and kind != 'dcm':
+        cands = PBN.get(_bn(base_brand(name)), [])
+        if len(cands) > 1 and tag:
+            t1 = _norm(tag.split(',')[0].split()[0]) if tag.split() else ''
+            c2 = [c for c in cands if t1 and t1[:6] in _norm(GN[c['g']]['n'])]
+            cands = c2 or ([] if len({c['g'] for c in cands}) > 1 else cands)
+        if len(cands) >= 1 and len({c['g'] for c in cands}) == 1: pp = cands[0]
+    if pp is None: continue
+    ph = pp.setdefault('ph', [])
+    if not any(x[0] == path for x in ph):
+        ph.append([path, 'Drug Center' if kind.startswith('dc') else 'Altibbi', page, name]); nph += 1
+print('photos linked', nph, 'products with photos', sum(1 for p_ in P if p_.get('ph')))
 EX=json.load(open(pathlib.Path(__file__).resolve().parent/'src_examples.json', encoding='utf-8'))
 for g in gens:
     if g['id'] in EX: g['ex']=EX[g['id']]
