@@ -8,7 +8,12 @@ import glob as _glob, importlib as _il
 _HERE = pathlib.Path(__file__).resolve().parent
 _BATCH = sorted(_glob.glob(str(_HERE/'mono_b*.py')))
 for _f in _BATCH: MONO += '\n' + _il.import_module(pathlib.Path(_f).stem).EN
+# extra data packs: src_x*.py may define GEN, PROD, VAR, PAIRS, PAIRS_AR, CLS_AR
+_XM = [_il.import_module(pathlib.Path(_f).stem) for _f in sorted(_glob.glob(str(_HERE/'src_x*.py')))]
+def _ext(name): return ''.join('\n' + getattr(m, name).strip('\n') for m in _XM if hasattr(m, name))
+GEN += _ext('GEN')
 from src_products import PROD, PAIRS
+PROD += _ext('PROD'); PAIRS += _ext('PAIRS')
 
 def rows(txt):
     return [l for l in txt.strip().split('\n') if l.strip()]
@@ -126,6 +131,7 @@ print(Counter(b['sec'] for b in B))
 
 # ---------- variants (one row per strength/form) ----------
 from src_variants import VAR, BASHIR_BRANDS
+VAR += _ext('VAR')
 import csv
 def idslug(x):
     x = x.split('(')[0].strip().lower().replace('%','pct').replace('/','-').replace('.','_')
@@ -133,7 +139,7 @@ def idslug(x):
     return x or 'na'
 def fcode(form):
     f=form.lower()
-    for k,c in [('suppositor','supp'),('sachet','sach'),('granules','sach'),('inhal','inh'),('nebul','inh'),('inhaler','inh'),('cream','top'),('gel','top'),('ointment','top'),('emulgel','top'),
+    for k,c in [('nasal','nas'),('mouthwash','top'),('patch','top'),('chewing gum','tab'),('oral gel','top'),('vaginal','top'),('suppositor','supp'),('sachet','sach'),('granules','sach'),('inhal','inh'),('nebul','inh'),('inhaler','inh'),('cream','top'),('gel','top'),('ointment','top'),('emulgel','top'),
                 ('suspension for injection','inj'),('oral suspension','syr'),('oral solution','syr'),('syrup','syr'),('oral','syr'),('infusion','inj'),('injection','inj'),('pen','inj'),('syringe','inj'),('vial','inj'),
                 ('capsule','cap'),('tablet','tab')]:
         if k in f: return c
@@ -241,9 +247,11 @@ print('csv rows', len(rows_out))
 
 # ---------- Arabic ----------
 from src_classes_ar import CLS_AR
+for _m in _XM: CLS_AR.update(getattr(_m, 'CLS_AR', {}))
 from src_mono_ar import MONO_AR
 for _f in _BATCH: MONO_AR += '\n' + _il.import_module(pathlib.Path(_f).stem).AR
 from src_pairs_ar import PAIRS_AR
+PAIRS_AR += _ext('PAIRS_AR')
 def parse_mono(txt):
     res={}
     for block in txt.strip().split('\n@'):
@@ -320,6 +328,26 @@ for e in JO:
         vs.append(v)
         BB[x['bid']].setdefault('jp',[]).append(e['pid'])
     P.append(dict(id=e['pid'],n=e['n'],g=e['g'],comp=GN[e['g']]['n']+' '+' / '.join(sorted({x['s'] for x in e['vars'] if x['s']})),f=sorted({x['fc'] for x in e['vars']}),co=e['co'],jo=1,v=vs))
+# Jordanian-company brands from extra packs (no photo yet; marked "to confirm")
+for _m in _XM:
+    for l in rows(getattr(_m, 'JOB', '')):
+        p_ = l.split('|')
+        assert len(p_) == 5, l
+        n_, gid_, co_, vv_, src_ = p_
+        assert gid_ in GN, (n_, gid_)
+        pid_ = 'jo-' + slug(n_)
+        assert pid_ not in PIDS, pid_
+        PIDS.add(pid_)
+        vs = []
+        for ch in vv_.split(';'):
+            st_, fo_, fc_ = [x.strip() for x in ch.split('^')]
+            vid_ = f"{pid_}-{idslug(st_) if st_ else 'std'}-{fc_}"
+            assert vid_ not in ids, vid_
+            ids.add(vid_)
+            vs.append(dict(id=vid_, s=st_, f=fo_, a=(GN[gid_]['n'] + (' ' + st_ if st_ else '')), img='', jo=1,
+                           rv='To confirm with JFDA', rva='بحاجة تأكيد من JFDA', src=src_.split()))
+        P.append(dict(id=pid_, n=n_, g=gid_, comp=GN[gid_]['n'] + (' ' + ' / '.join(dict.fromkeys(x['s'] for x in vs if x['s'])) if any(x['s'] for x in vs) else ''),
+                      f=sorted({x['id'].rsplit('-', 1)[1] for x in vs}), co=co_, jo=1, v=vs))
 EX=json.load(open(pathlib.Path(__file__).resolve().parent/'src_examples.json', encoding='utf-8'))
 for g in gens:
     if g['id'] in EX: g['ex']=EX[g['id']]
