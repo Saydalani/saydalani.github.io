@@ -3905,7 +3905,6 @@ mo-bupran-sr-150mg-tab,Bupran SR,150 mg,Tablets
 mo-burana-500mg-other,Burana,500 mg,Other
 mo-burinex-1mg-tab,Burinex,1 mg,Tablets
 mo-burno-skin-std-top,Burno Skin,,Ointment
-mo-buscopan-20mg-inj,Buscopan,20 mg,Ampoules
 mo-butirol-7_5mg-5ml-syr,Butirol,7.5 mg/5 mL,Syrup
 mo-butrans-h-10mcg-h-other,BuTrans h,10 mcg/h,Other
 mo-butrans-h-20mg-other,BuTrans h,20 mg,Other
@@ -3940,7 +3939,6 @@ mo-camzyos-hard-10mg-cap,CAMZYOS Hard,10 mg,Capsules
 mo-camzyos-hard-15mg-cap,CAMZYOS Hard,15 mg,Capsules
 mo-camzyos-hard-2_5mg-cap,CAMZYOS Hard,2.5 mg,Capsules
 mo-camzyos-hard-5mg-cap,CAMZYOS Hard,5 mg,Capsules
-mo-candicort-std-top,candicort,,Cream
 mo-candigard-55_52mg-other,Candigard,55.52 mg,Other
 mo-candigard-std-inj,Candigard,,Vial
 mo-canesten-vaginal-500mg-tab,Canesten Vaginal,500 mg,Tablets
@@ -4190,7 +4188,6 @@ mo-condyline-soln-std-other,Condyline Soln,,Other
 mo-conjupri-2_5mg-tab,conjupri,2.5 mg,Tablets
 mo-conjyclear-sterile-ophthalmic-1mg-ml-syr,Conjyclear Sterile Ophthalmic,1 mg/mL,Solution
 mo-constema-std-other,Constema,,Other
-mo-contractubex-1g-100g-top,Contractubex,1 g/100 g + 10 g/100 g + 5000 IU/100 g,Gel
 mo-controloc-gastro-resistant-40mg-tab,Controloc Gastro-Resistant,40 mg,Tablets
 mo-converium-150mg-other,Converium,150 mg,Other
 mo-converium-300mg-other,Converium,300 mg,Other
@@ -4278,7 +4275,6 @@ mo-dadas-100mg-tab,Dadas,100 mg,Tablets
 mo-dadcrome-std-syr,Dadcrome,,Drops
 mo-daflon-500mg-tab,Daflon,500 mg,Tablets
 mo-dainamed-scar-cushioned-std-other,Dainamed Scar Cushioned,,Other
-mo-daktacort-10mg-g-top,Daktacort,10 mg/g + 20 mg/g,Cream
 mo-dalacin-c-a-600mg-4ml-inj,Dalacin C A,600 mg/4 mL,Injection
 mo-dalacin-vaginal-std-top,Dalacin Vaginal,,Cream
 mo-dalacin-t-topical-std-syr,Dalacin-T Topical,,Solution
@@ -4581,7 +4577,7 @@ mo-edrak-odt-5mg-other,Edrak ODT,5 mg,Other
 mo-efemyo-0_25mg-ml-syr,Efemyo,0.25 mg/mL + 1 mg/mL,Drops
 mo-eflaron-iv-inf-5mg-1ml-inj,Eflaron /IV INF,5 mg/1 mL,Injection
 mo-eglozel-std-tab,Eglozel,,Tablets
-mo-eglozel-empagliflozin-25-0-25_0mg-tab,Eglozel,25.0 mg,Tablets
+mo-eglozel-25_0mg-tab,Eglozel,25.0 mg,Tablets
 mo-eklira-genuair-inhalation-322mcg-inh,Eklira Genuair Inhalation,322 mcg,Inhalation
 mo-elaprex-10mg-tab,Elaprex,10 mg,Tablets
 mo-elaprex-5mg-tab,Elaprex,5 mg,Tablets
@@ -4817,8 +4813,8 @@ mo-feromax-20mg-ml-inj,Feromax,20 mg/mL,Ampoules
 mo-feromin-125mg-1ml-syr,Feromin,125 mg/1 mL,Drops
 mo-ferrasil-iv-100mg-5ml-inj,Ferrasil IV,100 mg /5 mL,Injection
 mo-fertonic-25mg-ml-syr,Fertonic,25 mg/mL,Drops
+mo-fertonic-25mg-1ml-syr,Fertonic,25 mg/1 mL,Drops
 mo-fertonic-40mg-5ml-syr,Fertonic,40 mg/5 mL,Syrup
-mo-fertonic-ferrous-heptahydrate-25mg-1ml-syr,Fertonic,25 mg/1 mL,Drops
 mo-fetazim-0_5g-inj,Fetazim,0.5 g,Vial
 mo-fetazim-1g-inj,Fetazim,1 g,Vial
 mo-fetazim-2g-inj,Fetazim,2 g,Vial
@@ -4889,8 +4885,6 @@ mo-fortum-iv-im-1g-inj,Fortum . IV/ IM,1 g,Injection
 mo-fortum-iv-im-500mg-inj,Fortum . IV/ IM,500 mg,Injection
 mo-fortum-iv-im-2g-inj,Fortum . IV/ IM,2 g,Injection
 mo-fortymox-sterile-ophthalmic-5_45mg-1ml-syr,Fortymox Sterile ophthalmic,5.45 mg/1 mL,Solution
-mo-forxiga-10mg-tab,Forxiga,10 mg,Tablets
-mo-forxiga-5mg-tab,Forxiga,5 mg,Tablets
 mo-fosavance-70mg-tab,Fosavance,70 mg + 2800 IU,Tablets
 mo-fosol-0_5mg-1ml-syr,Fosol,0.5 mg/1 mL,Syrup
 mo-foster-100mcg-other,Foster,100 mcg + 6 mcg,Other
@@ -5085,7 +5079,6 @@ mo-hemoplex-500mg-other,Hemoplex,500 mg,Other
 mo-heparin-25000iu-ml-other,Heparin,25000 IU/mL,Other
 mo-heparin-leo-5000iu-ml-inj,Heparin Leo,5000 IU/mL,Vial
 mo-heparin-sodium-i-u-3_00mg-1ml-inj,Heparin Sodium I.U,3.00 mg/1 mL + 10000 mg/1 mL + 5000 IU/1 mL,Injection
-mo-hepsera-10mg-other,Hepsera,10 mg,Other
 mo-herceptin-s-c-600mg-5ml-inj,Herceptin S.C,600 mg/5 mL,Vial
 mo-heroquine-std-syr,Heroquine,,Syrup
 mo-herpoles-std-top,Herpoles,,Cream
@@ -5128,7 +5121,6 @@ mo-hulio-40mg-0_8ml-syr,Hulio,40 mg/0.8 mL,Syrup
 mo-humalog-cartridge-100iu-ml-other,Humalog Cartridge,100 IU/mL,Other
 mo-humalog-mix-std-other,Humalog Mix,,Other
 mo-humalog-mix-insulin-lispro-100iu-ml-other,Humalog Mix,100 IU/mL,Other
-mo-humalog-100iu-ml-inj,Humalog,100 IU/mL,Vial
 mo-humulin-std-inj,Humulin,,Vial
 mo-humulin-n-nph-100iu-ml-inj,Humulin N NPH,100 IU/mL,Vial
 mo-hyalfid-0_380pct-syr,hyalfid,0.380 % + 100 % + 0.2675 % + 0.0752 %,Solution
@@ -5644,7 +5636,6 @@ mo-lynparza-150mg-tab,Lynparza,150 mg,Tablets
 mo-lynxelin-5mg-tab,Lynxelin,5 mg,Tablets
 mo-m-kast-10_38mg-tab,M-kast,10.38 mg,Tablets
 mo-m-kast-5_19mg-tab,M-kast,5.19 mg,Tablets
-mo-maalox-plus-3_65g-syr,Maalox Plus,3.65 g + 3.25 g + 0.5 mg,Suspension
 mo-mabthera-inf-100mg-10ml-inj,Mabthera Inf,100 mg/10 mL,Vial
 mo-mabthera-inf-500mg-50ml-inj,Mabthera Inf,500 mg/50 mL,Vial
 mo-macfarin-5mg-tab-tab,macfarin,5 mg/Tab,Tablets
@@ -5854,8 +5845,6 @@ mo-mounjaro-kwikpen-5mg-0_6ml-other,Mounjaro KWIKPEN,5 mg/0.6 mL,Other
 mo-mounjaro-kwikpen-7_5mg-0_6ml-other,Mounjaro KWIKPEN,7.5 mg/0.6 mL,Other
 mo-movicol-0_047g-sach,Movicol,0.047 g + 0.178 g + 0.351 g + 13.125 g,Sachets
 mo-moviprep-1_015g-sach,Moviprep,1.015 g + 2.691 g + 4.7 g + 100 g,Sachets
-mo-moxal-plus-200mg-tab,Moxal Plus,200 mg + 25 mg,Tablets
-mo-moxal-plus-80mg-5ml-syr,Moxal Plus,80 mg/5 mL + 215 mg/5 mL + 25 mg/5 mL,Suspension
 mo-moxiclav-forte-sus-250mg-5ml-other,Moxiclav Forte Sus,250 mg/5 mL + 62.5 mg/5 mL,Other
 mo-moxiclav-sus-125mg-5ml-other,Moxiclav Sus,125 mg/5 mL + 31.25 mg/5 mL,Other
 mo-moxilen-forte-250mg-5ml-syr,Moxilen Forte,250 mg/5 mL,Suspension
@@ -5897,7 +5886,6 @@ mo-mycogel-std-top,Mycogel,,Gel
 mo-mycoheal-vag-200mg-top,Mycoheal VAG,200 mg,Vaginal pessaries
 mo-mycoheal-vag-400mg-top,Mycoheal VAG,400 mg,Vaginal pessaries
 mo-mycoheal-vag-20mg-g-top,Mycoheal VAG,20 mg/g,Cream
-mo-mycoheal-hc-std-top,Mycoheal-hc,,Cream
 mo-mycokem-250mg-other,Mycokem,250 mg,Other
 mo-mycophenolic-acid-accord-gastro-resistant-360mg-tab,Mycophenolic Acid Accord Gastro-Resistant,360 mg,Tablets
 mo-mycophil-100000iu-g-top,Mycophil,100000 IU/g,Ointment
@@ -6080,7 +6068,6 @@ mo-norditropin-nordiflex-5mg-1_5ml-other,Norditropin Nordiflex,5 mg/1.5 mL,Other
 mo-norditropin-nordilet-10mg-1_5ml-other,Norditropin NordiLet,10 mg/1.5 mL,Other
 mo-norditropin-nordilet-5mg-1_5ml-other,Norditropin NordiLet,5 mg/1.5 mL,Other
 mo-normacol-std-sach,Normacol,,Sachets
-mo-normacol-plus-std-sach,Normacol Plus,,Granules
 mo-normoprost-50mcg-ml-other,Normoprost,50 mcg/mL,Other
 mo-noroxin-400mg-other,Noroxin,400 mg,Other
 mo-norprolac-25-50mcg-tab,Norprolac,25/50 mcg,Tablets
@@ -6193,7 +6180,6 @@ mo-opera-rev-skin-booster-evolution-s-2pct-other,OPERA REV Skin Booster Evolutio
 mo-ophtagram-e-o-std-top,Ophtagram e/o,,Ointment
 mo-ophtamesone-std-syr,Ophtamesone,,Drops
 mo-ophtamolol-e-d-std-syr,Ophtamolol E/D,,Drops
-mo-ophtazolin-std-syr,Ophtazolin,,Drops
 mo-oprazole-ec-20mg-tab,Oprazole EC,20 mg,Tablets
 mo-oprazole-iv-40mg-inj,Oprazole IV,40 mg,Injection
 mo-oprazole-plus-20mg-cap,Oprazole Plus,20 mg + 1100 mg,Capsules
@@ -6496,7 +6482,7 @@ mo-polygynax-vag-100000iu-cap,Polygynax Vag,100000 IU + 000 IU,Capsules
 mo-porenza-200mg-tab,Porenza,200 mg,Tablets
 mo-porenza-400_00mg-tab,Porenza,400.00 mg,Tablets
 mo-posicaine-0_010mg-ml-other,Posicaine,0.010 mg/mL + 40 mg/mL,Other
-mo-posicaine-articaine-epinephrine-0_005mg-ml-inj,Posicaine,0.005 mg/mL + 40 mg/mL,Injection
+mo-posicaine-0_005mg-ml-inj,Posicaine,0.005 mg/mL + 40 mg/mL,Injection
 mo-potassium-chloride-4mg-ml-syr,Potassium Chloride,4 mg/mL,Oral solution
 mo-povicenter-std-top,povicenter,,Ointment
 mo-povicenter-paint-std-other,povicenter paint,,Other
@@ -6674,12 +6660,7 @@ mo-razine-extended-relase-500mg-tab,RAZINE Extended-Relase,500 mg,Tablets
 mo-rebif-syr-22mcg-0_5ml-syr,REBIF Syr,22 mcg /0.5 mL,Syrup
 mo-reblozyl-subcutaneous-use-25mg-inj,REBLOZYL Subcutaneous Use,25 mg,Injection
 mo-reblozyl-subcutaneous-use-75mg-inj,REBLOZYL Subcutaneous Use,75 mg,Injection
-mo-recormon-5000iu-0_3ml-inj,Recormon,5000 IU/0.3 mL,Injection
-mo-recormon-2000iu-0_3ml-inj,Recormon,2000 IU/0.3 mL,Injection
-mo-recormon-6000iu-0_3ml-inj,Recormon,6000 IU/0.3 mL,Injection
-mo-recormon-30000iu-0_6ml-inj,Recormon,30000 IU/0.6 mL,Injection
-mo-recormon-5000iu-inj,Recormon,5000 IU,Vial
-mo-recormon-mpg-epoetin-beta-4000iu-0_3ml-inj,Recormon,4000 IU/0.3 mL,Injection
+mo-recormon-4000iu-0_3ml-inj,Recormon,4000 IU/0.3 mL,Injection
 mo-rectolyn-66_6mg-supp,Rectolyn,66.6 mg + 3.3 mg,Suppositories
 mo-redex-10mg-other,Redex,10 mg,Other
 mo-redex-20mg-other,Redex,20 mg,Other
@@ -7084,9 +7065,7 @@ mo-sopalamin-b-250mg-tab,Sopalamin- B,250 mg + 125 mg + 0.25 mg,Tablets
 mo-sorafenib-pharmacare-200mg-60tab-tab,Sorafenib Pharmacare,200 mg/60 TAB,Tablets
 mo-sotilen-10mg-cap,Sotilen,10 mg,Capsules
 mo-spanol-40mg-tab,Spanol,40 mg,Tablets
-mo-spasmocin-20mg-ml-inj,Spasmocin,20 mg/mL,Injection
 mo-spasmonore-comp-250mg-tab,Spasmonore comp,250 mg + 10 mg,Tablets
-mo-spasmopan-20mg-1ml-inj,Spasmopan,20 mg/1 mL,Ampoules
 mo-spectrila-u-000units-inj,Spectrila U,000 Units,Injection
 mo-spedra-100mg-other,Spedra,100 mg,Other
 mo-spedra-200mg-other,Spedra,200 mg,Other
@@ -7709,7 +7688,6 @@ mo-voltaren-retard-100mg-tab,Voltaren Retard,100 mg,Tablets
 mo-voltaren-sr-75mg-tab,Voltaren SR,75 mg,Tablets
 mo-voltfast-50mg-other,Voltfast,50 mg,Other
 mo-vomido-std-other,Vomido,,Other
-mo-vominore-50mg-tab,Vominore,50 mg + 25 mg,Tablets
 mo-vomiran-2mg-1ml-inj,Vomiran,2 mg/1 mL,Injection
 mo-vomot-4mg-5ml-syr,Vomot,4 mg/5 mL,Oral solution
 mo-vonta-100mg-tab,Vonta,100 mg,Tablets
