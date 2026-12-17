@@ -79,7 +79,7 @@ a{color:inherit}button,input{font:inherit;color:inherit}
   <div class="wrap abar">
     <a class="logo" href="#home" aria-label="Saydalani"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#3a4a8f"/><g transform="rotate(-40 20 21)"><rect x="8.5" y="16" width="23" height="10" rx="5" fill="#fdfbf8"/><path d="M20 16h6.5a5 5 0 0 1 0 10H20z" fill="#e3a68a"/></g><path d="M31.00 4.60L31.74 6.67L33.81 5.96L32.66 7.82L34.51 9.00L32.33 9.26L32.56 11.44L31.00 9.90L29.44 11.44L29.67 9.26L27.49 9.00L29.34 7.82L28.19 5.96L30.26 6.67Z" fill="#e3a68a"/></svg><span><b data-t="app">صيدلاني</b><small data-t="appSub">الدليل الدوائي الأردني</small></span></a>
     <nav class="anav" aria-label="main">
-      <a href="#home" data-nav="home" data-t="nHome">الرئيسية</a><a href="#search" data-nav="search" data-t="nSearch">بحث</a><a href="#browse" data-nav="browse" data-t="nBrowse">التصنيفات</a><a href="#check" data-nav="check" data-t="nCheck">التداخلات</a><a href="#compare" data-nav="compare" data-t="nCompare">المقارنة</a><a href="#saved" data-nav="saved" data-t="nSaved">المحفوظات</a><a href="#bashir" data-nav="bashir" data-t="nBashirS">البشير</a>
+      <a href="#home" data-nav="home" data-t="nHome">الرئيسية</a><a href="#search" data-nav="search" data-t="nSearch">بحث</a><a href="#browse" data-nav="browse" data-t="nBrowse">التصنيفات</a><a href="#check" data-nav="check" data-t="nCheck">التداخلات</a><a href="#tools" data-nav="tools" data-t="nTools">الأدوات</a><a href="#compare" data-nav="compare" data-t="nCompare">المقارنة</a><a href="#saved" data-nav="saved" data-t="nSaved">المحفوظات</a><a href="#bashir" data-nav="bashir" data-t="nBashirS">البشير</a>
     </nav>
     <button class="ib tx" type="button" data-act="lang" data-lang>EN</button>
   </div>
@@ -126,6 +126,20 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 .tile b{font-size:17px}.tile span{color:var(--mute);font-size:14.5px;line-height:1.6}
 .tile.wide{grid-column:1/-1}
 .tile.acc{background:var(--accs);border-color:color-mix(in srgb,var(--acc) 30%,var(--line))}.tile.acc .ci{background:var(--card)}
+.hst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.hst div{display:grid;justify-items:center;padding:10px 4px;border-radius:20px;background:var(--brs);text-align:center;line-height:1.3}
+.hst b{font:700 22px/1.4 var(--disp);color:var(--br)}.hst span{font-size:12.5px;color:var(--mute)}
+.hts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.hts a{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center;padding:14px;text-decoration:none;transition:transform .2s,border-color .2s;animation:up .4s both;animation-delay:calc(var(--i,0)*40ms)}
+.hts a:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--br) 30%,var(--line))}
+.hts .ci{width:44px;height:44px;grid-row:span 2}.hts .ci svg{width:21px;height:21px}
+.hts b{font-size:15px;line-height:1.5}.hts span:not(.ci){color:var(--mute);font-size:13px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile.bsh{grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center}.tile.bsh .ci{margin:0}.tile.bsh div{display:grid;gap:2px}
+.hsys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.hsys button{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font:inherit;font-size:14.5px;font-weight:600;text-align:start;cursor:pointer;transition:border-color .2s,background .2s}
+.hsys button:hover{border-color:var(--br);background:var(--brs)}
+.hsys b{min-width:32px;padding:0 8px;border-radius:999px;background:var(--brs);color:var(--br);font-size:13px;text-align:center}
+@media (max-width:420px){.hts{grid-template-columns:1fr}.hsys{grid-template-columns:1fr}}
 .blk{margin-top:12px;padding:20px}
 .blk h2{font-size:17px;margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -354,6 +368,7 @@ td a{color:var(--br);font-weight:700;text-decoration:none}
 <section class="view" id="v-browse"></section>
 <section class="view" id="v-bashir"></section>
 <section class="view" id="v-saved"></section>
+<section class="view" id="v-tools"></section>
 <div class="wrap"><footer class="foot" id="foot"></footer></div>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -372,10 +387,58 @@ td a{color:var(--br);font-weight:700;text-decoration:none}
   <a href="#search" data-nav="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span data-t="nSearch">بحث</span></a>
   <a href="#browse" data-nav="browse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span data-t="nBrowse">التصنيفات</span></a>
   <a href="#check" data-nav="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 3h6M10 3v6L5 18.5A1.7 1.7 0 0 0 6.5 21h11a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg><span data-t="nCheck">التداخلات</span></a>
-  <a href="#saved" data-nav="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4-6 4z"/></svg><span data-t="nSaved">المحفوظات</span></a>
+  <a href="#tools" data-nav="tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="3"/><rect x="8" y="5.5" width="8" height="4" rx="1"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></svg><span data-t="nTools">الأدوات</span></a>
   <a href="#bashir" data-nav="bashir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 21V8l8-5 8 5v13z"/><path d="M12 9v6M9 12h6M10 21v-3h4v3"/></svg><span data-t="nBashirS">البشير</span></a>
 </nav>
 
+<style>
+.tgrid{display:grid;gap:12px;margin-top:16px}
+@media(min-width:700px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tcard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:18px 20px;text-decoration:none;transition:transform .2s,border-color .2s;animation:up .4s both;animation-delay:calc(var(--i,0)*50ms)}
+.tcard:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--br) 30%,var(--line))}
+.tcard b{display:block;font-size:17px;line-height:1.45}.tcard span:not(.ci){color:var(--mute);font-size:14px;line-height:1.6}
+.tcard .go{color:var(--br)}.tcard .go svg{width:20px;height:20px}[dir=ltr] .tcard .go svg{transform:scaleX(-1)}
+.tool{padding-top:14px}
+.tbox{padding:18px 20px;margin-bottom:12px}
+.tbox h3{font-size:16.5px;margin-bottom:10px}
+.trow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:340px){.trow{grid-template-columns:minmax(0,1fr)}}
+.tmore{margin-top:2px}.tmore summary{cursor:pointer;color:var(--br);font-weight:600;font-size:14.5px;list-style:none;padding:4px 0}.tmore summary::-webkit-details-marker{display:none}.tmore[open] summary{margin-bottom:8px}
+.fld{display:grid;gap:5px;margin-bottom:12px}
+.fld>span{font-weight:600;font-size:14.5px}.fld small{color:var(--mute);font-size:12.5px;line-height:1.5}
+.tin{width:100%;height:50px;border-radius:16px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px;-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s}
+select.tin{background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-inline-end:36px}
+[dir=rtl] select.tin{background-position:20px 50%,15px 50%}
+.tin:focus{outline:none;border-color:color-mix(in srgb,var(--br) 55%,var(--line));box-shadow:0 0 0 4px color-mix(in srgb,var(--br) 12%,transparent)}
+.tpair{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+select.tin.tu{width:auto;min-width:78px}
+.tseg{display:inline-flex;gap:3px;padding:4px;border-radius:16px;background:color-mix(in srgb,var(--line) 55%,var(--bg));margin-bottom:12px;flex-wrap:wrap}
+.tpair .tseg,.fld .tseg{margin-bottom:0}
+.tseg button{border:0;background:none;border-radius:12px;min-height:42px;padding:0 14px;font-weight:600;font-size:14px;color:var(--mute);cursor:pointer;transition:background .2s,color .2s}
+.tseg button.on{background:var(--card);color:var(--ink);box-shadow:0 2px 8px #1c203317}
+.rres{border-color:color-mix(in srgb,var(--br) 25%,var(--line));animation:up .3s both}
+.rhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.rhead h3{margin:0}
+.rbig{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:4px}
+.rbig b{font:800 34px/1.25 var(--ar);color:var(--br);letter-spacing:-.01em}
+.rbig span{color:var(--mute);font-weight:600}
+.rtxt{margin:4px 0 0;font-size:15.5px;line-height:1.7}
+.rvol{margin:10px 0 0;padding:12px 14px;border-radius:16px;background:var(--brs);font-size:15.5px;line-height:1.7}
+.rvol b{color:var(--br);font-size:18px}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.rgrid.r1{grid-template-columns:minmax(0,1fr)}
+@media(min-width:560px){.rgrid.r1{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rgrid>div{padding:10px 12px;border-radius:14px;background:color-mix(in srgb,var(--bg) 70%,var(--card));border:1px solid var(--line)}
+.rgrid small{display:block;color:var(--mute);font-size:12.5px;line-height:1.5}.rgrid b{font-size:17px}.rgrid em{display:block;font-style:normal;color:var(--acc);font-size:13px;font-weight:600}
+.rres hr{border:0;border-top:1px dashed var(--line);margin:12px 0}
+.rflu p{margin:0;font-size:16px}.rflu b{color:var(--br);font-size:19px}
+.tnote{display:flex;gap:10px;align-items:flex-start;margin:10px 0;padding:11px 14px;border-radius:16px;background:color-mix(in srgb,var(--bg) 60%,var(--card));border:1px solid var(--line);color:var(--mute);font-size:13.5px;line-height:1.7}
+.tnote svg{width:19px;height:19px;flex:none;margin-top:2px}
+.tnote.w{background:var(--ambs);border-color:color-mix(in srgb,var(--amb) 30%,transparent);color:var(--ink)}.tnote.w svg{color:var(--amb)}
+.lnk{display:inline-flex;align-items:center;gap:6px;margin-top:10px;color:var(--br);font-weight:600;text-decoration:none}
+.uext{color:var(--acc);font-weight:700;margin-top:-4px}
+.ucv .fld{margin-bottom:8px}
+</style>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s);
@@ -403,11 +466,11 @@ document.documentElement.style.setProperty('--pat',`url("data:image/svg+xml,${en
 
 const T={ar:{
 app:'صيدلاني',appSub:'الدليل الدوائي الأردني',badge:'مرجع دوائي أردني',h1a:'الدليل الدوائي',h1b:'الأردني',heroL:'مرجع للأدوية بالعربي والإنجليزي، للصيادلة والطلاب: الجرعات، التداخلات، آلية العمل والترياق.',searchPh:'ابحث عن دواء، اسم تجاري أو علمي…',
-nHome:'الرئيسية',nSearch:'بحث',nBrowse:'التصنيفات',nCheck:'التداخلات',nCompare:'المقارنة',nSaved:'المحفوظات',nBashirS:'البشير',
+nHome:'الرئيسية',nSearch:'بحث',nTools:'الأدوات',tlT:'الأدوات والحاسبات',tlS:'حاسبات سريعة للصيدلي: الأطفال، الكلى، التسريب، الجسم والوحدات',nBrowse:'التصنيفات',nCheck:'التداخلات',nCompare:'المقارنة',nSaved:'المحفوظات',nBashirS:'البشير',
 qDrugs:'الأدوية',qCheck:'التداخلات',qCompare:'المقارنة',qBashir:'البشير',
 tools:'الأدوات',toolsH:'كل ما تحتاجه في مكان واحد',featT:'باطنية البشير',featP:'334 صنف من قوائم قسم الباطنية، مرتبة ومربوطة بصفحاتها.',explore:'استكشف',
 tBrowse:'التصنيفات',dBrowse:'حسب الجهاز والشكل الصيدلاني والحرف وتصنيف JFDA.',tSaved:'المحفوظات',dSaved:'الأدوية اللي حفظتها للرجوع السريع.',tCompare:'المقارنة',dCompare:'دوائين جنب بعض، بند ببند.',tPrices:'أسعار JFDA',dPrices:'الأسعار الرسمية والأسماء الأردنية، وبتتحدث تلقائياً كل شهر.',soon:'قريباً',
-monoT:'الصفحات الكاملة بهالدفعة',recentT:'آخر ما فتحت',
+monoT:'الصفحات الكاملة بهالدفعة',qTools:'الحاسبات',stPed:'دواء للأطفال',stTools:'حاسبات',libL:'المكتبة',libH:'تصفّح واحفظ',sysT:'حسب جهاز الجسم',recentT:'آخر ما فتحت',
 discT:'أداة تعليمية مساعدة، لا تُغني عن النشرة المعتمدة أو الحكم السريري. تحقق من كل معلومة قبل اتخاذ قرار علاجي.',credit:'عمل الطالب محمد ابولوز',copy:'© 2026 صيدلاني – الدليل الدوائي الأردني',
 sT:'البحث في الأدوية',sS:'فوري · عربي وإنجليزي · تجاري وعلمي',stG:'مادة فعالة',stP:'اسم تجاري',stB:'صنف بقائمة البشير',
 trade:'تجاري',more:'كمان',noRes:'ما في نتيجة. تأكد من الإملاء أو جرّب الاسم العلمي.',typeHint:'اكتب اسم الدواء بالعربي أو بالإنجليزي، والنتائج بتطلع فوراً.',
@@ -436,11 +499,11 @@ loadErr:'ما قدرنا نحمّل قاعدة الأدوية. حدّث الصف
 dupBoth:'الدوائين فيهم {x}، فبصير تكرار للعلاج وخطر جرعة زائدة.',dupMan:'تجنب التكرار واحسب الجرعة اليومية الكلية من كل المستحضرات.',dupCls:'تكرار علاجي: الدوائين من نفس الفئة ({x}).',dupClsMan:'عادة يُتجنب استعمال دوائين من نفس الفئة مع بعض.'
 },en:{
 app:'Saydalani',appSub:'Jordan drug guide',badge:'A Jordanian drug reference',h1a:'The Jordan',h1b:'Drug Guide',heroL:'A bilingual drug reference for pharmacists and students: doses, interactions, mechanism of action and antidotes.',searchPh:'Search a drug, trade or scientific name…',
-nHome:'Home',nSearch:'Search',nBrowse:'Browse',nCheck:'Interactions',nCompare:'Compare',nSaved:'Saved',nBashirS:'Al-Bashir',
+nHome:'Home',nSearch:'Search',nTools:'Tools',tlT:'Tools and calculators',tlS:'Quick calculators: children, kidneys, infusions, body and units',nBrowse:'Browse',nCheck:'Interactions',nCompare:'Compare',nSaved:'Saved',nBashirS:'Al-Bashir',
 qDrugs:'Drugs',qCheck:'Interactions',qCompare:'Compare',qBashir:'Al-Bashir',
 tools:'TOOLS',toolsH:'Everything you need in one place',featT:'Al-Bashir IM list',featP:'334 items from the internal-medicine ward lists, sorted and linked to their pages.',explore:'Explore',
 tBrowse:'Browse',dBrowse:'By system, dosage form, A–Z and JFDA status.',tSaved:'Saved',dSaved:'Drugs you saved for quick access.',tCompare:'Compare',dCompare:'Two drugs side by side, row by row.',tPrices:'JFDA prices',dPrices:'Official prices and Jordanian brands, refreshed automatically every month.',soon:'Coming soon',
-monoT:'Full drug pages in this batch',recentT:'Recently viewed',
+monoT:'Full drug pages in this batch',qTools:'Calculators',stPed:'paediatric drugs',stTools:'calculators',libL:'LIBRARY',libH:'Browse and keep',sysT:'By body system',recentT:'Recently viewed',
 discT:'A study aid. It does not replace the approved leaflet or clinical judgement. Verify every detail before a treatment decision.',credit:'Made by student محمد ابولوز',copy:'© 2026 Saydalani – Jordan drug guide',
 sT:'Search medicines',sS:'Instant · Arabic & English · trade & scientific',stG:'active ingredients',stP:'trade names',stB:'Al-Bashir items',
 trade:'Trade',more:'more',noRes:'No match. Check the spelling or try the scientific name.',typeHint:'Type a drug name in English or Arabic; results appear instantly.',
@@ -538,6 +601,7 @@ shield:'<path d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6z"/><path d=
 warn:'<path d="M12 3 2.5 20h19z"/><path d="M12 10v4.5M12 17.5h.01"/>',
 skull:'<path d="M12 3a7.5 7.5 0 0 0-4 13.8V20h8v-3.2A7.5 7.5 0 0 0 12 3z"/><circle cx="9.3" cy="11" r="1.4"/><circle cx="14.7" cy="11" r="1.4"/><path d="M10.5 20v-2M13.5 20v-2"/>',
 gauge:'<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/>',
+calc:'<rect x="5" y="2.5" width="14" height="19" rx="3"/><rect x="8" y="5.5" width="8" height="4" rx="1"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/>',
 x:'<path d="M6 6l12 12M18 6 6 18"/>'
 };
 const ico=(f,c='')=>`<svg${c?` class="${c}"`:''} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[f]||IC.tab}</svg>`;
@@ -583,20 +647,22 @@ const disc=(k='discT',w)=>`<div class="disc${w?' w':''}">${ico(w?'warn':'shield'
 
 /* ---------- home ---------- */
 function renderHome(){
-  const mono=D.g.filter(g=>g.m).sort((a,b)=>a.n.localeCompare(b.n));
   const rec=store.get('sd_recent',[]).map(h=>{const k=h[0],id=h.slice(2),o=k==='d'?G[id]:P[id];return o?`<a href="#${h}">${esc(o.n)}</a>`:''}).join('');
-  const qt=[['#search','search','qDrugs'],['#check','flask','qCheck'],['#compare','cols','qCompare'],['#bashir','hosp','qBashir']];
+  const qt=[['#search','search','qDrugs'],['#check','flask','qCheck'],['#compare','cols','qCompare'],['#tools','calc','qTools']];
+  const sys=Object.keys(SYS).map(k=>[k,D.g.filter(g=>g.s.includes(k)).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
   $('#home').innerHTML=`<div class="qt">${qt.map(([h,i,k],n)=>`<a class="card" style="--i:${n}" href="${h}"><span class="ci">${ico(i)}</span>${t(k)}</a>`).join('')}</div>
+  <div class="hst">${[[D.g.length,'stG'],[D.p.length,'stP'],[(D.k&&D.k.d||[]).length,'stPed'],[TOOLS.length,'stTools']].map(([n,k])=>`<div><b>${n}</b><span>${t(k)}</span></div>`).join('')}</div>
   <div class="lbl">${t('tools')}</div><h2 class="hd2">${t('toolsH')}</h2>
-  <a class="feat" href="#bashir"><span class="ci">${ico('hosp')}</span><div><h3>${t('featT')}</h3><p>${t('featP')}</p><span class="go">${t('explore')} ${ico('arrow')}</span></div></a>
+  <a class="feat" href="#tool-ped"><span class="ci">${ico('calc')}</span><div><h3>${tt('Paediatric dose calculator','حاسبة جرعات الأطفال')}</h3><p>${tt('Enter the weight or age, pick the product you have, and get the dose in mg and mL.','أدخل الوزن أو العمر، اختار المستحضر اللي معك، وبتطلعلك الجرعة بالملغ والمل.')}</p><span class="go">${tt('Open the calculator','افتح الحاسبة')} ${ico('arrow')}</span></div></a>
+  <div class="hts">${TOOLS.slice(1).map(([k,i,n,d],x)=>`<a class="card" style="--i:${x}" href="#tool-${k}"><span class="ci">${ico(i)}</span><b>${esc(L(n))}</b><span>${esc(L(d))}</span></a>`).join('')}</div>
+  <div class="lbl">${t('libL')}</div><h2 class="hd2">${t('libH')}</h2>
   <div class="g2">
-    <a class="card tile wide" style="--i:0" href="#browse"><span class="ci">${ico('grid')}</span><b>${t('tBrowse')}</b><span>${t('dBrowse')}</span></a>
-    <a class="card tile" style="--i:1" href="#compare"><span class="ci">${ico('cols')}</span><b>${t('tCompare')}</b><span>${t('dCompare')}</span></a>
+    <a class="card tile wide bsh" style="--i:0" href="#bashir"><span class="ci a">${ico('hosp')}</span><div><b>${t('featT')}</b><span>${t('featP')}</span></div></a>
+    <a class="card tile" style="--i:1" href="#browse"><span class="ci">${ico('grid')}</span><b>${t('tBrowse')}</b><span>${t('dBrowse')}</span></a>
     <a class="card tile" style="--i:2" href="#saved"><span class="ci">${ico('bm')}</span><b>${t('tSaved')}</b><span>${t('dSaved')}</span></a>
-    <div class="card tile wide acc" style="--i:3"><span class="ci a">${ico('coin')}</span><b>${t('tPrices')} <span class="pill p-full" style="margin-inline-start:6px">${t('soon')}</span></b><span>${t('dPrices')}</span></div>
   </div>
   ${rec?`<div class="card blk"><h2>${t('recentT')}</h2><div class="chips">${rec}</div></div>`:''}
-  <div class="card blk"><h2>${t('monoT')}</h2><div class="chips">${mono.map(g=>`<a href="#d-${g.id}">${esc(lang==='ar'?g.ar:g.n)}</a>`).join('')}</div></div>
+  <div class="card blk"><h2>${t('sysT')}</h2><div class="hsys">${sys.map(([k,n])=>`<button type="button" data-act="hsys" data-sel="${k}"><span>${esc(L(SYS[k]))}</span><b>${n}</b></button>`).join('')}</div></div>
   ${disc()}`;
 }
 
@@ -829,6 +895,210 @@ function show(v){
   for(const a of document.querySelectorAll('[data-nav]'))a.classList.toggle('on',a.dataset.nav===nv);
   curView=v;
 }
+/* ---------- clinical tools ---------- */
+const tt=(en,ar)=>lang==='ar'?ar:en;
+const nf=(x,d=1)=>{if(x==null||!isFinite(x))return '—';const p=Math.pow(10,d);let r=Math.round(x*p)/p;if(r===0&&x>0){r=Math.round(x*100)/100}return String(r)};
+const nfx=x=>nf(x,x<1?3:x<10?2:1);
+const num=v=>{const x=parseFloat(String(v??'').replace(',','.').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)));return isFinite(x)?x:null};
+const TS=Object.assign({ped:{wt:'',age:'',au:'y',drug:'paracetamol',reg:0,form:0,cc:''},renal:{age:'',sex:'m',wt:'',ht:'',scr:'',su:'u',drug:''},iv:{mode:'vol',vol:'',h:'',m:'',df:'20',amt:'',au:'mg',bag:'',dose:'',du:'mcgkgmin',wt:'',rate:''},body:{wt:'',ht:'',sex:'m'},unit:{}},store.get('sd_tools',{}));
+const saveTS=()=>store.set('sd_tools',TS);
+const TOOLS=[
+ ['ped','syr',['Paediatric doses','جرعات الأطفال'],['By weight or age, in mg and mL for the product you have','حسب الوزن أو العمر، بالملغ والمل للمستحضر اللي معك']],
+ ['renal','gauge',['Kidney function and renal doses','وظائف الكلى وجرعاتها'],['Creatinine clearance, eGFR and each drug’s renal dose','تصفية الكرياتينين وeGFR وجرعة كل دوا بالقصور الكلوي']],
+ ['iv','fluid',['IV drip rate','سرعة التسريب الوريدي'],['Drops per minute, mL/h and dose-based infusions','نقطة بالدقيقة، مل بالساعة، والتسريب حسب الجرعة']],
+ ['body','grid',['BMI, BSA and dosing weight','مؤشر الكتلة ومساحة الجسم ووزن الجرعة'],['BMI, body surface area, ideal and adjusted weight','مؤشر الكتلة، مساحة سطح الجسم، الوزن المثالي والمعدل']],
+ ['unit','cols',['Unit converter','محوّل الوحدات'],['mg ↔ mmol, lab units, % and ratios','ملغ ↔ ملمول، وحدات المختبر، النسب المئوية']]
+];
+const fld=(lab,html,hint='')=>`<label class="fld"><span>${lab}</span>${html}${hint?`<small>${hint}</small>`:''}</label>`;
+const inp=(k,f,v,ph='',w='')=>`<input class="tin" inputmode="decimal" data-tk="${k}" data-tf="${f}" value="${esc(v??'')}" placeholder="${esc(ph)}"${w?` style="${w}"`:''}>`;
+const sel=(k,f,v,opts)=>`<select class="tin" data-tk="${k}" data-tf="${f}">${opts.map(([val,lab])=>`<option value="${esc(val)}"${String(val)===String(v)?' selected':''}>${esc(lab)}</option>`).join('')}</select>`;
+const seg=(k,f,v,opts)=>`<div class="tseg">${opts.map(([val,lab])=>`<button type="button" data-act="tseg" data-tk="${k}" data-tf="${f}" data-v="${val}" class="${String(val)===String(v)?'on':''}">${lab}</button>`).join('')}</div>`;
+const tnote=(txt,cls='')=>`<div class="tnote ${cls}">${ico(cls==='w'?'warn':'shield')}<span>${txt}</span></div>`;
+const toolDisc=()=>tnote(tt('A calculation aid for pharmacists and students. Always check the product label, the prescription and the patient before giving a dose.','أداة مساعدة للحساب للصيادلة والطلاب. دايماً راجع نشرة المستحضر والوصفة وحالة المريض قبل إعطاء أي جرعة.'));
+
+function renderTools(h){
+  const k=h.startsWith('tool-')?h.slice(5):'';
+  const tool=TOOLS.find(x=>x[0]===k);
+  if(!tool){
+    $('#v-tools').innerHTML=phd(t('tlT'),t('tlS'))+`<div class="wrap"><div class="tgrid">${TOOLS.map(([id,ic,n,s],i)=>`<a class="card tcard" style="--i:${i}" href="#tool-${id}"><span class="ci">${ico(ic)}</span><div><b>${L(n)}</b><span>${L(s)}</span></div><span class="go">${ico('arrow')}</span></a>`).join('')}</div>${toolDisc()}</div>`;
+    return;
+  }
+  $('#v-tools').innerHTML=phd(L(tool[2]),L(tool[3]),true)+`<div class="wrap tool" data-tool="${k}"><div id="tform"></div><div id="tres" aria-live="polite"></div>${toolDisc()}</div>`;
+  toolForm(k);toolCalc(k);
+}
+function toolForm(k){
+  const s=TS[k],f=$('#tform');if(!f)return;
+  if(k==='ped'){
+    const K=D.k,E=K.d.find(e=>e.id===s.drug)||K.d[0];
+    const cats=Object.keys(K.cat);
+    const dopts=cats.flatMap(c=>K.d.filter(e=>e.cat===c).map(e=>[e.id,`${L([e.en,e.ar])}`]));
+    const regs=E.regs.map((r,i)=>[i,L([r.en,r.ar])]);
+    const R=E.regs[s.reg]||E.regs[0];
+    const fs=(R.fs||E.forms.map((_,i)=>i)).filter(i=>E.forms[i]);
+    const fopts=fs.map(i=>[i,L([E.forms[i].en,E.forms[i].ar])]);
+    f.innerHTML=`<div class="card tbox"><div class="trow">${fld(tt('Weight (kg)','الوزن (كغ)'),inp('ped','wt',s.wt,tt('e.g. 12','مثلاً 12')))}${fld(tt('Age','العمر'),`<div class="tpair">${inp('ped','age',s.age,tt('e.g. 3','مثلاً 3'))}<select class="tin tu" data-tk="ped" data-tf="au"><option value="y"${s.au==='y'?' selected':''}>${tt('yrs','سنة')}</option><option value="m"${s.au==='m'?' selected':''}>${tt('mo','شهر')}</option></select></div>`,tt('Weight empty? We estimate it from age.','الوزن فاضي؟ بنقدّره من العمر.'))}</div>
+    ${fld(tt('Medicine','الدواء'),`<select class="tin" data-tk="ped" data-tf="drug">${cats.map(c=>`<optgroup label="${esc(L(K.cat[c]))}">${K.d.filter(e=>e.cat===c).map(e=>`<option value="${e.id}"${e.id===E.id?' selected':''}>${esc(L([e.en,e.ar]))}</option>`).join('')}</optgroup>`).join('')}</select>`)}
+    ${regs.length>1?fld(tt('Use','الاستعمال'),sel('ped','reg',s.reg,regs)):''}
+    ${fopts.length?fld(tt('Product strength','تركيز المستحضر'),sel('ped','form',fs.includes(+s.form)?s.form:fs[0],fopts)):''}
+    ${R.mode!=='mlkg'?`<details class="tmore"${s.cc?' open':''}><summary>+ ${tt('My product has another strength','مستحضري تركيزه مختلف')}</summary>${fld(tt('Strength in mg per mL','التركيز بالملغ لكل مل'),inp('ped','cc',s.cc,tt('e.g. 24','مثلاً 24')),tt('Example: 120 mg/5 mL = 24 mg per mL.','مثال: 120 ملغ/5 مل = 24 ملغ لكل مل.'))}</details>`:''}
+    </div>`;
+  }
+  else if(k==='renal'){
+    const RD=D.g.filter(g=>g.m&&g.m.dose.some(x=>RENRX.test(x[0]))).sort((a,b)=>a.n.localeCompare(b.n));
+    f.innerHTML=`<div class="card tbox"><div class="trow">${fld(tt('Age (years)','العمر (سنة)'),inp('renal','age',s.age))}${fld(tt('Sex','الجنس'),seg('renal','sex',s.sex,[['m',tt('Male','ذكر')],['f',tt('Female','أنثى')]]))}</div>
+    <div class="trow">${fld(tt('Weight (kg)','الوزن (كغ)'),inp('renal','wt',s.wt))}${fld(tt('Height (cm)','الطول (سم)'),inp('renal','ht',s.ht),tt('For ideal weight and children','للوزن المثالي وللأطفال'))}</div>
+    ${fld(tt('Serum creatinine','كرياتينين الدم'),`<div class="tpair">${inp('renal','scr',s.scr)}${seg('renal','su',s.su,[['u','µmol/L'],['m','mg/dL']])}</div>`)}
+    ${fld(tt('Medicine (renal dose)','الدواء (جرعة الكلى)'),sel('renal','drug',s.drug,[['',tt('— choose a medicine —','— اختار دوا —')],...RD.map(g=>[g.id,`${g.n} · ${g.ar}`])]))}</div>`;
+  }
+  else if(k==='iv'){
+    f.innerHTML=`<div class="card tbox">${seg('iv','mode',s.mode,[['vol',tt('Volume over time','حجم خلال وقت')],['dose',tt('Dose-based infusion','تسريب حسب الجرعة')]])}
+    ${s.mode==='vol'?`<div class="trow">${fld(tt('Volume (mL)','الحجم (مل)'),inp('iv','vol',s.vol,'1000'))}${fld(tt('Drop factor','معامل النقط'),sel('iv','df',s.df,[['20',tt('20 drops/mL (standard set)','20 نقطة/مل (جهاز عادي)')],['15','15 '+tt('drops/mL','نقطة/مل')],['10','10 '+tt('drops/mL (blood set)','نقطة/مل (جهاز دم)')],['60','60 '+tt('drops/mL (paediatric burette)','نقطة/مل (جهاز أطفال)')]]))}</div>
+    <div class="trow">${fld(tt('Hours','ساعات'),inp('iv','h',s.h,'8'))}${fld(tt('Minutes','دقائق'),inp('iv','m',s.m,'0'))}</div>`
+    :`<div class="trow">${fld(tt('Drug amount in the bag/syringe','كمية الدوا بالكيس أو السرنجة'),`<div class="tpair">${inp('iv','amt',s.amt,'4')}${sel('iv','au',s.au,[['mg','mg'],['mcg','mcg'],['units',tt('units','وحدة')]])}</div>`)}${fld(tt('Total volume (mL)','الحجم الكلي (مل)'),inp('iv','bag',s.bag,'50'))}</div>
+    <div class="trow">${fld(tt('Ordered dose','الجرعة المطلوبة'),`<div class="tpair">${inp('iv','dose',s.dose,'0.1')}${sel('iv','du',s.du,[['mcgkgmin','mcg/kg/min'],['mgkgh','mg/kg/h'],['mcgmin','mcg/min'],['mgh','mg/h'],['unitsh',tt('units/h','وحدة/ساعة')],['unitskgh',tt('units/kg/h','وحدة/كغ/ساعة')]])}</div>`)}${fld(tt('Weight (kg)','الوزن (كغ)'),inp('iv','wt',s.wt,'70'),tt('Needed for per-kg doses','لازم للجرعات لكل كغ'))}</div>
+    ${fld(tt('Or: current pump rate (mL/h) → dose','أو: سرعة المضخة الحالية (مل/ساعة) ← الجرعة'),inp('iv','rate',s.rate,'5'))}`}</div>`;
+  }
+  else if(k==='body'){
+    f.innerHTML=`<div class="card tbox"><div class="trow">${fld(tt('Weight (kg)','الوزن (كغ)'),inp('body','wt',s.wt,'70'))}${fld(tt('Height (cm)','الطول (سم)'),inp('body','ht',s.ht,'170'))}</div>${fld(tt('Sex','الجنس'),seg('body','sex',s.sex,[['m',tt('Male','ذكر')],['f',tt('Female','أنثى')]]))}</div>`;
+  }
+  else if(k==='unit'){
+    f.innerHTML=UNITS.map((u,i)=>`<div class="card tbox ucv" data-cv="${i}"><h3>${L(u.t)}</h3>${u.sel?fld(L(u.sel[0]),sel('unit','s'+i,TS.unit['s'+i]??0,u.sel[1].map((o,j)=>[j,L(o.n)]))):''}<div class="trow">${fld(L(u.a),`<input class="tin" inputmode="decimal" data-cvs="a" data-cvi="${i}" value="${esc(TS.unit['a'+i]??'')}">`)}${fld(L(u.b),`<input class="tin" inputmode="decimal" data-cvs="b" data-cvi="${i}" value="">`)}</div>${u.c?`<div class="uext" id="ux${i}"></div>`:''}</div>`).join('');
+    UNITS.forEach((u,i)=>cvRun(i,'a'));
+  }
+}
+const RENRX=/renal|kidney|crcl|egfr/i;
+function estWt(ageM){if(ageM==null)return null;if(ageM<12)return 0.5*ageM+4;const y=ageM/12;if(y<=5)return 2*y+8;if(y<=12)return 3*y+7;return null}
+function toolCalc(k){
+  const s=TS[k],box=$('#tres');if(!box)return;let out='';
+  if(k==='ped'){
+    const E=D.k.d.find(e=>e.id===s.drug)||D.k.d[0],R=E.regs[s.reg]||E.regs[0];
+    const age=num(s.age),ageM=age==null?null:(s.au==='y'?age*12:age);
+    let wt=num(s.wt),est=false;if(!wt&&ageM!=null){wt=estWt(ageM);est=wt!=null}
+    const fs=(R.fs||E.forms.map((_,i)=>i)).filter(i=>E.forms[i]);
+    const fi=fs.includes(+s.form)?+s.form:fs[0];let F=fi!=null?E.forms[fi]:null;
+    const cc=num(s.cc);if(cc)F={en:cc+' mg/mL',ar:cc+' ملغ/مل',c:cc,u:'ml'};
+    const unit=E.unit?L(E.unit):tt('mg','ملغ');
+    const warns=[];
+    if(ageM!=null&&E.minAge&&ageM<E.minAge)warns.push(tt(`Not for children under ${E.minAge<12?E.minAge+' months':E.minAge/12+' years'} with this calculator — specialist dosing.`,`مش لأطفال تحت ${E.minAge<12?E.minAge+' شهور':E.minAge/12+' سنة'} بهالحاسبة؛ بدها جرعات اختصاصي.`));
+    if(wt&&E.minWt&&wt<E.minWt)warns.push(tt(`Minimum weight ${E.minWt} kg.`,`أقل وزن ${E.minWt} كغ.`));
+    if(wt&&R.w0&&wt<=R.w0)warns.push(tt(`This option is for weight above ${R.w0} kg.`,`هالخيار لوزن فوق ${R.w0} كغ.`));
+    if(wt&&R.w1&&wt>R.w1)warns.push(tt(`This option is for weight up to ${R.w1} kg.`,`هالخيار لوزن لحد ${R.w1} كغ.`));
+    const vol=mg=>{if(!F||mg==null)return '';const q=mg/F.c;if(F.u==='ml')return `${nf(q,q<1?2:1)} ${tt('mL','مل')}`;const r=Math.round(q*4)/4;const lab=F.u==='tab'?tt('tablet(s)','حبة'):F.u==='cap'?tt('capsule(s)','كبسولة'):tt('suppository','تحميلة');return `${nf(r,2)} ${lab}${Math.abs(r-q)>0.01?` <span class="mut">(${tt('exact','بالضبط')} ${nf(q,2)})</span>`:''}${F.u==='cap'&&r%1?` <span class="mut">${tt('— use a liquid','— استعمل سائل')}</span>`:''}`};
+    let main='',sub='';
+    if(R.mode==='band'){
+      const b=(R.bands||[]).filter(b=>(ageM==null||(ageM>=b.a0&&ageM<b.a1))&&(!wt||(wt>=b.w0&&wt<b.w1)));
+      if(ageM==null&&!wt)main=`<p class="mut">${tt('Enter the age (and weight).','دخّل العمر (والوزن).')}</p>`;
+      else if(!b.length)main=`<p class="mut">${tt('No standard dose for this age/weight — specialist advice.','ما في جرعة معيارية لهالعمر أو الوزن، فبدها رأي اختصاصي.')}</p>`;
+      else main=b.map(x=>{const mg=x.k&&wt?x.k*wt:x.mg;return `<div class="rbig">${mg!=null?`<b>${nfx(mg)}</b> <span>${unit}</span>`:''}</div><p class="rtxt">${esc(L([x.en,x.ar]))}</p>${mg!=null&&F?`<p class="rvol">${tt('Give','أعطِ')}: <b>${vol(mg)}</b> <span class="mut">${tt('of','من')} ${esc(L([F.en,F.ar]))}</span></p>`:''}`}).join('<hr>');
+    }else if(!wt){main=`<p class="mut">${tt('Enter the weight or the age.','دخّل الوزن أو العمر.')}</p>`}
+    else if(R.mode==='mlkg'){main=`<div class="rbig"><b>${nf(R.k*wt,0)}</b> <span>${tt('mL','مل')}</span></div><p class="rtxt">${esc(L(R.fq))} <span class="mut">(${R.k} ${tt('mL/kg','مل/كغ')})</span></p>`}
+    else{
+      let hi,lo,n,cap=[];
+      if(R.mode==='dose'){hi=R.k*wt;lo=R.lo?R.lo*wt:null;n=R.n||1}
+      else{n=R.div||1;hi=R.k*wt/n;lo=R.lo?R.lo*wt/n:null}
+      if(R.mx&&hi>R.mx){hi=R.mx;cap.push(tt('capped at the maximum single dose','محددة بأقصى جرعة وحدة'))}
+      if(R.mx&&lo&&lo>R.mx)lo=null;
+      let dmax=[R.mxdk?R.mxdk*wt:null,R.mxd||null].filter(x=>x!=null);dmax=dmax.length?Math.min(...dmax):null;
+      if(dmax&&hi*n>dmax+0.01){hi=dmax/n;cap.push(tt('capped by the maximum daily dose','محددة بأقصى جرعة يومية'))}
+      if(lo&&lo>=hi)lo=null;
+      main=`<div class="rbig">${lo?`<b>${nfx(lo)}–${nfx(hi)}</b>`:`<b>${nfx(hi)}</b>`} <span>${unit} ${tt('per dose','للجرعة')}</span></div>
+      <p class="rtxt">${esc(L(R.fq))}</p>
+      ${F?`<p class="rvol">${tt('Give','أعطِ')}: <b>${lo?vol(lo)+' – ':''}${vol(hi)}</b> <span class="mut">${tt('of','من')} ${esc(L([F.en,F.ar]))}</span></p>`:''}
+      <div class="rgrid"><div><small>${tt('Calculated','المحسوبة')}</small><b>${R.mode==='dose'?`${R.lo?R.lo+'–':''}${R.k} ${tt('mg/kg/dose','ملغ/كغ للجرعة')}`:`${R.lo?R.lo+'–':''}${R.k} ${tt('mg/kg/day ÷','ملغ/كغ يومياً ÷')} ${n}`}</b></div>
+      <div><small>${tt('Daily total','المجموع اليومي')}</small><b>${nf(hi*n,0)} ${unit}</b></div>
+      ${R.mx?`<div><small>${tt('Max single dose','أقصى جرعة وحدة')}</small><b>${nf(R.mx,2)} ${unit}</b></div>`:''}
+      ${dmax?`<div><small>${tt('Max per day','الحد الأقصى يومياً')}</small><b>${nf(dmax,0)} ${unit}</b></div>`:''}</div>
+      ${cap.length?`<p class="mut" style="font-size:13.5px">${cap.join(' · ')}</p>`:''}`;
+    }
+    const wline=wt?`<span class="pill p-tr">${tt('Weight','الوزن')}: ${nf(wt,1)} ${tt('kg','كغ')}${est?' · '+tt('estimated from age','مقدّر من العمر'):''}</span>`:'';
+    const link=G[E.g]?`<a class="lnk" href="#d-${E.g}">${tt('Open the drug page','افتح صفحة الدوا')} ${ico('arrow')}</a>`:'';
+    let fluids='';
+    if(wt&&wt<=70){const d=wt<=10?100*wt:wt<=20?1000+50*(wt-10):1500+20*(wt-20);fluids=`<div class="card tbox rflu"><h3>${tt('Maintenance fluids (Holliday–Segar)','سوائل المداومة (هوليداي–سيغار)')}</h3><p><b>${nf(d,0)}</b> ${tt('mL/day','مل/يوم')} · <b>${nf(d/24,0)}</b> ${tt('mL/h','مل/ساعة')}</p><small class="mut">${tt('Use isotonic fluids; adjust for losses, kidney or heart disease.','استعمل سوائل متساوية التوتر، وعدّل حسب الفقدان وأمراض الكلى أو القلب.')}</small></div>`}
+    out=`<div class="card tbox rres"><div class="rhead"><h3>${esc(L([E.en,E.ar]))}</h3>${wline}</div>${warns.map(w=>tnote(w,'w')).join('')}${main}${E.note?tnote(esc(L(E.note)),'w'):''}${link}</div>${fluids}`;
+  }
+  else if(k==='renal'){
+    const age=num(s.age),wt=num(s.wt),ht=num(s.ht);let scr=num(s.scr);const f=s.sex==='f';
+    const mg=scr==null?null:(s.su==='u'?scr/88.4:scr);
+    let rows=[];
+    if(age!=null&&age<18){
+      if(ht&&mg)rows.push([tt('eGFR – bedside Schwartz (children)','eGFR – شوارتز (الأطفال)'),0.413*ht/mg,'mL/min/1.73m²']);
+      else rows.push([tt('Children: enter height and creatinine','الأطفال: دخّل الطول والكرياتينين'),null,'']);
+    }else if(age!=null&&mg){
+      const ibw=ht?(f?45.5:50)+0.9055*(ht-152.4):null;
+      const cg=w=>(140-age)*w*(f?0.85:1)/(72*mg);
+      if(wt)rows.push([tt('CrCl (Cockcroft–Gault, actual weight)','تصفية الكرياتينين (كوكروفت–غولت، الوزن الفعلي)'),cg(wt),'mL/min']);
+      if(ibw&&ibw>0){rows.push([tt('CrCl with ideal body weight','التصفية بالوزن المثالي'),cg(Math.min(ibw,wt||ibw)),'mL/min']);if(wt&&wt>1.2*ibw)rows.push([tt('CrCl with adjusted weight (obese)','التصفية بالوزن المعدّل (السمنة)'),cg(ibw+0.4*(wt-ibw)),'mL/min'])}
+      const kk=f?0.7:0.9,a=f?-0.241:-0.302,r=mg/kk;
+      rows.push([tt('eGFR (CKD-EPI 2021)','eGFR (CKD-EPI 2021)'),142*Math.pow(Math.min(r,1),a)*Math.pow(Math.max(r,1),-1.2)*Math.pow(0.9938,age)*(f?1.012:1),'mL/min/1.73m²']);
+    }
+    const stage=v=>v==null?'':v>=90?tt('normal or high','طبيعي أو عالي'):v>=60?tt('mildly reduced','نقص خفيف'):v>=30?tt('moderately reduced','نقص متوسط'):v>=15?tt('severely reduced','نقص شديد'):tt('kidney failure','فشل كلوي');
+    out=`<div class="card tbox rres">${rows.length?`<div class="rgrid r1">${rows.map(([l,v,u])=>`<div><small>${l}</small><b>${v==null?'—':nf(v,0)} <span class="mut" style="font-weight:500">${u}</span></b>${v!=null?`<em>${stage(v)}</em>`:''}</div>`).join('')}</div>`:`<p class="mut">${tt('Enter age, sex, weight and creatinine.','دخّل العمر والجنس والوزن والكرياتينين.')}</p>`}
+    ${rows.length?`<small class="mut">${tt('Most drug labels use Cockcroft–Gault CrCl for dose adjustment.','معظم نشرات الأدوية بتعتمد تصفية كوكروفت–غولت لتعديل الجرعة.')}</small>`:''}</div>`;
+    const g=G[s.drug];
+    if(g){const segs=g.m.dose.map((x,i)=>[x,g.ma&&g.ma.dose[i]]).filter(([x])=>RENRX.test(x[0]));
+      out+=`<div class="card tbox rres"><div class="rhead"><h3 dir="ltr">${esc(g.n)}</h3><a class="lnk" href="#d-${g.id}">${tt('Drug page','صفحة الدوا')} ${ico('arrow')}</a></div>${segs.map(([e,a])=>`<p class="rtxt">${esc(lang==='ar'&&a?a[1]:e[1])}</p>`).join('')}${g.m.max?`<p class="mut" style="font-size:14px">${tt('Maximum','الحد الأقصى')}: ${esc(lang==='ar'&&g.ma?g.ma.max:g.m.max)}</p>`:''}</div>`}
+  }
+  else if(k==='iv'){
+    if(s.mode==='vol'){const v=num(s.vol),mins=(num(s.h)||0)*60+(num(s.m)||0),df=num(s.df)||20;
+      out=v&&mins?`<div class="card tbox rres"><div class="rgrid"><div><small>${tt('Pump rate','سرعة المضخة')}</small><b>${nf(v/mins*60,1)} ${tt('mL/h','مل/ساعة')}</b></div><div><small>${tt('Gravity drip','التنقيط')}</small><b>${nf(v*df/mins,0)} ${tt('drops/min','نقطة/دقيقة')}</b></div><div><small>${tt('Seconds per drop','ثواني لكل نقطة')}</small><b>${nf(60/(v*df/mins),1)}</b></div></div></div>`:`<div class="card tbox rres"><p class="mut">${tt('Enter the volume and the time.','دخّل الحجم والوقت.')}</p></div>`;
+    }else{const amt=num(s.amt),bag=num(s.bag),dose=num(s.dose),wt=num(s.wt),rate=num(s.rate);
+      const toMcg=s.au==='mg'?1000:1,conc=amt&&bag?amt/bag:null;
+      const perKg=['mcgkgmin','mgkgh','unitskgh'].includes(s.du),isU=s.du.startsWith('units');
+      let mlh=null,msg='';
+      if(conc&&dose&&(!perKg||wt)){
+        if(isU!==(s.au==='units'))msg=tt('Dose unit and bag unit do not match.','وحدة الجرعة ووحدة الكيس مش متطابقات.');
+        else{let perH;if(s.du==='mcgkgmin')perH=dose*wt*60;else if(s.du==='mcgmin')perH=dose*60;else if(s.du==='mgkgh')perH=dose*wt*1000;else if(s.du==='mgh')perH=dose*1000;else if(s.du==='unitsh')perH=dose;else perH=dose*wt;
+          const concU=isU?conc:conc*toMcg;mlh=perH/concU}
+      }
+      let back='';if(conc&&rate&&(!perKg||wt)&&!msg){const concU=isU?conc:conc*toMcg,perH=rate*concU;let d;if(s.du==='mcgkgmin')d=perH/60/wt;else if(s.du==='mcgmin')d=perH/60;else if(s.du==='mgkgh')d=perH/1000/wt;else if(s.du==='mgh')d=perH/1000;else if(s.du==='unitsh')d=perH;else d=perH/wt;back=`<div><small>${tt('Dose at','الجرعة على')} ${nf(rate,1)} ${tt('mL/h','مل/ساعة')}</small><b>${nf(d,3)} ${esc($('[data-tf="du"] option:checked')?.textContent||'')}</b></div>`}
+      out=`<div class="card tbox rres">${msg?tnote(msg,'w'):''}${conc?`<div class="rgrid"><div><small>${tt('Concentration','التركيز')}</small><b>${nf(conc,3)} ${s.au==='units'?tt('units','وحدة'):s.au}/${tt('mL','مل')}</b></div>${mlh!=null?`<div><small>${tt('Pump rate','سرعة المضخة')}</small><b>${nf(mlh,2)} ${tt('mL/h','مل/ساعة')}</b></div>`:''}${back}</div>`:`<p class="mut">${tt('Enter the drug amount and volume, then the dose.','دخّل كمية الدوا والحجم، وبعدين الجرعة.')}</p>`}</div>`;
+    }
+  }
+  else if(k==='body'){
+    const wt=num(s.wt),ht=num(s.ht),f=s.sex==='f';
+    if(wt&&ht){const m=ht/100,bmi=wt/(m*m),bsa=Math.sqrt(ht*wt/3600),ibw=(f?45.5:50)+0.9055*(ht-152.4),adj=ibw+0.4*(wt-ibw);
+      const cat=bmi<18.5?tt('underweight','نقص وزن'):bmi<25?tt('normal','طبيعي'):bmi<30?tt('overweight','زيادة وزن'):bmi<35?tt('obesity class I','سمنة درجة 1'):bmi<40?tt('obesity class II','سمنة درجة 2'):tt('obesity class III','سمنة درجة 3');
+      out=`<div class="card tbox rres"><div class="rgrid"><div><small>BMI</small><b>${nf(bmi,1)} <span class="mut" style="font-weight:500">kg/m²</span></b><em>${cat}</em></div><div><small>${tt('Body surface area (Mosteller)','مساحة سطح الجسم (موستيلر)')}</small><b>${nf(bsa,2)} m²</b></div>${ht>=152?`<div><small>${tt('Ideal body weight (Devine)','الوزن المثالي (ديفاين)')}</small><b>${nf(ibw,1)} ${tt('kg','كغ')}</b><em>${nf(wt/ibw*100,0)}% ${tt('of ideal','من المثالي')}</em></div>${wt>1.2*ibw?`<div><small>${tt('Adjusted body weight','الوزن المعدّل')}</small><b>${nf(adj,1)} ${tt('kg','كغ')}</b><em>${tt('use for aminoglycosides, CrCl in obesity','للأمينوغليكوزيدات وتصفية الكرياتينين بالسمنة')}</em></div>`:''}`:''}</div>${ht<152?`<small class="mut">${tt('Ideal weight formulas apply from 152 cm.','معادلات الوزن المثالي بتنطبق من طول 152 سم.')}</small>`:''}<small class="mut" style="display:block">${tt('BMI categories are for adults; children need growth charts.','تصنيفات BMI للبالغين؛ والأطفال بدهم منحنيات النمو.')}</small></div>`;
+    }else out=`<div class="card tbox rres"><p class="mut">${tt('Enter weight and height.','دخّل الوزن والطول.')}</p></div>`;
+  }
+  box.innerHTML=out;
+}
+const UNITS=[
+ {t:['Electrolytes: mass ↔ mmol','الأملاح: الوزن ↔ ملمول'],sel:[['Salt','الملح'],[
+   {n:['Potassium chloride (KCl)','كلوريد البوتاسيوم'],f:13.41,eq:1},{n:['Sodium chloride (NaCl)','كلوريد الصوديوم'],f:17.11,eq:1},{n:['Sodium bicarbonate','بيكربونات الصوديوم'],f:11.9,eq:1},
+   {n:['Calcium gluconate (as Ca²⁺)','كالسيوم غلوكونات (كالسيوم)'],f:2.23,eq:2},{n:['Calcium chloride dihydrate (as Ca²⁺)','كلوريد الكالسيوم (كالسيوم)'],f:6.8,eq:2},
+   {n:['Magnesium sulfate heptahydrate (as Mg²⁺)','سلفات المغنيسيوم (مغنيسيوم)'],f:4.06,eq:2},{n:['Potassium gluconate (as K⁺)','غلوكونات البوتاسيوم (بوتاسيوم)'],f:4.27,eq:1}]],
+  a:['Grams','غرام'],b:['mmol','ملمول'],c:1,fn:(x,o)=>x*o.f,inv:(y,o)=>y/o.f,ext:(y,o)=>`${nf(y*o.eq,2)} mEq`},
+ {t:['Lab results','نتائج المختبر'],sel:[['Test','الفحص'],[
+   {n:['Glucose: mmol/L → mg/dL','السكر: ملمول/لتر ← ملغ/دل'],f:18.016},{n:['Creatinine: µmol/L → mg/dL','الكرياتينين: ميكرومول/لتر ← ملغ/دل'],f:1/88.4},{n:['Urea mmol/L → BUN mg/dL','اليوريا ملمول/لتر ← BUN ملغ/دل'],f:2.801},
+   {n:['Cholesterol: mmol/L → mg/dL','الكوليسترول: ملمول/لتر ← ملغ/دل'],f:38.67},{n:['Triglycerides: mmol/L → mg/dL','الدهون الثلاثية: ملمول/لتر ← ملغ/دل'],f:88.57},{n:['Calcium: mmol/L → mg/dL','الكالسيوم: ملمول/لتر ← ملغ/دل'],f:4.008},
+   {n:['HbA1c: % → mmol/mol','السكر التراكمي: % ← ملمول/مول'],lin:[10.929,-2.15]}]],
+  a:['SI value','القيمة (SI)'],b:['Converted','بعد التحويل'],fn:(x,o)=>o.lin?(x+o.lin[1])*o.lin[0]:x*o.f,inv:(y,o)=>o.lin?y/o.lin[0]-o.lin[1]:y/o.f},
+ {t:['Concentrations','التراكيز'],sel:[['Convert','التحويل'],[
+   {n:['% w/v → mg/mL','% (وزن/حجم) ← ملغ/مل'],f:10},{n:['Ratio 1:X → mg/mL (enter X)','نسبة 1:X ← ملغ/مل (دخّل X)'],r:1},{n:['mg/mL → mcg/mL','ملغ/مل ← ميكروغرام/مل'],f:1000}]],
+  a:['Value','القيمة'],b:['Result','النتيجة'],fn:(x,o)=>o.r?1000/x:x*o.f,inv:(y,o)=>o.r?1000/y:y/o.f},
+ {t:['Mass','الوزن'],sel:[['Convert','التحويل'],[
+   {n:['g → mg','غرام ← ملغ'],f:1000},{n:['mg → mcg','ملغ ← ميكروغرام'],f:1000},{n:['mcg → ng','ميكروغرام ← نانوغرام'],f:1000},{n:['lb → kg','باوند ← كغ'],f:0.45359},{n:['inch → cm','إنش ← سم'],f:2.54}]],
+  a:['From','من'],b:['To','إلى'],fn:(x,o)=>x*o.f,inv:(y,o)=>y/o.f}
+];
+function cvRun(i,side){
+  const u=UNITS[i],o=u.sel[1][+(TS.unit['s'+i]??0)]||u.sel[1][0],box=document.querySelector(`[data-cv="${i}"]`);if(!box)return;
+  const a=box.querySelector('[data-cvs=a]'),b=box.querySelector('[data-cvs=b]');
+  if(side==='a'){const x=num(a.value);b.value=x==null?'':nf(u.fn(x,o),4);TS.unit['a'+i]=a.value}
+  else{const y=num(b.value);a.value=y==null?'':nf(u.inv(y,o),4);TS.unit['a'+i]=a.value}
+  const ux=$('#ux'+i);if(ux){const y=num(b.value);ux.textContent=y!=null&&u.ext?u.ext(y,o):''}
+  saveTS();
+}
+
+const tsetv=(k,f,v)=>{const s=TS[k];if(k==='unit'){s[f]=v;saveTS();cvRun(+f.slice(1),'a');return}
+  s[f]=v;if(k==='ped'&&f==='drug'){s.reg=0;s.form=0;s.cc=''}if(k==='ped'&&f==='reg'){s.form=0}saveTS();};
+document.addEventListener('input',e=>{const el=e.target;
+  if(el.dataset&&el.dataset.cvs){cvRun(+el.dataset.cvi,el.dataset.cvs);return}
+  if(el.matches&&el.matches('input.tin[data-tk]')){tsetv(el.dataset.tk,el.dataset.tf,el.value);toolCalc(el.dataset.tk)}});
+document.addEventListener('change',e=>{const el=e.target;
+  if(el.matches&&el.matches('select.tin[data-tk]')){const k=el.dataset.tk;tsetv(k,el.dataset.tf,el.value);if(k!=='unit'){toolForm(k);toolCalc(k)}}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act="tseg"]');if(!b)return;const k=b.dataset.tk;tsetv(k,b.dataset.tf,b.dataset.v);toolForm(k);toolCalc(k)});
+
 function route(keep){
   if(!D){show('home');return}
   const h=decodeURIComponent(location.hash.slice(1))||'home';let v=h;
@@ -840,6 +1110,7 @@ function route(keep){
   else if(h==='check')renderCheck();
   else if(h==='bashir')renderBashir();
   else if(h==='saved')renderSaved();
+  else if(h==='tools'||h.startsWith('tool-')){v='tools';renderTools(h)}
   else{v='home';renderHome()}
   show(v);
   if(!keep)window.scrollTo(0,0);
@@ -878,6 +1149,7 @@ document.addEventListener('click',e=>{
     else if(a==='swap'){CMP=[CMP[1],CMP[0]];renderCompare()}
     else if(a==='tab'){BR={tab:ac.dataset.tab,sel:null};renderBrowse()}
     else if(a==='sel'){BR.sel=ac.dataset.sel||null;renderBrowse();window.scrollTo(0,0)}
+    else if(a==='hsys'){BR={tab:'sys',sel:ac.dataset.sel};store.set('sd_br',BR);location.hash='#browse'}
     else if(a==='bsec'){BS.sec=ac.dataset.sec;renderBashir()}
     else if(a==='rmimg'){try{localStorage.removeItem('sd_img_'+ac.dataset.key)}catch(err){}route(true)}
     else if(a==='save'){const k=ac.dataset.key;let s=store.get('sd_saved',[]);const on=!s.includes(k);s=on?[k,...s]:s.filter(x=>x!==k);store.set('sd_saved',s);ac.classList.toggle('on',on);ac.setAttribute('aria-pressed',on);toast(on?t('copied'):'✓')}

@@ -324,7 +324,13 @@ EX=json.load(open(pathlib.Path(__file__).resolve().parent/'src_examples.json', e
 for g in gens:
     if g['id'] in EX: g['ex']=EX[g['id']]
 assert set(EX)<=set(g['id'] for g in gens)
-data = dict(v='2026-12-15', g=gens, p=P, b=B, x=X)
+from src_peds import PEDS, CAT as PED_CAT
+for e in PEDS:
+    for r in e['regs']:
+        if 'fq' in r: r['fq'] = list(r['fq'])
+    if 'note' in e: e['note'] = list(e['note'])
+    if 'unit' in e: e['unit'] = list(e['unit'])
+data = dict(v='2026-12-17', g=gens, p=P, b=B, x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
 out = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 open(OUT/'data.json', 'w', encoding='utf-8').write(out)
 print('data bytes', len(out.encode()))
