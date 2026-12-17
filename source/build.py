@@ -52,8 +52,25 @@ for l in rows(BASHIR):
     if len(p) != 5: errs.append(('bashir cols', l)); continue
     sec, label, gid, form, note = p
     if gid not in G: errs.append(('bashir id', gid, label)); continue
-    B.append(dict(sec=sec, n=label, id=gid, f=form, note=note))
+    B.append(dict(dep='im', sec=sec, n=label, id=gid, f=form, note=note))
     if form not in G[gid]['f']:
+        G[gid]['f'].append(form)
+# other Al-Bashir departments (ICU, ER, gynaecology, paediatrics, IM clinics); "-" = not a medicine / unidentified
+from src_bashir_deps import DEPS, BASHIR2
+B2 = []
+for l in rows(BASHIR2):
+    p = l.split('|')
+    if len(p) != 6: errs.append(('bashir2 cols', l)); continue
+    dep, sec, label, gid, form, note = p
+    if dep not in {d[0] for d in DEPS} or sec not in ('tab', 'inj', 'misc'): errs.append(('bashir2 dep/sec', l)); continue
+    if gid != '-' and gid not in G: errs.append(('bashir2 id', gid, label)); continue
+    e = dict(dep=dep, sec=sec, n=label, id=None if gid == '-' else gid, f=form, note='')
+    if note:
+        en_, _, ar_ = note.partition('§')
+        if not ar_: errs.append(('bashir2 note needs EN§AR', l)); continue
+        e.update(note=en_, na=ar_, nk='w' if 'high-alert' in en_ or 'hypotonic' in en_ else 'q')
+    B2.append(e)
+    if e['id'] and form not in G[gid]['f'] and form != 'other':
         G[gid]['f'].append(form)
 
 M = {}
@@ -244,6 +261,25 @@ hdr=['Unique Drug ID','Generic ID (database)','Record Type','Brand Name','Generi
 with open(OUT/'data'/'Saydalani_medicines_list_v2.csv','w',newline='',encoding='utf-8-sig') as fh:
     w=csv.writer(fh); w.writerow(hdr); w.writerows(rows_out)
 print('csv rows', len(rows_out))
+# department entries: own ids, and link a brand written on the sheet to that trade name (photo + page)
+_pbn = {}
+for p_ in P: _pbn.setdefault(re.sub(r'[^a-z0-9]', '', p_['n'].lower()), []).append(p_)
+_cnt = collections.Counter()
+for e in B2:
+    _cnt[(e['dep'], e['sec'])] += 1
+    e['bid'] = f"bsh-{e['dep']}-{e['sec']}-{_cnt[(e['dep'], e['sec'])]:03d}"
+    e['img'] = ''
+    if e['id'] and '(' in e['n']:
+        head = e['n'].split('(')[0]
+        brand = re.sub(r'\s+\d.*$', '', head).strip()
+        words = [w for w in re.split(r'\s+', brand) if w]
+        for k_ in [' '.join(words[:n_]) for n_ in range(len(words), 0, -1)]:
+            hit = [c for c in _pbn.get(re.sub(r'[^a-z0-9]', '', k_.lower()), []) if c['g'] == e['id']]
+            if hit:
+                e['jp'] = [sorted(hit, key=lambda c: (c['id'].startswith(('dc-', 'jf-')), len(c['n'])))[0]['id']]
+                break
+B.extend(B2)
+print('al-bashir departments', collections.Counter(b['dep'] for b in B), 'linked to a trade name', sum(1 for e in B2 if e.get('jp')))
 
 # ---------- Arabic ----------
 from src_classes_ar import CLS_AR
@@ -308,7 +344,7 @@ NOTE_AR={
 'Written "sarotin" – interpreted as Saroten (amitriptyline); please confirm':'مكتوب "sarotin"، وفسرته Saroten (أميتريبتيلين)؛ يحتاج تأكيد',
 }
 for b in B:
-    if b['note']:
+    if b['note'] and not b.get('na'):
         if b['note'] not in NOTE_AR: errs.append(('note ar', b['note']))
         b['na']=NOTE_AR.get(b['note'],'')
         b['nk']='w' if ('high-alert' in b['note'] or 'hypotonic' in b['note']) else 'q'
@@ -599,7 +635,7 @@ for e in PEDS:
         if 'fq' in r: r['fq'] = list(r['fq'])
     if 'note' in e: e['note'] = list(e['note'])
     if 'unit' in e: e['unit'] = list(e['unit'])
-data = dict(v='2026-12-17', g=gens, p=P, b=B, x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
+data = dict(v='2026-12-17', g=gens, p=P, b=B, bd=[list(d_) for d_ in DEPS], x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
 data['j'] = dict(v=JL['v'], ch=CH, r=JROWS)
 data['m'] = dict(mk=MKL, ag=AGL, r=MR)
 out = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
