@@ -348,6 +348,54 @@ for _m in _XM:
                            rv='To confirm with JFDA', rva='بحاجة تأكيد من JFDA', src=src_.split()))
         P.append(dict(id=pid_, n=n_, g=gid_, comp=GN[gid_]['n'] + (' ' + ' / '.join(dict.fromkeys(x['s'] for x in vs if x['s'])) if any(x['s'] for x in vs) else ''),
                       f=sorted({x['id'].rsplit('-', 1)[1] for x in vs}), co=co_, jo=1, v=vs))
+# ---------- JFDA drug list (Q2 2024): national list items, ATC codes and registered brand names ----------
+JL = json.load(open(pathlib.Path(__file__).resolve().parent/'src_jfda_list.json', encoding='utf-8'))
+def _bn(x): return re.sub(r'[^a-z0-9]', '', x.lower())
+PBYN = {}
+for p_ in P: PBYN.setdefault((_bn(p_['n']), p_['g']), p_)
+CH = []
+def _ch(x):
+    if x not in CH: CH.append(x)
+    return CH.index(x)
+JROWS = []
+for r in JL['rows']:
+    g_ = GN[r['g']]
+    for f_ in [r['fc']]:
+        if f_ != 'other' and f_ not in g_['f']: g_['f'].append(f_)
+    if r['atc'] and re.fullmatch(r'[A-Z]\d\d[A-Z0-9]*', r['atc']):
+        g_.setdefault('atc', [])
+        if r['atc'] not in g_['atc']: g_['atc'].append(r['atc'])
+    links = []
+    for b_ in r['tn']:
+        gid_ = r['bt'].get(b_, r['g'])
+        key = (_bn(b_), gid_)
+        pp = PBYN.get(key)
+        if pp is None:
+            pid_ = 'jl-' + slug(b_)
+            if pid_ in PIDS: pid_ = f"{pid_}-{gid_}"
+            n_ = 2; base_ = pid_
+            while pid_ in PIDS: pid_ = f"{base_}-{n_}"; n_ += 1
+            PIDS.add(pid_)
+            pp = dict(id=pid_, n=b_, g=gid_, comp='', f=[], co='', jl=1, v=[])
+            P.append(pp); PBYN[key] = pp
+        pp['jl'] = 1
+        pp.setdefault('jc', [])
+        if r['c'] not in pp['jc']: pp['jc'].append(r['c'])
+        if r['fc'] != 'other' and r['fc'] not in pp['f']: pp['f'].append(r['fc'])
+        if pp['id'].startswith('jl-'):
+            vid_ = f"{pp['id']}-{idslug(r['st']) if r['st'] else 'std'}-{r['fc']}"
+            vv = next((v for v in pp['v'] if v['id'] == vid_), None)
+            if vv is None:
+                vv = dict(id=vid_, s=r['st'], f=r['fl'], a=(GN[gid_]['n'].split(' (')[0] + (' ' + r['st'] if r['st'] else '')), img='', jl=1, jc=[])
+                pp['v'].append(vv)
+            if r['c'] not in vv['jc']: vv['jc'].append(r['c'])
+        links.append([b_, pp['id']])
+    JROWS.append([r['c'], _ch(r['ch'][0]), _ch(r['ch'][1]), _ch(r['ch'][2]), r['k'], r['t'], r['fl'], r['it'], r['st'], r['g'], r['atc'], r['nr'], links])
+for p_ in P:
+    if p_['id'].startswith('jl-'):
+        sts = list(dict.fromkeys(v['s'] for v in p_['v'] if v['s']))
+        p_['comp'] = GN[p_['g']]['n'].split(' (')[0] + (' ' + ' / '.join(sts[:4]) + (' …' if len(sts) > 4 else '') if sts else '')
+print('jfda list rows', len(JROWS), 'products now', len(P), 'jl products', sum(1 for p_ in P if p_.get('jl')), 'new jl', sum(1 for p_ in P if p_['id'].startswith('jl-')))
 EX=json.load(open(pathlib.Path(__file__).resolve().parent/'src_examples.json', encoding='utf-8'))
 for g in gens:
     if g['id'] in EX: g['ex']=EX[g['id']]
@@ -359,6 +407,7 @@ for e in PEDS:
     if 'note' in e: e['note'] = list(e['note'])
     if 'unit' in e: e['unit'] = list(e['unit'])
 data = dict(v='2026-12-17', g=gens, p=P, b=B, x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
+data['j'] = dict(v=JL['v'], ch=CH, r=JROWS)
 out = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 open(OUT/'data.json', 'w', encoding='utf-8').write(out)
 print('data bytes', len(out.encode()))

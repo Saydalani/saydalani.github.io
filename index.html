@@ -339,6 +339,17 @@ td a{color:var(--br);font-weight:700;text-decoration:none}
 .gc b{font-size:19px;margin-top:6px}.gc small{color:var(--mute);font-size:14.5px;line-height:1.6}
 .lnk{display:inline-flex;align-items:center;gap:6px;color:var(--br);font-weight:600;font-size:14.5px;margin-top:6px}
 .lst{margin-top:12px;overflow:hidden}
+.nm h2,.dn,.rn,.dr .t,.tn a{overflow-wrap:anywhere}
+.jr{padding:13px 18px;border-top:1px solid var(--line);animation:up .26s both;animation-delay:calc(var(--i,0)*8ms)}.jr:first-child{border-top:0}
+.jlw .jr{padding:12px 0}.jlw .jr:first-child{padding-top:0}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 10px;align-items:flex-start}
+.jt{font-weight:700;font-size:15px;line-height:1.55;text-align:start;flex:1 1 220px;min-width:0;overflow-wrap:anywhere}
+.jp{display:flex;flex-wrap:wrap;gap:4px}
+.jm{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;color:var(--mute);font-size:13.5px;line-height:1.6}.jm a{color:var(--br);font-weight:600;text-decoration:none}
+.jb{margin-top:8px}.jb a{font-size:13.5px;padding:3px 12px}
+.jg{font-size:15px;font-weight:700;margin:20px 4px 0;color:var(--mute);text-align:start}
+.p-jU{background:#e3f3ea;color:#1f6b45}.p-jR{background:#fbeedd;color:#8a5a14}.p-jA{background:#fbe3e3;color:#9a2d2d}
+.p-jl{background:var(--brs);color:var(--br)}.p-nr{background:color-mix(in srgb,var(--mute) 16%,transparent);color:var(--mute)}
 .lh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:18px}
 .lh h2{font:700 26px/1.6 var(--disp)}
 .lh .btn{margin-inline-start:auto;min-height:40px;padding:4px 16px}
@@ -367,6 +378,7 @@ td a{color:var(--br);font-weight:700;text-decoration:none}
 <section class="view" id="v-check"></section>
 <section class="view" id="v-browse"></section>
 <section class="view" id="v-bashir"></section>
+<section class="view" id="v-jlist"></section>
 <section class="view" id="v-saved"></section>
 <section class="view" id="v-tools"></section>
 <div class="wrap"><footer class="foot" id="foot"></footer></div>
@@ -470,7 +482,7 @@ nHome:'الرئيسية',nSearch:'بحث',nTools:'الأدوات',tlT:'الأد�
 qDrugs:'الأدوية',qCheck:'التداخلات',qCompare:'المقارنة',qBashir:'البشير',
 tools:'الأدوات',toolsH:'كل ما تحتاجه في مكان واحد',featT:'باطنية البشير',featP:'334 صنف من قوائم قسم الباطنية، مرتبة ومربوطة بصفحاتها.',explore:'استكشف',
 tBrowse:'التصنيفات',dBrowse:'حسب الجهاز والشكل الصيدلاني والحرف وتصنيف JFDA.',tSaved:'المحفوظات',dSaved:'الأدوية اللي حفظتها للرجوع السريع.',tCompare:'المقارنة',dCompare:'دوائين جنب بعض، بند ببند.',tPrices:'أسعار JFDA',dPrices:'الأسعار الرسمية والأسماء الأردنية، وبتتحدث تلقائياً كل شهر.',soon:'قريباً',
-monoT:'الصفحات الكاملة بهالدفعة',qTools:'الحاسبات',stPed:'دواء للأطفال',stTools:'حاسبات',libL:'المكتبة',libH:'تصفّح واحفظ',sysT:'حسب جهاز الجسم',recentT:'آخر ما فتحت',
+monoT:'الصفحات الكاملة بهالدفعة',jlT:'قائمة أدوية JFDA',jlS:'{n} صنف · {v} · مصدر رسمي',jlHome:'{n} صنف من قائمة المؤسسة العامة للغذاء والدواء، مع الأسماء التجارية المسجلة.',jlInfo:'قائمة منشورة من المؤسسة العامة للغذاء والدواء على بوابة البيانات المفتوحة (2024). لكل صنف: المادة والتركيز والشكل، والأسماء التجارية المسجلة، وتصنيف الوصف (غير مقيّد، مقيّد، بحاجة موافقة). ما فيها أسماء الشركات ولا الأسعار.',jlFilter:'فلترة بالاسم العلمي أو التجاري أو كود ATC…',jlItems:'صنف',jlPill:'مسجّل بقائمة JFDA',jlNR:'غير مسجّل',jlNew:'جديد',aJl:'بقائمة أدوية JFDA',jlSecInfo:'الأصناف والأسماء التجارية المسجلة لهالمادة بقائمة المؤسسة (2024).',jlOpen:'افتح القائمة كاملة',qTools:'الحاسبات',stPed:'دواء للأطفال',stTools:'حاسبات',libL:'المكتبة',libH:'تصفّح واحفظ',sysT:'حسب جهاز الجسم',recentT:'آخر ما فتحت',
 discT:'أداة تعليمية مساعدة، لا تُغني عن النشرة المعتمدة أو الحكم السريري. تحقق من كل معلومة قبل اتخاذ قرار علاجي.',credit:'عمل الطالب محمد ابولوز',copy:'© 2026 صيدلاني – الدليل الدوائي الأردني',
 sT:'البحث في الأدوية',sS:'فوري · عربي وإنجليزي · تجاري وعلمي',stG:'مادة فعالة',stP:'اسم تجاري',stB:'صنف بقائمة البشير',
 trade:'تجاري',more:'كمان',noRes:'ما في نتيجة. تأكد من الإملاء أو جرّب الاسم العلمي.',typeHint:'اكتب اسم الدواء بالعربي أو بالإنجليزي، والنتائج بتطلع فوراً.',
@@ -483,7 +495,7 @@ forPh:'للصيدلي',max:'الجرعة القصوى',tox:'الجرعة الس�
 known:'تداخلات محددة بقاعدة الفحص',flags:'ملف التداخلات',
 thName:'الاسم التجاري',thVar:'التركيز والشكل',thCo:'الشركة',thWh:'المستودع',thPrice:'سعر JFDA',pending:'قيد الإضافة',jd:'د.أ',hospP:'سعر مستشفى',kMaker:'الشركة الصانعة',
 priceNote:'الأسماء التجارية الأردنية والمستودعات وأسعار JFDA بتنضاف من بيانات JFDA، والسعر بيتحدث تلقائياً كل شهر بالنسخة المنشورة على الإنترنت.',priceAt:'آخر تحديث للأسعار',
-monoPend:'الصفحة الكاملة لهالدواء (الجرعات، الأعراض الجانبية، الترياق…) جاية بالدفعة الجاية. المعلومات الأساسية وقائمة البشير وفحص التداخلات شغالين من هلأ.',
+monoPend:'الصفحة الكاملة لهالدواء (الجرعات، الأعراض الجانبية، الترياق…) قيد الإعداد. المعلومات الأساسية، والأسماء التجارية المسجلة بالأردن، وفحص التداخلات شغّالين من هلأ.',
 combo:'تركيبة',noTrade:'ما في أسماء تجارية مضافة لسا.',warnBox:'المحتوى لأغراض مرجعية وتعليمية، ولا يحل محل الحكم السريري أو النشرة المعتمدة.',
 cT:'المقارنة',cS:'دوائين جنب بعض مع أي تداخل بينهم',drugA:'الدواء الأول',drugB:'الدواء الثاني',pickPh:'اكتب اسم الدواء…',swap:'بدّل',cmpNone:'ما في تداخل بين هالدوائين بقاعدة البيانات.',cmpIx:'التداخل بينهم',cmpHint:'اختار دوائين عشان تشوف المقارنة.',
 rClass:'الفئة الدوائية',rSys:'الجهاز',rLegal:'التصنيف القانوني',rForms:'الأشكال الصيدلانية',rMoa:'آلية العمل',rInd:'الاستخدامات',rDose:'الجرعات',rMax:'الجرعة القصوى',rTox:'الجرعة السمية',rAnti:'الترياق',rAde:'أعراض شائعة',rSade:'أعراض خطيرة',rCi:'موانع الاستعمال',rPreg:'الحمل والرضاعة',rMon:'المراقبة',rIx:'أهم التداخلات',rTrade:'الأسماء التجارية',rPrice:'سعر JFDA',
@@ -503,7 +515,7 @@ nHome:'Home',nSearch:'Search',nTools:'Tools',tlT:'Tools and calculators',tlS:'Qu
 qDrugs:'Drugs',qCheck:'Interactions',qCompare:'Compare',qBashir:'Al-Bashir',
 tools:'TOOLS',toolsH:'Everything you need in one place',featT:'Al-Bashir IM list',featP:'334 items from the internal-medicine ward lists, sorted and linked to their pages.',explore:'Explore',
 tBrowse:'Browse',dBrowse:'By system, dosage form, A–Z and JFDA status.',tSaved:'Saved',dSaved:'Drugs you saved for quick access.',tCompare:'Compare',dCompare:'Two drugs side by side, row by row.',tPrices:'JFDA prices',dPrices:'Official prices and Jordanian brands, refreshed automatically every month.',soon:'Coming soon',
-monoT:'Full drug pages in this batch',qTools:'Calculators',stPed:'paediatric drugs',stTools:'calculators',libL:'LIBRARY',libH:'Browse and keep',sysT:'By body system',recentT:'Recently viewed',
+monoT:'Full drug pages in this batch',jlT:'JFDA drug list',jlS:'{n} items · {v} · official source',jlHome:'{n} items from the JFDA list, with the brand names registered in Jordan.',jlInfo:'A list published by the Jordan Food and Drug Administration on the open-data portal (2024). For each item: ingredient, strength, form, registered brand names and prescribing class (unrestricted, restricted, authority required). It does not include companies or prices.',jlFilter:'Filter by generic or brand name or ATC code…',jlItems:'items',jlPill:'In the JFDA list',jlNR:'Not registered',jlNew:'New',aJl:'In the JFDA drug list',jlSecInfo:'Items and registered brand names for this ingredient in the JFDA list (2024).',jlOpen:'Open the full list',qTools:'Calculators',stPed:'paediatric drugs',stTools:'calculators',libL:'LIBRARY',libH:'Browse and keep',sysT:'By body system',recentT:'Recently viewed',
 discT:'A study aid. It does not replace the approved leaflet or clinical judgement. Verify every detail before a treatment decision.',credit:'Made by student محمد ابولوز',copy:'© 2026 Saydalani – Jordan drug guide',
 sT:'Search medicines',sS:'Instant · Arabic & English · trade & scientific',stG:'active ingredients',stP:'trade names',stB:'Al-Bashir items',
 trade:'Trade',more:'more',noRes:'No match. Check the spelling or try the scientific name.',typeHint:'Type a drug name in English or Arabic; results appear instantly.',
@@ -516,7 +528,7 @@ forPh:'For pharmacists',max:'Maximum dose',tox:'Toxic dose',anti:'Antidote & ove
 known:'Specific interactions in the checker',flags:'Interaction profile',
 thName:'Trade name',thVar:'Strength & form',thCo:'Company',thWh:'Warehouse',thPrice:'JFDA price',pending:'Pending',jd:'JD',hospP:'hospital price',kMaker:'Manufacturer',
 priceNote:'Jordanian brands, warehouses and JFDA prices come from JFDA data; prices refresh automatically every month in the published online version.',priceAt:'Prices last updated',
-monoPend:'The full page for this drug (doses, side effects, antidote…) comes in the next batch. Basic data, the Al-Bashir listing and interaction checks already work.',
+monoPend:'The full page for this drug (doses, side effects, antidote…) is in preparation. Basic data, the brand names registered in Jordan and interaction checks already work.',
 combo:'combination',noTrade:'No trade names added yet.',warnBox:'For reference and study only; it does not replace clinical judgement or the approved leaflet.',
 cT:'Compare',cS:'Two drugs side by side, plus any interaction',drugA:'First drug',drugB:'Second drug',pickPh:'Type a drug name…',swap:'Swap',cmpNone:'No interaction found between these two in this database.',cmpIx:'Interaction between them',cmpHint:'Pick two drugs to see the comparison.',
 rClass:'Drug class',rSys:'System',rLegal:'Legal status',rForms:'Dosage forms',rMoa:'Mechanism',rInd:'Uses',rDose:'Dosing',rMax:'Maximum dose',rTox:'Toxic dose',rAnti:'Antidote',rAde:'Common side effects',rSade:'Serious side effects',rCi:'Contraindications',rPreg:'Pregnancy & lactation',rMon:'Monitoring',rIx:'Key interactions',rTrade:'Trade names',rPrice:'JFDA price',
@@ -534,8 +546,8 @@ dupBoth:'Both contain {x} → duplicate therapy / overdose risk.',dupMan:'Avoid 
 let lang=store.get('sd_lang','ar');
 const t=k=>(T[lang]&&T[lang][k])||T.en[k]||k;
 const L=a=>a[lang==='ar'?1:0];
-const SYS={cvs:['Cardiovascular','القلب والأوعية الدموية'],resp:['Respiratory','الجهاز التنفسي'],cns:['Nervous system','الجهاز العصبي'],gi:['Gastrointestinal & liver','الجهاز الهضمي والكبد'],endo:['Endocrine & metabolic','الغدد والسكري والاستقلاب'],inf:['Infections','الالتهابات والمضادات الحيوية'],heme:['Blood & coagulation','الدم والتخثر'],renal:['Renal, fluids & electrolytes','الكلى والسوائل والأملاح'],msk:['Pain & musculoskeletal','الألم والعضلات والمفاصل'],immuno:['Immunology & transplant','المناعة وزراعة الأعضاء'],onco:['Oncology','الأورام'],derm:['Skin','الجلدية'],nutr:['Vitamins & nutrition','الفيتامينات والتغذية'],anes:['Anaesthesia & critical care','التخدير والعناية الحثيثة'],gu:['Urology','المسالك البولية']};
-const FORMS={tab:['Tablets','حبوب'],cap:['Capsules','كبسولات'],inj:['Injections','حقن'],fluid:['IV fluids','محاليل وريدية'],syr:['Syrups & oral liquids','شراب وسوائل فموية'],inh:['Inhalers & nebulisers','بخاخات واستنشاق'],top:['Creams, gels & ointments','كريمات وجل ومراهم'],supp:['Suppositories','تحاميل'],sach:['Sachets','أكياس'],nas:['Nasal sprays & drops','بخاخات ونقط الأنف']};
+const SYS={cvs:['Cardiovascular','القلب والأوعية الدموية'],resp:['Respiratory','الجهاز التنفسي'],cns:['Nervous system','الجهاز العصبي'],gi:['Gastrointestinal & liver','الجهاز الهضمي والكبد'],endo:['Endocrine & metabolic','الغدد والسكري والاستقلاب'],inf:['Infections','الالتهابات والمضادات الحيوية'],heme:['Blood & coagulation','الدم والتخثر'],renal:['Renal, fluids & electrolytes','الكلى والسوائل والأملاح'],msk:['Pain & musculoskeletal','الألم والعضلات والمفاصل'],immuno:['Immunology & transplant','المناعة وزراعة الأعضاء'],onco:['Oncology','الأورام'],derm:['Skin','الجلدية'],nutr:['Vitamins & nutrition','الفيتامينات والتغذية'],anes:['Anaesthesia & critical care','التخدير والعناية الحثيثة'],gu:['Urology','المسالك البولية'],obs:['Obstetrics & gynaecology','النسائية والتوليد'],eye:['Eye','العيون'],ent:['Ear, nose & throat','الأنف والأذن والحنجرة'],vacc:['Vaccines & immunoglobulins','المطاعيم والغلوبولينات المناعية'],tox:['Antidotes & antivenoms','الترياقات ومضادات السموم'],diag:['Diagnostics & contrast media','التشخيص ومواد التباين']};
+const FORMS={tab:['Tablets','حبوب'],cap:['Capsules','كبسولات'],inj:['Injections','حقن'],fluid:['IV fluids','محاليل وريدية'],syr:['Syrups & oral liquids','شراب وسوائل فموية'],inh:['Inhalers & nebulisers','بخاخات واستنشاق'],top:['Creams, gels & ointments','كريمات وجل ومراهم'],supp:['Suppositories','تحاميل'],sach:['Sachets','أكياس'],nas:['Nasal sprays & drops','بخاخات ونقط الأنف'],eye:['Eye & ear preparations','مستحضرات العين والأذن'],other:['Other forms','أشكال أخرى']};
 const FLAG={qt:['QT prolongation','إطالة QT'],bleed:['Bleeding risk','خطر النزيف'],ac:['Anticoagulant','مضاد تخثر'],hyperk:['Hyperkalaemia','ارتفاع البوتاسيوم'],hypok:['Hypokalaemia','نقص البوتاسيوم'],cns:['CNS depression','تثبيط الجهاز العصبي'],sero:['Serotonergic','سيروتونيني'],maoi:['MAO inhibition','تثبيط MAO'],brady:['Bradycardia','بطء القلب'],nephro:['Nephrotoxic','سام للكلى'],oto:['Ototoxic','سام للسمع'],hypogly:['Hypoglycaemia','هبوط السكر'],myelo:['Myelosuppression','تثبيط نخاع العظم'],'3a4i':['CYP3A4 inhibitor','مثبط CYP3A4'],'3a4s':['CYP3A4 substrate','ركيزة CYP3A4'],ind:['Enzyme inducer','محفز إنزيمات'],pgpi:['P-gp inhibitor','مثبط P-gp'],pgps:['P-gp substrate','ركيزة P-gp'],pgpind:['P-gp inducer','محفز P-gp'],chel:['Binds other drugs (cations)','يرتبط بأدوية أخرى (كاتيونات)'],chels:['Absorption ↓ by cations','امتصاصه يقل مع الكاتيونات'],raas:['RAAS blocker','حاصر RAAS'],nsaid:['NSAID','مضاد التهاب غير ستيرويدي'],steroid:['Corticosteroid','كورتيكوستيرويد'],fq:['Fluoroquinolone','فلوروكينولون'],bb:['β-blocker','حاصر بيتا'],ndccb:['Rate-limiting CCB','حاصر كالسيوم مبطئ للنبض'],alpha:['α1-blocker','حاصر ألفا-1'],nitrate:['Nitrate','نترات'],da:['Dopamine antagonist','مضاد دوبامين'],dopa:['Dopaminergic','دوباميني'],carb:['Carbapenem','كاربابينيم'],valp:['Valproate','فالبروات'],'1a2i':['CYP1A2 inhibitor','مثبط CYP1A2'],'1a2s':['CYP1A2 substrate','ركيزة CYP1A2'],c19i:['CYP2C19 inhibitor','مثبط CYP2C19'],c19s:['CYP2C19-activated prodrug','يتنشط عبر CYP2C19'],dig:['Cardiac glycoside','غليكوزيد قلبي'],ksupp:['Potassium supplement','مكمل بوتاسيوم'],ksparing:['K⁺-sparing','حافظ للبوتاسيوم']};
 const RULES=[
 ['qt','qt','major','qt','Additive QT prolongation → torsades de pointes risk. Avoid if possible; otherwise check baseline ECG, K⁺ and Mg²⁺ and monitor QTc.','إطالة QT إضافية مع خطر Torsades de pointes. تجنب الجمع إن أمكن، وإلا افحص التخطيط والبوتاسيوم والمغنيسيوم وراقب QTc.'],
@@ -602,6 +614,8 @@ warn:'<path d="M12 3 2.5 20h19z"/><path d="M12 10v4.5M12 17.5h.01"/>',
 skull:'<path d="M12 3a7.5 7.5 0 0 0-4 13.8V20h8v-3.2A7.5 7.5 0 0 0 12 3z"/><circle cx="9.3" cy="11" r="1.4"/><circle cx="14.7" cy="11" r="1.4"/><path d="M10.5 20v-2M13.5 20v-2"/>',
 gauge:'<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/>',
 nas:'<path d="M10 2.5h4v3h-4z"/><path d="M11 5.5v2.5"/><path d="M13 5.5v2.5"/><rect x="7" y="8" width="10" height="13.5" rx="3"/><path d="M7 13h10"/>',
+eye:'<path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/>',
+list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
 calc:'<rect x="5" y="2.5" width="14" height="19" rx="3"/><rect x="8" y="5.5" width="8" height="4" rx="1"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/>',
 x:'<path d="M6 6l12 12M18 6 6 18"/>'
 };
@@ -621,6 +635,7 @@ function init(d){
   for(const p of d.p){P[p.id]=p;(PBYG[p.g]=PBYG[p.g]||[]).push(p)}
   for(const x of d.x)XP[[x[0],x[1]].sort().join('|')]=x;
   for(const b of d.b)(BSET[b.id]=BSET[b.id]||[]).push(b);
+  JBYG={};JBYP={};if(d.j)for(const r of d.j.r){(JBYG[r[9]]=JBYG[r[9]]||[]).push(r);for(const [,id] of r[12])(JBYP[id]=JBYP[id]||[]).push(r)}
   IDX=[...d.g.map(g=>({t:'g',id:g.id,c:g.n.includes('/'),keys:[norm(g.n),norm(g.ar)],aka:(g.aka||[]).map(norm),w:[...words(g.n),...words(g.ar),...(g.aka||[]).flatMap(words)]})),
        ...d.p.map(p=>({t:'p',id:p.id,keys:[norm(p.n)],aka:[],w:words(p.n)}))];
   applyLang();
@@ -658,6 +673,7 @@ function renderHome(){
   <div class="hts">${TOOLS.slice(1).map(([k,i,n,d],x)=>`<a class="card" style="--i:${x}" href="#tool-${k}"><span class="ci">${ico(i)}</span><b>${esc(L(n))}</b><span>${esc(L(d))}</span></a>`).join('')}</div>
   <div class="lbl">${t('libL')}</div><h2 class="hd2">${t('libH')}</h2>
   <div class="g2">
+    <a class="card tile wide bsh" style="--i:0" href="#jlist"><span class="ci">${ico('list')}</span><div><b>${t('jlT')}</b><span>${t('jlHome').replace('{n}',D.j?D.j.r.length:0)}</span></div></a>
     <a class="card tile wide bsh" style="--i:0" href="#bashir"><span class="ci a">${ico('hosp')}</span><div><b>${t('featT')}</b><span>${t('featP')}</span></div></a>
     <a class="card tile" style="--i:1" href="#browse"><span class="ci">${ico('grid')}</span><b>${t('tBrowse')}</b><span>${t('dBrowse')}</span></a>
     <a class="card tile" style="--i:2" href="#saved"><span class="ci">${ico('bm')}</span><b>${t('tSaved')}</b><span>${t('dSaved')}</span></a>
@@ -677,7 +693,7 @@ function renderResults(){
     if(it.t==='g'){const g=G[it.id],tr=tradesFor(g.id);
       return `<div class="rrow" style="--i:${i}" data-go="#d-${g.id}" tabindex="0"><span class="ci">${ico(g.f[0]||'tab')}</span><div><div class="rn" dir="ltr" style="text-align:start">${hl(g.n,q)}</div><div class="rs">${esc(g.ar)} · ${esc(cls(g))}</div>${tr.length?`<div class="trs" dir="ltr">${tr.slice(0,5).map(([p])=>`<a href="#p-${p.id}">${esc(p.n)}</a>`).join('<span class="mut">·</span>')}${tr.length>5?`<span class="mut">+${tr.length-5}</span>`:''}</div>`:''}</div><div class="rb">${lb(g)}</div></div>`}
     const p=P[it.id],g=G[p.g];
-    return `<div class="rrow" style="--i:${i}" data-go="#p-${p.id}" tabindex="0">${thumbCi(firstImg(p),p.f[0]||g.f[0]||'tab',' a')}<div><div class="rn" dir="ltr" style="text-align:start">${hl(p.n,q)}</div><div class="rs" dir="ltr" style="text-align:start">${esc(p.comp)}</div><div class="rs">${esc(g.ar)} · ${esc(cls(g))}</div></div><div class="rb"><span class="pill ${p.jo?'p-jo':'p-tr'}">${t(p.jo?'joPill':'trade')}</span></div></div>`;
+    return `<div class="rrow" style="--i:${i}" data-go="#p-${p.id}" tabindex="0">${thumbCi(firstImg(p),p.f[0]||g.f[0]||'tab',' a')}<div><div class="rn" dir="ltr" style="text-align:start">${hl(p.n,q)}</div><div class="rs" dir="ltr" style="text-align:start">${esc(p.comp)}</div><div class="rs">${esc(g.ar)} · ${esc(cls(g))}</div></div><div class="rb"><span class="pill ${p.jl?'p-jl':p.jo?'p-jo':'p-tr'}">${t(p.jl?'jlPill':p.jo?'joPill':'trade')}</span></div></div>`;
   }).join('')}</div>`;
 }
 
@@ -730,8 +746,10 @@ function renderDrug(gid,pid){
     A.push(['preg','aPreg',`<p dir="auto">${esc(m.preg)}</p>`,{}]);
     A.push(['mon','aMon',`<p dir="auto">${esc(m.mon)}</p>`+(m.pearl?`<div class="note"><b>${t('pearl')}</b><span dir="auto">${esc(m.pearl)}</span></div>`:''),{}]);
   }
-  const rows=trades.flatMap(([pp,c])=>(pp.v&&pp.v.length?pp.v:[{id:'',s:'',f:''}]).map(v=>{const im=imgSrc(v.img);return `<tr><td><div class="tn">${im?`<button type="button" class="vth" data-act="zoom" data-src="${esc(im)}" data-cap="${esc(vcap(pp,v))}"><img src="${esc(im)}" alt="" loading="lazy"></button>`:''}<span><a href="#p-${pp.id}">${esc(v.lbl||pp.n)}</a>${c?` <span class="pill p-tr">${t('combo')}</span>`:''}${v.jo?` <span class="pill p-jo">${t('joPill')}</span>`:''}</span></div></td><td><span dir="ltr">${esc([v.s,v.f].filter(Boolean).join(' · '))}</span>${v.pk?`<div class="vpk">${t('jPacks')}: <span dir="ltr">${v.pk.map(esc).join(' · ')}</span></div>`:''}${v.nt?`<div class="vnt" dir="auto">${esc(lang==='ar'?v.na:v.nt)}</div>`:''}${v.jo&&v.rva?`<div class="vpk">${t('joReview')}: ${esc(lang==='ar'?v.rva:v.rv)}</div>`:''}</td><td>${esc(coOf(pp))||'—'}</td><td>${v.id?agentOf(v.id):`<span class="mut">${t('pending')}</span>`}</td><td>${v.id?priceOf(v.id):`<span class="mut">${t('pending')}</span>`}</td></tr>`}));
+  const rows=trades.flatMap(([pp,c])=>(pp.v&&pp.v.length?pp.v:[{id:'',s:'',f:''}]).map(v=>{const im=imgSrc(v.img);return `<tr><td><div class="tn">${im?`<button type="button" class="vth" data-act="zoom" data-src="${esc(im)}" data-cap="${esc(vcap(pp,v))}"><img src="${esc(im)}" alt="" loading="lazy"></button>`:''}<span><a href="#p-${pp.id}">${esc(v.lbl||pp.n)}</a>${c?` <span class="pill p-tr">${t('combo')}</span>`:''}${pp.jl?` <span class="pill p-jl">${t('jlPill')}</span>`:v.jo?` <span class="pill p-jo">${t('joPill')}</span>`:''}</span></div></td><td><span dir="ltr">${esc([v.s,v.f].filter(Boolean).join(' · '))}</span>${v.pk?`<div class="vpk">${t('jPacks')}: <span dir="ltr">${v.pk.map(esc).join(' · ')}</span></div>`:''}${v.nt?`<div class="vnt" dir="auto">${esc(lang==='ar'?v.na:v.nt)}</div>`:''}${v.jo&&v.rva?`<div class="vpk">${t('joReview')}: ${esc(lang==='ar'?v.rva:v.rv)}</div>`:''}</td><td>${esc(coOf(pp))||'—'}</td><td>${v.id?agentOf(v.id):`<span class="mut">${t('pending')}</span>`}</td><td>${v.id?priceOf(v.id):`<span class="mut">${t('pending')}</span>`}</td></tr>`}));
   A.push(['trade','aTrade',(rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${t('thName')}</th><th>${t('thVar')}</th><th>${t('thCo')}</th><th>${t('thWh')}</th><th>${t('thPrice')}</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`:`<p class="mut">${t('noTrade')}</p>`)+`<p class="info">${t('priceNote')}${PR&&PR.updated?` ${t('priceAt')}: ${esc(PR.updated)}.`:''}</p>`,{}]);
+  const jr=p?(JBYP[p.id]||[]):(JBYG[g.id]||[]);
+  if(jr.length)A.push(['jl','aJl',`<p class="info" style="margin-top:0">${t('jlSecInfo')}</p><div class="jlw">${jr.map((r,i)=>jrow(r,i,0)).join('')}</div><div style="margin-top:12px"><a class="btn b2" href="#jlist">${ico('list')}${t('jlOpen')}</a></div>`,{open:!m}]);
   if(bl.length)A.push(['bash','aBash',list(bl.map(b=>b.n)),{}]);
   const exs=p?[]:(g.ex||[]).map(([path,f])=>({src:imgSrc(path),f})).filter(x=>x.src);
   if(exs.length)A.push(['ex','aEx',`<p class="info" style="margin-top:0">${t('exNote')}</p><div class="exg">${exs.map(x=>`<button type="button" class="exi" data-act="zoom" data-src="${esc(x.src)}" data-cap="${esc(g.n+(x.f?' · '+x.f:''))} · ${esc(t('exCap'))}"><img src="${esc(x.src)}" alt="" loading="lazy"><span>${esc(x.f)}</span></button>`).join('')}</div>`,{}]);
@@ -749,9 +767,9 @@ function renderDrug(gid,pid){
       ${p?`<div class="comp" dir="ltr" style="text-align:start">${esc(p.comp)}</div>`:''}
       <div class="clsl">${esc(cls(g))}</div>${lang==='ar'?`<div class="clsl" dir="ltr" style="font-size:14px;margin-top:0">${esc(g.c)}</div>`:''}
       ${tchips?`<div class="tchips">${tchips}</div>`:''}
-      <div class="pills">${legalPill(g)}${haPill(g)}${bl.length?`<span class="pill p-bs">${t('inBashir')}</span>`:''}${g.m?`<span class="pill p-full">${t('full')}</span>`:''}</div>
+      <div class="pills">${legalPill(g)}${haPill(g)}${(p?p.jl:(JBYG[g.id]||[]).length)?`<span class="pill p-jl">${t('jlPill')}</span>`:''}${bl.length?`<span class="pill p-bs">${t('inBashir')}</span>`:''}${g.m?`<span class="pill p-full">${t('full')}</span>`:''}</div>
       <div class="meta"><span>${ico('shield')}${t('updated')}: ${esc(D.v)}</span></div>
-      <dl class="kv">${p?`<div><dt>${t('kGen')}</dt><dd><a href="#d-${g.id}">${esc(g.n)}</a> · ${esc(g.ar)}</dd></div>`:''}<div><dt>${t('kSys')}</dt><dd>${g.s.map(s=>esc(L(SYS[s]))).join(lang==='ar'?'، ':', ')}</dd></div><div><dt>${t('kForms')}</dt><dd>${g.f.map(f=>esc(L(FORMS[f]))).join(lang==='ar'?'، ':', ')}</dd></div>${p&&coOf(p)?`<div><dt>${t('kCo')}</dt><dd>${esc(coOf(p))}</dd></div>`:''}${p?jfdaFacts(p):''}</dl>
+      <dl class="kv">${p?`<div><dt>${t('kGen')}</dt><dd><a href="#d-${g.id}">${esc(g.n)}</a> · ${esc(g.ar)}</dd></div>`:''}<div><dt>${t('kSys')}</dt><dd>${g.s.map(s=>esc(L(SYS[s]))).join(lang==='ar'?'، ':', ')}</dd></div><div><dt>${t('kForms')}</dt><dd>${g.f.map(f=>esc(L(FORMS[f]||[f,f]))).join(lang==='ar'?'، ':', ')}</dd></div>${g.atc&&g.atc.length?`<div><dt>ATC</dt><dd dir="ltr">${g.atc.map(esc).join(' · ')}</dd></div>`:''}${p&&coOf(p)?`<div><dt>${t('kCo')}</dt><dd>${esc(coOf(p))}</dd></div>`:''}${p?jfdaFacts(p):''}</dl>
       <div class="acts"><button class="btn b1" type="button" data-act="chk" data-id="${g.id}">${ico('flask')}${t('chkBtn')}</button><button class="btn b2" type="button" data-act="cmp" data-id="${g.id}">${ico('cols')}${t('cmpBtn')}</button></div>
     </div>
   </div></div>
@@ -880,6 +898,29 @@ function renderBashir(){
   $('#v-bashir').innerHTML=phd(t('hT'),t('hS'))+`<div class="wrap"><div class="segw">${[['tab','bTab'],['inj','bInj'],['misc','bMisc']].map(([k,l])=>`<button type="button" class="${BS.sec===k?'on':''}" data-act="bsec" data-sec="${k}">${t(l)} <b>${c(k)}</b></button>`).join('')}</div>
   <div class="filt"><input id="bsq" type="search" autocomplete="off" value="${esc(BS.q)}" placeholder="${t('filter')}" aria-label="${t('filter')}"></div><div class="card lst" id="bsl"></div></div>`;
   renderBashirList();
+}
+
+/* ---------- JFDA drug list ---------- */
+let JS={c:store.get('sd_jl',null),q:''},JBYG={},JBYP={};
+const JCLS={U:['Unrestricted','غير مقيّد'],R:['Restricted','مقيّد'],A:['Authority required','بحاجة موافقة']};
+const JCH={'GASTRO-INTESTINAL SYSTEM':'الجهاز الهضمي','CARDIOVASCULAR SYSTEM':'القلب والأوعية الدموية','RESPIRATORY SYSTEM':'الجهاز التنفسي','CENTRAL NERVOUS SYSTEM':'الجهاز العصبي','INFECTIONS':'الالتهابات','ENDOCRINE SYSTEM':'الغدد الصماء','OBSTETRICS, GYNAECOLOGY AND GENITOURINARY DRUGS':'النسائية والتوليد والمسالك البولية','IMMUNOMODULATORS AND ANTINEOPLASTICS':'معدّلات المناعة ومضادات الأورام','NUTRITION AND BLOOD':'التغذية والدم','MUSCULOSKELETAL DRUGS':'العضلات والمفاصل','EYE':'العيون','EAR, NOSE AND OROPHARYNX':'الأنف والأذن والبلعوم','DERMATOLOGICAL DRUGS':'الجلدية','VACCINES AND IMMUNOGLOBULINS':'المطاعيم والغلوبولينات المناعية','ANAESTHETICS':'التخدير','ANTIDOTES AND ANTIVENOMS':'الترياقات ومضادات السموم','DIAGNOSTICS':'التشخيص'};
+const jt=s=>s?s.charAt(0)+s.slice(1).toLowerCase().replace(/\b(nsaids?|hiv|adhd|tcas|ssris|hrt|cocs|gnrh|ig e|lh-rh|iv)\b/gi,m=>m.toUpperCase()):'';
+const jch=i=>{const s=D.j.ch[i]||'';return lang==='ar'&&JCH[s]?JCH[s]:jt(s)};
+const jcls=k=>k&&JCLS[k]?`<span class="pill p-j${k}">${esc(L(JCLS[k]))}</span>`:'';
+const jpills=r=>jcls(r[4])+(r[5]&&r[5]!=='NEW'?`<span class="pill p-tr" dir="ltr">${esc(r[5])}</span>`:'')+(r[5]==='NEW'?`<span class="pill p-full">${t('jlNew')}</span>`:'')+(r[11]?`<span class="pill p-nr">${t('jlNR')}</span>`:'');
+const jrow=(r,i,gl=1)=>{const g=G[r[9]];return `<div class="jr" style="--i:${Math.min(i,30)}"><div class="jh"><div class="jt" dir="ltr">${esc(r[7])}</div><div class="jp">${jpills(r)}</div></div><div class="jm">${gl?`<a href="#d-${g.id}">${esc(lang==='ar'?g.ar:g.n)}</a>`:''}<span dir="ltr">${esc([r[6],r[8]].filter(Boolean).join(' · '))}</span>${r[10]?`<span dir="ltr">ATC ${esc(r[10])}</span>`:''}<span dir="ltr">${esc(r[0])}</span></div>${r[12].length?`<div class="chips jb" dir="ltr">${r[12].map(([n,id])=>`<a href="#p-${id}">${esc(n)}</a>`).join('')}</div>`:''}</div>`};
+function renderJListBody(){
+  const box=$('#jlb');if(!box)return;const R=D.j.r,q=norm(JS.q);
+  if(q){const hits=R.filter(r=>norm(r[7]).includes(q)||norm(G[r[9]].n).includes(q)||norm(G[r[9]].ar).includes(q)||r[12].some(([n])=>norm(n).includes(q))||(r[10]&&norm(r[10]).startsWith(q)));
+    box.innerHTML=`<div class="lh"><h2>${hits.length} ${t('jlItems')}</h2></div>`+(hits.length?`<div class="card lst">${hits.slice(0,150).map((r,i)=>jrow(r,i)).join('')}</div>`:`<div class="card lst"><p class="empty">${t('noRes')}</p></div>`);return}
+  if(JS.c==null){const cs=[...new Set(R.map(r=>r[1]))];
+    box.innerHTML=`<div class="gl">${cs.map((c,i)=>{const rs=R.filter(r=>r[1]===c),gs=new Set(rs.map(r=>r[9]));return `<button class="card gc" type="button" style="--i:${i}" data-act="jch" data-c="${c}"><span class="gtag">${rs.length} ${t('jlItems')} · ${gs.size} ${t('stG')}</span><b>${esc(jch(c))}</b><small dir="ltr" style="text-align:start">${esc([...gs].slice(0,4).map(id=>G[id].n.split(' (')[0]).join(', '))}…</small><span class="lnk">${t('open')} ${ico('arrow')}</span></button>`}).join('')}</div>`;return}
+  const rs=R.filter(r=>r[1]===JS.c),groups=[...new Set(rs.map(r=>r[2]))];
+  box.innerHTML=`<div class="lh"><h2>${esc(jch(JS.c))}</h2><span class="mut">${rs.length} ${t('jlItems')}</span><button class="btn b2" type="button" data-act="jch" data-c="">${t('all')}</button></div>`+groups.map(c2=>`<h3 class="jg" dir="ltr">${esc(jt(D.j.ch[c2]))}</h3><div class="card lst">${rs.filter(r=>r[2]===c2).map((r,i)=>jrow(r,i)).join('')}</div>`).join('');
+}
+function renderJList(){
+  $('#v-jlist').innerHTML=phd(t('jlT'),t('jlS').replace('{n}',D.j.r.length).replace('{v}',D.j.v))+`<div class="wrap"><p class="info" style="margin-top:14px">${t('jlInfo')}</p><div class="filt"><input id="jlq" type="search" autocomplete="off" value="${esc(JS.q)}" placeholder="${t('jlFilter')}" aria-label="${t('jlFilter')}"></div><div id="jlb"></div></div>`;
+  renderJListBody();
 }
 
 /* ---------- saved ---------- */
@@ -1110,6 +1151,7 @@ function route(keep){
   else if(h==='compare')renderCompare();
   else if(h==='check')renderCheck();
   else if(h==='bashir')renderBashir();
+  else if(h==='jlist')renderJList();
   else if(h==='saved')renderSaved();
   else if(h==='tools'||h.startsWith('tool-')){v='tools';renderTools(h)}
   else{v='home';renderHome()}
@@ -1152,6 +1194,7 @@ document.addEventListener('click',e=>{
     else if(a==='sel'){BR.sel=ac.dataset.sel||null;renderBrowse();window.scrollTo(0,0)}
     else if(a==='hsys'){BR={tab:'sys',sel:ac.dataset.sel};store.set('sd_br',BR);location.hash='#browse'}
     else if(a==='bsec'){BS.sec=ac.dataset.sec;renderBashir()}
+    else if(a==='jch'){JS.c=ac.dataset.c===''?null:+ac.dataset.c;store.set('sd_jl',JS.c);renderJList();window.scrollTo(0,0)}
     else if(a==='rmimg'){try{localStorage.removeItem('sd_img_'+ac.dataset.key)}catch(err){}route(true)}
     else if(a==='save'){const k=ac.dataset.key;let s=store.get('sd_saved',[]);const on=!s.includes(k);s=on?[k,...s]:s.filter(x=>x!==k);store.set('sd_saved',s);ac.classList.toggle('on',on);ac.setAttribute('aria-pressed',on);toast(on?t('copied'):'✓')}
     else if(a==='unsave'){store.set('sd_saved',store.get('sd_saved',[]).filter(x=>x!==ac.dataset.key));renderSaved()}
@@ -1176,6 +1219,7 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('input',e=>{
   if(e.target.closest('[data-pk]')&&e.target.tagName==='INPUT')pickerList(e.target);
   if(e.target.id==='bsq'){BS.q=e.target.value;renderBashirList()}
+  if(e.target.id==='jlq'){JS.q=e.target.value;renderJListBody()}
 });
 document.addEventListener('focusout',e=>{const pk=e.target.closest&&e.target.closest('[data-pk]');if(pk)setTimeout(()=>{if(!pk.contains(document.activeElement))pk.querySelector('.pkl').hidden=true},150)});
 document.addEventListener('change',e=>{
