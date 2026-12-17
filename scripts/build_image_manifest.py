@@ -36,7 +36,8 @@ def main() -> int:
             if v.get("img"):
                 expected[v["img"]] = (v["id"], p["n"])
     for b in data["b"]:
-        expected.setdefault(b["img"], (b["bid"], b["n"]))
+        if b.get("img"):                      # department items without a reference photo have none
+            expected.setdefault(b["img"], (b["bid"], b["n"]))
     examples = {e[0] for g in data["g"] for e in g.get("ex", [])}
     examples |= {v["img"] for p in data["p"] if p.get("jo") for v in p["v"] if v.get("img")}
 

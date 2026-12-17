@@ -268,7 +268,6 @@ _cnt = collections.Counter()
 for e in B2:
     _cnt[(e['dep'], e['sec'])] += 1
     e['bid'] = f"bsh-{e['dep']}-{e['sec']}-{_cnt[(e['dep'], e['sec'])]:03d}"
-    e['img'] = ''
     if e['id'] and '(' in e['n']:
         head = e['n'].split('(')[0]
         brand = re.sub(r'\s+\d.*$', '', head).strip()
