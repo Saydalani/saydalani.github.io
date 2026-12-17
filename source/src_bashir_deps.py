@@ -1,9 +1,9 @@
 # Al-Bashir Hospital – medicines stocked by department (from the ward inventory sheets, Dec 2026)
-# The original internal-medicine ward list stays in src_bashir.py (department "im").
+# The original internal-medicine ward list stays in src_bashir.py (department "im"); the IM clinics list is merged into it
+# (lines below marked "im"), and items the ward list already has are dropped at build time.
 # dep|section|label (as on the sheet, spelling corrected)|generic id ("-" = not a medicine / not identified)|form|note ("EN§AR")
 DEPS = [
-    ('im', 'Internal medicine ward', 'قسم الباطني'),
-    ('imc', 'Internal medicine clinics', 'عيادات الباطني'),
+    ('im', 'Internal medicine (ward & clinics)', 'الباطني (القسم والعيادات)'),
     ('icu', 'Intensive care (ICU)', 'العناية المركزة'),
     ('er', 'Emergency', 'الطوارئ'),
     ('gyn', 'Obstetrics & gynaecology', 'النسائية والتوليد'),
@@ -565,146 +565,146 @@ ped|inj|Gonadotropin 5000 IU (hCG)|hcg|inj|
 ped|inj|Aranesp 10 mcg (darbepoetin)|darbepoetin|inj|Written "Aranesep 10gm" in the source list – syringes are in micrograms§مكتوب "Aranesep 10gm" بالقائمة، والحقن بالميكروغرام
 ped|inj|Aranesp 30 mcg (darbepoetin)|darbepoetin|inj|
 ped|inj|Eprex 4000 IU (epoetin alfa)|epoetin-alfa|inj|Written "Eperex 400" in the source list – verify the strength§مكتوب "Eperex 400" بالقائمة، تأكد من التركيز
-imc|tab|Saroten 50 mg (amitriptyline)|amitriptyline|tab|
-imc|tab|Procoralan (ivabradine)|ivabradine|tab|
-imc|tab|Amaryl 2 mg (glimepiride)|glimepiride|tab|
-imc|tab|Amaryl 4 mg (glimepiride)|glimepiride|tab|
-imc|tab|Flagyl (metronidazole)|metronidazole|tab|
-imc|tab|Co-Diovan (valsartan / hydrochlorothiazide)|valsartan-hctz|tab|
-imc|tab|Tavanic 500 mg (levofloxacin)|levofloxacin|tab|
-imc|tab|Cardura 4 mg (doxazosin)|doxazosin|tab|
-imc|tab|Revolade 25 mg (eltrombopag)|eltrombopag|tab|
-imc|tab|Pradaxa 110 mg (dabigatran)|dabigatran|cap|
-imc|tab|Pradaxa 150 mg (dabigatran)|dabigatran|cap|
-imc|tab|Imuran 50 mg (azathioprine)|azathioprine|tab|
-imc|tab|Artamin 250 mg (penicillamine)|penicillamine|cap|
-imc|tab|Ursa 250 mg (ursodeoxycholic acid)|ursodeoxycholic-acid|cap|
-imc|tab|Brilinta 90 mg (ticagrelor)|ticagrelor|tab|
-imc|tab|Nebilet 5 mg (nebivolol)|nebivolol|tab|
-imc|tab|Concor 5 mg (bisoprolol)|bisoprolol|tab|
-imc|tab|Concor 10 mg (bisoprolol)|bisoprolol|tab|
-imc|tab|Vastarel MR (trimetazidine)|trimetazidine|tab|
-imc|tab|Lowvasc 5 mg (amlodipine)|amlodipine|tab|
-imc|tab|Dostinex (cabergoline)|cabergoline|tab|
-imc|tab|Glucophage 850 mg (metformin)|metformin|tab|
-imc|tab|Decadron 0.5 mg (dexamethasone)|dexamethasone|tab|
-imc|tab|Hydrocortisone 20 mg|hydrocortisone|tab|
-imc|tab|Diamicron MR (gliclazide)|gliclazide|tab|
-imc|tab|Prednisolone 5 mg|prednisolone|tab|
-imc|tab|Neo-Mercazole 5 mg (carbimazole)|carbimazole|tab|
-imc|tab|Thyroxine 50 mcg|levothyroxine|tab|
-imc|tab|Thyroxine 100 mcg|levothyroxine|tab|
-imc|tab|Florinef 0.1 mg (fludrocortisone)|fludrocortisone|tab|
-imc|tab|Lansoprazole|lansoprazole|cap|
-imc|tab|Famodar 40 mg (famotidine)|famotidine|tab|
-imc|tab|Buscopan (hyoscine butylbromide)|hyoscine-butylbromide|tab|
-imc|tab|Librax (chlordiazepoxide / clidinium)|chlordiazepoxide-clidinium|cap|
-imc|tab|Duspatalin 135 mg (mebeverine)|mebeverine|tab|
-imc|tab|Motilium 10 mg (domperidone)|domperidone|tab|
-imc|tab|Dulcolax (bisacodyl)|bisacodyl|tab|
-imc|tab|Creon (pancrelipase)|pancrelipase|cap|
-imc|tab|Nexium 40 mg (esomeprazole)|esomeprazole|tab|
-imc|tab|Deflat (simethicone)|simethicone|tab|
-imc|tab|One-Alpha 1 mcg (alfacalcidol)|alfacalcidol|cap|
-imc|tab|Folic acid|folic-acid|tab|
-imc|tab|Lipitor 40 mg (atorvastatin)|atorvastatin|tab|
-imc|tab|Vitamin B complex|vitamin-b-complex|tab|
-imc|tab|Ferrous gluconate|ferrous-gluconate|tab|
-imc|tab|Sodium bicarbonate|sodium-bicarbonate|tab|
-imc|tab|Vitamin D 50,000 IU (cholecalciferol)|cholecalciferol|cap|
-imc|tab|Calcium carbonate 500 mg|calcium-carbonate|tab|
-imc|tab|Asacol 800 mg (mesalazine)|mesalazine|tab|
-imc|tab|Pentasa 1 g tablets (mesalazine)|mesalazine|tab|
-imc|tab|Hepa-Merz (L-ornithine L-aspartate)|lola|sach|
-imc|tab|Blopress 16 mg (candesartan)|candesartan|tab|
-imc|tab|Plavix 75 mg (clopidogrel)|clopidogrel|tab|
-imc|tab|Fosamax 70 mg (alendronate)|alendronate|tab|
-imc|tab|Ranexa 375 mg (ranolazine)|ranolazine|tab|
-imc|tab|Ranexa 500 mg (ranolazine)|ranolazine|tab|
-imc|tab|Xeljanz (tofacitinib)|tofacitinib|tab|
-imc|tab|Xarelto 10 mg (rivaroxaban)|rivaroxaban|tab|
-imc|tab|Xarelto 15 mg (rivaroxaban)|rivaroxaban|tab|
-imc|tab|Xarelto 20 mg (rivaroxaban)|rivaroxaban|tab|
-imc|tab|Divinus 10 mg (dapagliflozin)|dapagliflozin|tab|
-imc|tab|Jardiance 10 mg (empagliflozin)|empagliflozin|tab|
-imc|tab|Jardiance 25 mg (empagliflozin)|empagliflozin|tab|
-imc|tab|Floratil (Saccharomyces boulardii)|saccharomyces|cap|
-imc|tab|Dilatrend 6.25 mg (carvedilol)|carvedilol|tab|
-imc|tab|Dilatrend 25 mg (carvedilol)|carvedilol|tab|
-imc|tab|Hypoten 50 mg (atenolol)|atenolol|tab|
-imc|tab|Lopressor 100 mg (metoprolol)|metoprolol|tab|
-imc|tab|Inderal 10 mg (propranolol)|propranolol|tab|
-imc|tab|Inderal 40 mg (propranolol)|propranolol|tab|
-imc|tab|Dilzem 60 mg (diltiazem)|diltiazem|tab|
-imc|tab|Dilzem 90 mg (diltiazem)|diltiazem|tab|
-imc|tab|Persantin 75 mg (dipyridamole)|dipyridamole|tab|
-imc|tab|Isordil 5 mg (isosorbide dinitrate)|isosorbide-dinitrate|tab|
-imc|tab|Isoket 20 mg (isosorbide dinitrate)|isosorbide-dinitrate|tab|
-imc|tab|Isoket 40 mg (isosorbide dinitrate)|isosorbide-dinitrate|tab|
-imc|tab|Adalat 20 mg (nifedipine)|nifedipine|tab|
-imc|tab|Cynt 0.4 mg (moxonidine)|moxonidine|tab|
-imc|tab|Isoptin 240 mg (verapamil)|verapamil|tab|
-imc|tab|Cordarone 200 mg (amiodarone)|amiodarone|tab|
-imc|tab|Minirin 60 mcg (desmopressin)|desmopressin|tab|
-imc|tab|Minirin 120 mcg (desmopressin)|desmopressin|tab|
-imc|tab|Amoxil 500 mg (amoxicillin)|amoxicillin|cap|
-imc|tab|Doxydar 100 mg (doxycycline)|doxycycline|cap|
-imc|tab|Zinnat 500 mg (cefuroxime)|cefuroxime|tab|
-imc|tab|Klacid 500 mg (clarithromycin)|clarithromycin|tab|
-imc|tab|Salazopyrin 500 mg (sulfasalazine)|sulfasalazine|tab|
-imc|tab|Balkatrin (co-trimoxazole)|co-trimoxazole|tab|
-imc|tab|Advaquenil 200 mg (hydroxychloroquine)|hydroxychloroquine|tab|
-imc|tab|Myogesic (orphenadrine / paracetamol)|orphenadrine-paracetamol|tab|
-imc|tab|Hydroxyurea|hydroxyurea|cap|
-imc|tab|Brufen 400 mg (ibuprofen)|ibuprofen|tab|
-imc|tab|Methotrexate 2.5 mg|methotrexate|tab|
-imc|tab|Diclogesic (diclofenac)|diclofenac|tab|
-imc|tab|Zyloric 100 mg (allopurinol)|allopurinol|tab|
-imc|tab|Zyloric 300 mg (allopurinol)|allopurinol|tab|
-imc|tab|Colchicine|colchicine|tab|
-imc|tab|Baby aspirin|aspirin|tab|
-imc|tab|Revanin (paracetamol)|paracetamol|tab|
-imc|tab|Tegretol 200 mg (carbamazepine)|carbamazepine|tab|
-imc|tab|Neurontin 300 mg (gabapentin)|gabapentin|cap|
-imc|tab|Galvus 50 mg (vildagliptin)|vildagliptin|tab|
-imc|tab|Trajenta 5 mg (linagliptin)|linagliptin|tab|
-imc|tab|Entresto 50 mg (sacubitril / valsartan)|sacubitril-valsartan|tab|
-imc|tab|Entresto 100 mg (sacubitril / valsartan)|sacubitril-valsartan|tab|
-imc|tab|Entresto 200 mg (sacubitril / valsartan)|sacubitril-valsartan|tab|
-imc|tab|Warfarin 5 mg|warfarin|tab|
-imc|tab|Trigless 200 mg (fenofibrate)|fenofibrate|cap|
-imc|tab|Lescol XL (fluvastatin)|fluvastatin|tab|
-imc|tab|Digoxin 0.25 mg|digoxin|tab|
-imc|tab|Angiotec 5 mg (enalapril)|enalapril|tab|
-imc|tab|Angiotec 10 mg (enalapril)|enalapril|tab|
-imc|tab|Angiotec 20 mg (enalapril)|enalapril|tab|
-imc|tab|Aldomet 250 mg (methyldopa)|methyldopa|tab|
-imc|tab|Diovan 160 mg (valsartan)|valsartan|tab|
-imc|tab|Lasix 40 mg (furosemide)|furosemide|tab|
-imc|tab|Aldactone 25 mg (spironolactone)|spironolactone|tab|
-imc|tab|Aldactone 50 mg (spironolactone)|spironolactone|tab|
-imc|tab|Modrex 25 mg (hydrochlorothiazide)|hydrochlorothiazide|tab|
-imc|tab|Stugeron 75 mg (cinnarizine)|cinnarizine|tab|
-imc|inj|Clexane 4000 IU (enoxaparin)|enoxaparin|inj|
-imc|inj|Clexane 6000 IU (enoxaparin)|enoxaparin|inj|
-imc|inj|Clexane 8000 IU (enoxaparin)|enoxaparin|inj|
-imc|inj|Innohep 10,000 IU (tinzaparin)|tinzaparin|inj|
-imc|inj|Innohep 14,000 IU (tinzaparin)|tinzaparin|inj|
-imc|inj|Sustanon 250 (testosterone esters)|testosterone-testosterone-phenylpropionate-testosterone-deca|inj|
-imc|inj|Depo-Medrol (methylprednisolone acetate)|methylprednisolone|inj|
-imc|inj|Vitamin B12 injection|vitamin-b12|inj|
-imc|inj|Somatuline 120 mg (lanreotide)|lanreotide|inj|
-imc|inj|Sandostatin LAR 20 mg (octreotide)|octreotide|inj|
-imc|misc|Potassium chloride syrup|potassium-chloride|syr|
-imc|misc|Lactulose syrup|lactulose|syr|
-imc|misc|Daktarin oral gel (miconazole)|miconazole|top|
-imc|misc|Diclogesic gel (diclofenac)|diclofenac|top|
-imc|misc|Pentasa enema (mesalazine)|mesalazine|other|
-imc|misc|Pentasa suppositories (mesalazine)|mesalazine|supp|
-imc|misc|Asacol suppositories (mesalazine)|mesalazine|supp|
-imc|misc|Fortrans sachets (macrogol)|macrogol|sach|
-imc|misc|Ensure|-|other|Medical nutrition (formula)§حليب علاجي
-imc|misc|Glucerna|-|other|Medical nutrition for diabetics (formula)§حليب علاجي لمرضى السكري
+im|tab|Saroten 50 mg (amitriptyline)|amitriptyline|tab|
+im|tab|Procoralan (ivabradine)|ivabradine|tab|
+im|tab|Amaryl 2 mg (glimepiride)|glimepiride|tab|
+im|tab|Amaryl 4 mg (glimepiride)|glimepiride|tab|
+im|tab|Flagyl (metronidazole)|metronidazole|tab|
+im|tab|Co-Diovan (valsartan / hydrochlorothiazide)|valsartan-hctz|tab|
+im|tab|Tavanic 500 mg (levofloxacin)|levofloxacin|tab|
+im|tab|Cardura 4 mg (doxazosin)|doxazosin|tab|
+im|tab|Revolade 25 mg (eltrombopag)|eltrombopag|tab|
+im|tab|Pradaxa 110 mg (dabigatran)|dabigatran|cap|
+im|tab|Pradaxa 150 mg (dabigatran)|dabigatran|cap|
+im|tab|Imuran 50 mg (azathioprine)|azathioprine|tab|
+im|tab|Artamin 250 mg (penicillamine)|penicillamine|cap|
+im|tab|Ursa 250 mg (ursodeoxycholic acid)|ursodeoxycholic-acid|cap|
+im|tab|Brilinta 90 mg (ticagrelor)|ticagrelor|tab|
+im|tab|Nebilet 5 mg (nebivolol)|nebivolol|tab|
+im|tab|Concor 5 mg (bisoprolol)|bisoprolol|tab|
+im|tab|Concor 10 mg (bisoprolol)|bisoprolol|tab|
+im|tab|Vastarel MR (trimetazidine)|trimetazidine|tab|
+im|tab|Lowvasc 5 mg (amlodipine)|amlodipine|tab|
+im|tab|Dostinex (cabergoline)|cabergoline|tab|
+im|tab|Glucophage 850 mg (metformin)|metformin|tab|
+im|tab|Decadron 0.5 mg (dexamethasone)|dexamethasone|tab|
+im|tab|Hydrocortisone 20 mg|hydrocortisone|tab|
+im|tab|Diamicron MR (gliclazide)|gliclazide|tab|
+im|tab|Prednisolone 5 mg|prednisolone|tab|
+im|tab|Neo-Mercazole 5 mg (carbimazole)|carbimazole|tab|
+im|tab|Thyroxine 50 mcg|levothyroxine|tab|
+im|tab|Thyroxine 100 mcg|levothyroxine|tab|
+im|tab|Florinef 0.1 mg (fludrocortisone)|fludrocortisone|tab|
+im|tab|Lansoprazole|lansoprazole|cap|
+im|tab|Famodar 40 mg (famotidine)|famotidine|tab|
+im|tab|Buscopan (hyoscine butylbromide)|hyoscine-butylbromide|tab|
+im|tab|Librax (chlordiazepoxide / clidinium)|chlordiazepoxide-clidinium|cap|
+im|tab|Duspatalin 135 mg (mebeverine)|mebeverine|tab|
+im|tab|Motilium 10 mg (domperidone)|domperidone|tab|
+im|tab|Dulcolax (bisacodyl)|bisacodyl|tab|
+im|tab|Creon (pancrelipase)|pancrelipase|cap|
+im|tab|Nexium 40 mg (esomeprazole)|esomeprazole|tab|
+im|tab|Deflat (simethicone)|simethicone|tab|
+im|tab|One-Alpha 1 mcg (alfacalcidol)|alfacalcidol|cap|
+im|tab|Folic acid|folic-acid|tab|
+im|tab|Lipitor 40 mg (atorvastatin)|atorvastatin|tab|
+im|tab|Vitamin B complex|vitamin-b-complex|tab|
+im|tab|Ferrous gluconate|ferrous-gluconate|tab|
+im|tab|Sodium bicarbonate|sodium-bicarbonate|tab|
+im|tab|Vitamin D 50,000 IU (cholecalciferol)|cholecalciferol|cap|
+im|tab|Calcium carbonate 500 mg|calcium-carbonate|tab|
+im|tab|Asacol 800 mg (mesalazine)|mesalazine|tab|
+im|tab|Pentasa 1 g tablets (mesalazine)|mesalazine|tab|
+im|tab|Hepa-Merz (L-ornithine L-aspartate)|lola|sach|
+im|tab|Blopress 16 mg (candesartan)|candesartan|tab|
+im|tab|Plavix 75 mg (clopidogrel)|clopidogrel|tab|
+im|tab|Fosamax 70 mg (alendronate)|alendronate|tab|
+im|tab|Ranexa 375 mg (ranolazine)|ranolazine|tab|
+im|tab|Ranexa 500 mg (ranolazine)|ranolazine|tab|
+im|tab|Xeljanz (tofacitinib)|tofacitinib|tab|
+im|tab|Xarelto 10 mg (rivaroxaban)|rivaroxaban|tab|
+im|tab|Xarelto 15 mg (rivaroxaban)|rivaroxaban|tab|
+im|tab|Xarelto 20 mg (rivaroxaban)|rivaroxaban|tab|
+im|tab|Divinus 10 mg (dapagliflozin)|dapagliflozin|tab|
+im|tab|Jardiance 10 mg (empagliflozin)|empagliflozin|tab|
+im|tab|Jardiance 25 mg (empagliflozin)|empagliflozin|tab|
+im|tab|Floratil (Saccharomyces boulardii)|saccharomyces|cap|
+im|tab|Dilatrend 6.25 mg (carvedilol)|carvedilol|tab|
+im|tab|Dilatrend 25 mg (carvedilol)|carvedilol|tab|
+im|tab|Hypoten 50 mg (atenolol)|atenolol|tab|
+im|tab|Lopressor 100 mg (metoprolol)|metoprolol|tab|
+im|tab|Inderal 10 mg (propranolol)|propranolol|tab|
+im|tab|Inderal 40 mg (propranolol)|propranolol|tab|
+im|tab|Dilzem 60 mg (diltiazem)|diltiazem|tab|
+im|tab|Dilzem 90 mg (diltiazem)|diltiazem|tab|
+im|tab|Persantin 75 mg (dipyridamole)|dipyridamole|tab|
+im|tab|Isordil 5 mg (isosorbide dinitrate)|isosorbide-dinitrate|tab|
+im|tab|Isoket 20 mg (isosorbide dinitrate)|isosorbide-dinitrate|tab|
+im|tab|Isoket 40 mg (isosorbide dinitrate)|isosorbide-dinitrate|tab|
+im|tab|Adalat 20 mg (nifedipine)|nifedipine|tab|
+im|tab|Cynt 0.4 mg (moxonidine)|moxonidine|tab|
+im|tab|Isoptin 240 mg (verapamil)|verapamil|tab|
+im|tab|Cordarone 200 mg (amiodarone)|amiodarone|tab|
+im|tab|Minirin 60 mcg (desmopressin)|desmopressin|tab|
+im|tab|Minirin 120 mcg (desmopressin)|desmopressin|tab|
+im|tab|Amoxil 500 mg (amoxicillin)|amoxicillin|cap|
+im|tab|Doxydar 100 mg (doxycycline)|doxycycline|cap|
+im|tab|Zinnat 500 mg (cefuroxime)|cefuroxime|tab|
+im|tab|Klacid 500 mg (clarithromycin)|clarithromycin|tab|
+im|tab|Salazopyrin 500 mg (sulfasalazine)|sulfasalazine|tab|
+im|tab|Balkatrin (co-trimoxazole)|co-trimoxazole|tab|
+im|tab|Advaquenil 200 mg (hydroxychloroquine)|hydroxychloroquine|tab|
+im|tab|Myogesic (orphenadrine / paracetamol)|orphenadrine-paracetamol|tab|
+im|tab|Hydroxyurea|hydroxyurea|cap|
+im|tab|Brufen 400 mg (ibuprofen)|ibuprofen|tab|
+im|tab|Methotrexate 2.5 mg|methotrexate|tab|
+im|tab|Diclogesic (diclofenac)|diclofenac|tab|
+im|tab|Zyloric 100 mg (allopurinol)|allopurinol|tab|
+im|tab|Zyloric 300 mg (allopurinol)|allopurinol|tab|
+im|tab|Colchicine|colchicine|tab|
+im|tab|Baby aspirin|aspirin|tab|
+im|tab|Revanin (paracetamol)|paracetamol|tab|
+im|tab|Tegretol 200 mg (carbamazepine)|carbamazepine|tab|
+im|tab|Neurontin 300 mg (gabapentin)|gabapentin|cap|
+im|tab|Galvus 50 mg (vildagliptin)|vildagliptin|tab|
+im|tab|Trajenta 5 mg (linagliptin)|linagliptin|tab|
+im|tab|Entresto 50 mg (sacubitril / valsartan)|sacubitril-valsartan|tab|
+im|tab|Entresto 100 mg (sacubitril / valsartan)|sacubitril-valsartan|tab|
+im|tab|Entresto 200 mg (sacubitril / valsartan)|sacubitril-valsartan|tab|
+im|tab|Warfarin 5 mg|warfarin|tab|
+im|tab|Trigless 200 mg (fenofibrate)|fenofibrate|cap|
+im|tab|Lescol XL (fluvastatin)|fluvastatin|tab|
+im|tab|Digoxin 0.25 mg|digoxin|tab|
+im|tab|Angiotec 5 mg (enalapril)|enalapril|tab|
+im|tab|Angiotec 10 mg (enalapril)|enalapril|tab|
+im|tab|Angiotec 20 mg (enalapril)|enalapril|tab|
+im|tab|Aldomet 250 mg (methyldopa)|methyldopa|tab|
+im|tab|Diovan 160 mg (valsartan)|valsartan|tab|
+im|tab|Lasix 40 mg (furosemide)|furosemide|tab|
+im|tab|Aldactone 25 mg (spironolactone)|spironolactone|tab|
+im|tab|Aldactone 50 mg (spironolactone)|spironolactone|tab|
+im|tab|Modrex 25 mg (hydrochlorothiazide)|hydrochlorothiazide|tab|
+im|tab|Stugeron 75 mg (cinnarizine)|cinnarizine|tab|
+im|inj|Clexane 4000 IU (enoxaparin)|enoxaparin|inj|
+im|inj|Clexane 6000 IU (enoxaparin)|enoxaparin|inj|
+im|inj|Clexane 8000 IU (enoxaparin)|enoxaparin|inj|
+im|inj|Innohep 10,000 IU (tinzaparin)|tinzaparin|inj|
+im|inj|Innohep 14,000 IU (tinzaparin)|tinzaparin|inj|
+im|inj|Sustanon 250 (testosterone esters)|testosterone-testosterone-phenylpropionate-testosterone-deca|inj|
+im|inj|Depo-Medrol (methylprednisolone acetate)|methylprednisolone|inj|
+im|inj|Vitamin B12 injection|vitamin-b12|inj|
+im|inj|Somatuline 120 mg (lanreotide)|lanreotide|inj|
+im|inj|Sandostatin LAR 20 mg (octreotide)|octreotide|inj|
+im|misc|Potassium chloride syrup|potassium-chloride|syr|
+im|misc|Lactulose syrup|lactulose|syr|
+im|misc|Daktarin oral gel (miconazole)|miconazole|top|
+im|misc|Diclogesic gel (diclofenac)|diclofenac|top|
+im|misc|Pentasa enema (mesalazine)|mesalazine|other|
+im|misc|Pentasa suppositories (mesalazine)|mesalazine|supp|
+im|misc|Asacol suppositories (mesalazine)|mesalazine|supp|
+im|misc|Fortrans sachets (macrogol)|macrogol|sach|
+im|misc|Ensure|-|other|Medical nutrition (formula)§حليب علاجي
+im|misc|Glucerna|-|other|Medical nutrition for diabetics (formula)§حليب علاجي لمرضى السكري
 er|inj|Adrenaline|adrenaline|inj|
 er|inj|Allerfin (chlorpheniramine)|chlorpheniramine|inj|
 er|inj|Aminophylline|aminophylline|inj|

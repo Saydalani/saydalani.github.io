@@ -277,6 +277,27 @@ for e in B2:
             if hit:
                 e['jp'] = [sorted(hit, key=lambda c: (c['id'].startswith(('dc-', 'jf-')), len(c['n'])))[0]['id']]
                 break
+# IM clinics merged into the IM ward list: drop what the ward list already has (same medicine and strength)
+def _nums(x):
+    out = set()
+    for v, u in re.findall(r'(\d+(?:\.\d+)?)\s*(g|mg|mcg|iu|%|ml)?\b', re.sub(r'\(.*?\)', '', x).replace(',', ''), flags=re.I):
+        out.add('%g' % (float(v) * 1000) if (u or '').lower() == 'g' else '%g' % float(v))
+    return frozenset(out)
+_KEEP = {'Depo-Medrol (methylprednisolone acetate)', 'Sandostatin LAR 20 mg (octreotide)'}   # depot products, not the ward's ampoules
+_DUP = {'Entresto 50 mg (sacubitril / valsartan)', 'Entresto 100 mg (sacubitril / valsartan)'}   # ward lists them as 24.3/25.7 and 48.6/51.4 mg
+_have = {}
+for b in B: _have.setdefault(b['id'], []).append((b['sec'], _nums(b['n'])))
+_drop = 0
+for e in list(B2):
+    if e['dep'] == 'im' and e['n'] in _DUP: B2.remove(e); _drop += 1; continue
+    if e['dep'] != 'im' or not e['id'] or e['n'] in _KEEP: continue
+    ns = _nums(e['n']); seen = _have.get(e['id'], [])
+    same_sec_plain = any(sec == e['sec'] and not x for sec, x in seen)
+    if seen and (not ns or same_sec_plain or any(x and ns <= x for _, x in seen)):
+        B2.remove(e); _drop += 1
+    else:
+        _have.setdefault(e['id'], []).append((e['sec'], ns))
+print('IM clinics items already in the ward list (dropped)', _drop)
 B.extend(B2)
 print('al-bashir departments', collections.Counter(b['dep'] for b in B), 'linked to a trade name', sum(1 for e in B2 if e.get('jp')))
 
