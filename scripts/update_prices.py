@@ -277,6 +277,19 @@ def get_base(cfg: dict, http_cfg: dict, cache: Path, data: dict | None = None) -
         rows, info = get_api(api, http_cfg, data)
         if rows:
             return rows, info
+    # saved copy of the JFDA search results (the site only answers from inside Jordan, so it is
+    # collected from a Jordanian connection and committed as data/jfda/jfda_api_dump.json)
+    dump = man / "jfda_api_dump.json"
+    if dump.exists():
+        try:
+            d = json.loads(dump.read_text("utf-8"))
+            keys = d["fields"]
+            rows = [r for r in (api_row(dict(zip(keys, x))) for x in d["rows"]) if r]
+            if rows:
+                return rows, {"kind": "jfda-api-dump", "rows": len(rows), "collected": d.get("collected"),
+                              "name": f"JFDA – البحث عن معلومات أسعار الأدوية (نسخة {d.get('collected')})"}
+        except Exception as e:  # noqa: BLE001
+            warn(f"could not read {dump.name}: {e}")
     for url in base.get("urls", []):
         try:
             f = cache_file(http_get(url, http_cfg), url, cache)
@@ -333,7 +346,7 @@ def api_row(x: dict) -> dict | None:
         "maker": clean(x.get("COMPANY_DESC_A")),
         "country": clean(x.get("COUNTRY_DESC_A")),
         "mah": clean(x.get("MAH_E")),
-        "atc": clean(x.get("ATCCODE")).replace(" ", ""),
+        "atc": (lambda a: (re.search(r"[A-Z]\d\d[A-Z]{2}\d\d|[A-Z]\d\d[A-Z]{0,2}", a) or [""])[0])(clean(x.get("ATCCODE")).replace(" ", "").upper()),
         "code": x.get("DRG_CODE"),
     }
     if pub is not None and hosp is not None:
@@ -624,8 +637,18 @@ def match_variant(prod: dict, var: dict, idx) -> list[dict]:
         rp = re.sub(r"[^0-9]", "", r.get("pack", "") or "")
         return 0 if rp and any(re.sub(r"[^0-9]", "", x) == rp for x in pk) else 1
 
-    # own company first, then the pack sold in Jordan, then most specific strength, then cheapest pack
-    hits.sort(key=lambda r: (same_co(r), pack_rank(r), len(r["_s"] - vs), r["price"]))
+    bn_ = norm(prod["n"])
+    _FORMW = {"tab", "tabs", "tablet", "tablets", "cap", "caps", "capsule", "capsules", "syrup", "syr", "susp", "suspension",
+              "inj", "injection", "amp", "amps", "vial", "vials", "mg", "mcg", "ml", "g", "gm", "fc", "f", "c", "film", "coated",
+              "cream", "gel", "oint", "ointment", "drops", "ed", "e", "d", "sachets", "sachet", "supp", "suppositories", "plain"}
+
+    def name_rank(r):
+        rest = " ".join(w for w in r["_n"].split(" ") if w and not re.search(r"\d", w) and w not in _FORMW)
+        return 0 if rest == bn_ else 1
+
+    # the plain brand first (not a "Plus/Advance/Extra" line), then own company, then the pack sold in Jordan,
+    # then most specific strength, then cheapest pack
+    hits.sort(key=lambda r: (name_rank(r), same_co(r), pack_rank(r), len(r["_s"] - vs), r["price"]))
     return hits
 
 

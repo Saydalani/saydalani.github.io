@@ -437,6 +437,24 @@ for p_ in P:
     ar_ = BA.get(_bn(p_['n']))
     if ar_: p_['ar'] = ar_
 print('monitoreen records', len(MR), 'products now', len(P), 'new mo', sum(1 for p_ in P if p_['id'].startswith('mo-')), 'arabic brand names', sum(1 for p_ in P if p_.get('ar')))
+# ---------- trade names priced by JFDA that no other source had (jfda_brands.py) ----------
+JB = json.load(open(pathlib.Path(__file__).resolve().parent/'src_jfda_brands.json', encoding='utf-8'))
+njb = 0
+for e in JB:
+    if e['g'] not in GN or any(_bn(c['n']) == _bn(e['n']) for c in P if c['g'] == e['g']): continue
+    pid_ = 'jf-' + slug(e['n'])
+    b_, n_ = pid_, 2
+    while pid_ in PIDS: pid_ = f'{b_}-{n_}'; n_ += 1
+    PIDS.add(pid_)
+    gn_ = GN[e['g']]['n'].split(' (')[0]
+    vs = [dict(id=f"{pid_}-{idslug(v['s']) if v['s'] else 'std'}-{v['fc']}", s=v['s'], f=v['f'], a=gn_ + (' ' + v['s'] if v['s'] else ''), img='') for v in e['v']]
+    fs = list(dict.fromkeys(v['fc'] for v in e['v'])) or ['other']
+    for fc_ in fs:
+        if fc_ != 'other' and fc_ not in GN[e['g']]['f']: GN[e['g']]['f'].append(fc_)
+    sts = list(dict.fromkeys(v['s'] for v in e['v'] if v['s']))
+    P.append(dict(id=pid_, n=e['n'], g=e['g'], comp=gn_ + (' ' + ' / '.join(sts[:3]) if sts else ''), f=fs, co=e.get('co', ''), v=vs, jf=1))
+    njb += 1
+print('new trade names from the JFDA price search', njb)
 # ---------- reference photos (Drug Center pharmacy catalogue, Altibbi) ----------
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from mon_import import base_brand

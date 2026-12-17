@@ -1,0 +1,500 @@
+[
+{
+"n": "Ocubrax",
+"g": "tobramycin-diclofenac",
+"co": "الكون كوزي",
+"agent": "Jarzeem Drug Store",
+"v": [
+{
+"s": "",
+"fc": "eye",
+"f": "Eye drops",
+"jname": "Ocubrax E/D"
+}
+]
+},
+{
+"n": "Oftalar",
+"g": "pranoprofen",
+"co": "الكون كوزي",
+"agent": "Jarzeem Drug Store",
+"v": [
+{
+"s": "1 mg",
+"fc": "eye",
+"f": "Eye drops",
+"jname": "Oftalar E/D"
+}
+]
+},
+{
+"n": "Minims Prednisolone Na",
+"g": "prednisolone",
+"co": "Laboratories Chauvin S.A",
+"agent": "Petra Drug Store",
+"v": [
+{
+"s": "",
+"fc": "eye",
+"f": "Eye drops",
+"jname": "Minims Prednisolone Na 0.5% e/d"
+}
+]
+},
+{
+"n": "Minims Atropine Sulphate",
+"g": "atropine",
+"co": "Laboratories Chauvin S.A",
+"agent": "Petra Drug Store",
+"v": [
+{
+"s": "",
+"fc": "eye",
+"f": "Eye drops",
+"jname": "Minims Atropine Sulphate 1% e/d"
+}
+]
+},
+{
+"n": "Daromed",
+"g": "dorzolamide",
+"co": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
+"agent": "Dar Al Dawa Development and Investment Co Ltd",
+"v": [
+{
+"s": "",
+"fc": "eye",
+"f": "Eye drops",
+"jname": "Daromed 2% E/D"
+}
+]
+},
+{
+"n": "Genelac",
+"g": "lacosamide",
+"co": "GENEPHARM S.A/GREECE",
+"agent": "Orient Montreal Drug Store",
+"v": [
+{
+"s": "100 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Genelac"
+},
+{
+"s": "200 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Genelac"
+},
+{
+"s": "50 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Genelac"
+},
+{
+"s": "150 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Genelac"
+}
+]
+},
+{
+"n": "Rivabosis",
+"g": "rivaroxaban",
+"co": "عبدي ابراهيم",
+"agent": "Sun Set Drug Store",
+"v": [
+{
+"s": "20 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Rivabosis 20mg FCT"
+},
+{
+"s": "15 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Rivabosis 15mg FCT"
+}
+]
+},
+{
+"n": "Cadigrel",
+"g": "clopidogrel",
+"co": "CADILA PHARMACEUTICALS LTD/INDIA",
+"agent": "AL Rahma Drug Store",
+"v": [
+{
+"s": "75 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "CADIGREL"
+}
+]
+},
+{
+"n": "Sana B Inject",
+"g": "vitamin-b12",
+"co": "Steripharm-Tunisia/Tunisia",
+"agent": "sana pharma company",
+"v": [
+{
+"s": "1000 mcg/1 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Sana B12 Inject"
+}
+]
+},
+{
+"n": "Azomid",
+"g": "azithromycin",
+"co": "MIDDLE EAST PHARMA&CHEMICAL IND/JORDAN",
+"agent": "Middle East Pharmaceutical And Chemical Industries",
+"v": [
+{
+"s": "1315.1 mg",
+"fc": "other",
+"f": "Other",
+"jname": "azomid 400 mg /10 ml"
+},
+{
+"s": "657.55 mg",
+"fc": "other",
+"f": "Other",
+"jname": "azomid 200 mg /5 ml"
+},
+{
+"s": "986.325 mg",
+"fc": "other",
+"f": "Other",
+"jname": "azomid 300mg /7.5 ml"
+}
+]
+},
+{
+"n": "Telsar",
+"g": "telmisartan",
+"co": "Hetero Labs Limited ( Unit V) / India",
+"agent": "Ibn Rushd Drug Store",
+"v": [
+{
+"s": "40 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Telsar 40mg"
+},
+{
+"s": "80 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Telsar 80mg"
+}
+]
+},
+{
+"n": "Videlmet",
+"g": "vildagliptin-metformin",
+"co": "Bluepharma Industria Farmaceutica S.A",
+"agent": "InterPharma",
+"v": [
+{
+"s": "",
+"fc": "other",
+"f": "Other",
+"jname": "Videlmet 50mg/850mg"
+}
+]
+},
+{
+"n": "Nordimet",
+"g": "methotrexate",
+"co": "CENEXI-LABORATORIES THISSEN S.A /BELGIUM",
+"agent": "Petra Drug Store",
+"v": [
+{
+"s": "15 mg/0.6 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Nordimet"
+},
+{
+"s": "10 mg/0.4 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Nordimet"
+},
+{
+"s": "17.5 mg/0.7 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Nordimet"
+},
+{
+"s": "20 mg/0.8 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Nordimet"
+},
+{
+"s": "22.5 mg/0.9 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Nordimet"
+},
+{
+"s": "25 mg/1 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Nordimet"
+},
+{
+"s": "7.5 mg/0.3 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Nordimet"
+},
+{
+"s": "12.5 mg/0.5 ml",
+"fc": "other",
+"f": "Other",
+"jname": "Nordimet"
+}
+]
+},
+{
+"n": "Neuralgin PAC",
+"g": "paracetamol-aspirin-caffeine",
+"co": "Dr.R.Pfleger Cheische Fabrik GmbH",
+"agent": "Al-Omawai Drug Store ",
+"v": [
+{
+"s": "",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Neuralgin® PAC"
+}
+]
+},
+{
+"n": "Brental",
+"g": "vortioxetine",
+"co": "شركة الحياة للصناعات الدوائية",
+"agent": "Hayat Pharmaceutical Industries Co.PLC",
+"v": [
+{
+"s": "25.42 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Brental"
+}
+]
+},
+{
+"n": "PeXan",
+"g": "apixaban",
+"co": "AL-TAQADDOM PHARMACEUTICAL INDUSTRIES/JORDAN",
+"agent": "Itqan Pharmaceutical Industries",
+"v": [
+{
+"s": "2.5 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "PeXan 2.5"
+}
+]
+},
+{
+"n": "Palbis",
+"g": "palbociclib",
+"co": "Hetero Labs Limited/Unit V/India",
+"agent": "Ibn Rushd Drug Store",
+"v": [
+{
+"s": "100 mg",
+"fc": "cap",
+"f": "Capsules",
+"jname": "Palbis 100mg"
+},
+{
+"s": "125 mg",
+"fc": "cap",
+"f": "Capsules",
+"jname": "Palbis 125mg"
+}
+]
+},
+{
+"n": "Glaiza",
+"g": "empagliflozin",
+"co": "UNITED PHARM.MFG.CO.LTD(UPM)/JORDAN",
+"agent": "United Pharmaceutical Manufacturing Co. Ltd.",
+"v": [
+{
+"s": "25 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Glaiza 25MG Tablets"
+},
+{
+"s": "10 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Glaiza 10MG Tablets"
+}
+]
+},
+{
+"n": "Setaglib",
+"g": "sitagliptin",
+"co": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
+"agent": "Dar Al Dawa Development and Investment Co Ltd",
+"v": [
+{
+"s": "100 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "setaglib FCT"
+},
+{
+"s": "25 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Setaglib FCT"
+},
+{
+"s": "50 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "setaglib FCT"
+}
+]
+},
+{
+"n": "Arina",
+"g": "aripiprazole",
+"co": "AL-TAQADDOM PHARMACEUTICAL INDUSTRIES/JORDAN",
+"agent": "Al-Taqqadom Pharmaceutical Industries",
+"v": [
+{
+"s": "5 mg",
+"fc": "other",
+"f": "Other",
+"jname": "Arina"
+}
+]
+},
+{
+"n": "Glaiza M",
+"g": "empagliflozin-metformin",
+"co": "UNITED PHARM.MFG.CO.LTD(UPM)/JORDAN",
+"agent": "United Pharmaceutical Manufacturing Co. Ltd.",
+"v": [
+{
+"s": "",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Glaiza® M (5/1000)mg Film Coated Tablet"
+}
+]
+},
+{
+"n": "Bevance",
+"g": "bempedoic-acid",
+"co": "DR.REDDY'S LABORATORIES LIMITED UNIT 3/INDIA",
+"agent": "Misk Pharmaceutical Industries Company ",
+"v": [
+{
+"s": "180 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Bevance 180mg F.C Tablets"
+}
+]
+},
+{
+"n": "Mithrix",
+"g": "ibuprofen-methocarbamol",
+"co": "MEDITOP Pharmaceutical Ltd",
+"agent": "Al-Omawai Drug Store ",
+"v": [
+{
+"s": "",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Mithrix"
+}
+]
+},
+{
+"n": "Romazin",
+"g": "azithromycin",
+"co": "Itqan Pharmaceutical Industries/Jordan",
+"agent": "Misk Pharmaceutical Industries Company ",
+"v": [
+{
+"s": "523.98 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Romazin 500 mg F.C Tablet"
+}
+]
+},
+{
+"n": "Rotadine",
+"g": "desloratadine",
+"co": "Itqan Pharmaceutical Industries/Jordan",
+"agent": "Misk Pharmaceutical Industries Company ",
+"v": [
+{
+"s": "5 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Rotadine 5mg Tablets"
+}
+]
+},
+{
+"n": "Vono-tiK",
+"g": "vonoprazan",
+"co": "شركة نهر الاردن للصناعات الدوائية",
+"agent": "Jordan River Pharmaceutical Industries",
+"v": [
+{
+"s": "20 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Vono-tiK"
+},
+{
+"s": "10 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Vono-tiK"
+}
+]
+},
+{
+"n": "Vancab",
+"g": "vonoprazan",
+"co": "الجزيرة للصناعات الدوائية",
+"agent": "Hikma Pharmaceuticals",
+"v": [
+{
+"s": "20 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Vancab 20mg Film Coated Tablet"
+},
+{
+"s": "10 mg",
+"fc": "tab",
+"f": "Tablets",
+"jname": "Vancab 10mg Film Coated Tablet"
+}
+]
+}
+]
