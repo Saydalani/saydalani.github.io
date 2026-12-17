@@ -516,3 +516,2862 @@ jo-blopress-16mg-tab,Blopress,16 mg,Tablets
 jo-amlodar-5mg-cap,Amlodar,5 mg,Capsules
 jo-amogine-100mg-tab,Amogine,100 mg,Tablets
 jo-mycoheal-2pct-top,Mycoheal,2%,Oral gel
+jl-alkacid-std-syr,Alkacid,,Suspension
+jl-aloxal-std-syr,Aloxal,,Suspension
+jl-maalox-plus-std-syr,Maalox Plus,,Suspension
+jl-maalox-plus-std-tab,Maalox Plus,,Tablets
+jl-maalox-tc-std-syr,Maalox TC,,Suspension
+jl-maalox-tc-std-tab,Maalox TC,,Tablets
+jl-moxal-plus-std-syr,Moxal Plus,,Suspension
+jl-moxal-plus-std-tab,Moxal Plus,,Tablets
+jl-neutracid-std-syr,Neutracid,,Suspension
+jl-stomacid-std-syr,Stomacid,,Suspension
+jl-stomacid-std-tab,Stomacid,,Tablets
+jl-alumag-std-tab,Alumag,,Tablets
+jl-moxal-std-tab,Moxal,,Tablets
+jl-novagel-std-tab,Novagel,,Tablets
+jl-ramcid-std-tab,Ramcid,,Tablets
+jl-degas-40mg-ml-syr,Degas,40 mg/mL,Oral drops
+jl-disflatyl-40mg-ml-syr,Disflatyl,40 mg/mL,Oral drops
+jl-disflatyl-40mg-tab,Disflatyl,40 mg,Tablets
+jl-gazix-40mg-ml-syr,Gazix,40 mg/mL,Oral drops
+jl-gazix-120mg-125mg-tab,Gazix,120 mg / 125 mg,Tablets
+jl-librax-2_5mg-tab,Librax,2.5 mg,Tablets
+jl-poxidium-2_5mg-tab,Poxidium,2.5 mg,Tablets
+jl-spasmomen-40mg-tab,Spasmomen,40 mg,Tablets
+jl-scobutyl-20mg-inj,Scobutyl,20 mg,Injection
+jl-spasmocin-20mg-inj,Spasmocin,20 mg,Injection
+jl-spasmopan-20mg-inj,Spasmopan,20 mg,Injection
+jl-spasmopan-5mg-5ml-syr,Spasmopan,5 mg/5 mL,Syrup
+jl-spasmopan-10mg-tab,Spasmopan,10 mg,Tablets
+jl-hyopan-5mg-5ml-syr,Hyopan,5 mg/5 mL,Syrup
+jl-dividol-10mg-tab,Dividol,10 mg,Tablets
+jl-scopinal-10mg-tab,Scopinal,10 mg,Tablets
+jl-spasmonore-10mg-tab,Spasmonore,10 mg,Tablets
+jl-riabal-7_5mg-ml-inj,Riabal,7.5 mg/mL,Injection
+jl-riabal-30mg-tab,Riabal,30 mg,Tablets
+jl-riabal-7_5mg-5ml-syr,Riabal,7.5 mg/5 mL,Syrup
+jl-domperide-5mg-5ml-syr,Domperide,5 mg/5 mL,Suspension
+jl-domperide-10mg-tab,Domperide,10 mg,Tablets
+jl-motilat-5mg-5ml-syr,Motilat,5 mg/5 mL,Suspension
+jl-motilat-10mg-tab,Motilat,10 mg,Tablets
+jl-prokinin-5mg-5ml-syr,Prokinin,5 mg/5 mL,Suspension
+jl-prokinin-10mg-tab,Prokinin,10 mg,Tablets
+jl-costi-10mg-tab,Costi,10 mg,Tablets
+jl-peridon-10mg-tab,Peridon,10 mg,Tablets
+jl-antivot-10mg-inj,Antivot,10 mg,Injection
+jl-clopram-10mg-inj,Clopram,10 mg,Injection
+jl-clopram-5mg-5ml-syr,Clopram,5 mg/5 mL,Syrup
+jl-clopram-10mg-tab,Clopram,10 mg,Tablets
+jl-pylomid-5mg-5ml-syr,Pylomid,5 mg/5 mL,Syrup
+jl-pylomid-10mg-tab,Pylomid,10 mg,Tablets
+jl-elitan-10mg-tab,Elitan,10 mg,Tablets
+jl-setron-4mg-inj,Setron,4 mg,Injection
+jl-setron-8mg-inj,Setron,8 mg,Injection
+jl-setron-32mg-50ml-inj,Setron,32 mg/50 mL,Injection
+jl-setron-8mg-tab,Setron,8 mg,Tablets
+jl-zemitron-4mg-tab,Zemitron,4 mg,Tablets
+jl-zemitron-8mg-tab,Zemitron,8 mg,Tablets
+jl-bevacol-135mg-tab,Bevacol,135 mg,Tablets
+jl-bevetalin-135mg-tab,Bevetalin,135 mg,Tablets
+jl-mebetalin-135mg-tab,Mebetalin,135 mg,Tablets
+jl-ivemend-150mg-inj,Ivemend,150 mg,Injection
+jl-acifam-10mg-tab,Acifam,10 mg,Tablets
+jl-acifam-40mg-tab,Acifam,40 mg,Tablets
+jl-famodar-abr-10mg-tab,Famodar ABR,10 mg,Tablets
+jl-famodine-10mg-tab,Famodine,10 mg,Tablets
+jl-famodine-40mg-tab,Famodine,40 mg,Tablets
+jl-gastrifam-10mg-tab,Gastrifam,10 mg,Tablets
+jl-gastrifam-40mg-tab,Gastrifam,40 mg,Tablets
+jl-amodine-40mg-tab,Amodine,40 mg,Tablets
+jl-pepcidin-40mg-tab,Pepcidin,40 mg,Tablets
+jl-epadoren-50mg-inj,Epadoren,50 mg,Injection
+jl-epadoren-75mg-5ml-syr,Epadoren,75 mg/5 mL,Syrup
+jl-ranidine-50mg-inj,Ranidine,50 mg,Injection
+jl-ranidine-75mg-5ml-syr,Ranidine,75 mg/5 mL,Syrup
+jl-ranidine-150mg-tab,Ranidine,150 mg,Tablets
+jl-ranidine-300mg-tab,Ranidine,300 mg,Tablets
+jl-rolan-50mg-inj,Rolan,50 mg,Injection
+jl-rolan-150mg-tab,Rolan,150 mg,Tablets
+jl-tupast-50mg-inj,Tupast,50 mg,Injection
+jl-zantac-50mg-inj,Zantac,50 mg,Injection
+jl-zantac-150mg-tab,Zantac,150 mg,Tablets
+jl-zantac-300mg-tab,Zantac,300 mg,Tablets
+jl-zydac-50mg-inj,Zydac,50 mg,Injection
+jl-antagonin-150mg-tab,Antagonin,150 mg,Tablets
+jl-histac-150mg-tab,Histac,150 mg,Tablets
+jl-nadine-150mg-tab,Nadine,150 mg,Tablets
+jl-nadine-300mg-tab,Nadine,300 mg,Tablets
+jl-peptac-150mg-tab,Peptac,150 mg,Tablets
+jl-peptac-300mg-tab,Peptac,300 mg,Tablets
+jl-peptacid-150mg-tab,Peptacid,150 mg,Tablets
+jl-ranid-150mg-tab,Ranid,150 mg,Tablets
+jl-de-nol-120mg-tab,DE-NOL,120 mg,Tablets
+jl-pumpinox-40mg-tab,Pumpinox,40 mg,Tablets/capsules
+jl-lansomid-15mg-cap,Lansomid,15 mg,Capsules/tablets
+jl-lansomid-30mg-cap,Lansomid,30 mg,Capsules/tablets
+jl-lanzopral-15mg-cap,Lanzopral,15 mg,Capsules/tablets
+jl-lanzopral-30mg-cap,Lanzopral,30 mg,Capsules/tablets
+jl-lanzor-15mg-cap,Lanzor,15 mg,Capsules/tablets
+jl-lanzor-30mg-cap,Lanzor,30 mg,Capsules/tablets
+jl-omedar-10mg-tab,Omedar,10 mg,Tablets/capsules
+jl-omedar-20mg-tab,Omedar,20 mg,Tablets/capsules
+jl-oprazole-10mg-tab,Oprazole,10 mg,Tablets/capsules
+jl-oprazole-20mg-tab,Oprazole,20 mg,Tablets/capsules
+jl-oprazole-40mg-inj,Oprazole,40 mg,Injection
+jl-hyposec-20mg-tab,Hyposec,20 mg,Tablets/capsules
+jl-gasec-20mg-tab,Gasec,20 mg,Tablets/capsules
+jl-lopraz-20mg-tab,Lopraz,20 mg,Tablets/capsules
+jl-odasol-20mg-tab,Odasol,20 mg,Tablets/capsules
+jl-odasol-40mg-inj,Odasol,40 mg,Injection
+jl-omeprex-20mg-tab,Omeprex,20 mg,Tablets/capsules
+jl-omisec-20mg-tab,Omisec,20 mg,Tablets/capsules
+jl-risek-20mg-tab,Risek,20 mg,Tablets/capsules
+jl-rythmogastry-20mg-tab,Rythmogastry,20 mg,Tablets/capsules
+jl-ipproton-40mg-inj,Ipproton,40 mg,Injection
+jl-lordin-40mg-inj,Lordin,40 mg,Injection
+jl-risec-40mg-inj,Risec,40 mg,Injection
+jl-proton-20mg-tab,Proton,20 mg,Tablets
+jl-proton-40mg-tab,Proton,40 mg,Tablets
+jl-toprazole-20mg-tab,Toprazole,20 mg,Tablets
+jl-pantodar-40mg-tab,Pantodar,40 mg,Tablets
+jl-pantoloc-40mg-tab,Pantoloc,40 mg,Tablets
+jl-pantoloc-40mg-inj,Pantoloc,40 mg,Injection
+jl-glypressin-1mg-inj,Glypressin,1 mg,Injection
+jl-diapen-2mg-cap,Diapen,2 mg,Capsules/tablets
+jl-imotril-2mg-cap,Imotril,2 mg,Capsules/tablets
+jl-loperium-2mg-cap,Loperium,2 mg,Capsules/tablets
+jl-vacontil-2mg-cap,Vacontil,2 mg,Capsules/tablets
+jl-newidium-1mg-5ml-syr,Newidium,1 mg/5 mL,Syrup
+jl-smecta-3g-3_76g-sach,Smecta,3 g/3.76 g,Powder
+jl-floratil-100mg-sach,Floratil,100 mg,Powder
+jl-floratil-200mg-cap,Floratil,200 mg,Capsules
+jl-hidrasec-10mg-sach,Hidrasec,10 mg,Granules
+jl-hidrasec-30mg-sach,Hidrasec,30 mg,Granules
+jl-hidrasec-100mg-cap,Hidrasec,100 mg,Capsules
+jl-asacol-500mg-supp,Asacol,500 mg,Suppositories
+jl-asacol-400mg-tab,Asacol,400 mg,Tablets
+jl-asacol-800mg-tab,Asacol,800 mg,Tablets
+jl-mezacol-400mg-tab,Mezacol,400 mg,Tablets
+jl-entocort-2mg-syr,Entocort,2 mg,Solution
+jl-entocort-3mg-cap,Entocort,3 mg,Capsules
+jl-cortiment-9mg-tab,Cortiment,9 mg,Tablets
+jl-agiolax-std-sach,Agiolax,,Granules
+jl-normacol-plus-std-sach,Normacol Plus,,Granules
+jl-transilane-std-sach,Transilane,,Granules
+jl-laxadyl-5mg-supp,Laxadyl,5 mg,Suppositories
+jl-laxadyl-10mg-supp,Laxadyl,10 mg,Suppositories
+jl-laxadyl-5mg-tab,Laxadyl,5 mg,Tablets
+jl-jocerin-std-supp,Jocerin,,Suppositories
+jl-resolor-1mg-tab,Resolor,1 mg,Tablets
+jl-resolor-2mg-tab,Resolor,2 mg,Tablets
+jl-bekunis-std-tab,Bekunis,,Tablets
+jl-senna-lax-std-tab,Senna LAX,,Tablets
+jl-picoprep-10mg-sach,Picoprep,10 mg,Powder
+jl-ezilax-10g-15ml-syr,Ezilax,10 g/15 mL,Syrup
+jl-laxodad-10g-15ml-syr,Laxodad,10 g/15 mL,Syrup
+jl-ramlac-10g-15ml-syr,Ramlac,10 g/15 mL,Syrup
+jl-rialac-10g-15ml-syr,Rialac,10 g/15 mL,Syrup
+jl-midpharma-phosphate-enema-b-8pct-10pct-other,Midpharma Phosphate Enema B,8 % / 10 %,Bottel
+jl-fortrans-64g-sach,Fortrans,64 g,Powder
+jl-proctolain-std-top,Proctolain,,Ointment
+jl-proctolain-std-supp,Proctolain,,Suppositories
+jl-proctoprocto-glyvenol-std-top,Proctoprocto-Glyvenol,,Ointment
+jl-proctoprocto-glyvenol-std-supp,Proctoprocto-Glyvenol,,Suppositories
+jl-neohealar-std-top,Neohealar,,Ointment
+jl-neohealar-std-supp,Neohealar,,Suppositories
+jl-combizym-std-cap,Combizym,,Capsules/tablets
+jl-zymogen-std-cap,Zymogen,,Capsules/tablets
+jl-spasmo-canulase-1mg-40mg-100mg-tab,Spasmo-Canulase,1 mg / 40 mg / 100 mg,Tablets
+jl-esidrex-25mg-tab,Esidrex,25 mg,Tablets
+jl-modrex-25mg-tab,Modrex,25 mg,Tablets
+jl-diusemide-20mg-inj,Diusemide,20 mg,Injection
+jl-diusemide-40mg-tab,Diusemide,40 mg,Tablets
+jl-frusemide-20mg-inj,Frusemide,20 mg,Injection
+jl-urinal-20mg-inj,Urinal,20 mg,Injection
+jl-diramide-1mg-ml-syr,Diramide,1 mg/mL,Solution
+jl-impugan-40mg-tab,Impugan,40 mg,Tablets
+jl-aldoram-25mg-tab,Aldoram,25 mg,Tablets
+jl-aldoram-50mg-tab,Aldoram,50 mg,Tablets
+jl-aldoram-100mg-tab,Aldoram,100 mg,Tablets
+jl-noractone-25mg-tab,Noractone,25 mg,Tablets
+jl-noractone-100mg-tab,Noractone,100 mg,Tablets
+jl-unilactone-25mg-tab,Unilactone,25 mg,Tablets
+jl-unilactone-50mg-tab,Unilactone,50 mg,Tablets
+jl-elerax-25mg-tab,Elerax,25 mg,Tablets
+jl-elerax-50mg-tab,Elerax,50 mg,Tablets
+jl-amuretic-50mg-tab,Amuretic,50 mg,Tablets
+jl-uniretic-50mg-tab,Uniretic,50 mg,Tablets
+jl-amidrone-150mg-inj,Amidrone,150 mg,Injection
+jl-sedacoron-150mg-inj,Sedacoron,150 mg,Injection
+jl-sedacoron-200mg-tab,Sedacoron,200 mg,Tablets
+jl-tambocor-150mg-inj,Tambocor,150 mg,Injection
+jl-tambocor-100mg-tab,Tambocor,100 mg,Tablets
+jl-rytmonorm-150mg-tab,Rytmonorm,150 mg,Tablets
+jl-rytmonorm-300mg-tab,Rytmonorm,300 mg,Tablets
+jl-atelol-50mg-tab,Atelol,50 mg,Tablets
+jl-atelol-100mg-tab,Atelol,100 mg,Tablets
+jl-blokium-50mg-tab,Blokium,50 mg,Tablets
+jl-blokium-100mg-tab,Blokium,100 mg,Tablets
+jl-hypoten-50mg-tab,Hypoten,50 mg,Tablets
+jl-hypoten-100mg-tab,Hypoten,100 mg,Tablets
+jl-loten-50mg-tab,Loten,50 mg,Tablets
+jl-loten-100mg-tab,Loten,100 mg,Tablets
+jl-tenolol-50mg-tab,Tenolol,50 mg,Tablets
+jl-tenolol-100mg-tab,Tenolol,100 mg,Tablets
+jl-tenopress-50mg-tab,Tenopress,50 mg,Tablets
+jl-tenopress-100mg-tab,Tenopress,100 mg,Tablets
+jl-b-cor-2_5mg-tab,B-COR,2.5 mg,Tablets
+jl-b-cor-5mg-tab,B-COR,5 mg,Tablets
+jl-b-cor-10mg-tab,B-COR,10 mg,Tablets
+jl-biscor-5mg-tab,Biscor,5 mg,Tablets
+jl-biscor-10mg-tab,Biscor,10 mg,Tablets
+jl-bisoprol-5mg-tab,Bisoprol,5 mg,Tablets
+jl-bisoprol-10mg-tab,Bisoprol,10 mg,Tablets
+jl-cardiocor-5mg-tab,Cardiocor,5 mg,Tablets
+jl-cardiocor-10mg-tab,Cardiocor,10 mg,Tablets
+jl-cardiosafe-5mg-tab,Cardiosafe,5 mg,Tablets
+jl-cardiosafe-10mg-tab,Cardiosafe,10 mg,Tablets
+jl-forcicor-5mg-tab,Forcicor,5 mg,Tablets
+jl-forcicor-10mg-tab,Forcicor,10 mg,Tablets
+jl-promivol-5mg-tab,Promivol,5 mg,Tablets
+jl-promivol-10mg-tab,Promivol,10 mg,Tablets
+jl-bisoten-10mg-tab,Bisoten,10 mg,Tablets
+jl-toprol-5mg-inj,Toprol,5 mg,Injection
+jl-betaloc-zok-50mg-tab,Betaloc ZOK,50 mg,Tablets
+jl-betaloc-zok-100mg-tab,Betaloc ZOK,100 mg,Tablets
+jl-betaloc-zok-200mg-tab,Betaloc ZOK,200 mg,Tablets
+jl-lopresor-100mg-tab,Lopresor,100 mg,Tablets
+jl-lopresor-200mg-tab,Lopresor,200 mg,Tablets
+jl-cardilol-3_125mg-tab,Cardilol,3.125 mg,Tablets
+jl-cardilol-6_25mg-tab,Cardilol,6.25 mg,Tablets
+jl-cardilol-12_5mg-tab,Cardilol,12.5 mg,Tablets
+jl-cardilol-25mg-tab,Cardilol,25 mg,Tablets
+jl-carvidol-3_125mg-tab,Carvidol,3.125 mg,Tablets
+jl-carvidol-6_25mg-tab,Carvidol,6.25 mg,Tablets
+jl-carvidol-12_5mg-tab,Carvidol,12.5 mg,Tablets
+jl-carvidol-25mg-tab,Carvidol,25 mg,Tablets
+jl-unidil-12_5mg-tab,Unidil,12.5 mg,Tablets
+jl-pranol-1mg-inj,Pranol,1 mg,Injection
+jl-pranol-5mg-inj,Pranol,5 mg,Injection
+jl-indicardin-10mg-tab,Indicardin,10 mg,Tablets
+jl-indicardin-40mg-tab,Indicardin,40 mg,Tablets
+jl-inderal-la-80mg-tab,Inderal LA,80 mg,Tablets
+jl-prostavasin-20mcg-inj,Prostavasin,20 mcg,Injection
+jl-nipruss-60mg-inj,Nipruss,60 mg,Injection
+jl-brinerdin-5mg-0_5mg-0_1mg-tab,Brinerdin,5 mg / 0.5 mg / 0.1 mg,Tablets
+jl-medoram-250mg-tab,Medoram,250 mg,Tablets
+jl-medoram-500mg-tab,Medoram,500 mg,Tablets
+jl-capocard-25mg-tab,Capocard,25 mg,Tablets
+jl-capocard-50mg-tab,Capocard,50 mg,Tablets
+jl-capril-25mg-tab,Capril,25 mg,Tablets
+jl-capril-50mg-tab,Capril,50 mg,Tablets
+jl-midopril-25mg-tab,Midopril,25 mg,Tablets
+jl-midopril-50mg-tab,Midopril,50 mg,Tablets
+jl-miniten-25mg-tab,Miniten,25 mg,Tablets
+jl-miniten-50mg-tab,Miniten,50 mg,Tablets
+jl-ace-press-5mg-tab,ACE Press,5 mg,Tablets
+jl-ace-press-10mg-tab,ACE Press,10 mg,Tablets
+jl-ace-press-20mg-tab,ACE Press,20 mg,Tablets
+jl-angiotec-5mg-tab,Angiotec,5 mg,Tablets
+jl-angiotec-10mg-tab,Angiotec,10 mg,Tablets
+jl-angiotec-20mg-tab,Angiotec,20 mg,Tablets
+jl-lapril-5mg-tab,Lapril,5 mg,Tablets
+jl-lapril-10mg-tab,Lapril,10 mg,Tablets
+jl-lapril-20mg-tab,Lapril,20 mg,Tablets
+jl-vasopril-10mg-tab,Vasopril,10 mg,Tablets
+jl-vasopril-20mg-tab,Vasopril,20 mg,Tablets
+jl-inopril-5mg-tab,Inopril,5 mg,Tablets
+jl-inopril-10mg-tab,Inopril,10 mg,Tablets
+jl-inopril-20mg-tab,Inopril,20 mg,Tablets
+jl-linopril-5mg-tab,Linopril,5 mg,Tablets
+jl-linopril-10mg-tab,Linopril,10 mg,Tablets
+jl-linopril-20mg-tab,Linopril,20 mg,Tablets
+jl-lisdene-5mg-tab,Lisdene,5 mg,Tablets
+jl-lisdene-10mg-tab,Lisdene,10 mg,Tablets
+jl-lisdene-20mg-tab,Lisdene,20 mg,Tablets
+jl-lisocard-5mg-tab,Lisocard,5 mg,Tablets
+jl-lisocard-10mg-tab,Lisocard,10 mg,Tablets
+jl-lisocard-20mg-tab,Lisocard,20 mg,Tablets
+jl-lisopril-5mg-tab,Lisopril,5 mg,Tablets
+jl-lisopril-10mg-tab,Lisopril,10 mg,Tablets
+jl-lisopril-20mg-tab,Lisopril,20 mg,Tablets
+jl-zenoril-5mg-tab,Zenoril,5 mg,Tablets
+jl-zenoril-10mg-tab,Zenoril,10 mg,Tablets
+jl-zenoril-20mg-tab,Zenoril,20 mg,Tablets
+jl-zestril-5mg-tab,Zestril,5 mg,Tablets
+jl-zestril-20mg-tab,Zestril,20 mg,Tablets
+jl-skopryl-10mg-tab,Skopryl,10 mg,Tablets
+jl-skopryl-20mg-tab,Skopryl,20 mg,Tablets
+jl-lisinil-20mg-tab,Lisinil,20 mg,Tablets
+jl-blopress-plus-8mg-12_5mg-tab,Blopress Plus,8 mg / 12.5 mg,Tablets
+jl-blopress-plus-16mg-12_5mg-tab,Blopress Plus,16 mg / 12.5 mg,Tablets
+jl-atacand-plus-16mg-12_5mg-tab,Atacand Plus,16 mg / 12.5 mg,Tablets
+jl-anginet-40mg-tab,Anginet,40 mg,Tablets
+jl-anginet-80mg-tab,Anginet,80 mg,Tablets
+jl-anginet-160mg-tab,Anginet,160 mg,Tablets
+jl-valsartan-sandoz-40mg-tab,Valsartan Sandoz,40 mg,Tablets
+jl-valsartan-sandoz-80mg-tab,Valsartan Sandoz,80 mg,Tablets
+jl-valsartan-sandoz-160mg-tab,Valsartan Sandoz,160 mg,Tablets
+jl-arbiten-80mg-tab,Arbiten,80 mg,Tablets
+jl-arbiten-160mg-tab,Arbiten,160 mg,Tablets
+jl-arbiten-320mg-tab,Arbiten,320 mg,Tablets
+jl-diostar-80mg-tab,Diostar,80 mg,Tablets
+jl-diostar-160mg-tab,Diostar,160 mg,Tablets
+jl-valsart-80mg-tab,Valsart,80 mg,Tablets
+jl-valsart-160mg-tab,Valsart,160 mg,Tablets
+jl-arbiten-plus-80mg-12_5mg-tab,Arbiten Plus,80 mg / 12.5 mg,Tablets
+jl-arbiten-plus-160mg-12_5mg-tab,Arbiten Plus,160 mg / 12.5 mg,Tablets
+jl-arbiten-plus-160mg-25mg-tab,Arbiten Plus,160 mg / 25 mg,Tablets
+jl-co-anginet-80mg-12_5mg-tab,CO-Anginet,80 mg / 12.5 mg,Tablets
+jl-co-anginet-160mg-12_5mg-tab,CO-Anginet,160 mg / 12.5 mg,Tablets
+jl-co-anginet-160mg-25mg-tab,CO-Anginet,160 mg / 25 mg,Tablets
+jl-diostar-plus-80mg-12_5mg-tab,Diostar-Plus,80 mg / 12.5 mg,Tablets
+jl-diostar-plus-160mg-12_5mg-tab,Diostar-Plus,160 mg / 12.5 mg,Tablets
+jl-diostar-plus-160mg-25mg-tab,Diostar-Plus,160 mg / 25 mg,Tablets
+jl-valsartan-sandoz-plus-80mg-12_5mg-tab,Valsartan Sandoz Plus,80 mg / 12.5 mg,Tablets
+jl-valsartan-sandoz-plus-160mg-12_5mg-tab,Valsartan Sandoz Plus,160 mg / 12.5 mg,Tablets
+jl-valsartan-sandoz-plus-160mg-25mg-tab,Valsartan Sandoz Plus,160 mg / 25 mg,Tablets
+jl-edarbyclor-40mg-12_5mg-tab,Edarbyclor,40 mg / 12.5 mg,Tablets
+jl-edarbyclor-40mg-25mg-tab,Edarbyclor,40 mg / 25 mg,Tablets
+jl-deponit-nt-5mg-24h-top,Deponit NT,5 mg/24 h,Delivery system
+jl-deponit-nt-10mg-24h-top,Deponit NT,10 mg/24 h,Delivery system
+jl-nitroderm-tts-5-5mg-24h-top,Nitroderm TTS-5,5 mg/24 h,Delivery system
+jl-nitroderm-tts-10-10mg-24h-top,Nitroderm TTS-10,10 mg/24 h,Delivery system
+jl-nitrocine-10mg-inj,Nitrocine,10 mg,Injection
+jl-nitrocine-50mg-inj,Nitrocine,50 mg,Injection
+jl-cardipine-5mg-tab,Cardipine,5 mg,Tablets
+jl-cardipine-10mg-tab,Cardipine,10 mg,Tablets
+jl-cardipine-20mg-tab,Cardipine,20 mg,Tablets
+jl-isordil-5mg-tab,Isordil,5 mg,Tablets
+jl-isordil-10mg-tab,Isordil,10 mg,Tablets
+jl-isocard-10mg-tab,Isocard,10 mg,Tablets
+jl-lowvasc-2_5mg-cap,Lowvasc,2.5 mg,Capsules/tablets
+jl-lowvasc-5mg-cap,Lowvasc,5 mg,Capsules/tablets
+jl-amlocard-5mg-cap,Amlocard,5 mg,Capsules/tablets
+jl-amlovas-5mg-cap,Amlovas,5 mg,Capsules/tablets
+jl-amlovas-10mg-cap,Amlovas,10 mg,Capsules/tablets
+jl-amopress-5mg-cap,Amopress,5 mg,Capsules/tablets
+jl-duactin-5mg-cap,Duactin,5 mg,Capsules/tablets
+jl-hypodipine-5mg-cap,Hypodipine,5 mg,Capsules/tablets
+jl-lofral-5mg-cap,Lofral,5 mg,Capsules/tablets
+jl-lofral-10mg-cap,Lofral,10 mg,Capsules/tablets
+jl-lotense-5mg-cap,Lotense,5 mg,Capsules/tablets
+jl-lotense-10mg-cap,Lotense,10 mg,Capsules/tablets
+jl-lowrac-5mg-cap,Lowrac,5 mg,Capsules/tablets
+jl-myodipine-5mg-cap,Myodipine,5 mg,Capsules/tablets
+jl-pinvasc-5mg-cap,Pinvasc,5 mg,Capsules/tablets
+jl-pinvasc-10mg-cap,Pinvasc,10 mg,Capsules/tablets
+jl-vascopin-5mg-cap,Vascopin,5 mg,Capsules/tablets
+jl-vascor-5mg-cap,Vascor,5 mg,Capsules/tablets
+jl-amlopin-10mg-cap,Amlopin,10 mg,Capsules/tablets
+jl-diplow-10mg-cap,Diplow,10 mg,Capsules/tablets
+jl-corzem-60mg-tab,Corzem,60 mg,Tablets
+jl-deltram-60mg-tab,Deltram,60 mg,Tablets
+jl-dilzem-60mg-tab,Dilzem,60 mg,Tablets
+jl-dilzem-90mg-tab,Dilzem,90 mg,Tablets
+jl-tildiem-60mg-tab,Tildiem,60 mg,Tablets
+jl-bi-tildiem-90mg-tab,BI-Tildiem,90 mg,Tablets
+jl-bi-tildiem-120mg-tab,BI-Tildiem,120 mg,Tablets
+jl-mono-tildiem-200mg-cap,Mono-Tildiem,200 mg,Capsules
+jl-mono-tildiem-300mg-cap,Mono-Tildiem,300 mg,Capsules
+jl-myogard-10mg-tab,Myogard,10 mg,Tablets
+jl-adalat-retard-20mg-tab,Adalat Retard,20 mg,Tablets/capsules
+jl-coracten-20mg-tab,Coracten,20 mg,Tablets/capsules
+jl-epilat-retard-20mg-tab,Epilat Retard,20 mg,Tablets/capsules
+jl-myogard-retard-20mg-tab,Myogard Retard,20 mg,Tablets/capsules
+jl-adalat-la-30mg-tab,Adalat LA,30 mg,Tablets
+jl-adalat-la-60mg-tab,Adalat LA,60 mg,Tablets
+jl-isoptin-sr-240mg-tab,Isoptin SR,240 mg,Tablets
+jl-lercadip-10mg-tab,Lercadip,10 mg,Tablets
+jl-lercadip-20mg-tab,Lercadip,20 mg,Tablets
+jl-vastarel-20mg-tab,Vastarel,20 mg,Tablets
+jl-vastarel-35mg-tab,Vastarel,35 mg,Tablets
+jl-ranexa-375mg-tab,Ranexa,375 mg,Tablets
+jl-ranexa-500mg-tab,Ranexa,500 mg,Tablets
+jl-ranexa-750mg-tab,Ranexa,750 mg,Tablets
+jl-sermion-5mg-tab,Sermion,5 mg,Tablets
+jl-dobuject-250mg-inj,Dobuject,250 mg,Injection
+jl-dobutrex-250mg-inj,Dobutrex,250 mg,Injection
+jl-dopamine-hcl-50mg-inj,Dopamine HCL,50 mg,Injection
+jl-dopamine-hcl-200mg-inj,Dopamine HCL,200 mg,Injection
+jl-ephedrine-hcl-30mg-inj,Ephedrine HCL,30 mg,Injection
+jl-xynor-1mg-ml-inj,Xynor,1 mg/mL,Injection
+jl-xynor-2mg-ml-inj,Xynor,2 mg/mL,Injection
+jl-noraline-1mg-ml-inj,Noraline,1 mg/mL,Injection
+jl-noraline-2mg-ml-inj,Noraline,2 mg/mL,Injection
+jl-fragmin-2500iu-inj,Fragmin,2500 IU,Injection
+jl-fragmin-5000iu-inj,Fragmin,5000 IU,Injection
+jl-orfarin-3mg-tab,Orfarin,3 mg,Tablets
+jl-orfarin-5mg-tab,Orfarin,5 mg,Tablets
+jl-eliquis-2_5mg-tab,Eliquis,2.5 mg,Tablets
+jl-eliquis-5mg-tab,Eliquis,5 mg,Tablets
+jl-antiplex-75mg-tab,Antiplex,75 mg,Tablets
+jl-aggrix-75mg-tab,Aggrix,75 mg,Tablets
+jl-cloplav-75mg-tab,Cloplav,75 mg,Tablets
+jl-pedovex-75mg-tab,Pedovex,75 mg,Tablets
+jl-plagin-75mg-tab,Plagin,75 mg,Tablets
+jl-platil-75mg-tab,Platil,75 mg,Tablets
+jl-stenvix-75mg-tab,Stenvix,75 mg,Tablets
+jl-thrombanil-75mg-tab,Thrombanil,75 mg,Tablets
+jl-trombex-75mg-tab,Trombex,75 mg,Tablets
+jl-antiplate-75mg-tab,Antiplate,75 mg,Tablets
+jl-aspitect-81mg-tab,Aspitect,81 mg,Tablets
+jl-adipirin-ec-100mg-tab,Adipirin EC,100 mg,Tablets
+jl-aspinore-b-100mg-tab,Aspinore B,100 mg,Tablets
+jl-asrivo-100mg-tab,Asrivo,100 mg,Tablets
+jl-kidiprin-100mg-tab,Kidiprin,100 mg,Tablets
+jl-salisal-e-c-100mg-tab,Salisal E.C,100 mg,Tablets
+jl-aggrastat-0_25mg-ml-inj,Aggrastat,0.25 mg/mL,Injection
+jl-lexar-5mg-tab,Lexar,5 mg,Tablets
+jl-lexar-10mg-tab,Lexar,10 mg,Tablets
+jl-actilyse-50mg-inj,Actilyse,50 mg,Injection
+jl-streptase-250000iu-inj,Streptase,250000 IU,Injection
+jl-streptase-500000iu-inj,Streptase,500000 IU,Injection
+jl-metalyse-10000iu-inj,Metalyse,10000 IU,Injection
+jl-zafibral-200mg-tab,Zafibral,200 mg,Tablets
+jl-lipofor-600mg-tab,Lipofor,600 mg,Tablets
+jl-lopid-600mg-tab,Lopid,600 mg,Tablets
+jl-low-lip-600mg-tab,LOW-LIP,600 mg,Tablets
+jl-aditor-10mg-tab,Aditor,10 mg,Tablets
+jl-aditor-20mg-tab,Aditor,20 mg,Tablets
+jl-atrovast-10mg-tab,Atrovast,10 mg,Tablets
+jl-atrovast-20mg-tab,Atrovast,20 mg,Tablets
+jl-atrovast-40mg-tab,Atrovast,40 mg,Tablets
+jl-atrovast-80mg-tab,Atrovast,80 mg,Tablets
+jl-lipodar-10mg-tab,Lipodar,10 mg,Tablets
+jl-lipodar-20mg-tab,Lipodar,20 mg,Tablets
+jl-lipodar-40mg-tab,Lipodar,40 mg,Tablets
+jl-lipodar-80mg-tab,Lipodar,80 mg,Tablets
+jl-toralac-10mg-tab,Toralac,10 mg,Tablets
+jl-toralac-20mg-tab,Toralac,20 mg,Tablets
+jl-toralac-80mg-tab,Toralac,80 mg,Tablets
+jl-torvacol-10mg-tab,Torvacol,10 mg,Tablets
+jl-torvacol-20mg-tab,Torvacol,20 mg,Tablets
+jl-vastor-10mg-tab,Vastor,10 mg,Tablets
+jl-vastor-20mg-tab,Vastor,20 mg,Tablets
+jl-vastor-40mg-tab,Vastor,40 mg,Tablets
+jl-vastor-80mg-tab,Vastor,80 mg,Tablets
+jl-lipomax-20mg-tab,Lipomax,20 mg,Tablets
+jl-lipomax-40mg-tab,Lipomax,40 mg,Tablets
+jl-tulip-20mg-tab,Tulip,20 mg,Tablets
+jl-nolip-40mg-tab,Nolip,40 mg,Tablets
+jl-toralac-torvacol-40mg-tab,Toralac Torvacol,40 mg,Tablets
+jl-lescol-20mg-cap,Lescol,20 mg,Capsules
+jl-lescol-40mg-cap,Lescol,40 mg,Capsules
+jl-cholastin-10mg-tab,Cholastin,10 mg,Tablets
+jl-cholastin-20mg-tab,Cholastin,20 mg,Tablets
+jl-cholastin-40mg-tab,Cholastin,40 mg,Tablets
+jl-lipomid-10mg-tab,Lipomid,10 mg,Tablets
+jl-lipomid-20mg-tab,Lipomid,20 mg,Tablets
+jl-simvatin-10mg-tab,Simvatin,10 mg,Tablets
+jl-simvatin-20mg-tab,Simvatin,20 mg,Tablets
+jl-simvatin-40mg-tab,Simvatin,40 mg,Tablets
+jl-simver-10mg-tab,Simver,10 mg,Tablets
+jl-simver-20mg-tab,Simver,20 mg,Tablets
+jl-simver-40mg-tab,Simver,40 mg,Tablets
+jl-sivacor-10mg-tab,Sivacor,10 mg,Tablets
+jl-sivacor-20mg-tab,Sivacor,20 mg,Tablets
+jl-zocor-10mg-tab,Zocor,10 mg,Tablets
+jl-zocor-20mg-tab,Zocor,20 mg,Tablets
+jl-zocor-40mg-tab,Zocor,40 mg,Tablets
+jl-alistim-20mg-tab,Alistim,20 mg,Tablets
+jl-syvast-20mg-tab,Syvast,20 mg,Tablets
+jl-syvast-40mg-tab,Syvast,40 mg,Tablets
+jl-vasta-20mg-tab,Vasta,20 mg,Tablets
+jl-leqvio-284mg-inj,Leqvio,284 mg,Injection
+jl-tracleer-62_5mg-tab,Tracleer,62.5 mg,Tablets
+jl-tracleer-125mg-tab,Tracleer,125 mg,Tablets
+jl-opsumit-10mg-tab,Opsumit,10 mg,Tablets
+jl-foratec-12mcg-inh,Foratec,12 mcg,Inhaler
+jl-oxis-4_5mcg-inh,Oxis,4.5 mcg,Inhaler
+jl-oxis-9mcg-inh,Oxis,9 mcg,Inhaler
+jl-ventolin-diskus-200mcg-inh,Ventolin Diskus,200 mcg,Inhaler
+jl-aerolin-100mcg-inh,Aerolin,100 mcg,Inhaler
+jl-asthalin-100mcg-inh,Asthalin,100 mcg,Inhaler
+jl-butovent-100mcg-inh,Butovent,100 mcg,Inhaler
+jl-salbutis-100mcg-inh,Salbutis,100 mcg,Inhaler
+jl-vental-100mcg-inh,Vental,100 mcg,Inhaler
+jl-butalin-5mg-ml-syr,Butalin,5 mg/mL,Solution
+jl-butalin-2mg-5ml-syr,Butalin,2 mg/5 mL,Syrup
+jl-butalin-2mg-tab,Butalin,2 mg,Tablets
+jl-butalin-4mg-tab,Butalin,4 mg,Tablets
+jl-asmadil-2mg-5ml-syr,Asmadil,2 mg/5 mL,Syrup
+jl-asmadil-2mg-tab,Asmadil,2 mg,Tablets
+jl-asmadil-4mg-tab,Asmadil,4 mg,Tablets
+jl-asmanore-2mg-5ml-syr,Asmanore,2 mg/5 mL,Syrup
+jl-asmanore-2mg-tab,Asmanore,2 mg,Tablets
+jl-asmanore-4mg-tab,Asmanore,4 mg,Tablets
+jl-ventol-2mg-5ml-syr,Ventol,2 mg/5 mL,Syrup
+jl-medolin-2mg-tab,Medolin,2 mg,Tablets
+jl-medolin-4mg-tab,Medolin,4 mg,Tablets
+jl-volmax-4mg-tab,Volmax,4 mg,Tablets
+jl-volmax-8mg-tab,Volmax,8 mg,Tablets
+jl-serevent-50mcg-inh,Serevent,50 mcg,Inhaler
+jl-serevent-25mcg-inh,Serevent,25 mcg,Inhaler
+jl-onbrez-breezhaler-150mcg-inh,Onbrez Breezhaler,150 mcg,Inhaler
+jl-onbrez-breezhaler-300mcg-inh,Onbrez Breezhaler,300 mcg,Inhaler
+jl-atrovent-20mcg-inh,Atrovent,20 mcg,Inhaler
+jl-atrovent-250mcg-syr,Atrovent,250 mcg,Solution
+jl-atrovent-500mcg-syr,Atrovent,500 mcg,Solution
+jl-ipratropium-bromide-20mcg-inh,Ipratropium Bromide,20 mcg,Inhaler
+jl-spiriva-18mcg-inh,Spiriva,18 mcg,Inhaler
+jl-spiriva-respimate-2_5mcg-inh,Spiriva Respimate,2.5 mcg,Inhaler
+jl-seebri-breezhaler-50mcg-inh,Seebri Breezhaler,50 mcg,Inhaler
+jl-symbicort-160mcg-inh,Symbicort,160 mcg,Inhaler
+jl-symbicort-320mcg-inh,Symbicort,320 mcg,Inhaler
+jl-bufomix-160mcg-inh,Bufomix,160 mcg,Inhaler
+jl-bufomix-320mcg-inh,Bufomix,320 mcg,Inhaler
+jl-foster-100mcg-6mcg-inh,Foster,100 mcg / 6 mcg,Inhalation solution
+jl-combivent-100mcg-inh,Combivent,100 mcg,Inhaler
+jl-combivent-500mcg-3mg-syr,Combivent,500 mcg / 3 mg,Solution
+jl-seretide-100mcg-inh,Seretide,100 mcg,Inhaler
+jl-seretide-250mcg-inh,Seretide,250 mcg,Inhaler
+jl-seretide-500mcg-inh,Seretide,500 mcg,Inhaler
+jl-seretide-50mcg-inh,Seretide,50 mcg,Inhaler
+jl-seretide-125mcg-inh,Seretide,125 mcg,Inhaler
+jl-atrovent-cmp-50mcg-inh,Atrovent CMP,50 mcg,Inhaler
+jl-ultibro-breezhaler-50mcg-inh,Ultibro Breezhaler,50 mcg,Inhaler
+jl-spiolto-respimat-2_5mcg-inh,Spiolto Respimat,2.5 mcg,Inhaler
+jl-aminophylline-b-p-250mg-inj,Aminophylline B.P,250 mg,Injection
+jl-nuellin-sa-175mg-cap,Nuellin SA,175 mg,Capsules/tablets
+jl-theolin-200mg-cap,Theolin,200 mg,Capsules/tablets
+jl-theolin-300mg-tab,Theolin,300 mg,Tablets
+jl-nuellin-250mg-cap,Nuellin,250 mg,Capsules/tablets
+jl-becotide-50mcg-inh,Becotide,50 mcg,Inhaler
+jl-bclotis-50mcg-inh,Bclotis,50 mcg,Inhaler
+jl-bclotis-250mcg-inh,Bclotis,250 mcg,Inhaler
+jl-pulmicort-200mcg-inh,Pulmicort,200 mcg,Inhaler
+jl-pulmicort-0_5mg-ml-syr,Pulmicort,0.5 mg/mL,Suspension
+jl-restata-0_5mg-ml-syr,Restata,0.5 mg/mL,Suspension
+jl-alerxem-50mcg-inh,Alerxem,50 mcg,Inhaler
+jl-alerxem-50mcg-dose-nas,Alerxem,50 mcg/dose,Nasal spray
+jl-flixotide-50mcg-inh,Flixotide,50 mcg,Inhaler
+jl-flixotide-100mcg-inh,Flixotide,100 mcg,Inhaler
+jl-flixotide-125mcg-inh,Flixotide,125 mcg,Inhaler
+jl-flixotide-250mcg-inh,Flixotide,250 mcg,Inhaler
+jl-asmanex-200mcg-dose-inh,Asmanex,200 mcg/dose,Inhaler
+jl-asmanex-400mcg-dose-inh,Asmanex,400 mcg/dose,Inhaler
+jl-anallerge-2-2_5mg-5ml-syr,Anallerge,2-2.5 mg/5 mL,Syrup
+jl-anallerge-4mg-tab,Anallerge,4 mg,Tablets
+jl-chlorhistol-4mg-tab,Chlorhistol,4 mg,Tablets
+jl-fenistil-0_1pct-syr,Fenistil,0.1 %,Oral drops
+jl-fencil-0_1pct-syr,Fencil,0.1 %,Oral drops
+jl-joswe-dimetindene-0_1pct-syr,Joswe Dimetindene,0.1 %,Oral drops
+jl-pediafast-0_1pct-syr,Pediafast,0.1 %,Oral drops
+jl-atarax-10mg-5ml-syr,Atarax,10 mg/5 mL,Syrup
+jl-atarax-25mg-tab,Atarax,25 mg,Tablets
+jl-allezine-5mg-5ml-syr,Allezine,5 mg/5 mL,Syrup
+jl-cerin-5mg-5ml-syr,Cerin,5 mg/5 mL,Syrup
+jl-cerin-10mg-tab,Cerin,10 mg,Tablets
+jl-cetolerg-5mg-5ml-syr,Cetolerg,5 mg/5 mL,Syrup
+jl-cetolerg-10mg-tab,Cetolerg,10 mg,Tablets
+jl-siraz-5mg-5ml-syr,Siraz,5 mg/5 mL,Syrup
+jl-zeran-5mg-5ml-syr,Zeran,5 mg/5 mL,Syrup
+jl-zeran-10mg-tab,Zeran,10 mg,Tablets
+jl-zertazine-5mg-5ml-syr,Zertazine,5 mg/5 mL,Syrup
+jl-omcet-10mg-ml-syr,Omcet,10 mg/mL,Oral drops
+jl-omcet-10mg-tab,Omcet,10 mg,Tablets
+jl-feksin-120mg-tab,Feksin,120 mg,Tablets
+jl-feksin-180mg-tab,Feksin,180 mg,Tablets
+jl-fenadex-120mg-tab,Fenadex,120 mg,Tablets
+jl-fenadex-180mg-tab,Fenadex,180 mg,Tablets
+jl-fexadine-120mg-tab,Fexadine,120 mg,Tablets
+jl-fexodex-120mg-tab,Fexodex,120 mg,Tablets
+jl-fexodex-180mg-tab,Fexodex,180 mg,Tablets
+jl-fexofast-120mg-tab,Fexofast,120 mg,Tablets
+jl-fexofast-180mg-tab,Fexofast,180 mg,Tablets
+jl-levar-5mg-tab,Levar,5 mg,Tablets
+jl-clara-5mg-5ml-syr,Clara,5 mg/5 mL,Syrup
+jl-clara-10mg-tab,Clara,10 mg,Tablets
+jl-claritine-5mg-5ml-syr,Claritine,5 mg/5 mL,Syrup
+jl-claritine-10mg-tab,Claritine,10 mg,Tablets
+jl-histal-5mg-5ml-syr,Histal,5 mg/5 mL,Syrup
+jl-histal-10mg-tab,Histal,10 mg,Tablets
+jl-klarihist-5mg-5ml-syr,Klarihist,5 mg/5 mL,Syrup
+jl-klarihist-10mg-tab,Klarihist,10 mg,Tablets
+jl-laridon-5mg-5ml-syr,Laridon,5 mg/5 mL,Syrup
+jl-laridon-10mg-tab,Laridon,10 mg,Tablets
+jl-lohist-5mg-5ml-syr,Lohist,5 mg/5 mL,Syrup
+jl-lohist-10mg-tab,Lohist,10 mg,Tablets
+jl-loratan-5mg-5ml-syr,Loratan,5 mg/5 mL,Syrup
+jl-loratan-10mg-tab,Loratan,10 mg,Tablets
+jl-lorax-5mg-5ml-syr,Lorax,5 mg/5 mL,Syrup
+jl-loreen-5mg-5ml-syr,Loreen,5 mg/5 mL,Syrup
+jl-loreen-10mg-tab,Loreen,10 mg,Tablets
+jl-lormine-5mg-5ml-syr,Lormine,5 mg/5 mL,Syrup
+jl-lorine-5mg-5ml-syr,Lorine,5 mg/5 mL,Syrup
+jl-lorine-10mg-tab,Lorine,10 mg,Tablets
+jl-lostamine-5mg-5ml-syr,Lostamine,5 mg/5 mL,Syrup
+jl-lostamine-10mg-tab,Lostamine,10 mg,Tablets
+jl-ramitin-5mg-5ml-syr,Ramitin,5 mg/5 mL,Syrup
+jl-ramitin-10mg-tab,Ramitin,10 mg,Tablets
+jl-restamine-5mg-5ml-syr,Restamine,5 mg/5 mL,Syrup
+jl-restamine-10mg-tab,Restamine,10 mg,Tablets
+jl-tidilor-5mg-5ml-syr,Tidilor,5 mg/5 mL,Syrup
+jl-tidilor-10mg-tab,Tidilor,10 mg,Tablets
+jl-alarin-10mg-tab,Alarin,10 mg,Tablets
+jl-rayon-10mg-tab,Rayon,10 mg,Tablets
+jl-curosurf-std-inj,Curosurf,,Injection
+jl-infasurf-std-inj,Infasurf,,Injection
+jl-survanta-std-inj,Survanta,,Injection
+jl-mucofree-4-5mg-5ml-syr,Mucofree,4-5 mg/5 mL,Syrup
+jl-mucolyte-4-5mg-5ml-syr,Mucolyte,4-5 mg/5 mL,Syrup
+jl-riaxine-4-5mg-5ml-syr,Riaxine,4-5 mg/5 mL,Syrup
+jl-solvexin-4-5mg-5ml-syr,Solvexin,4-5 mg/5 mL,Syrup
+jl-coffex-std-syr,Coffex,,Syrup
+jl-colfed-expectorant-std-syr,Colfed Expectorant,,Syrup
+jl-joswe-no-cuf-std-syr,Joswe NO-CUF,,Syrup
+jl-trifed-expectorant-std-syr,Trifed Expectorant,,Syrup
+jl-tussitop-std-syr,Tussitop,,Syrup
+jl-unifed-expectorant-std-syr,Unifed Expectorant,,Syrup
+jl-cirrus-120mg-5mg-cap,Cirrus,120 mg / 5 mg,Capsules
+jl-colfed-dm-std-syr,Colfed DM,,Syrup
+jl-unifed-dm-std-syr,Unifed DM,,Syrup
+jl-bronchofed-std-syr,Bronchofed,,Syrup
+jl-colfed-std-syr,Colfed,,Syrup
+jl-trifed-std-syr,Trifed,,Syrup
+jl-trifed-std-tab,Trifed,,Tablets
+jl-unifed-std-syr,Unifed,,Syrup
+jl-unifed-std-tab,Unifed,,Tablets
+jl-xolair-150mg-inj,Xolair,150 mg,Injection
+jl-montal-4mg-tab,Montal,4 mg,Tablets
+jl-montal-5mg-tab,Montal,5 mg,Tablets
+jl-montal-4mg-sach,Montal,4 mg,Oral granules
+jl-montal-10mg-tab,Montal,10 mg,Tablets
+jl-airfast-4mg-tab,Airfast,4 mg,Tablets
+jl-airfast-5mg-tab,Airfast,5 mg,Tablets
+jl-airfast-4mg-sach,Airfast,4 mg,Oral granules
+jl-airfast-10mg-tab,Airfast,10 mg,Tablets
+jl-montas-4mg-tab,Montas,4 mg,Tablets
+jl-montas-5mg-tab,Montas,5 mg,Tablets
+jl-montas-10mg-tab,Montas,10 mg,Tablets
+jl-moncas-4mg-tab,Moncas,4 mg,Tablets
+jl-moncas-5mg-tab,Moncas,5 mg,Tablets
+jl-moncas-10mg-tab,Moncas,10 mg,Tablets
+jl-asmatec-4mg-tab,Asmatec,4 mg,Tablets
+jl-asmatec-5mg-tab,Asmatec,5 mg,Tablets
+jl-montolair-4mg-tab,Montolair,4 mg,Tablets
+jl-montolair-5mg-tab,Montolair,5 mg,Tablets
+jl-montolair-10mg-tab,Montolair,10 mg,Tablets
+jl-sincast-4mg-tab,Sincast,4 mg,Tablets
+jl-sincast-5mg-tab,Sincast,5 mg,Tablets
+jl-sincast-10mg-tab,Sincast,10 mg,Tablets
+jl-azma-ban-10mg-tab,Azma-Ban,10 mg,Tablets
+jl-lemitat-500mcg-tab,Lemitat,500 mcg,Tablets
+jl-alpranex-0_25mg-tab,Alpranex,0.25 mg,Tablets
+jl-alpranex-0_5mg-tab,Alpranex,0.5 mg,Tablets
+jl-prazin-0_25mg-tab,Prazin,0.25 mg,Tablets
+jl-prazin-0_5mg-tab,Prazin,0.5 mg,Tablets
+jl-prazin-1mg-tab,Prazin,1 mg,Tablets
+jl-prozine-0_25mg-tab,Prozine,0.25 mg,Tablets
+jl-prozine-0_5mg-tab,Prozine,0.5 mg,Tablets
+jl-xanax-0_25mg-tab,Xanax,0.25 mg,Tablets
+jl-xanax-0_5mg-tab,Xanax,0.5 mg,Tablets
+jl-xanax-1mg-tab,Xanax,1 mg,Tablets
+jl-zolam-0_25mg-tab,Zolam,0.25 mg,Tablets
+jl-zolam-0_5mg-tab,Zolam,0.5 mg,Tablets
+jl-zolarem-0_5mg-tab,Zolarem,0.5 mg,Tablets
+jl-zolarem-1mg-tab,Zolarem,1 mg,Tablets
+jl-inso-n-5mg-tab,Inso-N,5 mg,Tablets
+jl-inso-n-10mg-tab,Inso-N,10 mg,Tablets
+jl-stilnox-10mg-tab,Stilnox,10 mg,Tablets
+jl-precedex-100mcg-ml-inj,Precedex,100 mcg/mL,Injection
+jl-lexopam-1_5mg-tab,Lexopam,1.5 mg,Tablets
+jl-lexopam-3mg-tab,Lexopam,3 mg,Tablets
+jl-lexopam-6mg-tab,Lexopam,6 mg,Tablets
+jl-lexotanil-1_5mg-tab,Lexotanil,1.5 mg,Tablets
+jl-lexotanil-3mg-tab,Lexotanil,3 mg,Tablets
+jl-lexotanil-6mg-tab,Lexotanil,6 mg,Tablets
+jl-novepam-1_5mg-tab,Novepam,1.5 mg,Tablets
+jl-novepam-3mg-tab,Novepam,3 mg,Tablets
+jl-novepam-6mg-tab,Novepam,6 mg,Tablets
+jl-akamon-3mg-tab,Akamon,3 mg,Tablets
+jl-fanin-10mg-inj,Fanin,10 mg,Injection
+jl-stedon-10mg-inj,Stedon,10 mg,Injection
+jl-stedon-2mg-tab,Stedon,2 mg,Tablets
+jl-stedon-5mg-tab,Stedon,5 mg,Tablets
+jl-stedon-10mg-tab,Stedon,10 mg,Tablets
+jl-stesolid-10mg-inj,Stesolid,10 mg,Injection
+jl-stesolid-5mg-supp,Stesolid,5 mg,Rectal solution
+jl-stesolid-10mg-supp,Stesolid,10 mg,Rectal solution
+jl-stesolid-2mg-tab,Stesolid,2 mg,Tablets
+jl-stesolid-5mg-tab,Stesolid,5 mg,Tablets
+jl-lorans-1mg-tab,Lorans,1 mg,Tablets
+jl-phenobarbitone-15mg-tab,Phenobarbitone,15 mg,Tablets
+jl-phenobarbitone-30mg-tab,Phenobarbitone,30 mg,Tablets
+jl-phenobarbitone-60mg-tab,Phenobarbitone,60 mg,Tablets
+jl-phenotal-60mg-tab,Phenotal,60 mg,Tablets
+jl-fluanxol-20mg-ml-inj,Fluanxol,20 mg/mL,Injection
+jl-fluanxol-100mg-inj,Fluanxol,100 mg,Injection
+jl-fluanxol-0_5mg-tab,Fluanxol,0.5 mg,Tablets
+jl-fluanxol-1mg-tab,Fluanxol,1 mg,Tablets
+jl-deanxit-10mg-tab,Deanxit,10 mg,Tablets
+jl-haldol-decanoas-50mg-inj,Haldol Decanoas,50 mg,Injection
+jl-haldol-decanoas-100mg-inj,Haldol Decanoas,100 mg,Injection
+jl-haloxen-5mg-tab,Haloxen,5 mg,Tablets
+jl-haloxen-10mg-tab,Haloxen,10 mg,Tablets
+jl-serenace-5mg-tab,Serenace,5 mg,Tablets
+jl-serenace-10mg-tab,Serenace,10 mg,Tablets
+jl-dogmatil-50mg-tab,Dogmatil,50 mg,Tablets
+jl-dogmatil-200mg-tab,Dogmatil,200 mg,Tablets
+jl-sulpiren-50mg-tab,Sulpiren,50 mg,Tablets
+jl-sulpiren-200mg-tab,Sulpiren,200 mg,Tablets
+jl-clopixol-50mg-inj,Clopixol,50 mg,Injection
+jl-clopixol-100mg-inj,Clopixol,100 mg,Injection
+jl-clopixol-200mg-inj,Clopixol,200 mg,Injection
+jl-clopixol-20mg-ml-syr,Clopixol,20 mg/mL,Oral solution
+jl-clopixol-2mg-tab,Clopixol,2 mg,Tablets
+jl-clopixol-10mg-tab,Clopixol,10 mg,Tablets
+jl-clopixol-25mg-tab,Clopixol,25 mg,Tablets
+jl-solian-200mg-inj,Solian,200 mg,Injection
+jl-solian-50mg-tab,Solian,50 mg,Tablets
+jl-solian-100mg-tab,Solian,100 mg,Tablets
+jl-solian-200mg-tab,Solian,200 mg,Tablets
+jl-joswe-amex-50mg-tab,Joswe Amex,50 mg,Tablets
+jl-joswe-amex-100mg-tab,Joswe Amex,100 mg,Tablets
+jl-joswe-amex-200mg-tab,Joswe Amex,200 mg,Tablets
+jl-leponex-25mg-tab,Leponex,25 mg,Tablets
+jl-leponex-100mg-tab,Leponex,100 mg,Tablets
+jl-benzopain-5mg-tab,Benzopain,5 mg,Tablets
+jl-benzopain-10mg-tab,Benzopain,10 mg,Tablets
+jl-pranza-5mg-tab,Pranza,5 mg,Tablets
+jl-pranza-10mg-tab,Pranza,10 mg,Tablets
+jl-prexal-5mg-tab,Prexal,5 mg,Tablets
+jl-prexal-10mg-tab,Prexal,10 mg,Tablets
+jl-zyprexa-5mg-tab,Zyprexa,5 mg,Tablets
+jl-seroquel-25mg-tab,Seroquel,25 mg,Tablets
+jl-seroquel-100mg-tab,Seroquel,100 mg,Tablets
+jl-seroquel-200mg-tab,Seroquel,200 mg,Tablets
+jl-seroquel-300mg-tab,Seroquel,300 mg,Tablets
+jl-seroquel-xr-50mg-tab,Seroquel XR,50 mg,Tablets
+jl-seroquel-xr-200mg-tab,Seroquel XR,200 mg,Tablets
+jl-seroquel-xr-300mg-tab,Seroquel XR,300 mg,Tablets
+jl-seroquel-xr-400mg-tab,Seroquel XR,400 mg,Tablets
+jl-risperdal-consta-25mg-inj,Risperdal Consta,25 mg,Injection
+jl-risperdal-consta-37_5mg-inj,Risperdal Consta,37.5 mg,Injection
+jl-risperdal-consta-50mg-inj,Risperdal Consta,50 mg,Injection
+jl-espidal-1mg-ml-syr,Espidal,1 mg/mL,Oral solution
+jl-espidal-1mg-tab,Espidal,1 mg,Tablets
+jl-espidal-2mg-tab,Espidal,2 mg,Tablets
+jl-espidal-3mg-tab,Espidal,3 mg,Tablets
+jl-espidal-4mg-tab,Espidal,4 mg,Tablets
+jl-raxidone-1mg-ml-syr,Raxidone,1 mg/mL,Oral solution
+jl-raxidone-1mg-tab,Raxidone,1 mg,Tablets
+jl-raxidone-2mg-tab,Raxidone,2 mg,Tablets
+jl-raxidone-4mg-tab,Raxidone,4 mg,Tablets
+jl-respal-1mg-ml-syr,Respal,1 mg/mL,Oral solution
+jl-respal-1mg-tab,Respal,1 mg,Tablets
+jl-respal-2mg-tab,Respal,2 mg,Tablets
+jl-respal-4mg-tab,Respal,4 mg,Tablets
+jl-risperdal-1mg-ml-syr,Risperdal,1 mg/mL,Oral solution
+jl-risperdal-1mg-tab,Risperdal,1 mg,Tablets
+jl-risperdal-2mg-tab,Risperdal,2 mg,Tablets
+jl-risperdal-4mg-tab,Risperdal,4 mg,Tablets
+jl-rispharm-1mg-ml-syr,Rispharm,1 mg/mL,Oral solution
+jl-rispharm-1mg-tab,Rispharm,1 mg,Tablets
+jl-rispharm-2mg-tab,Rispharm,2 mg,Tablets
+jl-rispharm-3mg-tab,Rispharm,3 mg,Tablets
+jl-rispharm-4mg-tab,Rispharm,4 mg,Tablets
+jl-respirox-1mg-tab,Respirox,1 mg,Tablets
+jl-respirox-2mg-tab,Respirox,2 mg,Tablets
+jl-respirox-4mg-tab,Respirox,4 mg,Tablets
+jl-ribex-1mg-tab,Ribex,1 mg,Tablets
+jl-ribex-2mg-tab,Ribex,2 mg,Tablets
+jl-ribex-4mg-tab,Ribex,4 mg,Tablets
+jl-risdone-1mg-tab,Risdone,1 mg,Tablets
+jl-risdone-2mg-tab,Risdone,2 mg,Tablets
+jl-risdone-3mg-tab,Risdone,3 mg,Tablets
+jl-risdone-4mg-tab,Risdone,4 mg,Tablets
+jl-rispons-1mg-tab,Rispons,1 mg,Tablets
+jl-rispons-2mg-tab,Rispons,2 mg,Tablets
+jl-rispons-3mg-tab,Rispons,3 mg,Tablets
+jl-rispons-4mg-tab,Rispons,4 mg,Tablets
+jl-zeldox-20mg-cap,Zeldox,20 mg,Capsules
+jl-zeldox-40mg-cap,Zeldox,40 mg,Capsules
+jl-zeldox-60mg-cap,Zeldox,60 mg,Capsules
+jl-zeldox-80mg-cap,Zeldox,80 mg,Capsules
+jl-invega-9mg-tab,Invega,9 mg,Tablets
+jl-invega-6mg-tab,Invega,6 mg,Tablets
+jl-invega-3mg-tab,Invega,3 mg,Tablets
+jl-invega-sustenna-150mg-inj,Invega Sustenna,150 mg,Injection
+jl-invega-sustenna-100mg-inj,Invega Sustenna,100 mg,Injection
+jl-invega-sustenna-75mg-inj,Invega Sustenna,75 mg,Injection
+jl-invega-sustenna-50mg-inj,Invega Sustenna,50 mg,Injection
+jl-tervicta-175mg-inj,Tervicta,175 mg,Injection
+jl-tervicta-263mg-inj,Tervicta,263 mg,Injection
+jl-tervicta-350mg-inj,Tervicta,350 mg,Injection
+jl-tervicta-525mg-inj,Tervicta,525 mg,Injection
+jl-reagila-1_5mg-cap,Reagila,1.5 mg,Capsules
+jl-reagila-3mg-cap,Reagila,3 mg,Capsules
+jl-reagila-4_5mg-cap,Reagila,4.5 mg,Capsules
+jl-reagila-6mg-cap,Reagila,6 mg,Capsules
+jl-camcolit-250mg-tab,Camcolit,250 mg,Tablets
+jl-camcolit-400mg-tab,Camcolit,400 mg,Tablets
+jl-amiram-10mg-tab,Amiram,10 mg,Tablets
+jl-amiram-25mg-tab,Amiram,25 mg,Tablets
+jl-amiram-50mg-tab,Amiram,50 mg,Tablets
+jl-trianil-10mg-tab,Trianil,10 mg,Tablets
+jl-trianil-25mg-tab,Trianil,25 mg,Tablets
+jl-anafranil-25mg-tab,Anafranil,25 mg,Tablets
+jl-anafranil-75mg-tab,Anafranil,75 mg,Tablets
+jl-tofranil-10mg-tab,Tofranil,10 mg,Tablets
+jl-tofranil-25mg-tab,Tofranil,25 mg,Tablets
+jl-tofyram-10mg-tab,Tofyram,10 mg,Tablets
+jl-tofyram-25mg-tab,Tofyram,25 mg,Tablets
+jl-depramine-25mg-tab,Depramine,25 mg,Tablets
+jl-cetalo-20mg-tab,Cetalo,20 mg,Tablets
+jl-cetalo-40mg-tab,Cetalo,40 mg,Tablets
+jl-cipram-20mg-tab,Cipram,20 mg,Tablets
+jl-cipram-40mg-tab,Cipram,40 mg,Tablets
+jl-cipratal-20mg-tab,Cipratal,20 mg,Tablets
+jl-citalogen-20mg-tab,Citalogen,20 mg,Tablets
+jl-citalogen-40mg-tab,Citalogen,40 mg,Tablets
+jl-citapram-20mg-tab,Citapram,20 mg,Tablets
+jl-citapram-40mg-tab,Citapram,40 mg,Tablets
+jl-depran-20mg-tab,Depran,20 mg,Tablets
+jl-depran-40mg-tab,Depran,40 mg,Tablets
+jl-lecital-20mg-tab,Lecital,20 mg,Tablets
+jl-lecital-40mg-tab,Lecital,40 mg,Tablets
+jl-talopran-20mg-tab,Talopran,20 mg,Tablets
+jl-zelax-20mg-tab,Zelax,20 mg,Tablets
+jl-anxetin-20mg-tab,Anxetin,20 mg,Tablets/capsules
+jl-diesan-20mg-tab,Diesan,20 mg,Tablets/capsules
+jl-favorax-20mg-tab,Favorax,20 mg,Tablets/capsules
+jl-fluocim-20mg-tab,Fluocim,20 mg,Tablets/capsules
+jl-fluxil-20mg-tab,Fluxil,20 mg,Tablets/capsules
+jl-magrilan-20mg-tab,Magrilan,20 mg,Tablets/capsules
+jl-oxetine-20mg-tab,Oxetine,20 mg,Tablets/capsules
+jl-proxetine-20mg-tab,Proxetine,20 mg,Tablets/capsules
+jl-prozac-20mg-tab,Prozac,20 mg,Tablets/capsules
+jl-prozac-90mg-tab,Prozac,90 mg,Tablets/capsules
+jl-rozax-20mg-tab,Rozax,20 mg,Tablets/capsules
+jl-salipax-20mg-tab,Salipax,20 mg,Tablets/capsules
+jl-faverin-50mg-tab,Faverin,50 mg,Tablets
+jl-faverin-100mg-tab,Faverin,100 mg,Tablets
+jl-seroxat-12_5mg-tab,Seroxat,12.5 mg,Tablets
+jl-seroxat-20mg-tab,Seroxat,20 mg,Tablets
+jl-paroxat-20mg-tab,Paroxat,20 mg,Tablets
+jl-paroxat-40mg-tab,Paroxat,40 mg,Tablets
+jl-unirox-20mg-tab,Unirox,20 mg,Tablets
+jl-remeron-30mg-tab,Remeron,30 mg,Tablets
+jl-vaxor-37_5mg-tab,Vaxor,37.5 mg,Tablets
+jl-vaxor-50mg-tab,Vaxor,50 mg,Tablets
+jl-venexor-37_5mg-tab,Venexor,37.5 mg,Tablets
+jl-venexor-75mg-tab,Venexor,75 mg,Tablets
+jl-efexor-vaxor-75mg-tab,Efexor Vaxor,75 mg,Tablets
+jl-efexor-xr-150mg-tab,Efexor XR,150 mg,Tablets
+jl-spravato-28mg-nas,Spravato,28 mg,Nasal spray
+jl-davlex-50mg-tab,Davlex,50 mg,Tablets
+jl-davlex-100mg-tab,Davlex,100 mg,Tablets
+jl-strattera-10mg-cap,Strattera,10 mg,Capsules
+jl-strattera-18mg-cap,Strattera,18 mg,Capsules
+jl-strattera-25mg-cap,Strattera,25 mg,Capsules
+jl-strattera-40mg-cap,Strattera,40 mg,Capsules
+jl-strattera-60mg-cap,Strattera,60 mg,Capsules
+jl-ritalin-10mg-tab,Ritalin,10 mg,Tablets
+jl-adol-125mg-supp,Adol,125 mg,Suppositories
+jl-adol-250mg-supp,Adol,250 mg,Suppositories
+jl-adol-500mg-tab,Adol,500 mg,Tablets
+jl-antamol-125mg-supp,Antamol,125 mg,Suppositories
+jl-antamol-250mg-supp,Antamol,250 mg,Suppositories
+jl-antamol-125mg-5ml-syr,Antamol,125 mg/5 mL,Suspension
+jl-antamol-500mg-tab,Antamol,500 mg,Tablets
+jl-pamol-125mg-supp,Pamol,125 mg,Suppositories
+jl-pamol-250mg-supp,Pamol,250 mg,Suppositories
+jl-pamol-125mg-5ml-syr,Pamol,125 mg/5 mL,Suspension
+jl-pyrolite-125mg-supp,Pyrolite,125 mg,Suppositories
+jl-pyrolite-250mg-supp,Pyrolite,250 mg,Suppositories
+jl-pyrolite-500mg-tab,Pyrolite,500 mg,Tablets
+jl-revanin-125mg-supp,Revanin,125 mg,Suppositories
+jl-revanin-250mg-supp,Revanin,250 mg,Suppositories
+jl-revanin-125mg-5ml-syr,Revanin,125 mg/5 mL,Suspension
+jl-revanin-250mg-5ml-syr,Revanin,250 mg/5 mL,Suspension
+jl-revanin-500mg-tab,Revanin,500 mg,Tablets
+jl-dolomol-250mg-supp,Dolomol,250 mg,Suppositories
+jl-dolomol-500mg-tab,Dolomol,500 mg,Tablets
+jl-omol-100mg-ml-syr,Omol,100 mg/mL,Drops
+jl-philamol-125mg-5ml-syr,Philamol,125 mg/5 mL,Suspension
+jl-philamol-250mg-5ml-syr,Philamol,250 mg/5 mL,Suspension
+jl-dolocet-250mg-5ml-syr,Dolocet,250 mg/5 mL,Suspension
+jl-dolocet-500mg-tab,Dolocet,500 mg,Tablets
+jl-panda-250mg-5ml-syr,Panda,250 mg/5 mL,Suspension
+jl-panda-500mg-tab,Panda,500 mg,Tablets
+jl-newdol-syrup-160mg-5ml-syr,Newdol Syrup,160 mg/5 mL,Syrup
+jl-cendol-500mg-tab,Cendol,500 mg,Tablets
+jl-jopamol-500mg-tab,Jopamol,500 mg,Tablets
+jl-pamol-panadol-500mg-tab,Pamol Panadol,500 mg,Tablets
+jl-razimol-500mg-tab,Razimol,500 mg,Tablets
+jl-remedol-500mg-tab,Remedol,500 mg,Tablets
+jl-cafimol-250mg-tab,Cafimol,250 mg,Tablets
+jl-excedrin-250mg-tab,Excedrin,250 mg,Tablets
+jl-pandarin-250mg-tab,Pandarin,250 mg,Tablets
+jl-revacod-10mg-tab,Revacod,10 mg,Tablets
+jl-muscadol-35mg-tab,Muscadol,35 mg,Tablets
+jl-myogesic-35mg-tab,Myogesic,35 mg,Tablets
+jl-hikma-morphine-10mg-tab,Hikma Morphine,10 mg,Tablets
+jl-mst-cont-10mg-tab,MST. Cont,10 mg,Tablets
+jl-mst-cont-30mg-tab,MST. Cont,30 mg,Tablets
+jl-mst-cont-60mg-tab,MST. Cont,60 mg,Tablets
+jl-tramal-100mg-syr,Tramal,100 mg,Oral drops
+jl-tramal-100mg-inj,Tramal,100 mg,Injection
+jl-tramal-50mg-cap,Tramal,50 mg,Capsules/tablets
+jl-tramal-100mg-tab,Tramal,100 mg,Tablets
+jl-tramal-150mg-tab,Tramal,150 mg,Tablets
+jl-tramal-200mg-tab,Tramal,200 mg,Tablets
+jl-mabron-100mg-inj,Mabron,100 mg,Injection
+jl-mabron-50mg-cap,Mabron,50 mg,Capsules/tablets
+jl-tarol-100mg-inj,Tarol,100 mg,Injection
+jl-tarol-50mg-cap,Tarol,50 mg,Capsules/tablets
+jl-tarol-100mg-tab,Tarol,100 mg,Tablets
+jl-analdol-50mg-cap,Analdol,50 mg,Capsules/tablets
+jl-nomal-50mg-cap,Nomal,50 mg,Capsules/tablets
+jl-painol-50mg-cap,Painol,50 mg,Capsules/tablets
+jl-relpax-20mg-tab,Relpax,20 mg,Tablets
+jl-relpax-40mg-tab,Relpax,40 mg,Tablets
+jl-imigran-6mg-0_5ml-inj,Imigran,6 mg/0.5 mL,Injection
+jl-imigran-50mg-tab,Imigran,50 mg,Tablets
+jl-apigrane-50mg-tab,Apigrane,50 mg,Tablets
+jl-orziban-5mg-tab,Orziban,5 mg,Tablets
+jl-orziban-10mg-tab,Orziban,10 mg,Tablets
+jl-pizofen-0_25mg-5ml-syr,Pizofen,0.25 mg/5 mL,Syrup
+jl-pizofen-0_5mg-tab,Pizofen,0.5 mg,Tablets
+jl-pizofen-1mg-tab,Pizofen,1 mg,Tablets
+jl-sandomigran-0_5mg-tab,Sandomigran,0.5 mg,Tablets
+jl-amioveg-140mg-ml-inj,Amioveg,140 mg/mL,Injection
+jl-amioveg-70mg-ml-inj,Amioveg,70 mg/mL,Injection
+jl-carbatol-200mg-tab,Carbatol,200 mg,Tablets
+jl-carbazine-200mg-tab,Carbazine,200 mg,Tablets
+jl-neurotop-200mg-tab,Neurotop,200 mg,Tablets
+jl-neurotop-300mg-tab,Neurotop,300 mg,Tablets
+jl-neurotop-400mg-tab,Neurotop,400 mg,Tablets
+jl-neurotop-600mg-tab,Neurotop,600 mg,Tablets
+jl-clonatril-0_5mg-tab,Clonatril,0.5 mg,Tablets
+jl-clonatril-2mg-tab,Clonatril,2 mg,Tablets
+jl-rivoram-0_5mg-tab,Rivoram,0.5 mg,Tablets
+jl-rivoram-2mg-tab,Rivoram,2 mg,Tablets
+jl-gabatrex-100mg-cap,Gabatrex,100 mg,Capsules
+jl-gabatrex-300mg-cap,Gabatrex,300 mg,Capsules
+jl-gabatrex-400mg-cap,Gabatrex,400 mg,Capsules
+jl-nurona-100mg-cap,Nurona,100 mg,Capsules
+jl-nurona-300mg-cap,Nurona,300 mg,Capsules
+jl-nurona-400mg-cap,Nurona,400 mg,Capsules
+jl-gabanet-100mg-cap,Gabanet,100 mg,Capsules
+jl-gabanet-300mg-cap,Gabanet,300 mg,Capsules
+jl-gabanet-400mg-cap,Gabanet,400 mg,Capsules
+jl-volar-300mg-cap,Volar,300 mg,Capsules
+jl-volar-400mg-cap,Volar,400 mg,Capsules
+jl-gabatop-400mg-cap,Gabatop,400 mg,Capsules
+jl-remebentin-400mg-cap,Remebentin,400 mg,Capsules
+jl-lyrica-75mg-cap,Lyrica,75 mg,Capsules
+jl-lyrica-150mg-cap,Lyrica,150 mg,Capsules
+jl-zega-75mg-cap,Zega,75 mg,Capsules
+jl-zega-150mg-cap,Zega,150 mg,Capsules
+jl-epictal-25mg-tab,Epictal,25 mg,Tablets
+jl-epictal-50mg-tab,Epictal,50 mg,Tablets
+jl-epictal-100mg-tab,Epictal,100 mg,Tablets
+jl-epictal-200mg-tab,Epictal,200 mg,Tablets
+jl-lamor-25mg-tab,Lamor,25 mg,Tablets
+jl-lamor-50mg-tab,Lamor,50 mg,Tablets
+jl-lamor-100mg-tab,Lamor,100 mg,Tablets
+jl-lamor-200mg-tab,Lamor,200 mg,Tablets
+jl-lavituss-25mg-tab,Lavituss,25 mg,Tablets
+jl-lavituss-100mg-tab,Lavituss,100 mg,Tablets
+jl-loxol-25mg-tab,Loxol,25 mg,Tablets
+jl-loxol-50mg-tab,Loxol,50 mg,Tablets
+jl-loxol-100mg-tab,Loxol,100 mg,Tablets
+jl-sizatal-200mg-tab,Sizatal,200 mg,Tablets
+jl-epitam-100mg-ml-syr,Epitam,100 mg/mL,Solution
+jl-epitam-250mg-tab,Epitam,250 mg,Tablets
+jl-epitam-500mg-tab,Epitam,500 mg,Tablets
+jl-epitam-500mg-5ml-inj,Epitam,500 mg/5 mL,Injection
+jl-triaptic-250mg-tab,Triaptic,250 mg,Tablets
+jl-triaptic-500mg-tab,Triaptic,500 mg,Tablets
+jl-kepam-500mg-5ml-inj,Kepam,500 mg/5 mL,Injection
+jl-phentolep-250mg-inj,Phentolep,250 mg,Injection
+jl-epival-150mg-cap,Epival,150 mg,Capsules/tablets
+jl-epival-200mg-cap,Epival,200 mg,Capsules/tablets
+jl-epival-300mg-cap,Epival,300 mg,Capsules/tablets
+jl-epival-500mg-cap,Epival,500 mg,Capsules/tablets
+jl-convulex-300mg-ml-syr,Convulex,300 mg/mL,Solution
+jl-vimpat-100mg-tab,Vimpat,100 mg,Tablets
+jl-vimpat-150mg-tab,Vimpat,150 mg,Tablets
+jl-vimpat-200mg-20ml-inj,Vimpat,200 mg/20 mL,Injection
+jl-trepadio-10mg-ml-syr,Trepadio,10 mg/mL,Syrup
+jl-fycompa-2mg-tab,Fycompa,2 mg,Tablets
+jl-fycompa-4mg-tab,Fycompa,4 mg,Tablets
+jl-fycompa-6mg-tab,Fycompa,6 mg,Tablets
+jl-fycompa-8mg-tab,Fycompa,8 mg,Tablets
+jl-fycompa-10mg-tab,Fycompa,10 mg,Tablets
+jl-fycompa-12mg-tab,Fycompa,12 mg,Tablets
+jl-comtan-200mg-tab,Comtan,200 mg,Tablets
+jl-credanil-250mg-25mg-tab,Credanil,250 mg / 25 mg,Tablets
+jl-levocar-250mg-25mg-tab,Levocar,250 mg / 25 mg,Tablets
+jl-stalevo-50mg-12_5mg-200mg-tab,Stalevo,50 mg / 12.5 mg / 200 mg,Tablets
+jl-stalevo-100mg-25mg-200mg-tab,Stalevo,100 mg / 25 mg / 200 mg,Tablets
+jl-stalevo-150mg-37_5mg-200mg-tab,Stalevo,150 mg / 37.5 mg / 200 mg,Tablets
+jl-stalevo-200mg-50mg-tab,Stalevo,200 mg / 50 mg,Tablets
+jl-sifrol-0_18mg-tab,Sifrol,0.18 mg,Tablets
+jl-kemadrin-5mg-tab,Kemadrin,5 mg,Tablets
+jl-botox-100iu-inj,Botox,100 IU,Injection
+jl-dysport-500iu-inj,Dysport,500 IU,Injection
+jl-dysport-300iu-inj,Dysport,300 IU,Injection
+jl-aricept-5mg-tab,Aricept,5 mg,Tablets
+jl-aricept-10mg-tab,Aricept,10 mg,Tablets
+jl-donazet-5mg-tab,Donazet,5 mg,Tablets
+jl-donazet-10mg-tab,Donazet,10 mg,Tablets
+jl-zapiden-5mg-tab,Zapiden,5 mg,Tablets
+jl-zapiden-10mg-tab,Zapiden,10 mg,Tablets
+jl-reminyl-4mg-tab,Reminyl,4 mg,Tablets
+jl-reminyl-8mg-tab,Reminyl,8 mg,Tablets
+jl-reminyl-12mg-tab,Reminyl,12 mg,Tablets
+jl-reminyl-16mg-tab,Reminyl,16 mg,Tablets
+jl-reminyl-24mg-tab,Reminyl,24 mg,Tablets
+jl-reminyl-4mg-ml-syr,Reminyl,4 mg/mL,Solution
+jl-exelon-1_5mg-cap,Exelon,1.5 mg,Capsules
+jl-exelon-3mg-cap,Exelon,3 mg,Capsules
+jl-exelon-4_5mg-cap,Exelon,4.5 mg,Capsules
+jl-exelon-6mg-cap,Exelon,6 mg,Capsules
+jl-exelon-4_6mg-24h-top,Exelon,4.6 mg/24 h,Patches
+jl-exelon-9_5mg-24h-top,Exelon,9.5 mg/24 h,Patches
+jl-ebixa-10mg-tab,Ebixa,10 mg,Tablets
+jl-ebixa-20mg-tab,Ebixa,20 mg,Tablets
+jl-niquitin-1mg-tab,Niquitin,1 mg,Lozenges
+jl-niquitin-2mg-tab,Niquitin,2 mg,Lozenges
+jl-niquitin-4mg-tab,Niquitin,4 mg,Lozenges
+jl-niquitin-7mg-24h-top,Niquitin,7 mg/24 h,Patches
+jl-niquitin-14mg-24h-top,Niquitin,14 mg/24 h,Patches
+jl-niquitin-21mg-24h-top,Niquitin,21 mg/24 h,Patches
+jl-niquitin-5mg-16h-top,Niquitin,5 mg/16 h,Patches
+jl-niquitin-10mg-16h-top,Niquitin,10 mg/16 h,Patches
+jl-niquitin-15mg-16h-top,Niquitin,15 mg/16 h,Patches
+jl-clear-assiquit-5mg-16h-top,Clear Assiquit,5 mg/16 h,Patches
+jl-clear-assiquit-15mg-16h-top,Clear Assiquit,15 mg/16 h,Patches
+jl-champix-0_5mg-tab,Champix,0.5 mg,Tablets
+jl-champix-1mg-tab,Champix,1 mg,Tablets
+jl-champix-0_5mg-1mg-tab,Champix,0.5 mg / 1 mg,Tablets
+jl-banpix-0_5mg-tab,Banpix,0.5 mg,Tablets
+jl-banpix-1mg-tab,Banpix,1 mg,Tablets
+jl-banpix-0_5mg-1mg-tab,Banpix,0.5 mg / 1 mg,Tablets
+jl-v-quit-0_5mg-tab,V-Quit,0.5 mg,Tablets
+jl-v-quit-1mg-tab,V-Quit,1 mg,Tablets
+jl-v-quit-0_5mg-1mg-tab,V-Quit,0.5 mg / 1 mg,Tablets
+jl-avonex-30mcg-inj,Avonex,30 mcg,Injection
+jl-rebif-22mcg-inj,Rebif,22 mcg,Injection
+jl-rebif-44mcg-inj,Rebif,44 mcg,Injection
+jl-betaferon-250mcg-inj,Betaferon,250 mcg,Injection
+jl-tysabri-300mg-inj,Tysabri,300 mg,Injection
+jl-gilenya-0_5mg-cap,Gilenya,0.5 mg,Capsules
+jl-lyxia-0_25mg-cap,Lyxia,0.25 mg,Capsules
+jl-ocrevus-300mg-inj,Ocrevus,300 mg,Injection
+jl-fampyra-10mg-tab,Fampyra,10 mg,Tablets
+jl-sclera-120mg-cap,Sclera,120 mg,Capsules
+jl-sclera-240mg-cap,Sclera,240 mg,Capsules
+jl-mavenclad-10mg-tab,Mavenclad,10 mg,Tablets
+jl-kesimpta-20mg-inj,Kesimpta,20 mg,Injection
+jl-mayzent-0_25mg-tab,Mayzent,0.25 mg,Tablets
+jl-mayzent-2mg-tab,Mayzent,2 mg,Tablets
+jl-retarpen-200000iu-inj,Retarpen,200000 IU,Injection
+jl-pen-g-000000iu-inj,PEN G,000000 IU,Injection
+jl-vikadar-200-250mg-5ml-syr,Vikadar,200-250 mg/5 mL,Suspension
+jl-ospen-250mg-tab,Ospen,250 mg,Tablets
+jl-ospen-500mg-tab,Ospen,500 mg,Tablets
+jl-cloxadar-250mg-cap,Cloxadar,250 mg,Capsules
+jl-floxapen-250mg-cap,Floxapen,250 mg,Capsules
+jl-floxapen-125mg-5ml-syr,Floxapen,125 mg/5 mL,Suspension
+jl-ultraxin-250mg-inj,Ultraxin,250 mg,Injection
+jl-amoxil-250mg-cap,Amoxil,250 mg,Capsules
+jl-amoxil-500mg-cap,Amoxil,500 mg,Capsules
+jl-amoxil-125mg-5ml-syr,Amoxil,125 mg/5 mL,Suspension
+jl-amoxil-250mg-5ml-syr,Amoxil,250 mg/5 mL,Suspension
+jl-amoxydar-250mg-cap,Amoxydar,250 mg,Capsules
+jl-amoxydar-500mg-cap,Amoxydar,500 mg,Capsules
+jl-amoxydar-1000mg-cap,Amoxydar,1000 mg,Capsules/tablets
+jl-amoxydar-125mg-5ml-syr,Amoxydar,125 mg/5 mL,Suspension
+jl-amoxydar-250mg-5ml-syr,Amoxydar,250 mg/5 mL,Suspension
+jl-julphamox-250mg-cap,Julphamox,250 mg,Capsules
+jl-julphamox-500mg-cap,Julphamox,500 mg,Capsules
+jl-julphamox-250mg-5ml-syr,Julphamox,250 mg/5 mL,Suspension
+jl-moxiram-250mg-cap,Moxiram,250 mg,Capsules
+jl-moxiram-500mg-cap,Moxiram,500 mg,Capsules
+jl-moxiram-1000mg-cap,Moxiram,1000 mg,Capsules/tablets
+jl-moxiram-125mg-5ml-syr,Moxiram,125 mg/5 mL,Suspension
+jl-moxiram-250mg-5ml-syr,Moxiram,250 mg/5 mL,Suspension
+jl-ospamox-250mg-cap,Ospamox,250 mg,Capsules
+jl-ospamox-500mg-cap,Ospamox,500 mg,Capsules
+jl-ospamox-250mg-5ml-syr,Ospamox,250 mg/5 mL,Suspension
+jl-amoxibel-500mg-cap,Amoxibel,500 mg,Capsules
+jl-amoxapen-500mg-cap,Amoxapen,500 mg,Capsules
+jl-amoxipen-500mg-cap,Amoxipen,500 mg,Capsules
+jl-amoxipen-125mg-5ml-syr,Amoxipen,125 mg/5 mL,Suspension
+jl-amoxipen-250mg-5ml-syr,Amoxipen,250 mg/5 mL,Suspension
+jl-aproxal-500mg-cap,Aproxal,500 mg,Capsules
+jl-aproxal-250mg-5ml-syr,Aproxal,250 mg/5 mL,Suspension
+jl-hymox-500mg-cap,Hymox,500 mg,Capsules
+jl-hymox-125mg-5ml-syr,Hymox,125 mg/5 mL,Suspension
+jl-hymox-250mg-5ml-syr,Hymox,250 mg/5 mL,Suspension
+jl-moxilen-500mg-cap,Moxilen,500 mg,Capsules
+jl-moxilen-250mg-5ml-syr,Moxilen,250 mg/5 mL,Suspension
+jl-ultramox-500mg-cap,Ultramox,500 mg,Capsules
+jl-ultramox-1000mg-cap,Ultramox,1000 mg,Capsules/tablets
+jl-ultramox-250mg-5ml-syr,Ultramox,250 mg/5 mL,Suspension
+jl-moxepharm-250mg-5ml-syr,Moxepharm,250 mg/5 mL,Suspension
+jl-clavar-31mg-5ml-syr,Clavar,31 mg/5 mL,Suspension
+jl-clavar-62_5mg-5ml-syr,Clavar,62.5 mg/5 mL,Suspension
+jl-clavar-125mg-tab,Clavar,125 mg,Tablets
+jl-curam-31mg-5ml-syr,Curam,31 mg/5 mL,Suspension
+jl-curam-62_5mg-5ml-syr,Curam,62.5 mg/5 mL,Suspension
+jl-curam-125mg-tab,Curam,125 mg,Tablets
+jl-julmentin-31mg-5ml-syr,Julmentin,31 mg/5 mL,Suspension
+jl-julmentin-62_5mg-5ml-syr,Julmentin,62.5 mg/5 mL,Suspension
+jl-julmentin-57mg-5ml-syr,Julmentin,57 mg/5 mL,Suspension
+jl-julmentin-125mg-tab,Julmentin,125 mg,Tablets
+jl-klavox-31mg-5ml-syr,Klavox,31 mg/5 mL,Suspension
+jl-klavox-28_5mg-5ml-syr,Klavox,28.5 mg/5 mL,Suspension
+jl-klavox-62_5mg-5ml-syr,Klavox,62.5 mg/5 mL,Suspension
+jl-klavox-57mg-5ml-syr,Klavox,57 mg/5 mL,Suspension
+jl-klavox-125mg-tab,Klavox,125 mg,Tablets
+jl-megamox-31mg-5ml-syr,Megamox,31 mg/5 mL,Suspension
+jl-megamox-62_5mg-5ml-syr,Megamox,62.5 mg/5 mL,Suspension
+jl-megamox-125mg-tab,Megamox,125 mg,Tablets
+jl-moxiclav-31mg-5ml-syr,Moxiclav,31 mg/5 mL,Suspension
+jl-moxiclav-62_5mg-5ml-syr,Moxiclav,62.5 mg/5 mL,Suspension
+jl-moxiclav-125mg-tab,Moxiclav,125 mg,Tablets
+jl-moxiclav-200mg-inj,Moxiclav,200 mg,Injection
+jl-ramoclav-31mg-5ml-syr,Ramoclav,31 mg/5 mL,Suspension
+jl-ramoclav-62_5mg-5ml-syr,Ramoclav,62.5 mg/5 mL,Suspension
+jl-ramoclav-125mg-tab,Ramoclav,125 mg,Tablets
+jl-clavodar-28_5mg-5ml-syr,Clavodar,28.5 mg/5 mL,Suspension
+jl-clavodar-57mg-5ml-syr,Clavodar,57 mg/5 mL,Suspension
+jl-clavodar-125mg-tab,Clavodar,125 mg,Tablets
+jl-clamoxin-62_5mg-5ml-syr,Clamoxin,62.5 mg/5 mL,Suspension
+jl-clamoxin-125mg-tab,Clamoxin,125 mg,Tablets
+jl-amoclan-bid-57mg-tab,Amoclan BID,57 mg,Tablets
+jl-auxlav-125mg-tab,Auxlav,125 mg,Tablets
+jl-gloclav-125mg-tab,Gloclav,125 mg,Tablets
+jl-klamoks-125mg-tab,Klamoks,125 mg,Tablets
+jl-pentrexyl-250mg-inj,Pentrexyl,250 mg,Injection
+jl-standacillin-500mg-inj,Standacillin,500 mg,Injection
+jl-standacillin-1g-inj,Standacillin,1 g,Injection
+jl-prizma-0_25g-inj,Prizma,0.25 g,Injection
+jl-prizma-0_5g-inj,Prizma,0.5 g,Injection
+jl-cephadar-250mg-cap,Cephadar,250 mg,Capsules
+jl-cephadar-125mg-5ml-syr,Cephadar,125 mg/5 mL,Suspension
+jl-cephadar-250mg-5ml-syr,Cephadar,250 mg/5 mL,Suspension
+jl-cephadlex-250mg-cap,Cephadlex,250 mg,Capsules
+jl-felexin-250mg-cap,Felexin,250 mg,Capsules
+jl-felexin-500mg-cap,Felexin,500 mg,Capsules
+jl-felexin-125mg-5ml-syr,Felexin,125 mg/5 mL,Suspension
+jl-felexin-250mg-5ml-syr,Felexin,250 mg/5 mL,Suspension
+jl-lexin-250mg-cap,Lexin,250 mg,Capsules
+jl-lexin-500mg-cap,Lexin,500 mg,Capsules
+jl-lexin-125mg-5ml-syr,Lexin,125 mg/5 mL,Suspension
+jl-lexin-250mg-5ml-syr,Lexin,250 mg/5 mL,Suspension
+jl-lexin-1000mg-tab,Lexin,1000 mg,Tablets
+jl-medolexin-250mg-cap,Medolexin,250 mg,Capsules
+jl-medolexin-500mg-cap,Medolexin,500 mg,Capsules
+jl-medolexin-125mg-5ml-syr,Medolexin,125 mg/5 mL,Suspension
+jl-midaflex-250mg-cap,Midaflex,250 mg,Capsules
+jl-midaflex-500mg-cap,Midaflex,500 mg,Capsules
+jl-midaflex-125mg-5ml-syr,Midaflex,125 mg/5 mL,Suspension
+jl-midaflex-250mg-5ml-syr,Midaflex,250 mg/5 mL,Suspension
+jl-pharmexin-250mg-cap,Pharmexin,250 mg,Capsules
+jl-pharmexin-500mg-cap,Pharmexin,500 mg,Capsules
+jl-pharmexin-125mg-5ml-syr,Pharmexin,125 mg/5 mL,Suspension
+jl-pharmexin-250mg-5ml-syr,Pharmexin,250 mg/5 mL,Suspension
+jl-pharmexin-1000mg-tab,Pharmexin,1000 mg,Tablets
+jl-ramoxin-250mg-cap,Ramoxin,250 mg,Capsules
+jl-ramoxin-500mg-cap,Ramoxin,500 mg,Capsules
+jl-ramoxin-125mg-5ml-syr,Ramoxin,125 mg/5 mL,Suspension
+jl-ramoxin-250mg-5ml-syr,Ramoxin,250 mg/5 mL,Suspension
+jl-ultrasporin-250mg-cap,Ultrasporin,250 mg,Capsules
+jl-ultrasporin-125mg-5ml-syr,Ultrasporin,125 mg/5 mL,Suspension
+jl-unilexin-250mg-cap,Unilexin,250 mg,Capsules
+jl-unilexin-125mg-5ml-syr,Unilexin,125 mg/5 mL,Suspension
+jl-unilexin-250mg-5ml-syr,Unilexin,250 mg/5 mL,Suspension
+jl-cephadar-forte-500mg-cap,Cephadar Forte,500 mg,Capsules
+jl-cephalex-500mg-cap,Cephalex,500 mg,Capsules
+jl-cephalex-125mg-5ml-syr,Cephalex,125 mg/5 mL,Suspension
+jl-cephalex-250mg-5ml-syr,Cephalex,250 mg/5 mL,Suspension
+jl-ospexin-500mg-cap,Ospexin,500 mg,Capsules
+jl-ospexin-125mg-5ml-syr,Ospexin,125 mg/5 mL,Suspension
+jl-ospexin-250mg-5ml-syr,Ospexin,250 mg/5 mL,Suspension
+jl-ospexin-1000mg-tab,Ospexin,1000 mg,Tablets
+jl-hikma-cefazolin-250mg-inj,Hikma Cefazolin,250 mg,Injection
+jl-hikma-cefazolin-500mg-inj,Hikma Cefazolin,500 mg,Injection
+jl-hikma-cefazoline-1g-inj,Hikma Cefazoline,1 g,Injection
+jl-cloracef-250mg-cap,Cloracef,250 mg,Capsules
+jl-cloracef-375mg-tab,Cloracef,375 mg,Tablets
+jl-cloracef-500mg-cap,Cloracef,500 mg,Capsules
+jl-cloracef-750mg-tab,Cloracef,750 mg,Tablets
+jl-cloracef-125mg-5ml-syr,Cloracef,125 mg/5 mL,Suspension
+jl-cloracef-250mg-5ml-syr,Cloracef,250 mg/5 mL,Suspension
+jl-cefobac-250mg-cap,Cefobac,250 mg,Capsules
+jl-cefobac-500mg-cap,Cefobac,500 mg,Capsules
+jl-cefobac-125mg-5ml-syr,Cefobac,125 mg/5 mL,Suspension
+jl-cefobac-250mg-5ml-syr,Cefobac,250 mg/5 mL,Suspension
+jl-forbatec-250mg-cap,Forbatec,250 mg,Capsules
+jl-forbatec-500mg-cap,Forbatec,500 mg,Capsules
+jl-forbatec-750mg-tab,Forbatec,750 mg,Tablets
+jl-forticef-250mg-cap,Forticef,250 mg,Capsules
+jl-forticef-500mg-cap,Forticef,500 mg,Capsules
+jl-forticef-125mg-5ml-syr,Forticef,125 mg/5 mL,Suspension
+jl-forticef-250mg-5ml-syr,Forticef,250 mg/5 mL,Suspension
+jl-midocef-250mg-cap,Midocef,250 mg,Capsules
+jl-midocef-500mg-cap,Midocef,500 mg,Capsules
+jl-midocef-750mg-tab,Midocef,750 mg,Tablets
+jl-midocef-125mg-5ml-syr,Midocef,125 mg/5 mL,Suspension
+jl-midocef-250mg-5ml-syr,Midocef,250 mg/5 mL,Suspension
+jl-pharmaclor-250mg-cap,Pharmaclor,250 mg,Capsules
+jl-pharmaclor-500mg-cap,Pharmaclor,500 mg,Capsules
+jl-pharmaclor-125mg-5ml-syr,Pharmaclor,125 mg/5 mL,Suspension
+jl-pharmaclor-250mg-5ml-syr,Pharmaclor,250 mg/5 mL,Suspension
+jl-biocef-500mg-cap,Biocef,500 mg,Capsules
+jl-biocef-250mg-5ml-syr,Biocef,250 mg/5 mL,Suspension
+jl-ceclor-500mg-cap,Ceclor,500 mg,Capsules
+jl-ceclor-750mg-tab,Ceclor,750 mg,Tablets
+jl-ceclor-125mg-5ml-syr,Ceclor,125 mg/5 mL,Suspension
+jl-ceclor-250mg-5ml-syr,Ceclor,250 mg/5 mL,Suspension
+jl-tibifor-750mg-tab,Tibifor,750 mg,Tablets
+jl-tabiclor-750mg-tab,Tabiclor,750 mg,Tablets
+jl-reclone-125mg-5ml-syr,Reclone,125 mg/5 mL,Suspension
+jl-foxitin-1g-inj,Foxitin,1 g,Injection
+jl-mefoxin-1g-inj,Mefoxin,1 g,Injection
+jl-voxitin-1g-inj,Voxitin,1 g,Injection
+jl-zoxin-1g-inj,Zoxin,1 g,Injection
+jl-daroxime-125mg-5ml-syr,Daroxime,125 mg/5 mL,Suspension
+jl-daroxime-125mg-tab,Daroxime,125 mg,Tablets
+jl-daroxime-250mg-tab,Daroxime,250 mg,Tablets
+jl-daroxime-500mg-tab,Daroxime,500 mg,Tablets
+jl-cefurex-125mg-5ml-syr,Cefurex,125 mg/5 mL,Suspension
+jl-cefurex-250mg-5ml-syr,Cefurex,250 mg/5 mL,Suspension
+jl-cefurex-125mg-tab,Cefurex,125 mg,Tablets
+jl-cefurex-250mg-tab,Cefurex,250 mg,Tablets
+jl-cefurex-500mg-tab,Cefurex,500 mg,Tablets
+jl-froxime-125mg-5ml-syr,Froxime,125 mg/5 mL,Suspension
+jl-oraxim-125mg-5ml-syr,Oraxim,125 mg/5 mL,Suspension
+jl-oraxim-250mg-tab,Oraxim,250 mg,Tablets
+jl-oraxim-500mg-tab,Oraxim,500 mg,Tablets
+jl-u-cef-125mg-5ml-syr,U-CEF,125 mg/5 mL,Suspension
+jl-u-cef-250mg-tab,U-CEF,250 mg,Tablets
+jl-u-cef-500mg-tab,U-CEF,500 mg,Tablets
+jl-cefutil-125mg-tab,Cefutil,125 mg,Tablets
+jl-cefutil-250mg-tab,Cefutil,250 mg,Tablets
+jl-cefutil-500mg-tab,Cefutil,500 mg,Tablets
+jl-xorimax-250mg-tab,Xorimax,250 mg,Tablets
+jl-xorimax-500mg-tab,Xorimax,500 mg,Tablets
+jl-zamur-250mg-tab,Zamur,250 mg,Tablets
+jl-zamur-500mg-tab,Zamur,500 mg,Tablets
+jl-zinaxim-250mg-tab,Zinaxim,250 mg,Tablets
+jl-zinaxim-500mg-tab,Zinaxim,500 mg,Tablets
+jl-zinoximor-250mg-tab,Zinoximor,250 mg,Tablets
+jl-zinoximor-500mg-tab,Zinoximor,500 mg,Tablets
+jl-xorim-250mg-inj,Xorim,250 mg,Injection
+jl-xorim-750mg-inj,Xorim,750 mg,Injection
+jl-xorim-1_5g-inj,Xorim,1.5 g,Injection
+jl-furocef-750mg-inj,Furocef,750 mg,Injection
+jl-maxil-750mg-inj,Maxil,750 mg,Injection
+jl-maxil-1_5g-inj,Maxil,1.5 g,Injection
+jl-medo-axetin-750mg-inj,Medo-Axetin,750 mg,Injection
+jl-medo-axetin-1_5g-inj,Medo-Axetin,1.5 g,Injection
+jl-nizacef-750mg-inj,Nizacef,750 mg,Injection
+jl-nizacef-1_5g-inj,Nizacef,1.5 g,Injection
+jl-zilisten-750mg-inj,Zilisten,750 mg,Injection
+jl-zilisten-1_5g-inj,Zilisten,1.5 g,Injection
+jl-zinoxime-750mg-inj,Zinoxime,750 mg,Injection
+jl-zinoxime-1_5g-inj,Zinoxime,1.5 g,Injection
+jl-betixim-200mg-cap,Betixim,200 mg,Capsules
+jl-betixim-400mg-cap,Betixim,400 mg,Capsules
+jl-betixim-100mg-5ml-syr,Betixim,100 mg/5 mL,Suspension
+jl-cefix-200mg-cap,Cefix,200 mg,Capsules
+jl-cefix-400mg-cap,Cefix,400 mg,Capsules
+jl-cefix-100mg-5ml-syr,Cefix,100 mg/5 mL,Suspension
+jl-magnacef-200mg-cap,Magnacef,200 mg,Capsules
+jl-magnacef-400mg-cap,Magnacef,400 mg,Capsules
+jl-magnacef-100mg-5ml-syr,Magnacef,100 mg/5 mL,Suspension
+jl-suraxim-200mg-cap,Suraxim,200 mg,Capsules
+jl-suraxim-400mg-cap,Suraxim,400 mg,Capsules
+jl-pancef-400mg-cap,Pancef,400 mg,Capsules
+jl-winex-400mg-cap,Winex,400 mg,Capsules
+jl-suprax-d-400mg-tab,Suprax D,400 mg,Tablets
+jl-ceftax-500mg-inj,Ceftax,500 mg,Injection
+jl-ceftax-1g-inj,Ceftax,1 g,Injection
+jl-clafotax-500mg-inj,Clafotax,500 mg,Injection
+jl-clafotax-1g-inj,Clafotax,1 g,Injection
+jl-taxime-500mg-inj,Taxime,500 mg,Injection
+jl-taxime-1g-inj,Taxime,1 g,Injection
+jl-triotax-500mg-inj,Triotax,500 mg,Injection
+jl-triotax-1g-inj,Triotax,1 g,Injection
+jl-cefotax-1g-inj,Cefotax,1 g,Injection
+jl-cefoxime-1g-inj,Cefoxime,1 g,Injection
+jl-claforine-1g-inj,Claforine,1 g,Injection
+jl-naspor-1g-inj,Naspor,1 g,Injection
+jl-sefotak-1g-inj,Sefotak,1 g,Injection
+jl-unitax-1g-inj,Unitax,1 g,Injection
+jl-prazidime-500mg-inj,Prazidime,500 mg,Injection
+jl-prazidime-1g-inj,Prazidime,1 g,Injection
+jl-ceftum-1g-inj,Ceftum,1 g,Injection
+jl-ceftum-2g-inj,Ceftum,2 g,Injection
+jl-lemoxol-1g-inj,Lemoxol,1 g,Injection
+jl-lemoxol-2g-inj,Lemoxol,2 g,Injection
+jl-septax-1g-inj,Septax,1 g,Injection
+jl-septax-2g-inj,Septax,2 g,Injection
+jl-zidime-1g-inj,Zidime,1 g,Injection
+jl-zidime-2g-inj,Zidime,2 g,Injection
+jl-megion-250mg-inj,Megion,250 mg,Injection
+jl-megion-500mg-other,Megion,500 mg,F
+jl-megion-1g-inj,Megion,1 g,Injection
+jl-samixon-250mg-inj,Samixon,250 mg,Injection
+jl-samixon-500mg-other,Samixon,500 mg,F
+jl-samixon-1g-inj,Samixon,1 g,Injection
+jl-axone-500mg-other,Axone,500 mg,F
+jl-axone-1g-inj,Axone,1 g,Injection
+jl-longacef-500mg-other,Longacef,500 mg,F
+jl-longacef-1g-inj,Longacef,1 g,Injection
+jl-medaxonum-500mg-other,Medaxonum,500 mg,F
+jl-medaxonum-1g-inj,Medaxonum,1 g,Injection
+jl-novosef-500mg-other,Novosef,500 mg,F
+jl-oframax-500mg-other,Oframax,500 mg,F
+jl-roxcef-500mg-other,Roxcef,500 mg,F
+jl-roxcef-1g-inj,Roxcef,1 g,Injection
+jl-triaxone-500mg-other,Triaxone,500 mg,F
+jl-axxon-1g-inj,Axxon,1 g,Injection
+jl-veracol-1g-inj,Veracol,1 g,Injection
+jl-meiact-200mg-tab,Meiact,200 mg,Tablets
+jl-cefepime-demo-1000mg-inj,Cefepime Demo,1000 mg,Injection
+jl-cefepime-demo-2000mg-inj,Cefepime Demo,2000 mg,Injection
+jl-azactam-500mg-inj,Azactam,500 mg,Injection
+jl-azactam-1000mg-inj,Azactam,1000 mg,Injection
+jl-zinforo-600mg-inj,Zinforo,600 mg,Injection
+jl-zevtera-500mg-inj,Zevtera,500 mg,Injection
+jl-diocimex-100mg-cap,Diocimex,100 mg,Capsules
+jl-doxydar-100mg-cap,Doxydar,100 mg,Capsules
+jl-doxymid-100mg-cap,Doxymid,100 mg,Capsules
+jl-dumoxin-100mg-cap,Dumoxin,100 mg,Capsules
+jl-medomycin-100mg-cap,Medomycin,100 mg,Capsules
+jl-remycin-100mg-cap,Remycin,100 mg,Capsules
+jl-tabocin-100mg-cap,Tabocin,100 mg,Capsules
+jl-unidox-100mg-cap,Unidox,100 mg,Capsules
+jl-zadorin-100mg-cap,Zadorin,100 mg,Capsules
+jl-vulga-xr-55mg-tab,Vulga XR,55 mg,Tablets
+jl-vulga-xr-65mg-tab,Vulga XR,65 mg,Tablets
+jl-vulga-xr-80mg-tab,Vulga XR,80 mg,Tablets
+jl-vulga-xr-105mg-tab,Vulga XR,105 mg,Tablets
+jl-miacin-100mg-inj,Miacin,100 mg,Injection
+jl-miacin-500mg-inj,Miacin,500 mg,Injection
+jl-selemycin-100mg-inj,Selemycin,100 mg,Injection
+jl-likacin-500mg-inj,Likacin,500 mg,Injection
+jl-ultragent-20mg-inj,Ultragent,20 mg,Injection
+jl-ultragent-80mg-inj,Ultragent,80 mg,Injection
+jl-gemycin-80mg-inj,Gemycin,80 mg,Injection
+jl-gentamicin-biochemie-80mg-inj,Gentamicin Biochemie,80 mg,Injection
+jl-tq-gent-80mg-inj,TQ-Gent,80 mg,Injection
+jl-razex-000000iu-tab,Razex,000000 IU,Tablets
+jl-rovamycine-000000iu-tab,Rovamycine,000000 IU,Tablets
+jl-rodogyl-750000iu-125mg-tab,Rodogyl,750000 IU / 125 mg,Tablets
+jl-oragin-750000iu-125mg-tab,Oragin,750000 IU / 125 mg,Tablets
+jl-azicure-250mg-cap,Azicure,250 mg,Capsules
+jl-azicure-500mg-tab,Azicure,500 mg,Tablets
+jl-azicure-200mg-5ml-syr,Azicure,200 mg/5 mL,Suspension
+jl-azi-once-250mg-cap,AZI-Once,250 mg,Capsules
+jl-azi-once-200mg-5ml-syr,AZI-Once,200 mg/5 mL,Suspension
+jl-azitam-250mg-cap,Azitam,250 mg,Capsules
+jl-azitam-200mg-5ml-syr,Azitam,200 mg/5 mL,Suspension
+jl-azomycin-250mg-cap,Azomycin,250 mg,Capsules
+jl-azomycin-200mg-5ml-syr,Azomycin,200 mg/5 mL,Suspension
+jl-azomyne-250mg-cap,Azomyne,250 mg,Capsules
+jl-azomyne-200mg-5ml-syr,Azomyne,200 mg/5 mL,Suspension
+jl-azomyne-500mg-inj,Azomyne,500 mg,Injection
+jl-azox-250mg-cap,Azox,250 mg,Capsules
+jl-zerox-250mg-cap,Zerox,250 mg,Capsules
+jl-zimax-250mg-cap,Zimax,250 mg,Capsules
+jl-zimax-500mg-tab,Zimax,500 mg,Tablets
+jl-zimax-200mg-5ml-syr,Zimax,200 mg/5 mL,Suspension
+jl-zocin-250mg-cap,Zocin,250 mg,Capsules
+jl-zocin-200mg-5ml-syr,Zocin,200 mg/5 mL,Suspension
+jl-zomax-250mg-cap,Zomax,250 mg,Capsules
+jl-zomax-500mg-tab,Zomax,500 mg,Tablets
+jl-zomax-200mg-5ml-syr,Zomax,200 mg/5 mL,Suspension
+jl-claridar-125mg-5ml-syr,Claridar,125 mg/5 mL,Suspension
+jl-claridar-250mg-5ml-syr,Claridar,250 mg/5 mL,Suspension
+jl-claridar-250mg-tab,Claridar,250 mg,Tablets
+jl-claridar-500mg-tab,Claridar,500 mg,Tablets
+jl-clartiop-125mg-5ml-syr,Clartiop,125 mg/5 mL,Suspension
+jl-macromax-125mg-5ml-syr,Macromax,125 mg/5 mL,Suspension
+jl-macromax-250mg-tab,Macromax,250 mg,Tablets
+jl-macromax-500mg-tab,Macromax,500 mg,Tablets
+jl-klarimid-125mg-5ml-syr,Klarimid,125 mg/5 mL,Suspension
+jl-klarimid-250mg-5ml-syr,Klarimid,250 mg/5 mL,Suspension
+jl-klarimid-250mg-tab,Klarimid,250 mg,Tablets
+jl-klarimid-500mg-tab,Klarimid,500 mg,Tablets
+jl-clarit-250mg-tab,Clarit,250 mg,Tablets
+jl-claritop-250mg-tab,Claritop,250 mg,Tablets
+jl-claritop-500mg-tab,Claritop,500 mg,Tablets
+jl-clarix-250mg-tab,Clarix,250 mg,Tablets
+jl-clarix-500mg-tab,Clarix,500 mg,Tablets
+jl-clarixin-250mg-tab,Clarixin,250 mg,Tablets
+jl-clarixin-500mg-tab,Clarixin,500 mg,Tablets
+jl-claromac-250mg-tab,Claromac,250 mg,Tablets
+jl-claromac-500mg-tab,Claromac,500 mg,Tablets
+jl-eracid-250mg-tab,Eracid,250 mg,Tablets
+jl-eracid-500mg-tab,Eracid,500 mg,Tablets
+jl-joclar-250mg-tab,Joclar,250 mg,Tablets
+jl-joclar-500mg-tab,Joclar,500 mg,Tablets
+jl-klaribac-250mg-tab,Klaribac,250 mg,Tablets
+jl-klaribac-500mg-tab,Klaribac,500 mg,Tablets
+jl-klaxin-250mg-tab,Klaxin,250 mg,Tablets
+jl-klaxin-500mg-tab,Klaxin,500 mg,Tablets
+jl-zeclar-250mg-tab,Zeclar,250 mg,Tablets
+jl-clari-500mg-tab,Clari,500 mg,Tablets
+jl-claranta-500mg-tab,Claranta,500 mg,Tablets
+jl-klamed-500mg-tab,Klamed,500 mg,Tablets
+jl-erythrodar-125mg-5ml-syr,Erythrodar,125 mg/5 mL,Suspension
+jl-erythrodar-200-250mg-tab,Erythrodar,200-250 mg,Tablets
+jl-erythrodar-400-500mg-tab,Erythrodar,400-500 mg,Tablets
+jl-rythinate-125mg-5ml-syr,Rythinate,125 mg/5 mL,Suspension
+jl-rythinate-200-250mg-5ml-syr,Rythinate,200-250 mg/5 mL,Suspension
+jl-rythinate-200-250mg-tab,Rythinate,200-250 mg,Tablets
+jl-rythinate-400-500mg-tab,Rythinate,400-500 mg,Tablets
+jl-erythromil-200-250mg-5ml-syr,Erythromil,200-250 mg/5 mL,Suspension
+jl-erythromil-200-250mg-tab,Erythromil,200-250 mg,Tablets
+jl-erythromil-400-500mg-tab,Erythromil,400-500 mg,Tablets
+jl-rythromac-200-250mg-5ml-syr,Rythromac,200-250 mg/5 mL,Suspension
+jl-clinaram-150mg-cap,Clinaram,150 mg,Capsules
+jl-clindacin-150mg-cap,Clindacin,150 mg,Capsules
+jl-clindacin-300mg-cap,Clindacin,300 mg,Capsules
+jl-clindamyl-150mg-cap,Clindamyl,150 mg,Capsules
+jl-clinimycin-150mg-cap,Clinimycin,150 mg,Capsules
+jl-clinimycin-1pct-top,Clinimycin,1 %,Solution
+jl-lanacin-150mg-cap,Lanacin,150 mg,Capsules
+jl-targoplanin-200mg-inj,Targoplanin,200 mg,Injection
+jl-tq-vanc-500mg-inj,TQ-Vanc,500 mg,Injection
+jl-tq-vanc-1000mg-inj,TQ-Vanc,1000 mg,Injection
+jl-vanco-500mg-inj,Vanco,500 mg,Injection
+jl-vanco-1000mg-inj,Vanco,1000 mg,Injection
+jl-vancocin-500mg-inj,Vancocin,500 mg,Injection
+jl-vancolon-500mg-inj,Vancolon,500 mg,Injection
+jl-vancolon-1000mg-inj,Vancolon,1000 mg,Injection
+jl-zersa-100mg-5ml-syr,Zersa,100 mg/5 mL,Suspension
+jl-septrin-400mg-inj,Septrin,400 mg,Injection
+jl-septrin-200mg-5ml-syr,Septrin,200 mg/5 mL,Suspension
+jl-septrin-400mg-tab,Septrin,400 mg,Tablets
+jl-septrin-800mg-tab,Septrin,800 mg,Tablets
+jl-balkatrin-200mg-5ml-syr,Balkatrin,200 mg/5 mL,Suspension
+jl-balkatrin-400mg-tab,Balkatrin,400 mg,Tablets
+jl-balkatrin-800mg-tab,Balkatrin,800 mg,Tablets
+jl-nortrime-200mg-5ml-syr,Nortrime,200 mg/5 mL,Suspension
+jl-nortrime-400mg-tab,Nortrime,400 mg,Tablets
+jl-sulprim-200mg-5ml-syr,Sulprim,200 mg/5 mL,Suspension
+jl-sulprim-400mg-tab,Sulprim,400 mg,Tablets
+jl-trimidar-m-200mg-5ml-syr,Trimidar M,200 mg/5 mL,Suspension
+jl-trimidar-m-400mg-tab,Trimidar M,400 mg,Tablets
+jl-trimidar-m-800mg-tab,Trimidar M,800 mg,Tablets
+jl-trimol-200mg-5ml-syr,Trimol,200 mg/5 mL,Suspension
+jl-trimol-400mg-tab,Trimol,400 mg,Tablets
+jl-tiromax-200mg-5ml-syr,Tiromax,200 mg/5 mL,Suspension
+jl-tiromax-400mg-tab,Tiromax,400 mg,Tablets
+jl-lagatrim-400mg-tab,Lagatrim,400 mg,Tablets
+jl-rifaram-150mg-cap,Rifaram,150 mg,Capsules
+jl-rifaram-300mg-cap,Rifaram,300 mg,Capsules
+jl-rifasynt-300mg-cap,Rifasynt,300 mg,Capsules
+jl-rifinah-150mg-tab,Rifinah,150 mg,Tablets
+jl-entogyl-125mg-5ml-syr,Entogyl,125 mg/5 mL,Suspension
+jl-entogyl-250mg-tab,Entogyl,250 mg,Tablets
+jl-metrozole-125mg-5ml-syr,Metrozole,125 mg/5 mL,Suspension
+jl-metrozole-250mg-tab,Metrozole,250 mg,Tablets
+jl-metrozole-500mg-tab,Metrozole,500 mg,Tablets
+jl-metrozole-500mg-top,Metrozole,500 mg,Vaginal preparation
+jl-nidazole-125mg-5ml-syr,Nidazole,125 mg/5 mL,Suspension
+jl-nidazole-250mg-tab,Nidazole,250 mg,Tablets
+jl-nidazole-500mg-tab,Nidazole,500 mg,Tablets
+jl-protozol-125mg-5ml-syr,Protozol,125 mg/5 mL,Suspension
+jl-protozol-250mg-tab,Protozol,250 mg,Tablets
+jl-dumozol-250mg-tab,Dumozol,250 mg,Tablets
+jl-flanizol-250mg-tab,Flanizol,250 mg,Tablets
+jl-flanizol-500mg-tab,Flanizol,500 mg,Tablets
+jl-metrolag-250mg-tab,Metrolag,250 mg,Tablets
+jl-metrolag-500mg-tab,Metrolag,500 mg,Tablets
+jl-ramazol-250mg-tab,Ramazol,250 mg,Tablets
+jl-ramazol-500mg-tab,Ramazol,500 mg,Tablets
+jl-supllin-250mg-tab,Supllin,250 mg,Tablets
+jl-supplin-500mg-tab,Supplin,500 mg,Tablets
+jl-elyzol-500mg-top,Elyzol,500 mg,Vaginal preparation
+jl-metrazin-500mg-top,Metrazin,500 mg,Vaginal preparation
+jl-eflaron-5mg-ml-inj,Eflaron,5 mg/mL,Injection
+jl-fasigyn-500mg-tab,Fasigyn,500 mg,Tablets
+jl-protogyn-500mg-tab,Protogyn,500 mg,Tablets
+jl-bactall-250mg-tab,Bactall,250 mg,Tablets
+jl-bactall-500mg-tab,Bactall,500 mg,Tablets
+jl-bactall-750mg-tab,Bactall,750 mg,Tablets
+jl-ciprodar-250mg-tab,Ciprodar,250 mg,Tablets
+jl-ciprodar-500mg-tab,Ciprodar,500 mg,Tablets
+jl-ciprodar-750mg-tab,Ciprodar,750 mg,Tablets
+jl-ciprodar-2mg-ml-inj,Ciprodar,2 mg/mL,Injection
+jl-ciprodar-0_3pct-eye,Ciprodar,0.3 %,Eye drops
+jl-ciproflacin-250mg-tab,Ciproflacin,250 mg,Tablets
+jl-ciproflacin-500mg-tab,Ciproflacin,500 mg,Tablets
+jl-ciproflacin-750mg-tab,Ciproflacin,750 mg,Tablets
+jl-ciproflox-250mg-tab,Ciproflox,250 mg,Tablets
+jl-ciproflox-500mg-tab,Ciproflox,500 mg,Tablets
+jl-ciproflox-2mg-ml-inj,Ciproflox,2 mg/mL,Injection
+jl-ciprolon-250mg-tab,Ciprolon,250 mg,Tablets
+jl-ciprolon-500mg-tab,Ciprolon,500 mg,Tablets
+jl-ciprolon-750mg-tab,Ciprolon,750 mg,Tablets
+jl-ciprolon-2mg-ml-inj,Ciprolon,2 mg/mL,Injection
+jl-ciprolon-400mg-200ml-inj,Ciprolon,400 mg/200 mL,Injection
+jl-cipromid-250mg-tab,Cipromid,250 mg,Tablets
+jl-cipromid-500mg-tab,Cipromid,500 mg,Tablets
+jl-cipromid-750mg-tab,Cipromid,750 mg,Tablets
+jl-cipropharm-250mg-tab,Cipropharm,250 mg,Tablets
+jl-cipropharm-500mg-tab,Cipropharm,500 mg,Tablets
+jl-ciproquin-250mg-tab,Ciproquin,250 mg,Tablets
+jl-ciproquin-500mg-tab,Ciproquin,500 mg,Tablets
+jl-floroxin-250mg-tab,Floroxin,250 mg,Tablets
+jl-floroxin-500mg-tab,Floroxin,500 mg,Tablets
+jl-floroxin-750mg-tab,Floroxin,750 mg,Tablets
+jl-omacip-250mg-tab,Omacip,250 mg,Tablets
+jl-omacip-500mg-tab,Omacip,500 mg,Tablets
+jl-serviflox-250mg-tab,Serviflox,250 mg,Tablets
+jl-serviflox-500mg-tab,Serviflox,500 mg,Tablets
+jl-bactflox-500mg-tab,Bactflox,500 mg,Tablets
+jl-bactflox-750mg-tab,Bactflox,750 mg,Tablets
+jl-cipro-500mg-tab,Cipro,500 mg,Tablets
+jl-ciprogen-500mg-tab,Ciprogen,500 mg,Tablets
+jl-ciprogen-750mg-tab,Ciprogen,750 mg,Tablets
+jl-ciprover-500mg-tab,Ciprover,500 mg,Tablets
+jl-ciprover-750mg-tab,Ciprover,750 mg,Tablets
+jl-floxacin-500mg-tab,Floxacin,500 mg,Tablets
+jl-quinox-500mg-tab,Quinox,500 mg,Tablets
+jl-siprosan-500mg-tab,Siprosan,500 mg,Tablets
+jl-floxar-1000mg-tab,Floxar,1000 mg,Tablets
+jl-cipro-sol-2mg-ml-inj,Cipro-SOL,2 mg/mL,Injection
+jl-ufexil-2mg-ml-inj,Ufexil,2 mg/mL,Injection
+jl-avoxin-250mg-tab,Avoxin,250 mg,Tablets
+jl-avoxin-500mg-tab,Avoxin,500 mg,Tablets
+jl-levonic-250mg-tab,Levonic,250 mg,Tablets
+jl-levonic-500mg-tab,Levonic,500 mg,Tablets
+jl-levonic-5mg-ml-inj,Levonic,5 mg/mL,Injection
+jl-metador-250mg-tab,Metador,250 mg,Tablets
+jl-metador-500mg-tab,Metador,500 mg,Tablets
+jl-uniflox-250mg-tab,Uniflox,250 mg,Tablets
+jl-uniflox-500mg-tab,Uniflox,500 mg,Tablets
+jl-levox-500mg-tab,Levox,500 mg,Tablets
+jl-nevotic-500mg-tab,Nevotic,500 mg,Tablets
+jl-ravivo-500mg-tab,Ravivo,500 mg,Tablets
+jl-tavaquin-500mg-tab,Tavaquin,500 mg,Tablets
+jl-zanaquin-500mg-tab,Zanaquin,500 mg,Tablets
+jl-matador-5mg-ml-inj,Matador,5 mg/mL,Injection
+jl-tq-flox-5mg-ml-inj,TQ-Flox,5 mg/mL,Injection
+jl-factive-320mg-tab,Factive,320 mg,Tablets
+jl-nalidix-500mg-tab,Nalidix,500 mg,Tablets
+jl-avalox-400mg-tab,Avalox,400 mg,Tablets
+jl-avalox-1_6mg-ml-inj,Avalox,1.6 mg/mL,Injection
+jl-moxiflox-400mg-tab,Moxiflox,400 mg,Tablets
+jl-elevemox-400mg-tab,Elevemox,400 mg,Tablets
+jl-muxava-400mg-tab,Muxava,400 mg,Tablets
+jl-avores-400mg-tab,Avores,400 mg,Tablets
+jl-avaquin-400mg-tab,Avaquin,400 mg,Tablets
+jl-moxiquin-400mg-tab,Moxiquin,400 mg,Tablets
+jl-mofloxine-1_6mg-ml-inj,Mofloxine,1.6 mg/mL,Injection
+jl-lomax-400mg-tab,Lomax,400 mg,Tablets
+jl-baxdela-450mg-tab,Baxdela,450 mg,Tablets
+jl-baxdela-300mg-inj,Baxdela,300 mg,Injection
+jl-coli-urinal-std-sach,Coli-Urinal,,Granules
+jl-fungizone-50mg-inj,Fungizone,50 mg,Injection
+jl-candivast-50mg-cap,Candivast,50 mg,Capsules
+jl-candivast-150mg-cap,Candivast,150 mg,Capsules/tablets
+jl-diflazol-50mg-cap,Diflazol,50 mg,Capsules
+jl-diflazol-150mg-cap,Diflazol,150 mg,Capsules/tablets
+jl-flucand-50mg-cap,Flucand,50 mg,Capsules
+jl-flucand-150mg-cap,Flucand,150 mg,Capsules/tablets
+jl-flucand-2mg-ml-inj,Flucand,2 mg/mL,Injection
+jl-flucoheal-50mg-cap,Flucoheal,50 mg,Capsules
+jl-flucoheal-150mg-cap,Flucoheal,150 mg,Capsules/tablets
+jl-fungimid-50mg-cap,Fungimid,50 mg,Capsules
+jl-fungimid-150mg-cap,Fungimid,150 mg,Capsules/tablets
+jl-funzol-50mg-cap,Funzol,50 mg,Capsules
+jl-funzol-150mg-cap,Funzol,150 mg,Capsules/tablets
+jl-duracan-150mg-cap,Duracan,150 mg,Capsules/tablets
+jl-flucover-flucozal-150mg-cap,Flucover Flucozal,150 mg,Capsules/tablets
+jl-unizole-150mg-cap,Unizole,150 mg,Capsules/tablets
+jl-flukas-2mg-ml-inj,Flukas,2 mg/mL,Injection
+jl-exomax-2mg-ml-inj,Exomax,2 mg/mL,Injection
+jl-grisovin-500mg-tab,Grisovin,500 mg,Tablets
+jl-conazole-100mg-cap,Conazole,100 mg,Capsules
+jl-sporal-100mg-cap,Sporal,100 mg,Capsules
+jl-itrazol-100mg-cap,Itrazol,100 mg,Capsules
+jl-sporavast-100mg-cap,Sporavast,100 mg,Capsules
+jl-terfinil-125mg-tab,Terfinil,125 mg,Tablets
+jl-terfinil-250mg-tab,Terfinil,250 mg,Tablets
+jl-terfinil-1pct-top,Terfinil,1 %,Cream
+jl-lamifen-250mg-tab,Lamifen,250 mg,Tablets
+jl-lamifen-1pct-top,Lamifen,1 %,Cream
+jl-tinasil-250mg-tab,Tinasil,250 mg,Tablets
+jl-tinasil-1pct-top,Tinasil,1 %,Cream
+jl-veron-200mg-tab,Veron,200 mg,Tablets
+jl-kaletra-200mg-50mg-tab,Kaletra,200 mg / 50 mg,Tablets
+jl-combivir-300mg-150mg-tab,Combivir,300 mg / 150 mg,Tablets
+jl-lamzidine-300mg-150mg-tab,Lamzidine,300 mg / 150 mg,Tablets
+jl-noviral-800mg-tab,Noviral,800 mg,Tablets
+jl-noviral-400mg-tab,Noviral,400 mg,Tablets
+jl-virpes-800mg-tab,Virpes,800 mg,Tablets
+jl-virpes-400mg-tab,Virpes,400 mg,Tablets
+jl-virpes-200mg-tab,Virpes,200 mg,Tablets
+jl-cycloherp-400mg-tab,Cycloherp,400 mg,Tablets
+jl-cycloherp-200mg-tab,Cycloherp,200 mg,Tablets
+jl-cycloherp-5pct-2g-top,Cycloherp,5 % / 2 g,Cream
+jl-cycloherp-5pct-5-15g-top,Cycloherp,5 % / 5-15 g,Cream
+jl-virustat-400mg-tab,Virustat,400 mg,Tablets
+jl-virustat-200mg-tab,Virustat,200 mg,Tablets
+jl-herpavir-200mg-tab,Herpavir,200 mg,Tablets
+jl-herpavir-5pct-2g-top,Herpavir,5 % / 2 g,Cream
+jl-herpavir-5pct-5-15g-top,Herpavir,5 % / 5-15 g,Cream
+jl-supraviran-200mg-tab,Supraviran,200 mg,Tablets
+jl-supraviran-250mg-inj,Supraviran,250 mg,Injection
+jl-supraviran-5pct-2g-top,Supraviran,5 % / 2 g,Cream
+jl-supraviran-5pct-5-15g-top,Supraviran,5 % / 5-15 g,Cream
+jl-cycloherb-200mg-5ml-syr,Cycloherb,200 mg/5 mL,Suspension
+jl-hikma-acyclovir-250mg-inj,Hikma Acyclovir,250 mg,Injection
+jl-medovir-250mg-inj,Medovir,250 mg,Injection
+jl-valtrex-500mg-tab,Valtrex,500 mg,Tablets
+jl-cymevene-500mg-inj,Cymevene,500 mg,Injection
+jl-hepsera-10mg-tab,Hepsera,10 mg,Tablets
+jl-pegasys-135mcg-inj,Pegasys,135 mcg,Injection
+jl-pegasys-180mcg-inj,Pegasys,180 mcg,Injection
+jl-peg-intron-50mcg-inj,PEG-Intron,50 mcg,Injection
+jl-peg-intron-80mcg-inj,PEG-Intron,80 mcg,Injection
+jl-peg-intron-100mcg-inj,PEG-Intron,100 mcg,Injection
+jl-peg-intron-120mcg-inj,PEG-Intron,120 mcg,Injection
+jl-peg-intron-150mcg-inj,PEG-Intron,150 mcg,Injection
+jl-sebivo-600mg-tab,Sebivo,600 mg,Tablets
+jl-viekieax-75mg-12_5mg-50mg-tab,Viekieax,75 mg / 12.5 mg / 50 mg,Tablets
+jl-harvoni-90mg-400mg-tab,Harvoni,90 mg / 400 mg,Tablets
+jl-exviera-250mg-tab,Exviera,250 mg,Tablets
+jl-copegus-200mg-cap,Copegus,200 mg,Capsules
+jl-rebetol-200mg-cap,Rebetol,200 mg,Capsules
+jl-ribavin-200mg-cap,Ribavin,200 mg,Capsules
+jl-mephaquin-250mg-tab,Mephaquin,250 mg,Tablets
+jl-daraprim-25mg-tab,Daraprim,25 mg,Tablets
+jl-cystazole-200mg-tab,Cystazole,200 mg,Tablets
+jl-bendazole-100mg-5ml-syr,Bendazole,100 mg/5 mL,Suspension
+jl-bendazole-100mg-tab,Bendazole,100 mg,Tablets
+jl-bendazole-500mg-tab,Bendazole,500 mg,Tablets
+jl-elmetin-100mg-tab,Elmetin,100 mg,Tablets
+jl-thelmox-100mg-tab,Thelmox,100 mg,Tablets
+jl-vermazol-100mg-tab,Vermazol,100 mg,Tablets
+jl-yomesan-500mg-tab,Yomesan,500 mg,Tablets
+jl-distocide-600mg-tab,Distocide,600 mg,Tablets
+jl-synagis-50mg-inj,Synagis,50 mg,Injection
+jl-synagis-100mg-inj,Synagis,100 mg,Injection
+jl-humulin-r-100iu-ml-inj,Humulin R,100 IU/mL,Injection
+jl-gensulin-r-100iu-ml-inj,Gensulin R,100 IU/mL,Injection
+jl-humalog-100iu-ml-inj,Humalog,100 IU/mL,Injection
+jl-apidra-100iu-ml-inj,Apidra,100 IU/mL,Injection
+jl-humalog-mix-50-50pct-100iu-ml-inj,Humalog Mix 50,50 % / 100 IU/mL,Injection
+jl-humalog-mix-25-75pct-25pct-100iu-ml-inj,Humalog Mix 25,75 % / 25 % / 100 IU/mL,Injection
+jl-novomix-100iu-ml-30pct-70pct-inj,Novomix,100 IU/mL / 30 % / 70 %,Injection
+jl-novomix-100iu-ml-50pct-inj,Novomix,100 IU/mL / 50 %,Injection
+jl-gensulin-m-30-100iu-ml-inj,Gensulin M 30,100 IU/mL,Injection
+jl-humilin-70-30-100iu-ml-inj,Humilin 70/30,100 IU/mL,Injection
+jl-humulin-nph-100iu-ml-inj,Humulin NPH,100 IU/mL,Injection
+jl-gensulin-n-100iu-ml-inj,Gensulin N,100 IU/mL,Injection
+jl-insulatard-100iu-ml-inj,Insulatard,100 IU/mL,Injection
+jl-levemir-100iu-ml-inj,Levemir,100 IU/mL,Injection
+jl-glibemide-5mg-tab,Glibemide,5 mg,Tablets
+jl-glibesyn-5mg-tab,Glibesyn,5 mg,Tablets
+jl-glibil-5mg-tab,Glibil,5 mg,Tablets
+jl-glucana-5mg-tab,Glucana,5 mg,Tablets
+jl-glunil-5mg-tab,Glunil,5 mg,Tablets
+jl-melix-5mg-tab,Melix,5 mg,Tablets
+jl-riveclamide-5mg-tab,Riveclamide,5 mg,Tablets
+jl-debaday-mr-30mg-tab,Debaday MR,30 mg,Tablets
+jl-debaday-80mg-tab,Debaday,80 mg,Tablets
+jl-diamid-80mg-tab,Diamid,80 mg,Tablets
+jl-microzide-80mg-tab,Microzide,80 mg,Tablets
+jl-diapride-1mg-tab,Diapride,1 mg,Tablets
+jl-diapride-2mg-tab,Diapride,2 mg,Tablets
+jl-diapride-3mg-tab,Diapride,3 mg,Tablets
+jl-diapride-4mg-tab,Diapride,4 mg,Tablets
+jl-glimeryl-1mg-tab,Glimeryl,1 mg,Tablets
+jl-glimeryl-2mg-tab,Glimeryl,2 mg,Tablets
+jl-glimeryl-3mg-tab,Glimeryl,3 mg,Tablets
+jl-glimeryl-4mg-tab,Glimeryl,4 mg,Tablets
+jl-glitra-1mg-tab,Glitra,1 mg,Tablets
+jl-glitra-2mg-tab,Glitra,2 mg,Tablets
+jl-glitra-3mg-tab,Glitra,3 mg,Tablets
+jl-glitra-4mg-tab,Glitra,4 mg,Tablets
+jl-glorion-1mg-tab,Glorion,1 mg,Tablets
+jl-glorion-2mg-tab,Glorion,2 mg,Tablets
+jl-glorion-3mg-tab,Glorion,3 mg,Tablets
+jl-glorion-4mg-tab,Glorion,4 mg,Tablets
+jl-glorion-6mg-tab,Glorion,6 mg,Tablets
+jl-glorion-8mg-tab,Glorion,8 mg,Tablets
+jl-glemax-2mg-tab,Glemax,2 mg,Tablets
+jl-glemax-3mg-tab,Glemax,3 mg,Tablets
+jl-glemax-4mg-tab,Glemax,4 mg,Tablets
+jl-glemax-6mg-tab,Glemax,6 mg,Tablets
+jl-diabryl-4mg-tab,Diabryl,4 mg,Tablets
+jl-sucryl-4mg-tab,Sucryl,4 mg,Tablets
+jl-diamet-500mg-tab,Diamet,500 mg,Tablets
+jl-diamet-850mg-tab,Diamet,850 mg,Tablets
+jl-diphage-500mg-tab,Diphage,500 mg,Tablets
+jl-diphage-850mg-tab,Diphage,850 mg,Tablets
+jl-formet-500mg-tab,Formet,500 mg,Tablets
+jl-formet-1000mg-tab,Formet,1000 mg,Tablets
+jl-glyformin-500mg-tab,Glyformin,500 mg,Tablets
+jl-glymet-500mg-tab,Glymet,500 mg,Tablets
+jl-glymet-850mg-tab,Glymet,850 mg,Tablets
+jl-joswe-metformin-500mg-tab,Joswe-Metformin,500 mg,Tablets
+jl-meforin-500mg-tab,Meforin,500 mg,Tablets
+jl-metforal-500mg-tab,Metforal,500 mg,Tablets
+jl-metforal-850mg-tab,Metforal,850 mg,Tablets
+jl-rivomet-500mg-tab,Rivomet,500 mg,Tablets
+jl-brot-850mg-tab,Brot,850 mg,Tablets
+jl-formit-850mg-tab,Formit,850 mg,Tablets
+jl-diaphage-1000mg-tab,Diaphage,1000 mg,Tablets
+jl-joswee-metformin-1000mg-tab,Joswee-Metformin,1000 mg,Tablets
+jl-mystro-1000mg-tab,Mystro,1000 mg,Tablets
+jl-onglyza-2_5mg-tab,Onglyza,2.5 mg,Tablets
+jl-onglyza-5mg-tab,Onglyza,5 mg,Tablets
+jl-novonorm-0_5mg-tab,Novonorm,0.5 mg,Tablets
+jl-novonorm-1mg-tab,Novonorm,1 mg,Tablets
+jl-novonorm-2mg-tab,Novonorm,2 mg,Tablets
+jl-kombiglyze-xr-2_5mg-1000mg-tab,Kombiglyze XR,2.5 mg / 1000 mg,Tablets
+jl-kombiglyze-5mg-1000mg-tab,Kombiglyze,5 mg / 1000 mg,Tablets
+jl-jentadueto-2_5mg-1000mg-tab,Jentadueto,2.5 mg / 1000 mg,Tablets
+jl-jentadueto-2_5mg-850mg-tab,Jentadueto,2.5 mg / 850 mg,Tablets
+jl-iylumet-50mg-500mg-tab,Iylumet,50 mg / 500 mg,Tablets
+jl-galvus-met-50mg-850mg-tab,Galvus MET,50 mg / 850 mg,Tablets
+jl-galvus-met-50mg-1000mg-tab,Galvus MET,50 mg / 1000 mg,Tablets
+jl-janumet-50mg-500mg-tab,Janumet,50 mg / 500 mg,Tablets
+jl-janumet-50mg-1000mg-tab,Janumet,50 mg / 1000 mg,Tablets
+jl-jardiance-10mg-tab,Jardiance,10 mg,Tablets
+jl-jardiance-25mg-tab,Jardiance,25 mg,Tablets
+jl-xigduo-xr-5mg-1000mg-tab,Xigduo XR,5 mg / 1000 mg,Tablets
+jl-xigduo-xr-10mg-1000mg-tab,Xigduo XR,10 mg / 1000 mg,Tablets
+jl-xigduo-xr-5mg-850mg-tab,Xigduo XR,5 mg / 850 mg,Tablets
+jl-xigduo-xr-10mg-850mg-tab,Xigduo XR,10 mg / 850 mg,Tablets
+jl-synjardy-5mg-850mg-tab,Synjardy,5 mg / 850 mg,Tablets
+jl-synjardy-5mg-1000mg-tab,Synjardy,5 mg / 1000 mg,Tablets
+jl-synjardy-12_5mg-850mg-tab,Synjardy,12.5 mg / 850 mg,Tablets
+jl-synjardy-12_5mg-1000mg-tab,Synjardy,12.5 mg / 1000 mg,Tablets
+jl-bi-act-1_25mg-250mg-tab,Bi-ACT,1.25 mg / 250 mg,Tablets
+jl-glibomet-f-c-tab-2_5mg-400mg-tab,Glibomet F.C Tab,2.5 mg / 400 mg,Tablets
+jl-glucovance-2_5mg-500mg-tab,Glucovance,2.5 mg / 500 mg,Tablets
+jl-glucovance-5mg-500mg-tab,Glucovance,5 mg / 500 mg,Tablets
+jl-glucovance-5mg-1000mg-tab,Glucovance,5 mg / 1000 mg,Tablets
+jl-amaryl-m-1mg-500mg-tab,Amaryl M,1 mg / 500 mg,Tablets
+jl-amaryl-m-2mg-500mg-tab,Amaryl M,2 mg / 500 mg,Tablets
+jl-glorion-m-1mg-500mg-tab,Glorion M,1 mg / 500 mg,Tablets
+jl-glorion-m-2mg-500mg-tab,Glorion M,2 mg / 500 mg,Tablets
+jl-glimeryl-m-2mg-500mg-tab,Glimeryl M,2 mg / 500 mg,Tablets
+jl-amaryl-m-sr-2mg-500mg-tab,Amaryl M SR,2 mg / 500 mg,Tablets
+jl-glucagen-1mg-inj,Glucagen,1 mg,Injection
+jl-victoza-6mg-ml-inj,Victoza,6 mg/mL,Injection
+jl-eltroxin-50mcg-tab,Eltroxin,50 mcg,Tablets
+jl-eltroxin-100mcg-tab,Eltroxin,100 mcg,Tablets
+jl-tirosint-25mcg-cap,Tirosint,25 mcg,Capsules
+jl-tirosint-50mcg-cap,Tirosint,50 mcg,Capsules
+jl-tirosint-100mcg-cap,Tirosint,100 mcg,Capsules
+jl-tirosint-150mcg-cap,Tirosint,150 mcg,Capsules
+jl-neomercazol-5mg-tab,Neomercazol,5 mg,Tablets
+jl-calidron-5mg-tab,Calidron,5 mg,Tablets
+jl-calidron-10mg-tab,Calidron,10 mg,Tablets
+jl-drolate-5mg-tab,Drolate,5 mg,Tablets
+jl-drolate-10mg-tab,Drolate,10 mg,Tablets
+jl-drolate-70mg-tab,Drolate,70 mg,Tablets
+jl-alendomax-10mg-tab,Alendomax,10 mg,Tablets
+jl-bonmax-10mg-tab,Bonmax,10 mg,Tablets
+jl-fosamax-10mg-tab,Fosamax,10 mg,Tablets
+jl-fosamax-70mg-tab,Fosamax,70 mg,Tablets
+jl-alfra-prosis-70mg-tab,Alfra-Prosis,70 mg,Tablets
+jl-osteo-mepha-70mg-tab,Osteo-Mepha,70 mg,Tablets
+jl-osteo-grow-70mg-tab,Osteo-Grow,70 mg,Tablets
+jl-aredia-30mg-inj,Aredia,30 mg,Injection
+jl-pamidron-30mg-inj,Pamidron,30 mg,Injection
+jl-pamidron-90mg-inj,Pamidron,90 mg,Injection
+jl-actonel-5mg-tab,Actonel,5 mg,Tablets
+jl-actonel-30mg-tab,Actonel,30 mg,Tablets
+jl-actonel-35mg-tab,Actonel,35 mg,Tablets
+jl-zometa-4mg-inj,Zometa,4 mg,Injection
+jl-calco-50iu-inj,Calco,50 IU,Injection
+jl-calco-100iu-inj,Calco,100 IU,Injection
+jl-calco-200iu-nas,Calco,200 IU,Nasal spray
+jl-miacalcic-100iu-inj,Miacalcic,100 IU,Injection
+jl-miacalcic-200iu-nas,Miacalcic,200 IU,Nasal spray
+jl-rafacalcin-200iu-nas,Rafacalcin,200 IU,Nasal spray
+jl-protelos-2g-sach,Protelos,2 g,Granules
+jl-prolia-60mg-ml-inj,Prolia,60 mg/mL,Injection
+jl-apidexol-0_5mg-5ml-syr,Apidexol,0.5 mg/5 mL,Syrup
+jl-decadron-0_5mg-5ml-syr,Decadron,0.5 mg/5 mL,Syrup
+jl-decadron-0_5mg-tab,Decadron,0.5 mg,Tablets
+jl-dexonium-4mg-ml-inj,Dexonium,4 mg/mL,Injection
+jl-dexason-4mg-ml-inj,Dexason,4 mg/mL,Injection
+jl-f-corten-4mg-ml-inj,F-Corten,4 mg/mL,Injection
+jl-fortecortine-4mg-ml-inj,Fortecortine,4 mg/mL,Injection
+jl-zenos-4mg-ml-inj,Zenos,4 mg/mL,Injection
+jl-hydrosone-20mg-tab,Hydrosone,20 mg,Tablets
+jl-hydrosone-100mg-inj,Hydrosone,100 mg,Injection
+jl-hydrocortisone-medo-100mg-inj,Hydrocortisone Medo,100 mg,Injection
+jl-hydrocortisone-sod-succ-100mg-inj,Hydrocortisone SOD Succ,100 mg,Injection
+jl-depomedrol-40mg-inj,Depomedrol,40 mg,Injection
+jl-epizolone-40mg-inj,Epizolone,40 mg,Injection
+jl-medrolon-40mg-inj,Medrolon,40 mg,Injection
+jl-medrolon-500mg-inj,Medrolon,500 mg,Injection
+jl-cortope-5-5mg-tab,Cortope 5,5 mg,Tablets
+jl-pregnyl-1500iu-inj,Pregnyl,1500 IU,Injection
+jl-pregnyl-5000iu-inj,Pregnyl,5000 IU,Injection
+jl-choriomon-5000iu-inj,Choriomon,5000 IU,Injection
+jl-choragon-5000iu-inj,Choragon,5000 IU,Injection
+jl-gonacor-5000iu-inj,Gonacor,5000 IU,Injection
+jl-menogon-75iu-inj,Menogon,75 IU,Injection
+jl-menopur-75iu-inj,Menopur,75 IU,Injection
+jl-zoladex-3_6mg-inj,Zoladex,3.6 mg,Injection
+jl-zoladex-10_8mg-inj,Zoladex,10.8 mg,Injection
+jl-lupron-3_5-3_75mg-inj,Lupron,3.5-3.75 mg,Injection
+jl-lupron-5-7_5mg-inj,Lupron,5-7.5 mg,Injection
+jl-lupron-22_5mg-inj,Lupron,22.5 mg,Injection
+jl-leupro-sandoz-3_5-3_75mg-inj,Leupro-Sandoz,3.5-3.75 mg,Injection
+jl-leupro-sandoz-5-7_5mg-inj,Leupro-Sandoz,5-7.5 mg,Injection
+jl-eligard-45mg-inj,Eligard,45 mg,Injection
+jl-decapeptyl-3_75mg-inj,Decapeptyl,3.75 mg,Injection
+jl-decapeptyl-22_5mg-inj,Decapeptyl,22.5 mg,Injection
+jl-decapeptyl-11_25mg-inj,Decapeptyl,11.25 mg,Injection
+jl-gonapeptyl-3_75mg-inj,Gonapeptyl,3.75 mg,Injection
+jl-clomid-50mg-tab,Clomid,50 mg,Tablets
+jl-duinum-50mg-tab,Duinum,50 mg,Tablets
+jl-fertiline-50mg-tab,Fertiline,50 mg,Tablets
+jl-infantril-50mg-tab,Infantril,50 mg,Tablets
+jl-ovamit-50mg-tab,Ovamit,50 mg,Tablets
+jl-genotropin-std-inj,Genotropin,,Injection
+jl-growtropin-std-inj,Growtropin,,Injection
+jl-humatrope-std-inj,Humatrope,,Injection
+jl-saizen-std-inj,Saizen,,Injection
+jl-somatuline-30mg-inj,Somatuline,30 mg,Injection
+jl-somatuline-60mg-inj,Somatuline,60 mg,Injection
+jl-somatuline-120mg-inj,Somatuline,120 mg,Injection
+jl-minirin-4mcg-inj,Minirin,4 mcg,Injection
+jl-minirin-0_1mg-nas,Minirin,0.1 mg,Nasal spray
+jl-minirin-60mcg-tab,Minirin,60 mcg,Tablets
+jl-minirin-120mcg-tab,Minirin,120 mcg,Tablets
+jl-noctissin-0_1mg-nas,Noctissin,0.1 mg,Nasal spray
+jl-parlodel-2_5mg-tab,Parlodel,2.5 mg,Tablets
+jl-ronalin-2_5mg-tab,Ronalin,2.5 mg,Tablets
+jl-dostinex-0_5mg-tab,Dostinex,0.5 mg,Tablets
+jl-proviron-25mg-tab,Proviron,25 mg,Tablets
+jl-sustanon-250mg-inj,Sustanon,250 mg,Injection
+jl-testoviron-250mg-inj,Testoviron,250 mg,Injection
+jl-androcur-10mg-tab,Androcur,10 mg,Tablets
+jl-finascar-5mg-tab,Finascar,5 mg,Tablets
+jl-proscar-5mg-tab,Proscar,5 mg,Tablets
+jl-prostacare-5mg-tab,Prostacare,5 mg,Tablets
+jl-proteside-5mg-tab,Proteside,5 mg,Tablets
+jl-premarin-0_625mcg-tab,Premarin,0.625 mcg,Tablets
+jl-zemplar-5mcg-ml-inj,Zemplar,5 mcg/mL,Injection
+jl-zemplar-2mcg-cap,Zemplar,2 mcg,Capsules
+jl-cilest-std-tab,Cilest,,Tablets
+jl-gracial-std-tab,Gracial,,Tablets
+jl-marvelon-std-tab,Marvelon,,Tablets
+jl-microgynon-std-tab,Microgynon,,Tablets
+jl-nordette-std-tab,Nordette,,Tablets
+jl-nordiol-std-tab,Nordiol,,Tablets
+jl-ovral-std-tab,Ovral,,Tablets
+jl-yasmine-diva-std-tab,Yasmine Diva,,Tablets
+jl-yaz-std-tab,YAZ,,Tablets
+jl-drospera-std-tab,Drospera,,Tablets
+jl-diane-35-2mg-0_035mg-tab,Diane 35,2 mg / 0.035 mg,Tablets
+jl-implanon-implanon-nxt-68mg-inj,Implanon Implanon NXT,68 mg,Implant
+jl-primolut-depot-250mg-inj,Primolut Depot,250 mg,Injection
+jl-mirena-std-other,Mirena,,Each
+jl-provera-5mg-tab,Provera,5 mg,Tablets
+jl-depo-provera-150mg-inj,Depo-Provera,150 mg,Injection
+jl-megestron-150mg-inj,Megestron,150 mg,Injection
+jl-aminor-5mg-tab,Aminor,5 mg,Tablets
+jl-primolut-nor-5mg-tab,Primolut NOR,5 mg,Tablets
+jl-utrogestan-endometrin-100mg-top,Utrogestan Endometrin,100 mg,Vaginal capsules
+jl-utrogestan-200mg-top,Utrogestan,200 mg,Vaginal capsules
+jl-progesta-400mg-top,Progesta,400 mg,Vaginal pessaries
+jl-cyclogest-400mg-top,Cyclogest,400 mg,Pessaries
+jl-cerazette-std-tab,Cerazette,,Tablets
+jl-estrin-0_625mg-g-42_5g-top,Estrin,0.625 mg/g / 42.5 g,Vaginal preparation
+jl-duphaston-10mg-tab,Duphaston,10 mg,Tablets
+jl-femoston-conti-1mg-5mg-tab,Femoston Conti,1 mg / 5 mg,Tablets
+jl-femoston-2mg-10mg-tab,Femoston,2 mg / 10 mg,Tablets
+jl-kliogest-2mg-1mg-tab,Kliogest,2 mg / 1 mg,Tablets
+jl-livial-2_5mg-tab,Livial,2.5 mg,Tablets
+jl-danol-200mg-cap,Danol,200 mg,Capsules
+jl-visanne-2mg-tab,Visanne,2 mg,Tablets
+jl-tractocile-6_75mg-0_9ml-inj,Tractocile,6.75 mg/0.9 mL,Injection
+jl-tractocile-7_5mg-ml-inj,Tractocile,7.5 mg/mL,Injection
+jl-yutopar-10mg-tab,Yutopar,10 mg,Tablets
+jl-magnesium-sulphate-std-inj,Magnesium Sulphate,,Injection
+jl-magnesium-sulph-std-inj,Magnesium Sulph,,Injection
+jl-pabal-100mcg-inj,Pabal,100 mcg,Injection
+jl-prostin-e2-3mg-top,Prostin E2,3 mg,Vaginal preparation
+jl-propess-10mg-top,Propess,10 mg,Vaginal ring
+jl-syntocinon-5iu-inj,Syntocinon,5 IU,Injection
+jl-demergin-200mcg-inj,Demergin,200 mcg,Injection
+jl-methergin-200mcg-inj,Methergin,200 mcg,Injection
+jl-methergin-125mcg-tab,Methergin,125 mcg,Tablets
+jl-methylergometrine-maleate-200mcg-inj,Methylergometrine Maleate,200 mcg,Injection
+jl-azonit-0_01pct-top,Azonit,0.01 %,Vaginal preparation
+jl-azonit-1pct-top,Azonit,1 %,Cream
+jl-travogen-0_01pct-top,Travogen,0.01 %,Vaginal preparation
+jl-travogen-1pct-top,Travogen,1 %,Cream
+jl-travozole-0_01pct-top,Travozole,0.01 %,Vaginal preparation
+jl-travozole-1pct-top,Travozole,1 %,Cream
+jl-vocozole-0_01pct-top,Vocozole,0.01 %,Vaginal preparation
+jl-vocozole-1pct-top,Vocozole,1 %,Cream
+jl-gyno-daktarin-2pct-top,Gyno-Daktarin,2 %,Vaginal preparation
+jl-gyno-daktarin-200mg-top,Gyno-Daktarin,200 mg,Vaginal preparation
+jl-gyno-meconazol-2pct-top,Gyno-Meconazol,2 %,Vaginal preparation
+jl-gyno-meconazol-200mg-top,Gyno-Meconazol,200 mg,Vaginal preparation
+jl-gyno-meconazol-400mg-top,Gyno-Meconazol,400 mg,Vaginal preparation
+jl-gyno-candizol-200mg-top,Gyno-Candizol,200 mg,Vaginal preparation
+jl-gyno-candizol-400mg-top,Gyno-Candizol,400 mg,Vaginal preparation
+jl-micover-200mg-top,Micover,200 mg,Vaginal preparation
+jl-micover-400mg-top,Micover,400 mg,Vaginal preparation
+jl-micover-2pct-40g-top,Micover,2 % / 40 g,Oral gel
+jl-micover-2pct-top,Micover,2 %,Cream
+jl-polygynax-100000iu-35000iu-top,Polygynax,100000 IU / 35000 IU,Vaginal preparation
+jl-dicynon-250mg-tab,Dicynon,250 mg,Tablets
+jl-lignocaine-2pct-top,Lignocaine,2 %,Ointment/gel
+jl-lignocaine-1pct-inj,Lignocaine,1 %,Injection
+jl-lignocaine-2pct-inj,Lignocaine,2 %,Injection
+jl-liocaine-2pct-top,Liocaine,2 %,Ointment/gel
+jl-xylocaine-2pct-top,Xylocaine,2 %,Ointment/gel
+jl-xylocaine-1pct-inj,Xylocaine,1 %,Injection
+jl-xylocaine-2pct-inj,Xylocaine,2 %,Injection
+jl-xylophil-2pct-top,Xylophil,2 %,Ointment/gel
+jl-navidoxine-25mg-50mg-tab,Navidoxine,25 mg / 50 mg,Tablets
+jl-vominore-25mg-50mg-tab,Vominore,25 mg / 50 mg,Tablets
+jl-xatral-xl-10mg-tab,Xatral XL,10 mg,Tablets
+jl-cardura-xl-4mg-tab,Cardura XL,4 mg,Tablets
+jl-cardura-xl-8mg-tab,Cardura XL,8 mg,Tablets
+jl-alphapress-1mg-tab,Alphapress,1 mg,Tablets
+jl-alphapress-2mg-tab,Alphapress,2 mg,Tablets
+jl-alphapress-4mg-tab,Alphapress,4 mg,Tablets
+jl-alphapress-8mg-tab,Alphapress,8 mg,Tablets
+jl-cardox-1mg-tab,Cardox,1 mg,Tablets
+jl-cardox-4mg-tab,Cardox,4 mg,Tablets
+jl-curacard-1mg-tab,Curacard,1 mg,Tablets
+jl-curacard-4mg-tab,Curacard,4 mg,Tablets
+jl-prosta-1mg-tab,Prosta,1 mg,Tablets
+jl-prosta-2mg-tab,Prosta,2 mg,Tablets
+jl-prosta-4mg-tab,Prosta,4 mg,Tablets
+jl-omnic-ocas-0_4mg-tab,Omnic Ocas,0.4 mg,Tablets
+jl-tamsin-0_4mg-tab,Tamsin,0.4 mg,Tablets
+jl-tamprost-0_4mg-tab,Tamprost,0.4 mg,Tablets
+jl-ditropan-5mg-tab,Ditropan,5 mg,Tablets
+jl-dreptageed-5mg-5ml-syr,Dreptageed,5 mg/5 mL,Solution
+jl-vesicare-5mg-tab,Vesicare,5 mg,Tablets
+jl-vesicare-10mg-tab,Vesicare,10 mg,Tablets
+jl-detrusitol-2mg-tab,Detrusitol,2 mg,Tablets
+jl-spasmex-30mg-tab,Spasmex,30 mg,Tablets
+jl-betmiga-50mg-tab,Betmiga,50 mg,Tablets
+jl-betmiga-25mg-tab,Betmiga,25 mg,Tablets
+jl-caverject-20mcg-inj,Caverject,20 mcg,Injection
+jl-sandimmun-con-50mg-ml-inj,Sandimmun CON,50 mg/mL,Injection
+jl-cyclomune-100mg-ml-syr,Cyclomune,100 mg/mL,Solution
+jl-pangraf-1mg-cap,Pangraf,1 mg,Capsules
+jl-pangraf-5mg-cap,Pangraf,5 mg,Capsules
+jl-advagraf-prolonged-release-0_5mg-cap,Advagraf Prolonged Release,0.5 mg,Capsules
+jl-advagraf-prolonged-release-1mg-cap,Advagraf Prolonged Release,1 mg,Capsules
+jl-advagraf-prolonged-release-5mg-cap,Advagraf Prolonged Release,5 mg,Capsules
+jl-advagraf-prolonged-release-3mg-cap,Advagraf Prolonged Release,3 mg,Capsules
+jl-imuprin-50mg-tab,Imuprin,50 mg,Tablets
+jl-grafalon-20mg-ml-inj,Grafalon,20 mg/mL,Injection
+jl-certican-0_1mg-tab,Certican,0.1 mg,Tablets
+jl-certican-0_25mg-tab,Certican,0.25 mg,Tablets
+jl-certican-0_5mg-tab,Certican,0.5 mg,Tablets
+jl-certican-0_75mg-tab,Certican,0.75 mg,Tablets
+jl-certican-1mg-tab,Certican,1 mg,Tablets
+jl-afinitor-5mg-tab,Afinitor,5 mg,Tablets
+jl-afinitor-10mg-tab,Afinitor,10 mg,Tablets
+jl-cellecept-500mg-tab,Cellecept,500 mg,Tablets
+jl-xeljanz-5mg-tab,Xeljanz,5 mg,Tablets
+jl-xeljanz-xr-11mg-tab,Xeljanz XR,11 mg,Tablets
+jl-simponi-100mg-ml-inj,Simponi,100 mg/mL,Injection
+jl-simponi-50mg-0_5ml-inj,Simponi,50 mg/0.5 mL,Injection
+jl-apriva-10mg-20mg-30mg-tab,Apriva,10 mg / 20 mg / 30 mg,Tablets
+jl-apriva-30mg-tab,Apriva,30 mg,Tablets
+jl-simulect-20mg-inj,Simulect,20 mg,Injection
+jl-stelara-45mg-0_5ml-inj,Stelara,45 mg/0.5 mL,Injection
+jl-stelara-90mg-ml-inj,Stelara,90 mg/mL,Injection
+jl-stelara-130mg-26ml-inj,Stelara,130 mg/26 mL,Injection
+jl-tremfya-100mg-ml-inj,Tremfya,100 mg/mL,Injection
+jl-ilumya-100mg-ml-inj,Ilumya,100 mg/mL,Injection
+jl-roferon-4_5miu-inj,Roferon,4.5 MIU,Injection
+jl-intron-a-18miu-inj,Intron-A,18 MIU,Injection
+jl-intron-a-30miu-inj,Intron-A,30 MIU,Injection
+jl-myleran-2mg-tab,Myleran,2 mg,Tablets
+jl-leukeran-2mg-tab,Leukeran,2 mg,Tablets
+jl-endoxan-50mg-tab,Endoxan,50 mg,Tablets
+jl-endoxan-200mg-inj,Endoxan,200 mg,Injection
+jl-endoxan-500mg-inj,Endoxan,500 mg,Injection
+jl-endoxan-1g-inj,Endoxan,1 g,Injection
+jl-dacarbazine-medac-200mg-inj,Dacarbazine Medac,200 mg,Injection
+jl-dacarbazine-medac-500mg-inj,Dacarbazine Medac,500 mg,Injection
+jl-holoxan-500mg-inj,Holoxan,500 mg,Injection
+jl-holoxan-1g-inj,Holoxan,1 g,Injection
+jl-holoxan-2g-inj,Holoxan,2 g,Injection
+jl-alkeran-2mg-tab,Alkeran,2 mg,Tablets
+jl-temodal-5mg-cap,Temodal,5 mg,Capsules
+jl-temodal-20mg-cap,Temodal,20 mg,Capsules
+jl-temodal-100mg-cap,Temodal,100 mg,Capsules
+jl-temodal-250mg-cap,Temodal,250 mg,Capsules
+jl-ribomustine-100mg-inj,Ribomustine,100 mg,Injection
+jl-ribomustine-25mg-inj,Ribomustine,25 mg,Injection
+jl-caelyx-20mg-inj,Caelyx,20 mg,Injection
+jl-adriblastina-10mg-inj,Adriblastina,10 mg,Injection
+jl-adriblastina-50mg-inj,Adriblastina,50 mg,Injection
+jl-adrim-10mg-inj,Adrim,10 mg,Injection
+jl-adrim-50mg-inj,Adrim,50 mg,Injection
+jl-doxorubicin-ebewe-10mg-inj,Doxorubicin Ebewe,10 mg,Injection
+jl-doxorubicin-ebewe-50mg-inj,Doxorubicin Ebewe,50 mg,Injection
+jl-doxorubin-a-d-10mg-inj,Doxorubin A.D,10 mg,Injection
+jl-doxorubin-a-d-50mg-inj,Doxorubin A.D,50 mg,Injection
+jl-mycin-10mg-inj,Mycin,10 mg,Injection
+jl-mycin-50mg-inj,Mycin,50 mg,Injection
+jl-tedec-50mg-inj,Tedec,50 mg,Injection
+jl-zavedos-5mg-inj,Zavedos,5 mg,Injection
+jl-zavedos-10mg-inj,Zavedos,10 mg,Injection
+jl-genefadrone-2mg-ml-inj,Genefadrone,2 mg/mL,Injection
+jl-litak-10mg-inj,Litak,10 mg,Injection
+jl-fludara-50mg-inj,Fludara,50 mg,Injection
+jl-purinethol-50mg-tab,Purinethol,50 mg,Tablets
+jl-xeloda-500mg-tab,Xeloda,500 mg,Tablets
+jl-alexan-100mg-inj,Alexan,100 mg,Injection
+jl-alexan-500mg-inj,Alexan,500 mg,Injection
+jl-alexan-1000mg-inj,Alexan,1000 mg,Injection
+jl-cytarine-100mg-inj,Cytarine,100 mg,Injection
+jl-cytarine-1000mg-inj,Cytarine,1000 mg,Injection
+jl-cytosar-500mg-inj,Cytosar,500 mg,Injection
+jl-cytarabine-hikma-1000mg-inj,Cytarabine Hikma,1000 mg,Injection
+jl-5-fluorouracil-1000mg-inj,5-Fluorouracil,1000 mg,Injection
+jl-5-fluorouracil-500mg-inj,5-Fluorouracil,500 mg,Injection
+jl-5-fluorouracil-250mg-inj,5-Fluorouracil,250 mg,Injection
+jl-gemezitabine-200mg-inj,Gemezitabine,200 mg,Injection
+jl-gemezitabine-1g-inj,Gemezitabine,1 g,Injection
+jl-gemezitabine-2g-inj,Gemezitabine,2 g,Injection
+jl-gemezitabine-thymoorgan-200mg-inj,Gemezitabine Thymoorgan,200 mg,Injection
+jl-gemezitabine-thymoorgan-1g-inj,Gemezitabine Thymoorgan,1 g,Injection
+jl-gemezitabine-ebew-1g-inj,Gemezitabine Ebew,1 g,Injection
+jl-gemezar-1g-inj,Gemezar,1 g,Injection
+jl-oncogem-1g-inj,Oncogem,1 g,Injection
+jl-asparginase-10000iu-inj,Asparginase,10000 IU,Injection
+jl-cytodrox-500mg-cap,Cytodrox,500 mg,Capsules/tablets
+jl-cureaml-500mg-cap,Cureaml,500 mg,Capsules/tablets
+jl-emthexate-2_5mg-tab,Emthexate,2.5 mg,Tablets
+jl-emthexate-50mg-inj,Emthexate,50 mg,Injection
+jl-emthexate-500mg-inj,Emthexate,500 mg,Injection
+jl-neometh-50mg-inj,Neometh,50 mg,Injection
+jl-zexate-50mg-inj,Zexate,50 mg,Injection
+jl-zexate-500mg-inj,Zexate,500 mg,Injection
+jl-ebetrxate-20mg-inj,Ebetrxate,20 mg,Injection
+jl-alimta-500mg-inj,Alimta,500 mg,Injection
+jl-avastin-100mg-inj,Avastin,100 mg,Injection
+jl-avastin-400mg-inj,Avastin,400 mg,Injection
+jl-mabthera-100mg-inj,Mabthera,100 mg,Injection
+jl-mabthera-500mg-inj,Mabthera,500 mg,Injection
+jl-mabthera-1400mg-inj,Mabthera,1400 mg,Injection
+jl-herceptin-440mg-inj,Herceptin,440 mg,Injection
+jl-herceptin-600mg-5ml-inj,Herceptin,600 mg/5 mL,Injection
+jl-vectibix-100mg-20mg-ml-inj,Vectibix,100 mg / 20 mg/mL,Injection
+jl-vectibix-400mg-20mg-ml-inj,Vectibix,400 mg / 20 mg/mL,Injection
+jl-erbitux-5mg-ml-inj,Erbitux,5 mg/mL,Injection
+jl-perjeta-420mg-14ml-inj,Perjeta,420 mg/14 mL,Injection
+jl-keytruda-25mg-ml-inj,Keytruda,25 mg/mL,Injection
+jl-tecentriq-60mg-ml-inj,Tecentriq,60 mg/mL,Injection
+jl-darzalex-100mg-5ml-inj,Darzalex,100 mg/5 mL,Injection
+jl-darzalex-400mg-20ml-inj,Darzalex,400 mg/20 mL,Injection
+jl-kadcyla-100mg-inj,Kadcyla,100 mg,Injection
+jl-kadcyla-160mg-inj,Kadcyla,160 mg,Injection
+jl-opdivo-100mg-10ml-inj,Opdivo,100 mg/10 mL,Injection
+jl-opdivo-40mg-4ml-inj,Opdivo,40 mg/4 mL,Injection
+jl-phesgo-600mg-inj,Phesgo,600 mg,Injection
+jl-phesgo-1200mg-600mg-inj,Phesgo,1200 mg / 600 mg,Injection
+jl-sprycel-20mg-tab,Sprycel,20 mg,Tablets
+jl-sprycel-50mg-tab,Sprycel,50 mg,Tablets
+jl-sprycel-70mg-tab,Sprycel,70 mg,Tablets
+jl-tarceva-100mg-tab,Tarceva,100 mg,Tablets
+jl-tarceva-150mg-tab,Tarceva,150 mg,Tablets
+jl-glivec-100mg-tab,Glivec,100 mg,Tablets/capsules
+jl-glivec-400mg-tab,Glivec,400 mg,Tablets/capsules
+jl-cemivil-100mg-tab,Cemivil,100 mg,Tablets/capsules
+jl-cemivil-400mg-tab,Cemivil,400 mg,Tablets/capsules
+jl-avatib-100mg-tab,Avatib,100 mg,Tablets/capsules
+jl-avatib-400mg-tab,Avatib,400 mg,Tablets/capsules
+jl-tykerb-250mg-tab,Tykerb,250 mg,Tablets
+jl-tasigna-150mg-cap,Tasigna,150 mg,Capsules
+jl-tasigna-200mg-cap,Tasigna,200 mg,Capsules
+jl-nexavar-200mg-tab,Nexavar,200 mg,Tablets
+jl-sutent-12_5mg-cap,Sutent,12.5 mg,Capsules
+jl-sutent-25mg-cap,Sutent,25 mg,Capsules
+jl-sutent-50mg-cap,Sutent,50 mg,Capsules
+jl-iressa-250mg-tab,Iressa,250 mg,Tablets
+jl-kisqali-200mg-tab,Kisqali,200 mg,Tablets
+jl-ibrance-75mg-cap,Ibrance,75 mg,Capsules
+jl-ibrance-100mg-cap,Ibrance,100 mg,Capsules
+jl-ibrance-125mg-cap,Ibrance,125 mg,Capsules
+jl-tagrisso-40mg-tab,Tagrisso,40 mg,Tablets
+jl-tagrisso-80mg-tab,Tagrisso,80 mg,Tablets
+jl-xalkori-200mg-cap,Xalkori,200 mg,Capsules
+jl-xalkori-250mg-cap,Xalkori,250 mg,Capsules
+jl-ofev-100mg-cap,Ofev,100 mg,Capsules
+jl-ofev-150mg-cap,Ofev,150 mg,Capsules
+jl-cabometyx-20mg-tab,Cabometyx,20 mg,Tablets
+jl-cabometyx-40mg-tab,Cabometyx,40 mg,Tablets
+jl-cabometyx-60mg-tab,Cabometyx,60 mg,Tablets
+jl-imbruvica-dullarma-140mg-cap,Imbruvica Dullarma,140 mg,Capsules
+jl-inlyta-1mg-tab,Inlyta,1 mg,Tablets
+jl-inlyta-5mg-tab,Inlyta,5 mg,Tablets
+jl-carboplatin-ebewe-50mg-inj,Carboplatin Ebewe,50 mg,Injection
+jl-carboplatin-ebewe-150mg-inj,Carboplatin Ebewe,150 mg,Injection
+jl-carboplatin-ebewe-450mg-inj,Carboplatin Ebewe,450 mg,Injection
+jl-neoplatin-50mg-inj,Neoplatin,50 mg,Injection
+jl-neoplatin-150mg-inj,Neoplatin,150 mg,Injection
+jl-neoplatin-450mg-inj,Neoplatin,450 mg,Injection
+jl-carbosin-150mg-inj,Carbosin,150 mg,Injection
+jl-kemocarb-150mg-inj,Kemocarb,150 mg,Injection
+jl-kemocarb-450mg-inj,Kemocarb,450 mg,Injection
+jl-cisplatin-ebewe-10mg-inj,Cisplatin Ebewe,10 mg,Injection
+jl-cisplatin-ebewe-25mg-inj,Cisplatin Ebewe,25 mg,Injection
+jl-cisplatin-ebewe-50mg-inj,Cisplatin Ebewe,50 mg,Injection
+jl-cisplatin-hikma-10mg-inj,Cisplatin Hikma,10 mg,Injection
+jl-cisplatin-hikma-50mg-inj,Cisplatin Hikma,50 mg,Injection
+jl-kemoplat-10mg-inj,Kemoplat,10 mg,Injection
+jl-kemoplat-50mg-inj,Kemoplat,50 mg,Injection
+jl-placis-10mg-inj,Placis,10 mg,Injection
+jl-placis-50mg-inj,Placis,50 mg,Injection
+jl-oxaliplatin-hospira-50mg-inj,Oxaliplatin Hospira,50 mg,Injection
+jl-oxaliplatin-hospira-100mg-inj,Oxaliplatin Hospira,100 mg,Injection
+jl-oxaliplatin-hospira-200mg-inj,Oxaliplatin Hospira,200 mg,Injection
+jl-oxaliplatin-medac-50mg-inj,Oxaliplatin Medac,50 mg,Injection
+jl-oxaliplatin-medac-100mg-inj,Oxaliplatin Medac,100 mg,Injection
+jl-eloxatin-50mg-inj,Eloxatin,50 mg,Injection
+jl-eloxatin-100mg-inj,Eloxatin,100 mg,Injection
+jl-eloxatin-200mg-inj,Eloxatin,200 mg,Injection
+jl-oxitan-50mg-inj,Oxitan,50 mg,Injection
+jl-oxitan-100mg-inj,Oxitan,100 mg,Injection
+jl-lastet-25mg-cap,Lastet,25 mg,Capsules
+jl-lastet-50mg-cap,Lastet,50 mg,Capsules
+jl-lastet-100mg-inj,Lastet,100 mg,Injection
+jl-fytosid-100mg-inj,Fytosid,100 mg,Injection
+jl-adenex-20mg-inj,Adenex,20 mg,Injection
+jl-docelax-20mg-inj,Docelax,20 mg,Injection
+jl-docetaxel-hospira-20mg-inj,Docetaxel Hospira,20 mg,Injection
+jl-docetaxel-hospira-80mg-inj,Docetaxel Hospira,80 mg,Injection
+jl-docetaxel-hospira-160mg-inj,Docetaxel Hospira,160 mg,Injection
+jl-doxetal-20mg-inj,Doxetal,20 mg,Injection
+jl-doxetal-80mg-inj,Doxetal,80 mg,Injection
+jl-taxotere-20mg-inj,Taxotere,20 mg,Injection
+jl-taxotere-80mg-inj,Taxotere,80 mg,Injection
+jl-docetax-80mg-inj,Docetax,80 mg,Injection
+jl-anzatax-30mg-inj,Anzatax,30 mg,Injection
+jl-anzatax-100mg-inj,Anzatax,100 mg,Injection
+jl-anzatax-150mg-inj,Anzatax,150 mg,Injection
+jl-drifen-30mg-inj,Drifen,30 mg,Injection
+jl-paclitaxel-ebewe-30mg-inj,Paclitaxel Ebewe,30 mg,Injection
+jl-paclitaxel-ebewe-100mg-inj,Paclitaxel Ebewe,100 mg,Injection
+jl-paclitaxel-ebewe-150mg-inj,Paclitaxel Ebewe,150 mg,Injection
+jl-paclitaxel-ebewe-300mg-inj,Paclitaxel Ebewe,300 mg,Injection
+jl-paclitaxel-vianex-30mg-inj,Paclitaxel Vianex,30 mg,Injection
+jl-paclitaxel-vianex-100mg-inj,Paclitaxel Vianex,100 mg,Injection
+jl-paclitaxel-vianex-150mg-inj,Paclitaxel Vianex,150 mg,Injection
+jl-paclitaxel-vianex-300mg-inj,Paclitaxel Vianex,300 mg,Injection
+jl-taxol-30mg-inj,Taxol,30 mg,Injection
+jl-taxol-100mg-inj,Taxol,100 mg,Injection
+jl-taxol-150mg-inj,Taxol,150 mg,Injection
+jl-taxol-300mg-inj,Taxol,300 mg,Injection
+jl-intaxol-100mg-inj,Intaxol,100 mg,Injection
+jl-intaxol-150mg-inj,Intaxol,150 mg,Injection
+jl-celtax-300mg-inj,Celtax,300 mg,Injection
+jl-intaxel-300mg-inj,Intaxel,300 mg,Injection
+jl-jevtana-60mg-1_5ml-inj,Jevtana,60 mg/1.5 mL,Injection
+jl-campto-40mg-inj,Campto,40 mg,Injection
+jl-campto-100mg-inj,Campto,100 mg,Injection
+jl-irinotecan-thymoorgan-40mg-inj,Irinotecan Thymoorgan,40 mg,Injection
+jl-irinotecan-thymoorgan-100mg-inj,Irinotecan Thymoorgan,100 mg,Injection
+jl-irinotel-40mg-inj,Irinotel,40 mg,Injection
+jl-irinotel-100mg-inj,Irinotel,100 mg,Injection
+jl-hycamtin-4mg-inj,Hycamtin,4 mg,Injection
+jl-cytoblastin-10mg-inj,Cytoblastin,10 mg,Injection
+jl-pharmacristine-1mg-inj,Pharmacristine,1 mg,Injection
+jl-vincristine-sulp-1mg-inj,Vincristine Sulp,1 mg,Injection
+jl-vincristine-sulp-2mg-inj,Vincristine Sulp,2 mg,Injection
+jl-vincristine-sulphate-1mg-inj,Vincristine Sulphate,1 mg,Injection
+jl-velcade-3_5mg-inj,Velcade,3.5 mg,Injection
+jl-thalidomide-celgene-50mg-cap,Thalidomide Celgene,50 mg,Capsules
+jl-vesanoid-10mg-cap,Vesanoid,10 mg,Capsules
+jl-sotira-5mg-cap,Sotira,5 mg,Capsules
+jl-sotira-10mg-cap,Sotira,10 mg,Capsules
+jl-sotira-15mg-cap,Sotira,15 mg,Capsules
+jl-sotira-25mg-cap,Sotira,25 mg,Capsules
+jl-kyprolis-60mg-inj,Kyprolis,60 mg,Injection
+jl-jakavi-5mg-tab,Jakavi,5 mg,Tablets
+jl-jakavi-15mg-tab,Jakavi,15 mg,Tablets
+jl-jakavi-20mg-tab,Jakavi,20 mg,Tablets
+jl-casodex-50mg-tab,Casodex,50 mg,Tablets
+jl-curestat-250mg-tab,Curestat,250 mg,Tablets
+jl-flutan-250mg-tab,Flutan,250 mg,Tablets
+jl-xtandi-40mg-cap,Xtandi,40 mg,Capsules
+jl-erleda-60mg-tab,Erleda,60 mg,Tablets
+jl-medotamifen-20mg-tab,Medotamifen,20 mg,Tablets
+jl-nolvadex-20mg-tab,Nolvadex,20 mg,Tablets
+jl-novofen-20mg-tab,Novofen,20 mg,Tablets
+jl-tamocit-20mg-tab,Tamocit,20 mg,Tablets
+jl-tamofen-20mg-tab,Tamofen,20 mg,Tablets
+jl-tamoxifen-ebewe-20mg-tab,Tamoxifen Ebewe,20 mg,Tablets
+jl-faslodex-50mg-ml-inj,Faslodex,50 mg/mL,Injection
+jl-aremed-1mg-tab,Aremed,1 mg,Tablets
+jl-armotraz-1mg-tab,Armotraz,1 mg,Tablets
+jl-arimidex-1mg-tab,Arimidex,1 mg,Tablets
+jl-femara-2_5mg-tab,Femara,2.5 mg,Tablets
+jl-fempro-2_5mg-tab,Fempro,2.5 mg,Tablets
+jl-lefftara-2_5mg-tab,Lefftara,2.5 mg,Tablets
+jl-aromacin-25mg-tab,Aromacin,25 mg,Tablets
+jl-firmagon-120mg-inj,Firmagon,120 mg,Injection
+jl-firmagon-80mg-inj,Firmagon,80 mg,Injection
+jl-zytiga-250mg-tab,Zytiga,250 mg,Tablets
+jl-zytiga-500mg-tab,Zytiga,500 mg,Tablets
+jl-nivestim-std-inj,Nivestim,,Injection
+jl-leucostim-150mcg-inj,Leucostim,150 mcg,Injection
+jl-leucostim-300mcg-inj,Leucostim,300 mcg,Injection
+jl-gesysin-150mcg-inj,Gesysin,150 mcg,Injection
+jl-gesysin-300mcg-inj,Gesysin,300 mcg,Injection
+jl-neulastim-6mg-inj,Neulastim,6 mg,Injection
+jl-uromitexan-400mg-inj,Uromitexan,400 mg,Injection
+jl-xgeva-120mg-1_7ml-inj,Xgeva,120 mg/1.7 mL,Injection
+jl-folifer-z-150mg-0_5mg-61_8mg-cap,Folifer-Z,150 mg / 0.5 mg / 61.8 mg,Capsules
+jl-fefol-150mg-0_5mg-cap,Fefol,150 mg / 0.5 mg,Capsules
+jl-folifer-150mg-0_5mg-cap,Folifer,150 mg / 0.5 mg,Capsules
+jl-fersol-std-syr,Fersol,,Oral drops
+jl-maltofer-std-syr,Maltofer,,Syrup
+jl-tarrdyferon-80mg-tab,Tarrdyferon,80 mg,Tablets
+jl-ferrovin-100mg-inj,Ferrovin,100 mg,Injection
+jl-venofer-100mg-inj,Venofer,100 mg,Injection
+jl-vifolin-1-5mg-tab,Vifolin,1-5 mg,Tablets
+jl-cytobion-1000mcg-inj,Cytobion,1000 mcg,Injection
+jl-cytobion-500mcg-inj,Cytobion,500 mcg,Injection
+jl-b12-depot-rotexmedica-1000mcg-inj,B12 Depot-Rotexmedica,1000 mcg,Injection
+jl-b12-depot-rotexmedica-500mcg-inj,B12 Depot-Rotexmedica,500 mcg,Injection
+jl-methycoabal-cobal-500mcg-tab,Methycoabal Cobal,500 mcg,Tablets
+jl-mircera-200mcg-0_3ml-inj,Mircera,200 mcg/0.3 mL,Injection
+jl-mircera-50mcg-0_3ml-inj,Mircera,50 mcg/0.3 mL,Injection
+jl-epokin-2000iu-inj,Epokin,2000 IU,Injection
+jl-epokin-4000iu-inj,Epokin,4000 IU,Injection
+jl-epokin-10000iu-inj,Epokin,10000 IU,Injection
+jl-eeprex-2000iu-inj,Eeprex,2000 IU,Injection
+jl-eeprex-4000iu-inj,Eeprex,4000 IU,Injection
+jl-eeprex-10000iu-inj,Eeprex,10000 IU,Injection
+jl-eeprex-30000-40000iu-inj,Eeprex,"30,000-40,000 IU",Injection
+jl-gerepo-2000iu-inj,Gerepo,2000 IU,Injection
+jl-gerepo-4000iu-inj,Gerepo,4000 IU,Injection
+jl-recormon-retacrit-2000iu-inj,Recormon Retacrit,2000 IU,Injection
+jl-recormon-retacrit-4000iu-inj,Recormon Retacrit,4000 IU,Injection
+jl-recormon-30000-40000iu-inj,Recormon,"30,000-40,000 IU",Injection
+jl-retacret-30000-40000iu-inj,Retacret,"30,000-40,000 IU",Injection
+jl-jadenu-90mg-tab,Jadenu,90 mg,Tablets
+jl-exjade-250mg-tab,Exjade,250 mg,Tablets
+jl-exjade-500mg-tab,Exjade,500 mg,Tablets
+jl-ferriprox-500mg-tab,Ferriprox,500 mg,Tablets
+jl-noferal-500mg-inj,Noferal,500 mg,Injection
+jl-hemlibra-150mg-ml-inj,Hemlibra,150 mg/mL,Injection
+jl-hemlibra-105mg-0_7ml-inj,Hemlibra,105 mg/0.7 mL,Injection
+jl-hemlibra-60mg-0_4ml-inj,Hemlibra,60 mg/0.4 mL,Injection
+jl-hemlibra-30mg-ml-inj,Hemlibra,30 mg/mL,Injection
+jl-novoseven-1mg-inj,Novoseven,1 mg,Injection
+jl-novoseven-1_2mg-inj,Novoseven,1.2 mg,Injection
+jl-novoseven-2mg-inj,Novoseven,2 mg,Injection
+jl-novoseven-2_4mg-inj,Novoseven,2.4 mg,Injection
+jl-dried-factor-8-250iu-inj,Dried Factor 8,250 IU,Injection
+jl-dried-factor-8-500iu-inj,Dried Factor 8,500 IU,Injection
+jl-dried-factor-8-1000iu-inj,Dried Factor 8,1000 IU,Injection
+jl-octanate-250iu-inj,Octanate,250 IU,Injection
+jl-octanate-500iu-inj,Octanate,500 IU,Injection
+jl-octanate-1000iu-inj,Octanate,1000 IU,Injection
+jl-optivate-500iu-inj,Optivate,500 IU,Injection
+jl-optivate-1000iu-inj,Optivate,1000 IU,Injection
+jl-kogenate-xyntha-250iu-inj,Kogenate Xyntha,250 IU,Injection
+jl-kogenate-xyntha-500iu-inj,Kogenate Xyntha,500 IU,Injection
+jl-kogenate-xyntha-1000iu-inj,Kogenate Xyntha,1000 IU,Injection
+jl-octanine-f-250iu-inj,Octanine F,250 IU,Injection
+jl-octanine-f-500iu-inj,Octanine F,500 IU,Injection
+jl-replenine-500iu-inj,Replenine,500 IU,Injection
+jl-benefix-250iu-inj,Benefix,250 IU,Injection
+jl-benefix-500iu-inj,Benefix,500 IU,Injection
+jl-benefix-1000iu-inj,Benefix,1000 IU,Injection
+jl-benefix-2000iu-inj,Benefix,2000 IU,Injection
+jl-octaplex-std-inj,Octaplex,,Injection
+jl-human-albumin-20pct-inj,Human Albumin,20 %,Injection
+jl-zenalb-20pct-inj,Zenalb,20 %,Injection
+jl-hestar-6pct-0_9pct-inj,Hestar,6 % / 0.9 %,Injection
+jl-plasmex-6pct-0_9pct-inj,Plasmex,6 % / 0.9 %,Injection
+jl-aminoplasmal-5pct-inj,Aminoplasmal,5 %,Injection
+jl-aminoplasmal-10pct-inj,Aminoplasmal,10 %,Injection
+jl-genzyme-renagel-800mg-tab,Genzyme Renagel,800 mg,Tablets
+jl-a-viton-50000iu-tab,A-Viton,50000 IU,Tablets
+jl-univit-a-50000iu-tab,Univit A,50000 IU,Tablets
+jl-tri-b-std-inj,TRI-B,,Injection
+jl-becozym-std-syr,Becozym,,Syrup
+jl-varolex-std-syr,Varolex,,Syrup
+jl-neurovitan-std-tab,Neurovitan,,Tablets
+jl-univitc-500mg-1000mg-tab,Univitc,500 mg / 1000 mg,Tablets
+jl-vita-c-500mg-1000mg-tab,Vita-C,500 mg / 1000 mg,Tablets
+jl-vitamin-c-500mg-1000mg-tab,Vitamin C,500 mg / 1000 mg,Tablets
+jl-osteo-alpha-0_25mcg-cap,Osteo Alpha,0.25 mcg,Capsules
+jl-osteo-alpha-1mcg-cap,Osteo Alpha,1 mcg,Capsules
+jl-one-alpha-0_5mcg-cap,ONE Alpha,0.5 mcg,Capsules
+jl-bocatriol-0_25mcg-cap,Bocatriol,0.25 mcg,Capsules
+jl-rocaltrol-0_25mcg-cap,Rocaltrol,0.25 mcg,Capsules
+jl-dedrogyl-0_15mg-ml-syr,Dedrogyl,0.15 mg/mL,Solution
+jl-poly-vit-std-syr,Poly-VIT,,Oral drops
+jl-poly-vi-sol-std-syr,Poly-VI-SOL,,Oral drops
+jl-adakveo-10mg-ml-inj,Adakveo,10 mg/mL,Injection
+jl-diclogesic-75mg-inj,Diclogesic,75 mg,Injection
+jl-diclogesic-1pct-top,Diclogesic,1 %,Gel
+jl-diclogesic-12_5mg-supp,Diclogesic,12.5 mg,Suppositories
+jl-diclogesic-50mg-supp,Diclogesic,50 mg,Suppositories
+jl-diclogesic-100mg-supp,Diclogesic,100 mg,Suppositories
+jl-diclogesic-25mg-tab,Diclogesic,25 mg,Tablets
+jl-diclogesic-50mg-tab,Diclogesic,50 mg,Tablets
+jl-diclogesic-100mg-tab,Diclogesic,100 mg,Tablets
+jl-diclogesic-0_1pct-eye,Diclogesic,0.1 %,Eye drops
+jl-inflaban-75mg-inj,Inflaban,75 mg,Injection
+jl-inflaban-1pct-top,Inflaban,1 %,Gel
+jl-inflaban-12_5mg-supp,Inflaban,12.5 mg,Suppositories
+jl-inflaban-50mg-supp,Inflaban,50 mg,Suppositories
+jl-inflaban-100mg-supp,Inflaban,100 mg,Suppositories
+jl-inflaban-25mg-tab,Inflaban,25 mg,Tablets
+jl-inflaban-50mg-tab,Inflaban,50 mg,Tablets
+jl-rofenac-75mg-inj,Rofenac,75 mg,Injection
+jl-rofenac-1pct-top,Rofenac,1 %,Gel
+jl-rofenac-12_5mg-supp,Rofenac,12.5 mg,Suppositories
+jl-rofenac-50mg-supp,Rofenac,50 mg,Suppositories
+jl-rofenac-100mg-supp,Rofenac,100 mg,Suppositories
+jl-rofenac-25mg-tab,Rofenac,25 mg,Tablets
+jl-rofenac-50mg-tab,Rofenac,50 mg,Tablets
+jl-rofenac-100mg-tab,Rofenac,100 mg,Tablets
+jl-urigon-75mg-inj,Urigon,75 mg,Injection
+jl-votrex-75mg-inj,Votrex,75 mg,Injection
+jl-votrex-1pct-top,Votrex,1 %,Gel
+jl-votrex-12_5mg-supp,Votrex,12.5 mg,Suppositories
+jl-votrex-50mg-supp,Votrex,50 mg,Suppositories
+jl-votrex-100mg-supp,Votrex,100 mg,Suppositories
+jl-votrex-25mg-tab,Votrex,25 mg,Tablets
+jl-votrex-50mg-tab,Votrex,50 mg,Tablets
+jl-votrex-100mg-tab,Votrex,100 mg,Tablets
+jl-diclofen-1pct-top,Diclofen,1 %,Gel
+jl-diclofen-12_5mg-supp,Diclofen,12.5 mg,Suppositories
+jl-diclofen-50mg-supp,Diclofen,50 mg,Suppositories
+jl-diclofen-100mg-supp,Diclofen,100 mg,Suppositories
+jl-diclofen-25mg-tab,Diclofen,25 mg,Tablets
+jl-diclofen-50mg-tab,Diclofen,50 mg,Tablets
+jl-diclofen-100mg-tab,Diclofen,100 mg,Tablets
+jl-diclover-1pct-top,Diclover,1 %,Gel
+jl-diclover-50mg-supp,Diclover,50 mg,Suppositories
+jl-diclover-100mg-supp,Diclover,100 mg,Suppositories
+jl-locagel-1pct-top,Locagel,1 %,Gel
+jl-tabiflex-1pct-top,Tabiflex,1 %,Gel
+jl-voldic-1pct-top,Voldic,1 %,Gel
+jl-voldic-12_5mg-supp,Voldic,12.5 mg,Suppositories
+jl-voldic-100mg-supp,Voldic,100 mg,Suppositories
+jl-voldic-50mg-tab,Voldic,50 mg,Tablets
+jl-voldic-100mg-tab,Voldic,100 mg,Tablets
+jl-diclosal-50mg-supp,Diclosal,50 mg,Suppositories
+jl-diclosal-100mg-supp,Diclosal,100 mg,Suppositories
+jl-olfen-50mg-supp,Olfen,50 mg,Suppositories
+jl-olfen-100mg-supp,Olfen,100 mg,Suppositories
+jl-olfen-25mg-tab,Olfen,25 mg,Tablets
+jl-olfen-50mg-tab,Olfen,50 mg,Tablets
+jl-olfen-100mg-tab,Olfen,100 mg,Tablets
+jl-vortex-50mg-supp,Vortex,50 mg,Suppositories
+jl-diclonore-100mg-supp,Diclonore,100 mg,Suppositories
+jl-optifen-100mg-supp,Optifen,100 mg,Suppositories
+jl-optifen-25mg-tab,Optifen,25 mg,Tablets
+jl-optifen-50mg-tab,Optifen,50 mg,Tablets
+jl-optifen-100mg-tab,Optifen,100 mg,Tablets
+jl-almiral-25mg-tab,Almiral,25 mg,Tablets
+jl-almiral-50mg-tab,Almiral,50 mg,Tablets
+jl-almiral-100mg-tab,Almiral,100 mg,Tablets
+jl-clofen-25mg-tab,Clofen,25 mg,Tablets
+jl-clofen-50mg-tab,Clofen,50 mg,Tablets
+jl-difen-25mg-tab,Difen,25 mg,Tablets
+jl-difen-50mg-tab,Difen,50 mg,Tablets
+jl-diclomax-50mg-tab,Diclomax,50 mg,Tablets
+jl-diclotab-50mg-tab,Diclotab,50 mg,Tablets
+jl-joflam-50mg-tab,Joflam,50 mg,Tablets
+jl-nalgofen-50mg-tab,Nalgofen,50 mg,Tablets
+jl-inflanan-100mg-tab,Inflanan,100 mg,Tablets
+jl-balkaprofen-100mg-5ml-syr,Balkaprofen,100 mg/5 mL,Syrup
+jl-balkaprofen-200mg-tab,Balkaprofen,200 mg,Tablets/capsules
+jl-balkaprofen-400mg-tab,Balkaprofen,400 mg,Tablets/capsules
+jl-balkaprofen-600mg-tab,Balkaprofen,600 mg,Tablets
+jl-doloraz-100mg-5ml-syr,Doloraz,100 mg/5 mL,Syrup
+jl-doloraz-400mg-tab,Doloraz,400 mg,Tablets/capsules
+jl-ibugesic-100mg-5ml-syr,Ibugesic,100 mg/5 mL,Syrup
+jl-ibugesic-200mg-tab,Ibugesic,200 mg,Tablets/capsules
+jl-ibugesic-400mg-tab,Ibugesic,400 mg,Tablets/capsules
+jl-ibuphil-100mg-5ml-syr,Ibuphil,100 mg/5 mL,Syrup
+jl-ibuver-100mg-5ml-syr,Ibuver,100 mg/5 mL,Syrup
+jl-advil-200mg-tab,Advil,200 mg,Tablets/capsules
+jl-iburam-200mg-tab,Iburam,200 mg,Tablets/capsules
+jl-iburam-400mg-tab,Iburam,400 mg,Tablets/capsules
+jl-iburam-600mg-tab,Iburam,600 mg,Tablets
+jl-perofen-200mg-tab,Perofen,200 mg,Tablets/capsules
+jl-perofen-400mg-tab,Perofen,400 mg,Tablets/capsules
+jl-remofen-200mg-tab,Remofen,200 mg,Tablets/capsules
+jl-remofen-400mg-tab,Remofen,400 mg,Tablets/capsules
+jl-remofen-600mg-tab,Remofen,600 mg,Tablets
+jl-rupan-200mg-tab,Rupan,200 mg,Tablets/capsules
+jl-rupan-400mg-tab,Rupan,400 mg,Tablets/capsules
+jl-taskin-200mg-tab,Taskin,200 mg,Tablets/capsules
+jl-midofen-400mg-tab,Midofen,400 mg,Tablets/capsules
+jl-taskine-400mg-tab,Taskine,400 mg,Tablets/capsules
+jl-taskine-600mg-tab,Taskine,600 mg,Tablets
+jl-sapofen-600mg-tab,Sapofen,600 mg,Tablets
+jl-indomin-25mg-cap,Indomin,25 mg,Capsules
+jl-indomin-50mg-supp,Indomin,50 mg,Suppositories
+jl-indomin-100mg-supp,Indomin,100 mg,Suppositories
+jl-bonidon-75mg-cap,Bonidon,75 mg,Capsules/tablets
+jl-indocent-100mg-supp,Indocent,100 mg,Suppositories
+jl-fenamic-250mg-cap,Fenamic,250 mg,Capsules
+jl-fenamic-500mg-cap,Fenamic,500 mg,Capsules
+jl-fenamic-50mg-5ml-syr,Fenamic,50 mg/5 mL,Suspension
+jl-fendol-250mg-cap,Fendol,250 mg,Capsules
+jl-fendol-50mg-5ml-syr,Fendol,50 mg/5 mL,Suspension
+jl-pangesic-250mg-cap,Pangesic,250 mg,Capsules
+jl-pangesic-50mg-5ml-syr,Pangesic,50 mg/5 mL,Suspension
+jl-fendol-d-s-500mg-cap,Fendol D.S,500 mg,Capsules
+jl-painex-500mg-cap,Painex,500 mg,Capsules
+jl-pangesic-forte-500mg-cap,Pangesic Forte,500 mg,Capsules
+jl-ponstan-forte-500mg-cap,Ponstan Forte,500 mg,Capsules
+jl-dysman-50mg-5ml-syr,Dysman,50 mg/5 mL,Suspension
+jl-mobic-15mg-inj,Mobic,15 mg,Injection
+jl-mobic-7_5mg-tab,Mobic,7.5 mg,Tablets/capsules
+jl-mobic-15mg-tab,Mobic,15 mg,Tablets/capsules
+jl-miloxam-15mg-supp,Miloxam,15 mg,Suppositories
+jl-miloxam-7_5mg-tab,Miloxam,7.5 mg,Tablets/capsules
+jl-miloxam-15mg-tab,Miloxam,15 mg,Tablets/capsules
+jl-coxicam-7_5mg-tab,Coxicam,7.5 mg,Tablets/capsules
+jl-coxicam-15mg-tab,Coxicam,15 mg,Tablets/capsules
+jl-loxicam-7_5mg-tab,Loxicam,7.5 mg,Tablets/capsules
+jl-loxicam-15mg-tab,Loxicam,15 mg,Tablets/capsules
+jl-moven-7_5mg-tab,Moven,7.5 mg,Tablets/capsules
+jl-moven-15mg-tab,Moven,15 mg,Tablets/capsules
+jl-motion-oximal-7_5mg-tab,Motion Oximal,7.5 mg,Tablets/capsules
+jl-selektine-7_5mg-tab,Selektine,7.5 mg,Tablets/capsules
+jl-selektine-15mg-tab,Selektine,15 mg,Tablets/capsules
+jl-motion-15mg-tab,Motion,15 mg,Tablets/capsules
+jl-oximal-15mg-tab,Oximal,15 mg,Tablets/capsules
+jl-humira-40mg-inj,Humira,40 mg,Injection
+jl-humira-80mg-inj,Humira,80 mg,Injection
+jl-enbrel-25mg-inj,Enbrel,25 mg,Injection
+jl-enbrel-50mg-inj,Enbrel,50 mg,Injection
+jl-remicade-remsima-100mg-inj,Remicade Remsima,100 mg,Injection
+jl-remsima-120mg-ml-inj,Remsima,120 mg/mL,Injection
+jl-actemra-80mg-inj,Actemra,80 mg,Injection
+jl-actemra-200mg-inj,Actemra,200 mg,Injection
+jl-actemra-400mg-inj,Actemra,400 mg,Injection
+jl-actemra-std-inj,Actemra,,Injection
+jl-kenacort-a-40mg-inj,Kenacort A,40 mg,Injection
+jl-panbicort-40mg-inj,Panbicort,40 mg,Injection
+jl-advaquenil-200mg-tab,Advaquenil,200 mg,Tablets
+jl-artamin-250mg-cap,Artamin,250 mg,Capsules
+jl-cosentyx-150mg-ml-inj,Cosentyx,150 mg/mL,Injection
+jl-purinol-100mg-tab,Purinol,100 mg,Tablets
+jl-purinol-300mg-tab,Purinol,300 mg,Tablets
+jl-zanuric-100mg-tab,Zanuric,100 mg,Tablets
+jl-zanuric-300mg-tab,Zanuric,300 mg,Tablets
+jl-colcine-0_5mg-tab,Colcine,0.5 mg,Tablets
+jl-lioresal-10mg-tab,Lioresal,10 mg,Tablets
+jl-sirdalud-2mg-tab,Sirdalud,2 mg,Tablets
+jl-sirdalud-4mg-tab,Sirdalud,4 mg,Tablets
+jl-mydocalm-150mg-tab,Mydocalm,150 mg,Tablets
+jl-algasal-std-top,algasal,,Cream
+jl-thiomed-4mg-2ml-inj,Thiomed,4 mg/2 mL,Injection
+jl-relaxone-250mg-300mg-cap,Relaxone,250 mg / 300 mg,Capsules
+jl-apigen-0_3pct-eye,Apigen,0.3 %,Eye/ear drops
+jl-gentadar-0_3pct-eye,Gentadar,0.3 %,Eye/ear drops
+jl-ophtagram-0_3pct-eye,Ophtagram,0.3 %,Eye ointment
+jl-minims-gentamycin-sulph-0_3pct-eye,Minims Gentamycin Sulph,0.3 %,Eye drops
+jl-optidex-t-0_3pct-0_1pct-eye,Optidex-T,0.3 % / 0.1 %,Eye drops
+jl-tobradex-0_3pct-0_1pct-eye,Tobradex,0.3 % / 0.1 %,Eye drops
+jl-tobrason-0_3pct-0_1pct-eye,Tobrason,0.3 % / 0.1 %,Eye drops
+jl-tobracin-0_3pct-eye,Tobracin,0.3 %,Eye drops
+jl-tobrex-0_3pct-eye,Tobrex,0.3 %,Eye drops
+jl-tobrastill-0_3pct-eye,Tobrastill,0.3 %,Eye drops
+jl-ciloxan-0_3pct-eye,Ciloxan,0.3 %,Eye drops
+jl-ciplox-0_3pct-eye,Ciplox,0.3 %,Eye drops
+jl-ciprocin-0_3pct-eye,Ciprocin,0.3 %,Eye drops
+jl-opticin-0_3pct-eye,Opticin,0.3 %,Eye drops
+jl-zymar-0_3pct-eye,Zymar,0.3 %,Eye drops
+jl-oflox-0_3pct-eye,Oflox,0.3 %,Eye drops
+jl-optiflox-0_3pct-eye,Optiflox,0.3 %,Eye drops
+jl-spersadex-comp-0_5pct-1pct-eye,Spersadex Comp,0.5 % / 1 %,Eye drops
+jl-phenidex-0_5pct-1pct-eye,Phenidex,0.5 % / 1 %,Eye ointment
+jl-chloroptic-0_5pct-eye,Chloroptic,0.5 %,Eye drops
+jl-isomephenicol-0_5pct-eye,Isomephenicol,0.5 %,Eye drops
+jl-phenicol-0_5pct-eye,Phenicol,0.5 %,Eye drops
+jl-phenicol-1pct-eye,Phenicol,1 %,Eye ointment
+jl-minims-chloramphenicol-0_5pct-eye,Minims Chloramphenicol,0.5 %,Eye drops
+jl-erocin-0_5pct-eye,Erocin,0.5 %,Eye ointment
+jl-oftalmolosa-cusi-erythromycin-0_5pct-eye,Oftalmolosa Cusi Erythromycin,0.5 %,Eye ointment
+jl-fucithalmic-1pct-eye,Fucithalmic,1 %,Eye drops
+jl-optifucin-1pct-eye,Optifucin,1 %,Eye drops
+jl-cebemyxine-1000000iu-430000iu-eye,Cebemyxine,"1000,000 IU / 430000 IU",Eye ointment
+jl-maxitrol-6000iu-3500iu-ml-0_1mg-eye,Maxitrol,6000 IU / 3500 IU/mL / 0.1 mg,Eye drops
+jl-imavir-3pct-eye,Imavir,3 %,Eye ointment
+jl-imavir-5pct-5-15g-top,Imavir,5 % / 5-15 g,Cream
+jl-apixol-0_5pct-eye,Apixol,0.5 %,Eye drops
+jl-betoptic-0_5pct-eye,Betoptic,0.5 %,Eye drops
+jl-carteol-lp-1pct-eye,Carteol LP,1 %,Eye drops
+jl-carteol-lp-2pct-eye,Carteol LP,2 %,Eye drops
+jl-cytrel-lp-2pct-eye,Cytrel LP,2 %,Eye drops
+jl-apimol-0_5pct-eye,Apimol,0.5 %,Eye drops
+jl-cusimolol-0_5pct-eye,Cusimolol,0.5 %,Eye drops
+jl-nyolol-0_5pct-eye,Nyolol,0.5 %,Eye drops
+jl-ophtamolol-0_5pct-eye,Ophtamolol,0.5 %,Eye drops
+jl-timoptol-0_5pct-eye,Timoptol,0.5 %,Eye drops
+jl-alphagan-0_2pct-eye,Alphagan,0.2 %,Eye drops
+jl-brimo-0_2pct-eye,Brimo,0.2 %,Eye drops
+jl-alphagan-p-0_15pct-eye,Alphagan P,0.15 %,Eye drops
+jl-apicarpine-2pct-eye,Apicarpine,2 %,Eye drops
+jl-apicarpine-4pct-eye,Apicarpine,4 %,Eye drops
+jl-lumigan-0_03pct-eye,Lumigan,0.03 %,Eye drops
+jl-xalacom-0_005pct-0_5pct-eye,Xalacom,0.005 % / 0.5 %,Eye drops
+jl-xalatan-0_005pct-eye,Xalatan,0.005 %,Eye drops
+jl-travatan-0_004pct-eye,Travatan,0.004 %,Eye drops
+jl-azopt-1pct-eye,Azopt,1 %,Eye drops
+jl-apisopt-plus-2pct-0_5pct-eye,Apisopt Plus,2 % / 0.5 %,Eye drops
+jl-cosopt-2pct-0_5pct-eye,Cosopt,2 % / 0.5 %,Eye drops
+jl-xolamol-2pct-0_5pct-eye,Xolamol,2 % / 0.5 %,Eye drops
+jl-apisopt-2pct-eye,Apisopt,2 %,Eye drops
+jl-optodrop-2pct-eye,Optodrop,2 %,Eye drops
+jl-trusopt-2pct-eye,Trusopt,2 %,Eye drops
+jl-antistin-privin-0_025pct-0_5pct-eye,Antistin Privin,0.025 % / 0.5 %,Eye drops
+jl-apihist-0_025pct-0_5pct-eye,Apihist,0.025 % / 0.5 %,Eye drops
+jl-ophtazolin-0_025pct-0_5pct-eye,Ophtazolin,0.025 % / 0.5 %,Eye drops
+jl-prisolin-0_05pct-nas,Prisolin,0.05 %,Nose/ear drops
+jl-relestat-0_05pct-eye,Relestat,0.05 %,Eye drops
+jl-zaditen-0_025pct-eye,Zaditen,0.025 %,Eye drops
+jl-olopat-0_1pct-eye,Olopat,0.1 %,Eye drops
+jl-patanol-0_1pct-eye,Patanol,0.1 %,Eye drops
+jl-apicrom-2pct-eye,Apicrom,2 %,Eye drops
+jl-apicrom-4pct-eye,Apicrom,4 %,Eye drops
+jl-dadcrome-2pct-eye,Dadcrome,2 %,Eye drops
+jl-cusicrom-4pct-eye,Cusicrom,4 %,Eye drops
+jl-alomide-0_1pct-eye,Alomide,0.1 %,Eye drops
+jl-apiclof-0_1pct-eye,Apiclof,0.1 %,Eye drops
+jl-indocollyre-0_1pct-eye,Indocollyre,0.1 %,Eye drops
+jl-acular-0_5pct-eye,Acular,0.5 %,Eye drops
+jl-f-m-l-0_1pct-eye,F.M.L,0.1 %,Eye drops
+jl-flucon-0_1pct-eye,Flucon,0.1 %,Eye drops
+jl-lotemax-0_5pct-eye,Lotemax,0.5 %,Eye drops
+jl-apicort-0_12pct-eye,Apicort,0.12 %,Eye drops
+jl-pred-mild-0_12pct-eye,Pred Mild,0.12 %,Eye drops
+jl-apicort-forte-1pct-eye,Apicort Forte,1 %,Eye drops
+jl-econopred-1pct-eye,Econopred,1 %,Eye drops
+jl-pred-forte-1pct-eye,Pred Forte,1 %,Eye drops
+jl-viekirax-std-eye,Viekirax,,Solution
+jl-celluvisc-std-eye,Celluvisc,,Eye drops
+jl-refresh-plus-std-eye,Refresh Plus,,Eye drops
+jl-dacrolux-std-eye,Dacrolux,,Eye drops
+jl-tears-natural-std-eye,Tears Natural,,Eye drops
+jl-liquifilm-std-eye,Liquifilm,,Eye drops
+jl-apisal-0_9pct-eye,Apisal,0.9 %,Eye/nose drops
+jl-apisal-5pct-eye,Apisal,5 %,Eye ointment
+jl-restasis-0_05pct-eye,Restasis,0.05 %,Eye drops
+jl-apitropin-0_5pct-eye,Apitropin,0.5 %,Eye drops
+jl-apitropin-1pct-eye,Apitropin,1 %,Eye drops
+jl-pentolate-1pct-eye,Pentolate,1 %,Eye drops
+jl-colircusi-cicloplejico-1pct-eye,Colircusi Cicloplejico,1 %,Eye drops
+jl-cyclopentolate-minims-1pct-eye,Cyclopentolate Minims,1 %,Eye drops
+jl-mydriacyl-0_5pct-eye,Mydriacyl,0.5 %,Eye drops
+jl-tropixal-0_5pct-eye,Tropixal,0.5 %,Eye drops
+jl-colircusi-tropicamide-1pct-eye,Colircusi Tropicamide,1 %,Eye drops
+jl-apifrin-0_12pct-eye,Apifrin,0.12 %,Eye drops
+jl-apifrin-10pct-eye,Apifrin,10 %,Eye drops
+jl-minims-oxybuprocaine-0_4pct-eye,Minims Oxybuprocaine,0.4 %,Eye drops
+jl-minims-tetracaine-1pct-eye,Minims Tetracaine,1 %,Eye drops
+jl-m-lignocaine-4-fluorescein-0-25-0_25pct-4pct-eye,M.Lignocaine 4% & Fluorescein 0.25%,0.25 % / 4 %,Eye drops
+jl-fluoresceine-novartis-10pct-inj,Fluoresceine Novartis,10 %,Injection
+jl-rs-blue-std-eye,RS-Blue,,Solution
+jl-monoblue-std-eye,Monoblue,,Solution
+jl-lucentis-10mg-ml-inj,Lucentis,10 mg/mL,Injection
+jl-eylea-40mg-ml-inj,Eylea,40 mg/mL,Injection
+jl-beouv-120mg-ml-inj,Beouv,120 mg/mL,Injection
+jl-ozurdex-700mcg-inj,Ozurdex,700 mcg,Injection
+jl-cystistat-std-inj,Cystistat,,Injection
+jl-clotrex-otic-1pct-eye,Clotrex Otic,1 %,Eye drops
+jl-otozol-1pct-eye,Otozol,1 %,Eye drops
+jl-otosporin-std-eye,Otosporin,,Eye drops
+jl-flavaco-std-eye,Flavaco,,Eye drops
+jl-betastin-16mg-tab,Betastin,16 mg,Tablets
+jl-cinar-25mg-tab,Cinar,25 mg,Tablets
+jl-cinar-75mg-tab,Cinar,75 mg,Tablets/capsules
+jl-stugeron-25mg-tab,Stugeron,25 mg,Tablets
+jl-vertizin-25mg-tab,Vertizin,25 mg,Tablets
+jl-vertizin-75mg-tab,Vertizin,75 mg,Tablets/capsules
+jl-cerepar-75mg-tab,Cerepar,75 mg,Tablets/capsules
+jl-decozal-0_05pct-nas,Decozal,0.05 %,Nasal drops
+jl-decozal-0_1pct-nas,Decozal,0.1 %,Nasal drops
+jl-decozoline-0_05pct-nas,Decozoline,0.05 %,Nasal drops
+jl-decozoline-0_1pct-nas,Decozoline,0.1 %,Nasal drops
+jl-rino-clenil-50mcg-dose-nas,Rino Clenil,50 mcg/dose,Nasal spray
+jl-rino-clenil-100mcg-dose-nas,Rino Clenil,100 mcg/dose,Nasal spray
+jl-rhinacort-64mcg-dose-nas,Rhinacort,64 mcg/dose,Nasal spray
+jl-esonide-100mcg-dose-nas,Esonide,100 mcg/dose,Nasal spray
+jl-flixonase-50mcg-dose-nas,Flixonase,50 mcg/dose,Nasal spray
+jl-vibrocil-0_025g-0_25g-nas,Vibrocil,0.025 g / 0.25 g,Nasal drops
+jl-vapicil-0_025g-0_25g-nas,Vapicil,0.025 g / 0.25 g,Nasal spray
+jl-candizol-2pct-40g-top,Candizol,2 % / 40 g,Oral gel
+jl-candizol-2pct-top,Candizol,2 %,Cream
+jl-meconazol-2pct-40g-top,Meconazol,2 % / 40 g,Oral gel
+jl-meconazol-2pct-top,Meconazol,2 %,Cream
+jl-mycostat-100000iu-ml-eye,Mycostat,100000 IU/mL,Suspension
+jl-betaval-0_1pct-top,Betaval,0.1 %,Cream
+jl-valederm-0_1pct-top,Valederm,0.1 %,Cream
+jl-betaroid-0_1pct-top,Betaroid,0.1 %,Ointment
+jl-bemetson-0_1pct-top,Bemetson,0.1 %,Scalp lotion
+jl-cloderm-0_05pct-top,Cloderm,0.05 %,Cream
+jl-delor-0_05pct-top,Delor,0.05 %,Cream
+jl-dermovate-0_05pct-top,Dermovate,0.05 %,Cream
+jl-medodermone-0_05pct-top,Medodermone,0.05 %,Cream
+jl-emacort-0_12pct-2pct-top,Emacort,0.12 % / 2 %,Scalp lotion
+jl-salidex-0_12pct-2pct-top,Salidex,0.12 % / 2 %,Scalp lotion
+jl-salidex-0_12pct-3pct-top,Salidex,0.12 % / 3 %,Ointment
+jl-salicort-0_12pct-3pct-top,Salicort,0.12 % / 3 %,Ointment
+jl-petralar-0_025pct-top,Petralar,0.025 %,Cream
+jl-alfacort-1pct-top,Alfacort,1 %,Cream
+jl-hydrocort-1pct-top,Hydrocort,1 %,Cream
+jl-topicort-1pct-top,Topicort,1 %,Cream
+jl-locoid-lipo-0_1pct-top,Locoid Lipo,0.1 %,Cream
+jl-locort-lipo-0_1pct-top,Locort Lipo,0.1 %,Cream
+jl-zona-0_1pct-top,Zona,0.1 %,Cream
+jl-advantan-0_1pct-top,Advantan,0.1 %,Cream
+jl-elica-0_1pct-top,Elica,0.1 %,Cream
+jl-elisone-0_1pct-top,Elisone,0.1 %,Cream
+jl-elna-0_1pct-top,Elna,0.1 %,Cream
+jl-elocom-0_1pct-top,Elocom,0.1 %,Cream
+jl-mesone-0_1pct-top,Mesone,0.1 %,Cream
+jl-elidel-1pct-top,Elidel,1 %,Cream
+jl-protopic-0_03pct-top,Protopic,0.03 %,Ointment
+jl-protopic-0_1pct-top,Protopic,0.1 %,Ointment
+jl-benoxyphil-5pct-top,Benoxyphil,5 %,Gel
+jl-benzac-5pct-top,Benzac,5 %,Gel
+jl-clinaderm-1pct-top,Clinaderm,1 %,Solution
+jl-clindacin-t-1pct-top,Clindacin-T,1 %,Solution
+jl-dalacin-t-1pct-top,Dalacin-T,1 %,Solution
+jl-acinil-1pct-top,Acinil,1 %,Solution
+jl-rythiderm-40mg-ml-12mg-ml-top,Rythiderm,40 mg/mL / 12 mg/mL,Lotion/gel
+jl-zinyret-40mg-ml-12mg-ml-top,Zinyret,40 mg/mL / 12 mg/mL,Lotion/gel
+jl-neotigason-10mg-cap,Neotigason,10 mg,Capsules
+jl-neotigason-25mg-cap,Neotigason,25 mg,Capsules
+jl-curacne-10mg-cap,Curacne,10 mg,Capsules
+jl-curacne-20mg-cap,Curacne,20 mg,Capsules
+jl-roaccutane-10mg-cap,Roaccutane,10 mg,Capsules
+jl-roaccutane-20mg-cap,Roaccutane,20 mg,Capsules
+jl-ruatine-20mg-cap,Ruatine,20 mg,Capsules
+jl-xeractan-20mg-cap,Xeractan,20 mg,Capsules
+jl-differin-gel-0_1pct-top,Differin GEL,0.1 %,Gel
+jl-surecure-0_1pct-top,Surecure,0.1 %,Gel
+jl-optimal-0_05pct-top,Optimal,0.05 %,Cream
+jl-optimal-0_025pct-top,Optimal,0.025 %,Gel
+jl-acnelin-0_05pct-top,Acnelin,0.05 %,Cream
+jl-smooderm-0_05pct-top,Smooderm,0.05 %,Cream
+jl-retin-a-0_05pct-top,Retin-A,0.05 %,Cream
+jl-retin-a-0_025pct-top,Retin-A,0.025 %,Gel
+jl-isotrexin-0_05pct-2pct-top,Isotrexin,0.05 % / 2 %,Gel
+jl-ecorex-plus-1pct-0_1pct-top,Ecorex Plus,1 % / 0.1 %,Cream
+jl-pevison-1pct-0_1pct-top,Pevison,1 % / 0.1 %,Cream
+jl-candiplas-2pct-top,Candiplas,2 %,Cream
+jl-cyprozol-2pct-top,Cyprozol,2 %,Cream
+jl-mycoderm-2pct-top,Mycoderm,2 %,Cream
+jl-candicort-2pct-1pct-top,Candicort,2 % / 1 %,Cream
+jl-daktacort-2pct-1pct-top,Daktacort,2 % / 1 %,Cream
+jl-micover-h-2pct-1pct-top,Micover -H,2 % / 1 %,Cream
+jl-mycoheal-hc-2pct-1pct-top,Mycoheal -HC,2 % / 1 %,Cream
+jl-solveasy-tinea-1pct-top,Solveasy Tinea,1 %,Cream
+jl-crotaphil-10pct-top,Crotaphil,10 %,Cream
+jl-eurax-10pct-top,Eurax,10 %,Cream
+jl-expar-1pct-top,Expar,1 %,Shampoo
+jl-tic-tac-1pct-top,TIC-TAC,1 %,Shampoo
+jl-dermofucin-2pct-top,Dermofucin,2 %,Cream
+jl-fusiderm-2pct-top,Fusiderm,2 %,Cream
+jl-fusiver-2pct-top,Fusiver,2 %,Cream
+jl-topidic-2pct-top,Topidic,2 %,Cream
+jl-uciderm-2pct-top,Uciderm,2 %,Cream
+jl-ezaderm-2pct-0_1pct-top,Ezaderm,2 % / 0.1 %,Cream
+jl-dermocid-2pct-0_1pct-top,Dermocid,2 % / 0.1 %,Cream
+jl-fucicort-2pct-0_1pct-top,Fucicort,2 % / 0.1 %,Cream
+jl-zeta-cort-2pct-0_1pct-top,Zeta-Cort,2 % / 0.1 %,Cream
+jl-fucidin-h-2pct-1pct-top,Fucidin H,2 % / 1 %,Cream
+jl-zydex-hc-2pct-1pct-top,Zydex-HC,2 % / 1 %,Cream
+jl-zeta-2pct-top,Zeta,2 %,Ointment
+jl-metroza-0_75pct-top,Metroza,0.75 %,Gel
+jl-baneocin-0_5pct-250iu-g-top,Baneocin,0.5 % / 250 IU/g,Ointment
+jl-multicin-z-center-0_5pct-250iu-g-top,Multicin Z Center,0.5 % / 250 IU/g,Ointment
+jl-neobacin-0_5pct-250iu-g-top,Neobacin,0.5 % / 250 IU/g,Ointment
+jl-bactazone-0_2pct-top,Bactazone,0.2 %,Ointment
+jl-no-burn-1pct-top,NO-Burn,1 %,Cream
+jl-silvaburn-1pct-top,Silvaburn,1 %,Cream
+jl-sidilazine-1pct-top,Sidilazine,1 %,Cream
+jl-silverin-1pct-top,Silverin,1 %,Cream
+jl-cusiviral-5pct-2g-top,Cusiviral,5 % / 2 g,Cream
+jl-civar-5pct-5-15g-top,Civar,5 % / 5-15 g,Cream
+jl-herpoles-zovirax-5pct-5-15g-top,Herpoles Zovirax,5 % / 5-15 g,Cream
+jl-viru-merz-1pct-10g-top,Viru-Merz,1 % / 10 g,Gel
+jl-xamiol-50mcg-0_5mg-top,Xamiol,50 mcg / 0.5 mg,Gel
+jl-daivobet-50mcg-0_5mg-top,Daivobet,50 mcg / 0.5 mg,Ointment
+jl-neo-meladinine-10-15mg-cap,NEO-Meladinine,10-15 mg,Capsules/tablets
+jl-oxsoralen-0_03g-15ml-top,Oxsoralen,0.03 g/15 mL,Solution
+jl-ultra-meladinine-0_03g-15ml-top,Ultra-Meladinine,0.03 g/15 mL,Solution
+jl-avomeb-30g-top,Avomeb,30 g,Cream
+jl-avomeb-70-75g-top,Avomeb,70-75 g,Cream
+jl-mebo-30g-top,Mebo,30 g,Cream
+jl-mebo-70-75g-top,Mebo,70-75 g,Cream
+jl-calirash-8-15pct-5-8pct-top,Calirash,8-15 % / 5-8 %,Lotion
+jl-centracal-8-15pct-5-8pct-top,Centracal,8-15 % / 5-8 %,Lotion
+jl-dermocal-8-15pct-5-8pct-top,Dermocal,8-15 % / 5-8 %,Lotion
+jl-solcoseryl-std-inj,Solcoseryl,,Injection
+jl-solcoseryl-5g-top,Solcoseryl,5 g,Dental paste
+jl-solcoseryl-std-top,Solcoseryl,,Gel
+jl-ecladerm-4pct-top,Ecladerm,4 %,Cream
+jl-eldoquin-4pct-top,Eldoquin,4 %,Cream
+jl-fediquin-4pct-top,Fediquin,4 %,Cream
+jl-philaquin-4pct-top,Philaquin,4 %,Cream
+jl-pentostam-100mg-ml-inj,Pentostam,100 mg/mL,Injection
+jl-registered-std-inj,Registered,,Injection
+jl-registered-diphtheria-antitoxin-10000iu-inj,Registered,10000 IU,Injection
+jl-registered-td-vaccine-std-inj,Registered,,Injection
+jl-registered-dtwp-hepb-hib-vaccine-std-inj,Registered,,Injection
+jl-registered-dtap-ipv-hib-vaccine-std-inj,Registered,,Injection
+jl-registered-dtap-hepb-ipv-hib-vaccine-std-inj,Registered,,Injection
+jl-registered-gas-gangrene-antitoxin-25000iu-inj,Registered,25000 IU,Injection
+jl-registered-hib-vaccine-std-inj,Registered,,Injection
+jl-registered-hbig-10mcg-inj,Registered,10 mcg,Injection
+jl-registered-hbig-20mcg-inj,Registered,20 mcg,Injection
+jl-registered-hbig-200iu-inj,Registered,200 IU,Injection
+jl-registered-hbig-500iu-inj,Registered,500 IU,Injection
+jl-registered-ipv-vaccine-std-inj,Registered,,Injection
+jl-registered-influenza-vaccine-std-inj,Registered,,Injection
+jl-registered-mmr-vaccine-std-inj,Registered,,Injection
+jl-registered-measles-vaccine-std-inj,Registered,,Injection
+jl-registered-meningococcal-vaccine-std-inj,Registered,,Injection
+jl-prevenar-std-inj,Prevenar,,Injection
+jl-registered-pneumococcal-vaccine-std-inj,Registered,,Injection
+jl-registered-opv-vaccine-std-syr,Registered,,Oral drops
+jl-registered-tuberculin-ppd-std-inj,Registered,,Injection
+jl-registered-rabies-vaccine-std-inj,Registered,,Injection
+jl-rotarix-std-syr,Rotarix,,Oral dose
+jl-rotateq-std-syr,Rotateq,,Oral dose
+jl-registered-tetanus-toxoid-1_25mg-dose-inj,Registered,1.25 mg/dose,Injection
+jl-registered-typhoid-vaccine-25mcg-2mmol-g-inj,Registered,25 mcg / 2 mmol/g,Injection
+jl-registered-yellow-fever-vaccine-std-inj,Registered,,Injection
+jl-pentaglobin-1g-90pct-inj,Pentaglobin,1 g / 90 %,Injection
+jl-pentaglobin-2_5g-90pct-inj,Pentaglobin,2.5 g / 90 %,Injection
+jl-pentaglobin-10g-90pct-inj,Pentaglobin,10 g / 90 %,Injection
+jl-pentaglobin-5g-90pct-inj,Pentaglobin,5 g / 90 %,Injection
+jl-pentaglobin-50mg-95pct-6mg-inj,Pentaglobin,50 mg / 95 % / 6 mg,Injection
+jl-octagam-1g-90pct-inj,Octagam,1 g / 90 %,Injection
+jl-octagam-2_5g-90pct-inj,Octagam,2.5 g / 90 %,Injection
+jl-octagam-5g-90pct-inj,Octagam,5 g / 90 %,Injection
+jl-vigam-1g-90pct-inj,Vigam,1 g / 90 %,Injection
+jl-vigam-2_5g-90pct-inj,Vigam,2.5 g / 90 %,Injection
+jl-vigam-10g-90pct-inj,Vigam,10 g / 90 %,Injection
+jl-vigam-5g-90pct-inj,Vigam,5 g / 90 %,Injection
+jl-berirab-p-300iu-inj,Berirab P,300 IU,Injection
+jl-berirab-p-750iu-inj,Berirab P,750 IU,Injection
+jl-tetanea-250iu-inj,Tetanea,250 IU,Injection
+jl-registered-varicella-ig-100iu-inj,Registered,100 IU,Injection
+jl-d-gam-1250-1500iu-250-300mcg-inj,D-GAM,1250-1500 IU / 250-300 mcg,Injection
+jl-rhesonative-1250-1500iu-250-300mcg-inj,Rhesonative,1250-1500 IU / 250-300 mcg,Injection
+jl-rhophylac-1250-1500iu-250-300mcg-inj,Rhophylac,1250-1500 IU / 250-300 mcg,Injection
+jl-anestane-std-syr,Anestane,,Oral liquid
+jl-floran-100pct-syr,Floran,100 %,Oral liquid
+jl-isofurane-100pct-syr,Isofurane,100 %,Oral liquid
+jl-registered-nitrous-oxide-50pct-inh,Registered,50 %,Gas for inhalation
+jl-sevoflorane-std-syr,Sevoflorane,,Oral liquid
+jl-suprane-std-syr,Suprane,,Oral liquid
+jl-tekam-200mg-inj,Tekam,200 mg,Injection
+jl-tekam-500mg-inj,Tekam,500 mg,Injection
+jl-richmond-500mg-inj,Richmond,500 mg,Injection
+jl-dalam-5mg-inj,Dalam,5 mg,Injection
+jl-dalam-15mg-inj,Dalam,15 mg,Injection
+jl-hikma-midazolam-5mg-inj,Hikma Midazolam,5 mg,Injection
+jl-hikma-midazolam-15mg-inj,Hikma Midazolam,15 mg,Injection
+jl-imm-5mg-inj,IMM,5 mg,Injection
+jl-imm-15mg-inj,IMM,15 mg,Injection
+jl-diprivan-1pct-inj,Diprivan,1 %,Injection
+jl-provive-1pct-inj,Provive,1 %,Injection
+jl-safol-1pct-inj,Safol,1 %,Injection
+jl-pentothal-1g-inj,Pentothal,1 g,Injection
+jl-tracrium-25mg-inj,Tracrium,25 mg,Injection
+jl-tracrium-50mg-inj,Tracrium,50 mg,Injection
+jl-nimbex-5mg-inj,Nimbex,5 mg,Injection
+jl-nimbex-20mg-inj,Nimbex,20 mg,Injection
+jl-alpax-4mg-inj,Alpax,4 mg,Injection
+jl-pavulon-4mg-inj,Pavulon,4 mg,Injection
+jl-richmond-pancuronium-4mg-inj,Richmond,4 mg,Injection
+jl-esmerson-10mg-ml-inj,Esmerson,10 mg/mL,Injection
+jl-norcuron-4mg-inj,Norcuron,4 mg,Injection
+jl-vecure-4mg-inj,Vecure,4 mg,Injection
+jl-midarine-100mg-inj,Midarine,100 mg,Injection
+jl-bucaine-0_25pct-inj,Bucaine,0.25 %,Injection
+jl-bucaine-0_5pct-inj,Bucaine,0.5 %,Injection
+jl-marcaine-spinal-heavy-0_5pct-inj,Marcaine Spinal Heavy,0.5 %,Injection
+jl-marcaine-plain-0_5pct-inj,Marcaine Plain,0.5 %,Injection
+jl-emla-2_5pct-top,Emla,2.5 %,Cream
+jl-lignosol-10pct-top,Lignosol,10 %,Spray
+jl-xylocaine-adrenaline-1pct-inj,Xylocaine Adrenaline,1 %,Injection
+jl-xylocaine-adrenaline-2pct-inj,Xylocaine Adrenaline,2 %,Injection
+jl-octacaine-2-4pct-inj,Octacaine,2-4 %,Injection
+jl-persocain-2-4pct-inj,Persocain,2-4 %,Injection
+jl-xylestesin-2-4pct-inj,Xylestesin,2-4 %,Injection
+jl-fentanyl-citrate-100mcg-inj,Fentanyl Citrate,100 mcg,Injection
+jl-fentanyl-citrate-500mcg-inj,Fentanyl Citrate,500 mcg,Injection
+jl-durogesic-12_5mcg-h-top,Durogesic,12.5 mcg/h,Patches
+jl-durogesic-25mcg-h-top,Durogesic,25 mcg/h,Patches
+jl-durogesic-50mcg-h-top,Durogesic,50 mcg/h,Patches
+jl-durogesic-75mcg-h-top,Durogesic,75 mcg/h,Patches
+jl-durogesic-100mcg-h-top,Durogesic,100 mcg/h,Patches
+jl-morphine-sulphate-10mg-inj,Morphine Sulphate,10 mg,Injection
+jl-morphine-hcl-10mg-inj,Morphine HCL,10 mg,Injection
+jl-morphine-hcl-15mg-inj,Morphine HCL,15 mg,Injection
+jl-morphine-hcl-20mg-inj,Morphine HCL,20 mg,Injection
+jl-morphine-sulph-15mg-inj,Morphine Sulph,15 mg,Injection
+jl-ultiva-1mg-inj,Ultiva,1 mg,Injection
+jl-ultiva-2mg-inj,Ultiva,2 mg,Injection
+jl-ultiva-5mg-inj,Ultiva,5 mg,Injection
+jl-fluenxate-100mcg-inj,Fluenxate,100 mcg,Injection
+jl-fluenxate-500mcg-inj,Fluenxate,500 mcg,Injection
+jl-narcan-0_04mg-inj,Narcan,0.04 mg,Injection
+jl-narcan-0_40mg-inj,Narcan,0.40 mg,Injection
+jl-naxone-0_04mg-inj,Naxone,0.04 mg,Injection
+jl-naxone-0_40mg-inj,Naxone,0.40 mg,Injection
+jl-atropine-sulphate-1000mcg-inj,Atropine Sulphate,1000 mcg,Injection
+jl-neo-synepharine-1pct-inj,NEO-Synepharine,1 %,Injection
+jl-bridion-std-inj,Bridion,,Injection
+jl-polibar-acb-std-sach,Polibar ACB,,Powder
+jl-e-z-paque-std-sach,E-Z-Paque,,Powder
+jl-e-z-hd-100pct-syr,E-Z-HD,100 %,Suspension
+jl-e-z-cat-100_6pct-syr,E-Z-CAT,100.6 %,Suspension
+jl-e-z-cat-4_6pct-syr,E-Z-CAT,4.6 %,Suspension
+jl-e-z-effervescent-granule-std-sach,E-Z-Effervescent Granule,,Granules
+jl-omnipaque-350-370mg-ml-inj,Omnipaque,350-370 mg/mL,Injection
+jl-omnipaque-270-320mg-ml-inj,Omnipaque,270-320 mg/mL,Injection
+jl-iopamiro-350-370mg-ml-inj,Iopamiro,350-370 mg/mL,Injection
+jl-iopamiro-270-320mg-ml-inj,Iopamiro,270-320 mg/mL,Injection
+jl-scanlux-350-370mg-ml-inj,Scanlux,350-370 mg/mL,Injection
+jl-scanlux-270-320mg-ml-inj,Scanlux,270-320 mg/mL,Injection
+jl-ultravist-350-370mg-ml-inj,Ultravist,350-370 mg/mL,Injection
+jl-ultravist-270-320mg-ml-inj,Ultravist,270-320 mg/mL,Injection
+jl-visipaque-270-320mg-ml-inj,Visipaque,270-320 mg/mL,Injection
+jl-magnevist-std-inj,Magnevist,,Injection
+jl-multihance-std-inj,Multihance,,Injection
+jl-omniscan-std-inj,Omniscan,,Injection
+jl-optimark-std-inj,Optimark,,Injection
+jl-gadovist-std-inj,Gadovist,,Injection
+jl-megaray-std-inj,Megaray,,Injection
