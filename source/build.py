@@ -1,4 +1,4 @@
-import json, re, sys, pathlib, collections
+import os, json, re, sys, pathlib, collections
 OUT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from src_generics import GEN
@@ -462,7 +462,115 @@ for kind, path, page, name, tag, mid in PH:
     ph = pp.setdefault('ph', [])
     if not any(x[0] == path for x in ph):
         ph.append([path, 'Drug Center' if kind.startswith('dc') else 'Altibbi', page, name]); nph += 1
-print('photos linked', nph, 'products with photos', sum(1 for p_ in P if p_.get('ph')))
+# second pass: photos still unlinked → match by shorter brand keys + ingredient tag, or add the
+# brand as a new trade name (Drug Center / Altibbi list products sold in Jordan)
+PTAG = json.load(open(pathlib.Path(__file__).resolve().parent/'src_photo_tags.json', encoding='utf-8'))
+_linked = {x[0] for p_ in P for x in p_.get('ph', [])}
+_FORMS = [(r'\b(e/?d|eye ?drops?|e/?o|eye oint|eye gel|e/?gel|ophth)', 'eye', 'Eye drops/ointment'),
+          (r'\b(n/?s|nasal|nose)\b', 'nas', 'Nasal spray/drops'),
+          (r'\b(inj|amp|amps|vial|vials|syringe|pre ?filled|penfill|pen|i\.?m\.?|i\.?v\.?|infusion)\b', 'inj', 'Injection'),
+          (r'\b(supp|suppositor(y|ies)|ovules?|pessar(y|ies))\b', 'supp', 'Suppositories'),
+          (r'(?<![a-z])(cap|caps|capsules?)\b', 'cap', 'Capsules'),
+          (r'(?<![a-z])(tab|tabs|tablets?|caplets?|lozenges?)\b', 'tab', 'Tablets'),
+          (r'\b(syrup|syr|susp|suspension|oral drops|drops|elixir|solution|sol)\b', 'syr', 'Oral liquid'),
+          (r'\b(sach|sachets?|granules|powder|eff)\b', 'sach', 'Sachets/powder'),
+          (r'\b(inhaler|inh|evohaler|diskus|turbuhaler|respules|nebul)', 'inh', 'Inhaler'),
+          (r'\b(cream|oint|ointment|gel|lotion|shampoo|foam|spray|paste|patch(es)?|wash)\b', 'top', 'Topical')]
+def _form_of(nm):
+    for rx, fc, fl in _FORMS:
+        if re.search(rx, nm, re.I): return fc, fl
+    return 'other', 'Other'
+def _strength(nm):
+    m = re.search(r'(\d+(?:[.,]\d+)?)\s*(mg|mcg|µg|%|iu|units?)(?:\s*/\s*(\d+(?:[.,]\d+)?)\s*(ml|g|dose))?\b', nm, re.I)
+    if not m: return ''
+    s = f"{m.group(1).replace(',', '.')} {m.group(2).lower().replace('units', 'IU').replace('unit', 'IU').replace('iu', 'IU')}"
+    if m.group(3): s += f"/{m.group(3)} {m.group(4).lower()}"
+    return s.replace(' %', '%')
+_PFX = r'^\s*(?:N\.\d+\.A|C\.P\S*P\.P)\s*(?:\d{1,2}/\d{1,2}/\d{2,4})?\s*'
+_COMPANY = {'hikma', 'pharma', 'jamjoom', 'spimaco', 'julphar', 'tabuk', 'dar', 'sandoz', 'mylan', 'teva', 'bayer', 'pfizer'}
+PHOTO_BRAND_G = {'eprex': 'epoetin-alfa', 'hibor': 'bemiparin'}   # catalogue tag is wrong or too generic
+def _clean_nm(nm):
+    nm = re.sub(r'[\u0600-\u06FF]+', ' ', nm).strip()
+    nm = re.sub(_PFX, '', nm)
+    nm = re.sub(r'^\s*B\+\s+|\s+Discont\w*\s*$', ' ', nm, flags=re.I)
+    return re.sub(r'(\d),(\d{3})\b', r'\1\2', nm).strip()
+def _brand_words(nm):
+    b = base_brand(re.sub(r'\*.*$', '', _clean_nm(nm)))
+    b = re.sub(r'\b(e/d|e/o|n/s|n/d|m/d|u/d|s/f|im/iv|vag\.?|chew|dose|doses|aq|amp|kit|pre|filled|prefilled|vaccine|syringes?|flex|touch|pcs|insulin)\b', ' ', b, flags=re.I)
+    return [w for w in re.split(r'[\s/]+', b) if w.strip('-.&')]
+import bisect
+_PKEYS = sorted(PBN)
+def _cands(k):
+    """products whose normalised name equals k or starts with k (k ≥5 letters)"""
+    out = list(PBN.get(k, []))
+    if len(k) >= 5:
+        i = bisect.bisect_left(_PKEYS, k)
+        while i < len(_PKEYS) and _PKEYS[i].startswith(k):
+            out += [c for c in PBN[_PKEYS[i]] if c not in out]; i += 1
+    return out
+_newp = {}
+nph2 = nnew = 0
+for kind, path, page, name, tag, mid in PH:
+    if path in _linked or kind == 'dcm': continue
+    gid_ = PTAG.get(tag)
+    ws = _brand_words(name)
+    if not ws: continue
+    gid_ = PHOTO_BRAND_G.get(ws[0].lower(), gid_)
+    name = _clean_nm(name)
+    keys = [_bn(' '.join(ws))]
+    if len(ws) > 2: keys.append(_bn(' '.join(ws[:2])))
+    if len(ws) > 1 and len(ws[0]) >= 4 and ws[0].lower() not in _COMPANY: keys.append(_bn(ws[0]))
+    pp = None
+    for i_, k_ in enumerate(keys):
+        cands = _cands(k_) if gid_ else (list(PBN.get(k_, [])) if i_ == 0 else [])
+        if not cands: continue
+        gset = {c['g'] for c in cands}
+        if gid_ and gid_ in gset: cands = [c for c in cands if c['g'] == gid_]
+        elif len(gset) == 1 and (i_ == 0 or gid_): pass          # trust our product data over the catalogue tag
+        elif i_ == 0 and gid_:                                     # same brand, generic recorded differently
+            import difflib as _dl
+            ref = GN[gid_]['n'].lower()
+            cands = sorted(cands, key=lambda c: -_dl.SequenceMatcher(None, ref, GN[c['g']]['n'].lower()).ratio())[:1]
+        else: continue
+        pp = sorted(cands, key=lambda c: (c['id'].startswith('dc-'), _bn(c['n']) != k_, len(c['n'])))[0]; break
+    if pp is None and gid_ and gid_ in GN:
+        nw = 1 if (len(ws[0]) >= 4 and ws[0].lower() not in _COMPANY) or len(ws) == 1 else 2
+        disp = ' '.join(ws[:nw])
+        if PBN.get(_bn(disp)) and all(c['g'] != gid_ for c in PBN[_bn(disp)]): continue   # name taken by another product
+        if disp.isupper() or disp.islower(): disp = ' '.join(w[:1].upper() + w[1:].lower() for w in disp.split())
+        gn_ = _bn(GN[gid_]['n'].split(' (')[0])
+        if _bn(disp)[:6] == gn_[:6] or _bn(disp) == _bn(gid_) or len(_bn(disp)) < 3: continue   # generic name, not a brand
+        if disp[:1].islower(): disp = disp[:1].upper() + disp[1:]
+        k2 = (_bn(disp), gid_)
+        pp = _newp.get(k2) or next((c for c in PBN.get(_bn(disp), []) if c['g'] == gid_), None)
+        if pp is None:
+            pid_ = 'dc-' + slug(disp)
+            if pid_ in PIDS: pid_ = f'{pid_}-{gid_}'
+            b_, n_ = pid_, 2
+            while pid_ in PIDS: pid_ = f'{b_}-{n_}'; n_ += 1
+            PIDS.add(pid_)
+            pp = dict(id=pid_, n=disp, g=gid_, comp='', f=[], co='', v=[], dc=1)
+            P.append(pp); _newp[k2] = pp; PBN.setdefault(_bn(disp), []).append(pp); PIDX[pid_] = pp; nnew += 1
+    if pp is not None and pp.get('dc'):
+        fc_, fl_ = _form_of(name)
+        st_ = '' if (' / ' in GN[gid_]['n'] or 'vaccine' in gid_) else _strength(name)   # combos/vaccines: strength not reliable
+        if fc_ != 'other' and fc_ not in pp['f']: pp['f'].append(fc_)
+        if fc_ != 'other' and fc_ not in GN[gid_]['f']: GN[gid_]['f'].append(fc_)
+        vid_ = f"{pp['id']}-{idslug(st_) if st_ else 'std'}-{fc_}"
+        if not any(v['id'] == vid_ for v in pp['v']):
+            pp['v'].append(dict(id=vid_, s=st_, f=fl_, a=GN[gid_]['n'].split(' (')[0] + (' ' + st_ if st_ else ''), img=''))
+    if pp is None: continue
+    ph = pp.setdefault('ph', [])
+    if not any(x[0] == path for x in ph):
+        ph.append([path, 'Drug Center' if kind.startswith('dc') else 'Altibbi', page, name]); nph2 += 1
+        if os.environ.get('PH_DEBUG'): print('PHLINK', name, '|', tag, '=>', pp['n'], '|', pp['g'], file=sys.stderr)
+for p_ in P:
+    if p_.get('dc'):
+        sts = list(dict.fromkeys(v['s'] for v in p_['v'] if v['s']))
+        p_['comp'] = GN[p_['g']]['n'].split(' (')[0] + (' ' + ' / '.join(sts[:3]) + (' …' if len(sts) > 3 else '') if sts else '')
+        if not p_['f']: p_['f'] = ['other']
+print('photos linked', nph, '+ second pass', nph2, 'new trade names from photo catalogues', nnew,
+      'products with photos', sum(1 for p_ in P if p_.get('ph')))
 EX=json.load(open(pathlib.Path(__file__).resolve().parent/'src_examples.json', encoding='utf-8'))
 for g in gens:
     if g['id'] in EX: g['ex']=EX[g['id']]

@@ -31,6 +31,20 @@ perindopril|sacubitril-valsartan|ci|ACE inhibitor + neprilysin inhibitor → hig
 solifenacin|donepezil|moderate|Anticholinergic solifenacin opposes the cholinergic effect of donepezil and can worsen cognition.|Avoid together where possible; if needed, prefer trospium or mirabegron for the bladder.
 meloxicam|methotrexate|major|NSAIDs reduce methotrexate clearance → myelosuppression and toxicity (especially at high methotrexate doses).|Avoid with high-dose methotrexate; with weekly low dose, monitor FBC and renal function.
 hydroxychloroquine|azithromycin|major|Both prolong the QT interval → torsades de pointes risk.|Avoid if possible; if needed, check ECG and potassium/magnesium first.
+febuxostat|azathioprine|ci|Febuxostat blocks xanthine oxidase, the enzyme that inactivates azathioprine → severe bone-marrow suppression.|Contraindicated. If urate lowering is essential, specialist care with a large azathioprine dose reduction is needed.
+febuxostat|mercaptopurine|ci|Febuxostat blocks mercaptopurine breakdown → life-threatening myelotoxicity.|Contraindicated.
+dapoxetine|sertraline|ci|Two SSRIs together → serotonin syndrome risk.|Contraindicated; wait 14 days after stopping sertraline before dapoxetine, and 7 days the other way.
+dapoxetine|fluoxetine|ci|Two SSRIs together → serotonin syndrome; fluoxetine also raises dapoxetine (CYP2D6).|Contraindicated; fluoxetine's long half-life needs a long gap (about 5 weeks).
+dapoxetine|tramadol|ci|Additive serotonergic effects → serotonin syndrome and seizures.|Contraindicated.
+dapoxetine|ketoconazole|ci|Strong CYP3A4 inhibition raises dapoxetine levels sharply → syncope and serotonergic toxicity.|Contraindicated.
+dapoxetine|sildenafil|moderate|Both can cause orthostatic hypotension → dizziness or fainting.|Use with caution; start dapoxetine at 30 mg and make sure he sits or lies down if light-headed.
+memantine|amantadine|major|Both are NMDA antagonists → additive CNS toxicity (confusion, hallucinations, psychosis).|Avoid the combination.
+memantine|dextromethorphan|major|Dextromethorphan also blocks NMDA receptors → additive toxicity.|Avoid; choose a different cough remedy.
+rivastigmine|metoclopramide|major|Metoclopramide adds extrapyramidal effects to cholinesterase inhibition → tremor, rigidity, falls.|Avoid together; use domperidone (with QT caution) or another antiemetic.
+pioglitazone|gemfibrozil|moderate|Gemfibrozil inhibits CYP2C8 → pioglitazone levels about double → oedema, weight gain, hypoglycaemia with other agents.|Limit pioglitazone to 15 mg/day.
+aripiprazole|fluoxetine|moderate|Fluoxetine inhibits CYP2D6 → aripiprazole levels about double.|Halve the aripiprazole dose.
+risperidone|fluoxetine|moderate|Fluoxetine inhibits CYP2D6 → higher active risperidone levels → more EPS and prolactin effects.|Use the lower end of the risperidone dose range and monitor.
+donepezil|bisoprolol|moderate|Cholinesterase inhibitor + beta-blocker → additive bradycardia and syncope.|Check pulse before and after starting; report dizziness or fainting.
 """
 
 PAIRS_AR = r"""
@@ -64,4 +78,18 @@ perindopril|sacubitril-valsartan|مثبط ACE مع مثبط النيبريليس
 solifenacin|donepezil|السوليفيناسين المضاد للكولين بيعاكس تأثير الدونيبيزيل وممكن يسوّء الإدراك.|تجنّب الجمع إذا ممكن؛ وإذا لازم، التروسبيوم أو الميرابيغرون أفضل للمثانة.
 meloxicam|methotrexate|مضادات الالتهاب بتقلل طرح الميثوتريكسات، فبيصير تثبيط نخاع وسمية (خصوصاً بجرعات الميثوتريكسات العالية).|تجنّبه مع الجرعات العالية؛ ومع الجرعة الأسبوعية القليلة راقب صورة الدم ووظائف الكلى.
 hydroxychloroquine|azithromycin|الاثنين بيطوّلوا QT، فبيزيد خطر التورساد.|تجنّبه إذا ممكن؛ وإذا لازم، افحص تخطيط القلب والبوتاسيوم والمغنيسيوم أول.
+febuxostat|azathioprine|الفيبوكسوستات بيحصر زانثين أوكسيداز، وهو الإنزيم اللي بيعطّل الأزاثيوبرين، فبيصير تثبيط نخاع شديد.|ممنوع. إذا تنزيل اليوريك ضروري، لازم أخصائي مع تخفيض كبير لجرعة الأزاثيوبرين.
+febuxostat|mercaptopurine|الفيبوكسوستات بيمنع تكسير المركابتوبيورين، فبيصير سمية نخاع مهددة للحياة.|ممنوع.
+dapoxetine|sertraline|اثنين SSRI سوا بيعملوا خطر متلازمة سيروتونين.|ممنوع؛ استنى 14 يوم بعد إيقاف السيرترالين قبل الدابوكسيتين، و7 أيام بالعكس.
+dapoxetine|fluoxetine|اثنين SSRI سوا بيعملوا متلازمة سيروتونين؛ والفلوكسيتين كمان بيرفع الدابوكسيتين (CYP2D6).|ممنوع؛ وعمر نصف الفلوكسيتين الطويل بده فاصل طويل (حوالي 5 أسابيع).
+dapoxetine|tramadol|تأثير سيروتونيني إضافي، فبيصير متلازمة سيروتونين وتشنجات.|ممنوع.
+dapoxetine|ketoconazole|تثبيط CYP3A4 القوي بيرفع الدابوكسيتين كثير، فبيصير إغماء وسمية سيروتونينية.|ممنوع.
+dapoxetine|sildenafil|الاثنين ممكن يعملوا هبوط ضغط وضعي، فبتصير دوخة أو إغماء.|بحذر؛ ابدأ الدابوكسيتين 30 ملغ وتأكد إنه بيقعد أو بيتمدد إذا داخ.
+memantine|amantadine|الاثنين حاصرات NMDA، فبتصير سمية عصبية إضافية (تشوش، هلوسات، ذهان).|تجنّب الجمع.
+memantine|dextromethorphan|الديكستروميثورفان كمان بيحصر مستقبلات NMDA، فبتصير سمية إضافية.|تجنّبه؛ واختار دوا سعال ثاني.
+rivastigmine|metoclopramide|الميتوكلوبراميد بيضيف أعراض خارج هرمية على تثبيط الكولين إستيراز، فبتصير رجفة وتيبس وسقوط.|لا تجمعهم؛ استعمل الدومبيريدون (بحذر من QT) أو مضاد استفراغ ثاني.
+pioglitazone|gemfibrozil|الجيمفيبروزيل بيثبط CYP2C8، فمستوى البيوغليتازون بيتضاعف تقريباً، فبتصير وذمة وزيادة وزن وهبوط سكر مع الأدوية الثانية.|خلي البيوغليتازون 15 ملغ يومياً كحد أقصى.
+aripiprazole|fluoxetine|الفلوكسيتين بيثبط CYP2D6، فمستوى الأريبيبرازول بيتضاعف تقريباً.|نصّ جرعة الأريبيبرازول.
+risperidone|fluoxetine|الفلوكسيتين بيثبط CYP2D6، فبيرتفع مستوى الريسبيريدون الفعال، فبتزيد الأعراض خارج الهرمية وتأثير البرولاكتين.|استعمل الحد الأدنى من جرعة الريسبيريدون وراقب.
+donepezil|bisoprolol|مثبط كولين إستيراز مع حاصر بيتا بيعملوا بطء قلب وإغماء إضافي.|افحص النبض قبل البدء وبعده؛ وبلّغ عن أي دوخة أو إغماء.
 """

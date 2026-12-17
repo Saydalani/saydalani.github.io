@@ -25,6 +25,7 @@ NAME = {
 'psyllium-hemicellulose':('Psyllium (ispaghula)','السيليوم (قشر بذور لسان الحمل)'),'chloride-chloride-hexahydrate-procaine':('Cardioplegia solution (with procaine)','محلول شلّ القلب (مع بروكايين)'),
 }
 AR = {
+'irbesartan':'إربيسارتان','piroxicam':'بيروكسيكام','etoricoxib':'إيتوريكوكسيب','olmesartan':'أولميسارتان','telmisartan':'تلميسارتان','aripiprazole':'أريبيبرازول','dapoxetine':'دابوكسيتين','cefdinir':'سيفدينير','cefpodoxime':'سيفبودوكسيم',
 'benzalconium-chloride':'كلوريد البنزالكونيوم','ispaghula-husk-tinnevelly-senna-pods-ispaghula-seeds':'قشر وبذور لسان الحمل / قرون السنا','niraparib-abiratrone':'نيراباريب / أبيراتيرون',
 'palonosetron-netupitant':'بالونوسيترون / نيتوبيتانت','articaine-adrenaline':'أرتيكايين / أدرينالين','bicarbonate-citric-acid-tartaric-acid-trisodium':'أملاح فوارة (بيكربونات / حمض الستريك / حمض الطرطريك)',
 'aluminium-hydroxide-peppermint-oil-trisilcate':'هيدروكسيد الألمنيوم / ترايسيليكات / زيت النعناع','tetrahydrozoline-antazoline':'تيتراهيدروزولين / أنتازولين',
@@ -101,6 +102,22 @@ RENAME = {
 
 # better class / legal status / interaction flags for pages that got a full monograph: id -> (class EN, class AR, legal, flags)
 CLSFIX = {
+'etoricoxib': ('Selective COX-2 inhibitor (NSAID)', 'مثبط انتقائي لـ COX-2 (مضاد التهاب غير ستيرويدي)', 'rx', 'nsaid,nephro', 'msk'),
+'cefdinir': ('3rd-generation oral cephalosporin', 'سيفالوسبورين فموي من الجيل الثالث', 'rx', '', 'inf'),
+'cefadroxil': ('1st-generation cephalosporin', 'سيفالوسبورين من الجيل الأول', 'rx', '', 'inf'),
+'cefpodoxime': ('3rd-generation oral cephalosporin', 'سيفالوسبورين فموي من الجيل الثالث', 'rx', '', 'inf'),
+'irbesartan': ('Angiotensin II receptor blocker (ARB)', 'حاصر مستقبلات الأنجيوتنسين II (ARB)', 'rx', 'raas,hyperk', 'cvs'),
+'olmesartan': ('Angiotensin II receptor blocker (ARB)', 'حاصر مستقبلات الأنجيوتنسين II (ARB)', 'rx', 'raas,hyperk', 'cvs'),
+'telmisartan': ('Angiotensin II receptor blocker (ARB)', 'حاصر مستقبلات الأنجيوتنسين II (ARB)', 'rx', 'raas,hyperk', 'cvs'),
+'ramipril': ('ACE inhibitor', 'مثبط ACE', 'rx', 'raas,hyperk', 'cvs'),
+'piroxicam': ('NSAID (oxicam)', 'مضاد التهاب غير ستيرويدي (أوكسيكام)', 'rx', 'nsaid,bleed,nephro', 'msk', 'cap,sach,supp,top,eye'),
+'lornoxicam': ('NSAID (oxicam)', 'مضاد التهاب غير ستيرويدي (أوكسيكام)', 'rx', 'nsaid,bleed,nephro', 'msk'),
+'aripiprazole': ('Atypical antipsychotic (D2 partial agonist)', 'مضاد ذهان لا نمطي (ناهض جزئي لـ D2)', 'rx', '3a4s,cns', 'cns'),
+'dapoxetine': ('Short-acting SSRI (premature ejaculation)', 'SSRI قصير المفعول (لسرعة القذف)', 'rx', 'sero,3a4s', 'gu'),
+'minoxidil': ('Hair-growth stimulant (topical)', 'منشّط لنمو الشعر (موضعي)', 'otc', '', 'derm', 'top'),
+'semaglutide': ('GLP-1 receptor agonist', 'ناهض مستقبلات GLP-1', 'rx', '', 'endo'),
+'pioglitazone': ('Thiazolidinedione (PPAR-γ agonist)', 'ثيازوليدينديون (ناهض PPAR-γ)', 'rx', '', 'endo'),
+'febuxostat': ('Xanthine oxidase inhibitor', 'مثبط زانثين أوكسيداز', 'rx', '', 'msk'),
 'sertraline': ('Selective serotonin reuptake inhibitor (SSRI)', 'مثبط انتقائي لإعادة امتصاص السيروتونين (SSRI)', 'rx', 'sero,bleed'),
 'escitalopram': ('Selective serotonin reuptake inhibitor (SSRI)', 'مثبط انتقائي لإعادة امتصاص السيروتونين (SSRI)', 'rx', 'sero,qt,bleed'),
 'sildenafil': ('PDE5 inhibitor', 'مثبط PDE5', 'rx', 'pde5,3a4s'),
