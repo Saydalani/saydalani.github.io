@@ -1,4 +1,4 @@
-import json, re, sys, pathlib
+import json, re, sys, pathlib, collections
 OUT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from src_generics import GEN
@@ -396,6 +396,47 @@ for p_ in P:
         sts = list(dict.fromkeys(v['s'] for v in p_['v'] if v['s']))
         p_['comp'] = GN[p_['g']]['n'].split(' (')[0] + (' ' + ' / '.join(sts[:4]) + (' …' if len(sts) > 4 else '') if sts else '')
 print('jfda list rows', len(JROWS), 'products now', len(P), 'jl products', sum(1 for p_ in P if p_.get('jl')), 'new jl', sum(1 for p_ in P if p_['id'].startswith('jl-')))
+# ---------- Jordan distributor records (Monitoreen) + Arabic brand names (Altibbi) ----------
+MO = json.load(open(pathlib.Path(__file__).resolve().parent/'src_monitoreen.json', encoding='utf-8'))
+BA = json.load(open(pathlib.Path(__file__).resolve().parent/'src_altibbi_ar.json', encoding='utf-8'))
+MKL, AGL, MR = [], [], []
+def _ix(lst, x):
+    try: return lst.index(x)
+    except ValueError: lst.append(x); return len(lst) - 1
+_mk_by_p = {}
+for r in MO['rows']:
+    g_ = GN[r['g']]
+    if r['fc'] != 'other' and r['fc'] not in g_['f']: g_['f'].append(r['fc'])
+    if re.fullmatch(r'[A-Z]\d\d[A-Z]{2}\d\d', r['atc'] or ''):
+        g_.setdefault('atc', [])
+        if r['atc'] not in g_['atc']: g_['atc'].append(r['atc'])
+    key = (_bn(r['b']), r['g'])
+    pp = PBYN.get(key)
+    if pp is None:
+        pid_ = 'mo-' + slug(r['b'])
+        if pid_ in PIDS: pid_ = f"{pid_}-{r['g']}"
+        n_ = 2; base_ = pid_
+        while pid_ in PIDS: pid_ = f"{base_}-{n_}"; n_ += 1
+        PIDS.add(pid_)
+        pp = dict(id=pid_, n=r['b'], g=r['g'], comp='', f=[], co='', v=[])
+        P.append(pp); PBYN[key] = pp
+    pp['mo'] = 1
+    if r['fc'] != 'other' and r['fc'] not in pp['f']: pp['f'].append(r['fc'])
+    _mk_by_p.setdefault(pp['id'], []).append(r['mk'])
+    if pp['id'].startswith('mo-'):
+        vid_ = f"{pp['id']}-{idslug(r['st'].split(' + ')[0]) if r['st'] else 'std'}-{r['fc']}"
+        if not any(v['id'] == vid_ for v in pp['v']):
+            pp['v'].append(dict(id=vid_, s=r['st'], f=r['fl'] or 'Other', a=(g_['n'].split(' (')[0] + (' ' + r['st'] if r['st'] else '')), img=''))
+    MR.append([pp['id'], r['st'], r['fl'], r['pk'], _ix(MKL, r['mk']), r['cy'], _ix(AGL, [r['ag'], r['agE']]), r['id'], r['ph']])
+for p_ in P:
+    if p_['id'].startswith('mo-'):
+        sts = list(dict.fromkeys(v['s'] for v in p_['v'] if v['s']))
+        p_['comp'] = GN[p_['g']]['n'].split(' (')[0] + (' ' + ' / '.join(sts[:3]) + (' …' if len(sts) > 3 else '') if sts else '')
+    if not p_.get('co') and p_['id'] in _mk_by_p:
+        p_['co'] = collections.Counter(_mk_by_p[p_['id']]).most_common(1)[0][0]
+    ar_ = BA.get(_bn(p_['n']))
+    if ar_: p_['ar'] = ar_
+print('monitoreen records', len(MR), 'products now', len(P), 'new mo', sum(1 for p_ in P if p_['id'].startswith('mo-')), 'arabic brand names', sum(1 for p_ in P if p_.get('ar')))
 EX=json.load(open(pathlib.Path(__file__).resolve().parent/'src_examples.json', encoding='utf-8'))
 for g in gens:
     if g['id'] in EX: g['ex']=EX[g['id']]
@@ -408,6 +449,7 @@ for e in PEDS:
     if 'unit' in e: e['unit'] = list(e['unit'])
 data = dict(v='2026-12-17', g=gens, p=P, b=B, x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
 data['j'] = dict(v=JL['v'], ch=CH, r=JROWS)
+data['m'] = dict(mk=MKL, ag=AGL, r=MR)
 out = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 open(OUT/'data.json', 'w', encoding='utf-8').write(out)
 print('data bytes', len(out.encode()))
