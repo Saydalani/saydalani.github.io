@@ -152,6 +152,86 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 .credit{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:var(--brs);color:var(--br);font-weight:600;font-size:14.5px}
 .credit svg{width:17px;height:17px}
 </style>
+<style>
+/* training logbook: selection + builder */
+.lbctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.lbctl .info{flex-basis:100%;margin-top:2px}
+.btn.sm{min-height:40px;padding:6px 16px;font-size:14px}
+.btn.sm b{background:var(--brs);color:var(--br);border-radius:999px;padding:0 8px;font-size:12.5px;line-height:1.6}
+.dr.lbr{grid-template-columns:46px minmax(0,1fr) 30px}
+.lbck{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;border:2px solid var(--line);color:light-dark(#fff,#10121b);font-weight:800;font-size:15px;line-height:1;transition:background .15s,border-color .15s}
+.dr.lbr.on{background:var(--brs)}.dr.lbr.on .lbck{background:var(--br);border-color:var(--br)}
+@media(max-width:560px){.dr.lbr{grid-template-columns:42px minmax(0,1fr) 28px}.dr.lbr .b{grid-column:auto;justify-content:center}}
+.lbbar{position:fixed;z-index:40;inset-inline:12px;bottom:calc(76px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:640px;margin-inline:auto;padding:7px 7px 7px 18px;padding-inline-start:18px;border-radius:999px;background:var(--br);color:light-dark(#fff,#10121b);box-shadow:0 8px 28px #1c203340;font-weight:600}
+.lbbar[hidden]{display:none}
+.lbbar a{display:inline-flex;align-items:center;min-height:42px;padding:6px 18px;border-radius:999px;background:var(--card);color:var(--br);font-weight:700;text-decoration:none;white-space:nowrap}
+@media(min-width:900px){.lbbar{bottom:22px}}
+.lbh{font-size:18px;margin:0}
+.lbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px 14px;margin-top:12px}
+.lbf{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--mute)}
+.lbf input,.lbf select,.lbi select{font:inherit;font-weight:500;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;min-height:46px;padding:6px 14px;width:100%;box-sizing:border-box}
+.lbf input:focus,.lbf select:focus,.lbi select:focus{outline:none;border-color:var(--br)}
+.lbdh{display:flex;align-items:center;gap:8px;font-size:15.5px;margin:18px 6px 8px;color:var(--br)}
+.lbi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,240px) 40px;gap:10px;align-items:center;padding:11px 16px;border-top:1px solid var(--line)}
+.lbi:first-child{border-top:0}
+.lbi b{display:block;line-height:1.5}.lbi small{display:block;color:var(--mute);font-size:13px;line-height:1.55}
+.lbi select{min-height:40px;font-size:13.5px;border-radius:12px;padding:4px 10px}
+.lbi button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--red);font-size:20px;line-height:1;cursor:pointer}
+@media(max-width:600px){.lbi{grid-template-columns:minmax(0,1fr) 40px}.lbi select{grid-column:1/-1;grid-row:2}}
+.lbact{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.lbpv{margin-top:14px;overflow-x:auto}
+#lbprint{display:none}
+/* logbook document (preview + PDF) */
+.lgdoc{--g:#00523A;--gs:#D6E8DF;color:#111;font-family:Arial,"Helvetica Neue","IBM Plex Sans Arabic",sans-serif;font-size:8.6pt;line-height:1.33;text-align:left;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.lgdoc *{box-sizing:border-box}
+.lgdoc h1,.lgdoc h2,.lgdoc p,.lgdoc ul{margin:0}
+.lg-page{background:#fff;color:#111;padding:12mm 11mm;margin:0 auto 16px;max-width:210mm;min-width:300px;border-radius:6px;box-shadow:0 2px 14px #0003;overflow-wrap:anywhere}
+.lg-top{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid var(--g);padding-top:3px;padding-bottom:3px;margin-bottom:9px;font-size:7.5pt;color:#444}
+.lg-top b{color:var(--g)}
+.lg-h2{font-size:14pt;font-weight:700;text-align:center;margin:4px 0 10px!important}
+.lg-h2.mt{margin-top:16px!important}
+.lg-t{width:100%;border-collapse:collapse;table-layout:fixed}
+.lg-t th{width:31%;background:var(--g);color:#fff;font-weight:700;font-size:7.8pt;text-align:left;vertical-align:top;padding:4px 6px;border:1px solid #222}
+.lg-t td{border:1px solid #222;padding:3px 7px;vertical-align:top;background:#fff}
+.lg-t ul.c2{columns:2;column-gap:16px}.lg-t ul.c2 li{break-inside:avoid}
+.lg-t tr{break-inside:avoid}
+.lg-gi td{height:9mm}
+.lg-tall td{height:32mm}
+.lg-rec th{width:23%}
+.lg-t th{overflow-wrap:normal;word-break:normal;hyphens:auto}
+@media screen and (max-width:620px){.lg-page{padding:14px 10px}.lg-t th,.lg-rec th{width:35%}.lg-t ul.c2{columns:1}}
+.lg-t ul{padding-left:13px}.lg-t li{margin:0}
+.lg-t p+p,.lg-t ul+p,.lg-t p+ul{margin-top:2px}
+.lg-ins{padding-left:16px;font-size:9pt}.lg-ins li{margin:2px 0}
+.lg-idx{width:100%;border-collapse:collapse;font-size:8.5pt}
+.lg-idx th{background:var(--g);color:#fff;text-align:left;padding:4px 6px;border:1px solid #222}
+.lg-idx td{padding:4px 6px;border:1px solid #222;vertical-align:top}
+.lg-idx tr:nth-child(even) td{background:var(--gs)}
+.lg-idx tr{break-inside:avoid}.lg-idx th:first-child{width:7%}
+.lg-sum{margin-top:6px!important;font-weight:700}
+.lg-dn{font-size:17pt;font-weight:700;text-align:center;margin-top:6px}
+.lg-dc{font-size:12pt;text-align:center;margin:4px 0 12px;color:#333}
+.lg-b{font-weight:700;margin-top:6px!important}
+.lg-note{font-size:8.5pt;color:#444;margin-top:4px!important}
+.lg-rt{position:relative;font-size:13pt;font-weight:700;text-align:center}
+.lg-no{position:absolute;right:0;top:4px;font-size:8.5pt;color:var(--g)}
+.lg-rs{font-style:italic;text-align:center;color:#333;margin:1px 0 6px}
+.lg-lines{height:13mm;margin-top:4px;background:repeating-linear-gradient(transparent 0 6.4mm,#9a9a9a 6.4mm calc(6.4mm + 1px))}
+.lg-foot{margin-top:6px}.lg-foot p{margin-top:6px!important}
+.lg-blank{display:inline-block;width:62mm;border-bottom:1px solid #222;height:1.1em;vertical-align:bottom}
+.lg-blank.sm{width:32mm}
+.lg-ul{border-bottom:1px solid #222;height:1.3em}
+.lgdoc [contenteditable]:focus{outline:2px solid #4b63d0;outline-offset:-2px}
+@page lg{size:A4;margin:11mm 11mm 13mm;@bottom-center{content:"Hiteen College - College of Pharmacy - Pharmacy Training Logbook";font:8pt Arial,sans-serif;color:#444}@bottom-right{content:"Page " counter(page) " of " counter(pages);font:8pt Arial,sans-serif;color:#444}}
+@media print{
+html.lbp body>*:not(#lbprint){display:none!important}
+html.lbp,html.lbp body{background:#fff!important}
+html.lbp body{padding:0!important;margin:0!important}
+html.lbp #lbprint{display:block!important}
+.lg-page{page:lg;padding:0;margin:0;max-width:none;min-width:0;border-radius:0;box-shadow:none;break-after:page}
+.lg-page:last-child{break-after:auto}
+}
+</style>
 <main>
 <section class="view" id="v-home">
   <div class="hero">
@@ -378,6 +458,7 @@ td a{color:var(--br);font-weight:700;text-decoration:none}
 <section class="view" id="v-check"></section>
 <section class="view" id="v-browse"></section>
 <section class="view" id="v-bashir"></section>
+<section class="view" id="v-logbook"></section>
 <section class="view" id="v-jlist"></section>
 <section class="view" id="v-saved"></section>
 <section class="view" id="v-tools"></section>
@@ -505,7 +586,7 @@ ci:'ممنوع الجمع',major:'خطير',moderate:'متوسط',minor:'بسي�
 bT:'التصنيفات',bS:'حسب الجهاز والشكل والحرف وتصنيف JFDA',tSys:'حسب الجهاز',tForm:'حسب الشكل',tAz:'أبجدياً',tLegal:'تصنيف JFDA',tWh:'حسب المستودع',all:'كل المجموعات',drugs:'دواء',open:'افتح القائمة',
 legalNote:'تصنيف مبدئي، ورح يتطابق مع قوائم JFDA.',whT:'المستودعات جاية مع بيانات JFDA',whP:'كل اسم تجاري رح ينربط بالمستودع أو الوكيل الأردني تبعه (مثل الحكمة، دار الدواء، …) من بيانات تسجيل JFDA. لحد هداك الوقت القسم فاضي بدل ما نحط تخمينات.',
 gCtrl:'أدوية مراقبة (مخدرات ومؤثرات)',gHa:'أدوية عالية الخطورة',gRx:'بوصفة طبية',gOtc:'بدون وصفة (OTC)',
-hT:'أدوية مستشفى البشير',bBrand:'الاسم التجاري',hS:'حسب القسم: الباطني (القسم والعيادات)، العناية المركزة، الطوارئ، النسائية، الأطفال',bTab:'حبوب',bInj:'حقن',bMisc:'متفرقات',filter:'ابحث بهالقائمة…',confirm:'يحتاج تأكيد',warn:'تنبيه',
+lbBtn:'اختيار أدوية للّوج بوك',lbDone:'خلصت التحديد',lbAll:'تحديد كل المعروض',lbNone:'إلغاء تحديد المعروض',lbOpen:'اللوج بوك',lbSelN:'دواء محدد',lbMake:'إنشاء اللوج بوك ←',lbTip:'اضغط على أي دواء لتحديده. بتقدر تتنقل بين الأقسام وتستعمل البحث وتكمل التحديد، وما في حد لعدد الأدوية.',lbT:'لوج بوك التدريب',lbS:'مستشفى البشير: عبّي بياناتك، راجع الأدوية، وصدّر ملف PDF مرتب',lbInfo:'بيانات الطالب',lbName:'اسم الطالب',lbId:'الرقم الجامعي',lbDep:'القسم اللي بتتدرب فيه',lbSite:'مكان التدريب',lbPeriod:'فترة التدريب',lbPeriodPh:'مثلاً 1/2/2027 – 28/2/2027',lbPrec:'المشرف / الصيدلاني',lbYear:'السنة الدراسية',lbDrugs:'الأدوية المختارة (مرتبة حسب المرض)',lbAdd:'إضافة أدوية',lbClr:'مسح الكل',lbClrQ:'أكيد بدك تمسح كل الأدوية المختارة؟',lbEmpty:'ما اخترت ولا دوا لسا. اضغط «إضافة أدوية» وحدد الأدوية من قائمة البشير.',lbDis:'المرض',lbRm:'إزالة',lbPdf:'تصدير PDF',lbPrev:'معاينة الملف وتعديله',lbHide:'إخفاء المعاينة',lbPdfHint:'رح تفتح نافذة الطباعة: اختار «حفظ كـ PDF» (Save as PDF). على الآيفون: من نافذة الطباعة اضغط زر المشاركة ثم «حفظ في الملفات». إذا ظهر التاريخ والرابط أعلى الصفحات، شيل علامة Headers and footers.',lbEditHint:'بتقدر تعدّل أي نص بالمعاينة قبل التصدير (مثلاً ملاحظات الطالب). التعديلات بتنمسح إذا غيّرت قائمة الأدوية.',lbNeedName:'اكتب اسم الطالب أول',lbOther:'أخرى (اكتبها بنفسك)',hT:'أدوية مستشفى البشير',bBrand:'الاسم التجاري',hS:'حسب القسم: الباطني (القسم والعيادات)، العناية المركزة، الطوارئ، النسائية، الأطفال',bTab:'حبوب',bInj:'حقن',bMisc:'متفرقات',filter:'ابحث بهالقائمة…',confirm:'يحتاج تأكيد',warn:'تنبيه',
 svT:'المحفوظات',svS:'الأدوية اللي حفظتها',svEmpty:'لسا ما حفظت أي دواء. افتح صفحة أي دواء واضغط على أيقونة الحفظ.',rm:'احذف',
 loadErr:'ما قدرنا نحمّل قاعدة الأدوية. حدّث الصفحة وجرّب مرة ثانية.',loading:'جاري تحميل قاعدة الأدوية…',
 dupBoth:'الدوائين فيهم {x}، فبصير تكرار للعلاج وخطر جرعة زائدة.',dupMan:'تجنب التكرار واحسب الجرعة اليومية الكلية من كل المستحضرات.',dupCls:'تكرار علاجي: الدوائين من نفس الفئة ({x}).',dupClsMan:'عادة يُتجنب استعمال دوائين من نفس الفئة مع بعض.'
@@ -538,7 +619,7 @@ ci:'Contraindicated',major:'Major',moderate:'Moderate',minor:'Minor',
 bT:'Browse',bS:'By system, form, A–Z and JFDA status',tSys:'By system',tForm:'By form',tAz:'A–Z',tLegal:'JFDA status',tWh:'By warehouse',all:'All groups',drugs:'drugs',open:'Open list',
 legalNote:'Initial classification — it will be matched to JFDA lists.',whT:'Warehouses come with the JFDA data',whP:'Each trade name will be linked to its Jordanian warehouse/agent (e.g., Hikma, Dar Al Dawa, …) from JFDA registration data. Until then this view stays empty rather than showing guesses.',
 gCtrl:'Controlled (narcotic & psychotropic)',gHa:'High-alert medications',gRx:'Prescription-only',gOtc:'OTC (no prescription)',
-hT:'Al-Bashir Hospital medicines',bBrand:'Brand',hS:'By department: internal medicine (ward & clinics), ICU, ER, OB/GYN, paediatrics',bTab:'Tablets',bInj:'Injections',bMisc:'Misc.',filter:'Search this list…',confirm:'Needs confirmation',warn:'Warning',
+lbBtn:'Select drugs for the logbook',lbDone:'Done selecting',lbAll:'Select all shown',lbNone:'Unselect shown',lbOpen:'Logbook',lbSelN:'drugs selected',lbMake:'Create logbook →',lbTip:'Tap any drug to select it. You can switch departments and use the search to keep selecting — there is no limit on the number of drugs.',lbT:'Training logbook',lbS:'Al-Bashir Hospital: fill in your details, review the drugs and export a tidy PDF',lbInfo:'Student details',lbName:'Student name',lbId:'Student ID',lbDep:'Training department',lbSite:'Training site',lbPeriod:'Training period',lbPeriodPh:'e.g. 1 Feb – 28 Feb 2027',lbPrec:'Preceptor / pharmacist',lbYear:'Academic year',lbDrugs:'Selected drugs (grouped by disease)',lbAdd:'Add drugs',lbClr:'Clear all',lbClrQ:'Remove all selected drugs?',lbEmpty:'No drugs selected yet. Tap “Add drugs” and pick them from the Al-Bashir list.',lbDis:'Disease',lbRm:'Remove',lbPdf:'Export PDF',lbPrev:'Preview & edit document',lbHide:'Hide preview',lbPdfHint:'The print window will open: choose “Save as PDF”. On iPhone, tap the Share button in the print window, then “Save to Files”. If the date and link appear on the pages, untick “Headers and footers”.',lbEditHint:'You can edit any text in the preview before exporting (e.g., student learning notes). Edits are cleared if you change the drug list.',lbNeedName:'Enter the student name first',lbOther:'Other (write your own)',hT:'Al-Bashir Hospital medicines',bBrand:'Brand',hS:'By department: internal medicine (ward & clinics), ICU, ER, OB/GYN, paediatrics',bTab:'Tablets',bInj:'Injections',bMisc:'Misc.',filter:'Search this list…',confirm:'Needs confirmation',warn:'Warning',
 svT:'Saved',svS:'Drugs you saved',svEmpty:'Nothing saved yet. Open any drug page and tap the bookmark icon.',rm:'Remove',
 loadErr:'Could not load the drug database. Refresh the page to try again.',loading:'Loading the drug database…',
 dupBoth:'Both contain {x} → duplicate therapy / overdose risk.',dupMan:'Avoid duplication; count the total daily dose from all products.',dupCls:'Therapeutic duplication — both are {x}.',dupClsMan:'Usually avoid using two drugs of the same class together.'
@@ -904,16 +985,150 @@ function renderBashirList(){
   const items=hits.map(x=>x[0]),MB=new Map(hits);
   $('#bsl').innerHTML=items.length?items.map((b,i)=>{const g=G[b.id],mb=MB.get(b)||[],where=q?` · ${esc(depL(b.dep||'im'))} · ${t(SL[b.sec])}`:'';
     if(!g)return `<div class="dr" style="--i:${Math.min(i,30)}">${thumbCi(null,b.f)}<div><div class="t" dir="ltr" style="text-align:start">${esc(b.n)}</div><div class="s" dir="auto">${esc(lang==='ar'?(b.na||''):(b.note||''))}${where}</div></div></div>`;
-    return `<div class="dr" style="--i:${Math.min(i,30)}" data-go="#d-${g.id}" tabindex="0">${thumbCi(imgSrc(b.img)||(b.jp||[]).map(id=>P[id]&&firstImg(P[id])).find(Boolean),b.f)}<div><div class="t" dir="ltr" style="text-align:start">${esc(b.n)}</div><div class="s">${esc(g.ar)} · ${esc(cls(g))}${where}</div>${mb.length?`<span class="bnote tn" dir="auto">${t('bBrand')}: <bdi dir="ltr">${mb.slice(0,6).map(esc).join('، ')}</bdi></span>`:''}${b.jp&&(b.dep||'im')==='im'?`<span class="bnote jo" dir="auto">${t('joSug')}: <bdi>${b.jp.map(id=>esc(P[id].n)).join('، ')}</bdi></span>`:''}${b.note?`<span class="bnote ${b.nk}" dir="auto">${t(b.nk==='w'?'warn':'confirm')}: ${esc(lang==='ar'?b.na:b.note)}</span>`:''}</div><div class="b">${lb(g)}</div></div>`}).join(''):`<p class="empty">${t('noRes')}</p>`;
+    const lbo=LB.on,lbs=lbo&&LB.sel.includes(b.bid);return `<div class="dr${lbo?' lbr'+(lbs?' on':''):''}" style="--i:${Math.min(i,30)}" ${lbo?`data-act="lbtog" data-bid="${b.bid}" role="checkbox" aria-checked="${lbs}"`:`data-go="#d-${g.id}"`} tabindex="0">${thumbCi(imgSrc(b.img)||(b.jp||[]).map(id=>P[id]&&firstImg(P[id])).find(Boolean),b.f)}<div><div class="t" dir="ltr" style="text-align:start">${esc(b.n)}</div><div class="s">${esc(g.ar)} · ${esc(cls(g))}${where}</div>${mb.length?`<span class="bnote tn" dir="auto">${t('bBrand')}: <bdi dir="ltr">${mb.slice(0,6).map(esc).join('، ')}</bdi></span>`:''}${b.jp&&(b.dep||'im')==='im'?`<span class="bnote jo" dir="auto">${t('joSug')}: <bdi>${b.jp.map(id=>esc(P[id].n)).join('، ')}</bdi></span>`:''}${b.note?`<span class="bnote ${b.nk}" dir="auto">${t(b.nk==='w'?'warn':'confirm')}: ${esc(lang==='ar'?b.na:b.note)}</span>`:''}</div><div class="b">${lbo?`<span class="lbck" aria-hidden="true">${lbs?'✓':''}</span>`:lb(g)}</div></div>`}).join(''):`<p class="empty">${t('noRes')}</p>`;
 }
 function renderBashir(){
   const deps=(D.bd||[['im','','']]).map(d=>d[0]);if(!deps.includes(BS.dep))BS.dep=deps[0];
   store.set('sd_bs',BS.sec);store.set('sd_bsd',BS.dep);
   const c=k=>D.b.filter(b=>b.sec===k&&(b.dep||'im')===BS.dep).length,cd=k=>D.b.filter(b=>(b.dep||'im')===k).length;
   $('#v-bashir').innerHTML=phd(t('hT'),t('hS'))+`<div class="wrap"><div class="fp" role="tablist">${deps.map(k=>`<button type="button" role="tab" class="${BS.dep===k?'on':''}" aria-selected="${BS.dep===k}" data-act="bdep" data-dep="${k}">${esc(depL(k))} <b>${cd(k)}</b></button>`).join('')}</div><div class="segw">${[['tab','bTab'],['inj','bInj'],['misc','bMisc']].map(([k,l])=>`<button type="button" class="${BS.sec===k?'on':''}" data-act="bsec" data-sec="${k}">${t(l)} <b>${c(k)}</b></button>`).join('')}</div>
-  <div class="filt"><input id="bsq" type="search" autocomplete="off" value="${esc(BS.q)}" placeholder="${t('filter')}" aria-label="${t('filter')}"></div><div class="card lst" id="bsl"></div></div>`;
+  <div class="lbctl" id="lbctl"></div><div class="filt"><input id="bsq" type="search" autocomplete="off" value="${esc(BS.q)}" placeholder="${t('filter')}" aria-label="${t('filter')}"></div><div class="card lst" id="bsl"></div></div><div class="lbbar" id="lbbar" hidden></div>`;
   $('#v-bashir .fp .on')?.scrollIntoView({inline:'nearest',block:'nearest'});
-  renderBashirList();
+  renderBashirList();lbCtl();
+}
+
+/* ---------- Training logbook (Al-Bashir) ---------- */
+const LB={on:false,sel:store.get('sd_lb',[]),pv:false};
+let LBO=store.get('sd_lbo',{});
+const lbYear=()=>{const d=new Date(),y=d.getFullYear();return d.getMonth()>=7?`${y}/${y+1}`:`${y-1}/${y}`};
+let LBF=Object.assign({site:'Al-Bashir Hospital',year:lbYear(),dep:''},store.get('sd_lbf',{}));
+let BIDM=null;const bidMap=()=>BIDM||(BIDM=new Map(D.b.filter(b=>b.bid).map(b=>[b.bid,b])));
+const lbSave=()=>store.set('sd_lb',LB.sel);
+/* unique generics in selection order; the same drug picked in two departments becomes one record */
+function lbGroups(){const m=new Map();for(const bid of LB.sel){const b=bidMap().get(bid);if(!b||!b.id||!G[b.id]||!G[b.id].m)continue;if(!m.has(b.id))m.set(b.id,{g:G[b.id],items:[]});m.get(b.id).items.push(b)}return [...m.values()]}
+let LBDC=null;const lbDD=()=>LBDC||(LBDC=Object.fromEntries(((D.lb&&D.lb.d)||[]).map(d=>[d[0],d])));
+const lbDis=gid=>{const o=LBO[gid];return o&&(o==='other'||lbDD()[o])?o:((D.lb&&D.lb.m[gid])||'other')};
+const lbDisRec=(did,g)=>lbDD()[did]||['other',(g.s||['-'])[0],(g.m&&g.m.ind&&g.m.ind[0])||g.n,'أخرى','','','',''];
+const lbDisName=(did,g)=>did==='other'?t('lbOther'):(lang==='ar'?lbDisRec(did,g)[3]:lbDisRec(did,g)[2]);
+const lbDepEn=()=>{const d=(D.bd||[]).find(x=>x[0]===LBF.dep);return d?d[1]:''};
+function lbCtl(){
+  const n=lbGroups().length,c=$('#lbctl'),bar=$('#lbbar');
+  if(c)c.innerHTML=LB.on?`<button type="button" class="btn b1 sm" data-act="lbmode">✓ ${t('lbDone')}</button><button type="button" class="btn b2 sm" data-act="lball">${t('lbAll')}</button><button type="button" class="btn b2 sm" data-act="lbnone">${t('lbNone')}</button><p class="info">${t('lbTip')}</p>`
+    :`<button type="button" class="btn b2 sm" data-act="lbmode">📒 ${t('lbBtn')}</button>${n?`<a class="btn b2 sm" href="#logbook">${t('lbOpen')} <b>${n}</b></a>`:''}`;
+  if(bar){bar.hidden=!(LB.on&&n);bar.innerHTML=`<span><b>${n}</b> ${t('lbSelN')}</span><a href="#logbook">${t('lbMake')}</a>`}
+}
+/* sections ordered by body system, then disease; records by generic name */
+function lbSections(){
+  const secs=new Map();for(const x of lbGroups()){const did=lbDis(x.g.id);if(!secs.has(did))secs.set(did,[]);secs.get(did).push(x)}
+  const so=Object.keys(SYS);
+  return [...secs.entries()].map(([did,xs])=>({did,d:lbDisRec(did,xs[0].g),xs:xs.slice().sort((a,b)=>a.g.n.localeCompare(b.g.n))}))
+    .sort((a,b)=>((so.indexOf(a.d[1])+1||99)-(so.indexOf(b.d[1])+1||99))||a.d[2].localeCompare(b.d[2]));
+}
+function renderLogbook(){
+  if(!LBF.dep)LBF.dep=BS.dep;
+  const gs=lbGroups(),deps=D.bd||[];
+  const fld=(k,l,ph='')=>`<label class="lbf"><span>${t(l)}</span><input type="text" data-lbf="${k}" value="${esc(LBF[k]||'')}" placeholder="${esc(ph)}" dir="auto" autocomplete="off"></label>`;
+  const dsel=`<label class="lbf"><span>${t('lbDep')}</span><select data-lbf="dep">${deps.map(d=>`<option value="${d[0]}"${LBF.dep===d[0]?' selected':''}>${esc(lang==='ar'?d[2]:d[1])}</option>`).join('')}</select></label>`;
+  const bySys={};for(const d of (D.lb?D.lb.d:[]))(bySys[d[1]]=bySys[d[1]]||[]).push(d);
+  const opts=Object.keys(SYS).filter(k=>bySys[k]).map(k=>`<optgroup label="${esc(SYS[k][lang==='ar'?1:0])}">${bySys[k].map(d=>`<option value="${d[0]}">${esc(lang==='ar'?d[3]:d[2])}</option>`).join('')}</optgroup>`).join('')+`<option value="other">${esc(t('lbOther'))}</option>`;
+  const sel=did=>opts.replace(`value="${did}"`,`value="${did}" selected`);
+  const list=lbSections().map(({did,xs})=>`<h3 class="lbdh">${esc(lbDisName(did,xs[0].g))} <span class="pill p-tr">${xs.length}</span></h3><div class="card">${xs.map(x=>`<div class="lbi"><div><b dir="ltr" style="text-align:start">${esc(x.g.n)}</b><small>${x.items.map(b=>`<bdi dir="ltr">${esc(b.n)}</bdi> · ${esc(depL(b.dep||'im'))}`).join('<br>')}</small></div><select data-lbdis="${x.g.id}" aria-label="${t('lbDis')}">${sel(did)}</select><button type="button" data-act="lbrm" data-gid="${x.g.id}" aria-label="${t('lbRm')}">×</button></div>`).join('')}</div>`).join('');
+  $('#v-logbook').innerHTML=phd(t('lbT'),t('lbS'),true)+`<div class="wrap">
+  <div class="card box"><h2 class="lbh">${t('lbInfo')}</h2><div class="lbgrid">${fld('name','lbName')}${fld('sid','lbId')}${dsel}${fld('site','lbSite')}${fld('period','lbPeriod',t('lbPeriodPh'))}${fld('prec','lbPrec')}${fld('year','lbYear')}</div></div>
+  <div class="lh"><h2>${t('lbDrugs')}</h2><span class="mut">${gs.length} ${t('drugs')}</span><button type="button" class="btn b2 sm" data-act="lbadd">＋ ${t('lbAdd')}</button>${gs.length?`<button type="button" class="btn b2 sm" data-act="lbclr">${t('lbClr')}</button>`:''}</div>
+  ${gs.length?list:`<div class="card"><p class="empty">${t('lbEmpty')}</p></div>`}
+  ${gs.length?`<div class="lbact"><button type="button" class="btn b1" data-act="lbpdf">📄 ${t('lbPdf')}</button><button type="button" class="btn b2" data-act="lbpv">${t(LB.pv?'lbHide':'lbPrev')}</button></div><p class="info">${t('lbPdfHint')}</p>`:''}
+  <div id="lbpv" class="lbpv"${LB.pv&&gs.length?'':' hidden'}></div></div>`;
+  if(LB.pv&&gs.length)$('#lbpv').innerHTML=`<p class="info">${t('lbEditHint')}</p>`+lbDoc(true);
+}
+/* keep the preview's student fields in step with the form without losing other edits */
+function lbSyncPv(){for(const c of document.querySelectorAll('#lbpv [data-lbv]')){const k=c.dataset.lbv;c.textContent=k==='dep'?lbDepEn():(LBF[k]||'')}}
+const LBRT={tab:'Oral',cap:'Oral',syr:'Oral',sach:'Oral',inh:'Inhalation',nas:'Intranasal',eye:'Ophthalmic',top:'Topical',fluid:'Intravenous infusion'};
+function lbRoute(x){
+  const m=x.g.m||{},fs=[...new Set(x.items.map(b=>b.f).filter(f=>f&&f!=='other'))],src=fs.length?fs:(x.g.f||[]).filter(f=>f!=='other');
+  const txt=(m.dose||[]).map(d=>d.join(' ')).join(' ')+' '+(m.frm||'');const out=[];
+  for(const f of src){let r;
+    if(f==='inj'){const p=[];if(/\bIV\b|intraven/i.test(txt))p.push('IV');if(/\bIM\b|intramusc/i.test(txt))p.push('IM');if(/\bSC\b|subcut/i.test(txt))p.push('SC');r='Injection'+(p.length?` (${p.join(' / ')})`:'')}
+    else if(f==='supp')r=/vagin|pessar/i.test(txt)?(/rectal|suppositor/i.test(txt)?'Rectal / vaginal':'Vaginal'):'Rectal';
+    else r=LBRT[f];
+    if(r&&!out.includes(r))out.push(r)}
+  return out.join('; ')||'—';
+}
+const LBSC=new Set(['insulin-human','insulin-glargine','insulin-detemir','insulin-nph-regular','insulin-aspart-30','insulin-glulisine','insulin-aspart','insulin-regular','insulin-degludec','enoxaparin','tinzaparin','bemiparin','somatropin','menotrophin','glucagon','anakinra','epoetin-alfa','epoetin-beta','darbepoetin','lanreotide','filgrastim']);
+function lbCouns(x){
+  const g=x.g,m=g.m||{},fs=new Set(x.items.map(b=>b.f)),fl=new Set(g.fl||[]),c=[];
+  if(m.pearl)c.push(m.pearl);
+  if(fs.has('inh'))c.push('Check inhaler or nebuliser technique at every visit; use a spacer with metered-dose inhalers; rinse the mouth after steroid-containing inhalers.');
+  if(fs.has('eye'))c.push('Wash hands, do not touch the dropper tip, press the inner corner of the eye for 1–2 minutes after each drop, and wait 5 minutes between different eye drops.');
+  if(fs.has('nas'))c.push('Blow the nose first, tilt the head slightly forward and spray away from the nasal septum; do not use decongestant sprays for more than 7 days.');
+  if(fs.has('top'))c.push('Apply a thin layer to the affected area only, wash hands after use, and avoid the eyes and broken skin unless directed.');
+  if(fs.has('supp'))c.push('Remove the wrapper and insert as directed; store suppositories and pessaries in a cool place.');
+  if(fs.has('syr'))c.push('Measure liquid doses with the oral syringe or measuring cup provided, not a household spoon.');
+  if(fs.has('inj')&&LBSC.has(g.id))c.push('Self-injection: rotate injection sites, use a new needle each time, dispose of sharps safely and store as labelled (unopened pens and vials usually in the fridge).');
+  else if(fs.has('inj')||fs.has('fluid'))c.push('Given by healthcare professionals in hospital: explain why it is given and ask the patient to report pain at the injection site, rash, breathlessness or other new symptoms.');
+  if(fl.has('cns'))c.push('May cause drowsiness: avoid alcohol and do not drive or operate machinery if affected.');
+  if(fl.has('hypogly'))c.push('Know the signs of low blood sugar (sweating, shaking, confusion) and keep fast-acting sugar available.');
+  if(fl.has('bleed')||fl.has('ac'))c.push('Report unusual bleeding or bruising, black stools or blood in the urine; tell doctors and dentists about this medicine; avoid NSAIDs unless advised.');
+  if(fl.has('myelo'))c.push('Report fever, sore throat, mouth ulcers or unusual bruising promptly (possible low blood counts).');
+  if(fl.has('steroid'))c.push('Take in the morning with food and do not stop suddenly after long-term use.');
+  if(fl.has('nsaid'))c.push('Take with food; avoid other NSAIDs; not suitable with stomach ulcers, kidney disease or late pregnancy.');
+  if(fl.has('qt'))c.push('Report palpitations, fainting or dizziness.');
+  if(fl.has('hyperk'))c.push('Avoid potassium supplements and salt substitutes unless advised.');
+  return c.slice(0,6);
+}
+/* the document follows the college template: general information → instructions → per disease: overview page, then one page per drug record */
+function lbDoc(edit){
+  const ce=edit?' contenteditable="true"':'',E=v=>esc(v==null?'':String(v));
+  const ul=a=>a&&a.length?`<ul${a.length>=4&&a.every(x=>String(x).length<=46)?' class="c2"':''}>${a.map(x=>`<li>${E(x)}</li>`).join('')}</ul>`:'—';
+  const secs=lbSections(),order=secs.flatMap(s=>s.xs.map(x=>[x,s])),total=order.length;
+  const top=`<div class="lg-top"><span><b>Pharmacy Training Logbook</b> · Al-Bashir Hospital</span><span data-lbv="name" dir="auto">${E(LBF.name)}</span></div>`;
+  const gi=[['Student Name','name'],['Student ID','sid'],['Training Site / Pharmacy','site'],['Training Period','period'],['Preceptor / Pharmacist','prec'],['Academic Year','year'],['Section','dep']];
+  const ins=['Complete the assigned drug records during community/hospital pharmacy training.','For every drug, record the generic name, trade name, indication, dose, side effects and contraindications.','Use reliable drug-information references and verify doses before writing.','Add patient counseling points and important precautions when relevant.','Do not include any patient-identifying information.','The preceptor may review and sign completed records.'];
+  let h=`<section class="lg-page">${top}<h2 class="lg-h2">General information</h2><table class="lg-t lg-gi">${gi.map(([l,k])=>`<tr><th>${l}</th><td data-lbv="${k}" dir="auto"${ce}>${E(k==='dep'?lbDepEn():LBF[k])}</td></tr>`).join('')}</table>
+  <h2 class="lg-h2 mt">Student Instructions</h2><ul class="lg-ins">${ins.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <h2 class="lg-h2 mt">Drug Records Index</h2><table class="lg-idx"><thead><tr><th>#</th><th>Generic name</th><th>As stocked at Al-Bashir</th><th>Disease / topic</th></tr></thead><tbody>${order.map(([x,s],i)=>`<tr><td>${i+1}</td><td><b>${E(x.g.n)}</b></td><td>${E([...new Set(x.items.map(b=>b.n))].join('; '))}</td><td>${E(s.d[2])}</td></tr>`).join('')}</tbody></table>
+  <p class="lg-sum">Total: ${total} drug record${total===1?'':'s'} in ${secs.length} section${secs.length===1?'':'s'}.</p></section>`;
+  let no=0;
+  for(const {did,d,xs} of secs){
+    const cls=[...new Set(xs.map(x=>x.g.c))].join(' · ');
+    h+=`<section class="lg-page">${top}<div class="lg-dn"${ce}>${E(d[2])}</div><div class="lg-dc"${ce}>${E(cls)}</div><table class="lg-t lg-tall">${[['Brief Definition / Clinical Overview',d[4]],['Common Symptoms / Clinical Features',d[5]],['Main Treatment Goals',d[6]],['Non-pharmacological Management / Lifestyle Advice',d[7]]].map(([l,v])=>`<tr><th>${l}</th><td${ce}>${E(v)}</td></tr>`).join('')}</table>
+    <p class="lg-b">Number of drug records in this section: ${xs.length}</p><p class="lg-note">Drugs: ${E(xs.map(x=>x.g.n).join(', '))}</p></section>`;
+    for(const x of xs){
+      const g=x.g,m=g.m||{};no++;
+      const sysEn=(SYS[d[1]]||SYS[(g.s||[])[0]]||['—'])[0];
+      const stocked=[...new Set(x.items.map(b=>b.n))];
+      const brands=[...new Set((PBYG[g.id]||[]).map(p=>p.n))].filter(n=>norm(n)!==norm(g.n)).slice(0,6);
+      const dose=(m.dose||[]).length?`<ul>${m.dose.map(([l,v])=>`<li><b>${E(l)}:</b> ${E(v)}</li>`).join('')}</ul>`:'—';
+      const rows=[
+        ['Generic Name',`<b>${E(g.n)}</b>`],
+        ['Trade Name / Brand Name',`<p><b>Al-Bashir:</b> ${E(stocked.join('; '))}</p>${brands.length?`<p><b>Jordan market:</b> ${E(brands.join(', '))}</p>`:''}`],
+        ['Dosage Form & Strength',E(m.frm)],
+        ['Pharmacological Class',E(g.c)],
+        ['Indication(s)',ul(m.ind)],
+        ['Dose / Dosing Regimen',dose+(m.max?`<p><b>Maximum:</b> ${E(m.max)}</p>`:'')],
+        ['Route of Administration',E(lbRoute(x))],
+        ['Common Side Effects',E((m.ade||[]).join(' · '))||'—'],
+        ['Serious / Important Adverse Effects',ul(m.sade)],
+        ['Contraindications',ul(m.ci)],
+        ['Precautions / Warnings',ul(m.prec)+(m.preg?`<p><b>Pregnancy & lactation:</b> ${E(m.preg)}</p>`:'')+(m.mon?`<p><b>Monitoring:</b> ${E(m.mon)}</p>`:'')],
+        ['Drug / Food Interactions',ul(m.ix)],
+        ['Patient Counseling Points',ul(lbCouns(x))],
+        ['Student Learning Notes',(m.tox?`<p><b>Overdose / toxicity:</b> ${E(m.tox)}</p>`:'')+(m.anti?`<p><b>Management / antidote:</b> ${E(m.anti)}</p>`:'')+'<div class="lg-lines"></div>']];
+      h+=`<section class="lg-page">${top}<div class="lg-rt">DRUG RECORD<span class="lg-no">${no} / ${total}</span></div><div class="lg-rs">${E(sysEn)} | ${E(d[2])} | ${E(g.c)}</div><table class="lg-t lg-rec">${rows.map(([l,v])=>`<tr><th>${l}</th><td${ce}>${v}</td></tr>`).join('')}</table>
+      <div class="lg-foot"><p><b>Reference(s) used:</b> <span${ce}>Saydalani drug monograph – saydalani.github.io/#d-${E(g.id)}</span></p><p class="lg-ul"></p><p><b>Preceptor Signature:</b> <span class="lg-blank"></span> &nbsp; <b>Date:</b> <span class="lg-blank sm"></span></p></div></section>`;
+    }
+  }
+  return `<div class="lgdoc" lang="en" dir="ltr">${h}</div>`;
+}
+function lbExport(){
+  if(!lbGroups().length){toast(t('lbEmpty'));return}
+  if(!(LBF.name||'').trim()){toast(t('lbNeedName'));const i=$('[data-lbf="name"]');if(i){i.scrollIntoView({block:'center'});i.focus()}return}
+  let host=$('#lbprint');if(!host){host=document.createElement('div');host.id='lbprint';document.body.appendChild(host)}
+  const pv=$('#lbpv');host.innerHTML=pv&&!pv.hidden&&pv.querySelector('.lgdoc')?pv.querySelector('.lgdoc').outerHTML:lbDoc(false);
+  host.querySelectorAll('[contenteditable]').forEach(e=>e.removeAttribute('contenteditable'));
+  document.documentElement.classList.add('lbp');
+  document.title=('Logbook - '+LBF.name.trim()+' - Al-Bashir').replace(/[\\/:*?"<>|]+/g,' ');
+  setTimeout(()=>window.print(),80);
 }
 
 /* ---------- JFDA drug list ---------- */
@@ -951,7 +1166,7 @@ function renderSaved(){
 let curView='';
 function show(v){
   for(const el of document.querySelectorAll('.view')){if(el.id==='v-'+v){el.classList.remove('on');void el.offsetWidth;el.classList.add('on')}else el.classList.remove('on')}
-  const nv=v==='drug'?'':v;
+  const nv=v==='drug'?'':v==='logbook'?'bashir':v;
   for(const a of document.querySelectorAll('[data-nav]'))a.classList.toggle('on',a.dataset.nav===nv);
   curView=v;
 }
@@ -1169,17 +1384,20 @@ function route(keep){
   else if(h==='compare')renderCompare();
   else if(h==='check')renderCheck();
   else if(h==='bashir')renderBashir();
+  else if(h==='logbook')renderLogbook();
   else if(h==='jlist')renderJList();
   else if(h==='saved')renderSaved();
   else if(h==='tools'||h.startsWith('tool-')){v='tools';renderTools(h)}
   else{v='home';renderHome()}
   show(v);
+  if(v!=='logbook'){document.documentElement.classList.remove('lbp');if(document.title.startsWith('Logbook'))document.title=defTitle()}
   if(!keep)window.scrollTo(0,0);
   if(v==='search'&&!keep&&matchMedia('(min-width:900px)').matches)setTimeout(()=>$('#q').focus(),50);
 }
+const defTitle=()=>lang==='ar'?'صيدلاني – الدليل الدوائي الأردني':'Saydalani – Jordan drug guide';
 function applyLang(){
   const r=document.documentElement;r.lang=lang;r.dir=lang==='ar'?'rtl':'ltr';
-  document.title=lang==='ar'?'صيدلاني – الدليل الدوائي الأردني':'Saydalani – Jordan drug guide';
+  document.title=defTitle();
   for(const e of document.querySelectorAll('[data-t]'))e.textContent=t(e.dataset.t);
   for(const e of document.querySelectorAll('[data-tp]'))e.placeholder=t(e.dataset.tp);
   for(const e of document.querySelectorAll('[data-lang]')){e.textContent=lang==='ar'?'EN':'ع';e.setAttribute('aria-label',lang==='ar'?'English':'العربية')}
@@ -1213,6 +1431,15 @@ document.addEventListener('click',e=>{
     else if(a==='hsys'){BR={tab:'sys',sel:ac.dataset.sel};store.set('sd_br',BR);location.hash='#browse'}
     else if(a==='bsec'){BS.sec=ac.dataset.sec;renderBashir()}
     else if(a==='bdep'){BS.dep=ac.dataset.dep;renderBashir()}
+    else if(a==='lbmode'){LB.on=!LB.on;renderBashirList();lbCtl()}
+    else if(a==='lbtog'){const bid=ac.dataset.bid,i=LB.sel.indexOf(bid),on=i<0;if(on)LB.sel.push(bid);else LB.sel.splice(i,1);lbSave();ac.classList.toggle('on',on);ac.setAttribute('aria-checked',on);const ck=ac.querySelector('.lbck');if(ck)ck.textContent=on?'✓':'';lbCtl()}
+    else if(a==='lball'){for(const r of document.querySelectorAll('#bsl [data-bid]'))if(!LB.sel.includes(r.dataset.bid))LB.sel.push(r.dataset.bid);lbSave();renderBashirList();lbCtl()}
+    else if(a==='lbnone'){const s=new Set([...document.querySelectorAll('#bsl [data-bid]')].map(r=>r.dataset.bid));LB.sel=LB.sel.filter(x=>!s.has(x));lbSave();renderBashirList();lbCtl()}
+    else if(a==='lbadd'){LB.on=true;location.hash='#bashir'}
+    else if(a==='lbrm'){const gid=ac.dataset.gid;LB.sel=LB.sel.filter(bid=>(bidMap().get(bid)||{}).id!==gid);lbSave();renderLogbook()}
+    else if(a==='lbclr'){if(confirm(t('lbClrQ'))){LB.sel=[];lbSave();renderLogbook()}}
+    else if(a==='lbpv'){LB.pv=!LB.pv;renderLogbook();if(LB.pv)$('#lbpv')?.scrollIntoView({behavior:'smooth',block:'start'})}
+    else if(a==='lbpdf'){lbExport()}
     else if(a==='jch'){JS.c=ac.dataset.c===''?null:+ac.dataset.c;store.set('sd_jl',JS.c);renderJList();window.scrollTo(0,0)}
     else if(a==='rmimg'){try{localStorage.removeItem('sd_img_'+ac.dataset.key)}catch(err){}route(true)}
     else if(a==='save'){const k=ac.dataset.key;let s=store.get('sd_saved',[]);const on=!s.includes(k);s=on?[k,...s]:s.filter(x=>x!==k);store.set('sd_saved',s);ac.classList.toggle('on',on);ac.setAttribute('aria-pressed',on);toast(on?t('copied'):'✓')}
@@ -1229,6 +1456,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('mousedown',e=>{if(e.target.closest('.pkl'))e.preventDefault()});
 document.addEventListener('keydown',e=>{
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-act="lbtog"]')){e.preventDefault();e.target.click();return}
   if(e.key==='Enter'&&e.target.id==='q'){const f=$('#results [data-go]');if(f){location.hash=f.dataset.go;return}}
   if(e.key==='Enter'){const go=e.target.closest&&e.target.closest('[data-go]');if(go&&e.target===go){location.hash=go.dataset.go;return}
     const pk=e.target.closest&&e.target.closest('[data-pk]');if(pk&&e.target.tagName==='INPUT'){e.preventDefault();pk.querySelector('.pkl button')?.click()}}
@@ -1238,10 +1466,12 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('input',e=>{
   if(e.target.closest('[data-pk]')&&e.target.tagName==='INPUT')pickerList(e.target);
   if(e.target.id==='bsq'){BS.q=e.target.value;renderBashirList()}
+  const lf=e.target.closest&&e.target.closest('[data-lbf]');if(lf){LBF[lf.dataset.lbf]=lf.value;store.set('sd_lbf',LBF);lbSyncPv()}
   if(e.target.id==='jlq'){JS.q=e.target.value;renderJListBody()}
 });
 document.addEventListener('focusout',e=>{const pk=e.target.closest&&e.target.closest('[data-pk]');if(pk)setTimeout(()=>{if(!pk.contains(document.activeElement))pk.querySelector('.pkl').hidden=true},150)});
 document.addEventListener('change',e=>{
+  const ld=e.target.closest&&e.target.closest('[data-lbdis]');if(ld){LBO[ld.dataset.lbdis]=ld.value;store.set('sd_lbo',LBO);renderLogbook();return}
   const inp=e.target.closest('input[data-img]');if(!inp||!inp.files[0])return;
   const key=inp.dataset.img,fr=new FileReader();
   fr.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,720/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);store.set('sd_img_'+key,c.toDataURL('image/jpeg',.82));route(true)};im.src=fr.result};

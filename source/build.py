@@ -658,6 +658,10 @@ for e in PEDS:
 data = dict(v='2026-12-17', g=gens, p=P, b=B, bd=[list(d_) for d_ in DEPS], x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
 data['j'] = dict(v=JL['v'], ch=CH, r=JROWS)
 data['m'] = dict(mk=MKL, ag=AGL, r=MR)
+from src_lb import lb_data as _lbd
+data['lb'] = _lbd({g['id'] for g in gens})
+_bids = {b['id'] for b in data['b'] if b.get('id')}
+print('logbook diseases', len(data['lb']['d']), 'mapped', len(data['lb']['m']), 'bashir unmapped', sorted(_bids - set(data['lb']['m'])))
 out = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 open(OUT/'data.json', 'w', encoding='utf-8').write(out)
 print('data bytes', len(out.encode()))
