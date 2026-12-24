@@ -655,13 +655,15 @@ for e in PEDS:
         if 'fq' in r: r['fq'] = list(r['fq'])
     if 'note' in e: e['note'] = list(e['note'])
     if 'unit' in e: e['unit'] = list(e['unit'])
-data = dict(v='2026-12-24', g=gens, p=P, b=B, bd=[list(d_) for d_ in DEPS], x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
+data = dict(v='2026-12-25', g=gens, p=P, b=B, bd=[list(d_) for d_ in DEPS], x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
 data['j'] = dict(v=JL['v'], ch=CH, r=JROWS)
 data['m'] = dict(mk=MKL, ag=AGL, r=MR)
 from src_lb import lb_data as _lbd
 data['lb'] = _lbd({g['id'] for g in gens})
 _bids = {b['id'] for b in data['b'] if b.get('id')}
 print('logbook diseases', len(data['lb']['d']), 'mapped', len(data['lb']['m']), 'bashir unmapped', sorted(_bids - set(data['lb']['m'])))
+from src_daily import daily as _dd
+data['dd'] = _dd({g['id'] for g in gens})
 from src_refs import REFS as _RF
 for _g in gens:
     if _g['id'] in _RF: _g['rf'] = [list(x) for x in _RF[_g['id']]]
