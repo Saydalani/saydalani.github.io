@@ -55,7 +55,7 @@ pearl: In this combination it is metformin, not linagliptin, that sets the kidne
 frm: Tablets 5/850 mg, 5/1000 mg (Xigduo); extended release 5/500, 5/1000, 10/500, 10/1000 mg (Xigduo XR)
 moa: Dapagliflozin inhibits SGLT2 in the kidney → glucose lost in urine, with mild diuresis and weight loss; metformin lowers hepatic glucose output.
 ind: Type 2 diabetes with diet and exercise; Type 2 diabetes with heart failure or chronic kidney disease (dapagliflozin benefit); Replacing the two separate tablets
-dose: Immediate release: 1 tablet twice daily with meals | Extended release: once daily in the morning with food, swallowed whole | eGFR 30–44: metformin max 1000 mg daily; little glucose-lowering effect from dapagliflozin | eGFR <30: do not use | Surgery: stop at least 3 days before
+dose: Immediate release: 1 tablet twice daily with meals | Extended release: once daily in the morning with food, swallowed whole | eGFR 30–44: starting is not recommended; if already on it, reassess (metformin max 1000 mg daily, dapagliflozin barely lowers glucose) | eGFR <30: do not use | Surgery: stop at least 3 days before
 max: Dapagliflozin 10 mg/day and metformin 2000 mg/day
 tox: Lactic acidosis (metformin); dehydration and low BP (dapagliflozin).
 anti: No antidote. Fluids; haemodialysis for metformin.
@@ -328,7 +328,7 @@ pearl: بهالتركيبة الميتفورمين هو اللي بيحدد حد
 frm: أقراص 5/850 ملغ، 5/1000 ملغ (Xigduo)؛ مديد الإطلاق 5/500، 5/1000، 10/500، 10/1000 ملغ (Xigduo XR)
 moa: الداباغليفلوزين بيثبط SGLT2 بالكلية، فبينزل السكر مع البول ومعه إدرار بسيط ونزول وزن؛ والميتفورمين بيقلل إنتاج السكر من الكبد.
 ind: السكري نوع 2 مع الحمية والرياضة; السكري نوع 2 مع فشل قلب أو مرض كلى مزمن (فائدة الداباغليفلوزين); بدل الحبتين المنفصلتين
-dose: سريع الإطلاق: حبة مرتين يومياً مع الأكل | مديد الإطلاق: مرة يومياً الصبح مع الأكل، وابلعها كاملة | eGFR 30–44: الميتفورمين الأقصى 1000 ملغ يومياً؛ وتأثير الداباغليفلوزين على السكر بيصير قليل | eGFR <30: ممنوع | العمليات: وقّفه قبلها بـ 3 أيام على الأقل
+dose: سريع الإطلاق: حبة مرتين يومياً مع الأكل | مديد الإطلاق: مرة يومياً الصبح مع الأكل، وابلعها كاملة | eGFR 30–44: ما بينصح بالبدء؛ وإذا المريض عليه من قبل، أعد التقييم (الميتفورمين الأقصى 1000 ملغ يومياً، والداباغليفلوزين تقريباً ما بينزّل السكر) | eGFR <30: ممنوع | العمليات: وقّفه قبلها بـ 3 أيام على الأقل
 max: داباغليفلوزين 10 ملغ يومياً وميتفورمين 2000 ملغ يومياً
 tox: حماض لاكتيكي (الميتفورمين)؛ جفاف ونزول ضغط (الداباغليفلوزين).
 anti: لا يوجد ترياق. سوائل؛ وغسيل للميتفورمين.

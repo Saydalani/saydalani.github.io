@@ -1326,8 +1326,8 @@ dmed:['DailyMed (NIH)','https://dailymed.nlm.nih.gov','https://dailymed.nlm.nih.
 mdx:['Micromedex','https://www.micromedexsolutions.com',0,'Doses and interactions; strong in toxicology and IV compatibility','جرعات وتداخلات، ومميز بالسموم والتوافق الوريدي',1],
 utd:['UpToDate','https://www.uptodate.com','https://www.uptodate.com/contents/search?search=','Full treatment plan for the disease','خطة العلاج الكاملة للمرض',1],
 dfda:['Drugs@FDA','https://www.accessdata.fda.gov/scripts/cder/daf/',0,'Approvals and boxed warnings','الموافقات والتحذيرات (Black Box)'],
-bnf:['BNF','https://bnf.nice.org.uk','https://bnf.nice.org.uk/search/?q=','British doses and guidance','جرعات وإرشادات بريطانية'],
-bnfc:['BNF for Children','https://bnfc.nice.org.uk','https://bnfc.nice.org.uk/search/?q=','Children\'s doses by weight and age','جرعات الأطفال حسب الوزن والعمر'],
+bnf:['BNF','https://bnf.nice.org.uk','https://bnf.nice.org.uk/search/?q=','British doses and guidance (may not open outside the UK)','جرعات وإرشادات بريطانية (ممكن ما يفتح برا بريطانيا)'],
+bnfc:['BNF for Children','https://bnfc.nice.org.uk','https://bnfc.nice.org.uk/search/?q=','Children\'s doses by weight and age (may not open outside the UK)','جرعات الأطفال حسب الوزن والعمر (ممكن ما يفتح برا بريطانيا)'],
 pm:['PubMed','https://pubmed.ncbi.nlm.nih.gov','https://pubmed.ncbi.nlm.nih.gov/?term=','Original studies','البحث عن الدراسات الأصلية'],
 jfda:['JFDA','https://www.jfda.jo',0,'Medicines registered in Jordan','الأدوية المسجلة بالأردن'],
 acr:['ACR','https://rheumatology.org',0,'Rheumatology guidelines','إرشادات الروماتيزم'],
@@ -1874,7 +1874,7 @@ applyLang();
 $('#home').innerHTML=`<p class="empty">${t('loading')}</p>`;
 show('home');
 const opt=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-const DV='e0b6971e94';
+const DV='21169e6505';
 Promise.all([fetch('data.json?v='+DV).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),opt('prices.json'),opt('images/manifest.json')])
 .then(([d,pr,im])=>{PR=pr;IMGS=im&&Array.isArray(im.files)&&im.files.length?new Set(im.files):null;IMAP=(im&&im.map)||{};UPH=(im&&im.user)||{};return ownInit().then(()=>{init(d);heroLiquid()})})
 .catch(()=>{$('#home').innerHTML=`<p class="empty">${t('loadErr')}</p>`});
