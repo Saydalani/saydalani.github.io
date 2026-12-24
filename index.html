@@ -721,7 +721,8 @@ main{zoom:var(--fz,1)}
 .dact button{display:grid;justify-items:center;gap:5px;min-height:66px;padding:8px 2px;border:0;border-radius:18px;background:var(--brs);color:var(--br);font-weight:600;font-size:13px;line-height:1.35;cursor:pointer;transition:transform .15s}
 .dact button:active{transform:scale(.95)}.dact svg{width:26px;height:26px}
 .gls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
-@media(min-width:900px){.gls{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:900px){.gls{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+.gls>:last-child:nth-child(odd){grid-column:span 2}
 .gls button{display:block;text-align:start;padding:14px 15px;border:1px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;transition:transform .15s,border-color .2s}
 .gls button:active{transform:scale(.97)}
 .gls h3{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--gi);line-height:1.5}.gls h3 svg{width:21px;height:21px;flex:none}
@@ -1006,7 +1007,7 @@ sort:'<path d="M128,128a8,8,0,0,1-8,8H48a8,8,0,0,1,0-16h72A8,8,0,0,1,128,128ZM48
 lang:'<path d="M224,184H144l40-80ZM96,127.56h0A95.78,95.78,0,0,0,128,56H64A95.78,95.78,0,0,0,96,127.56Z" opacity=".2"/><path d="M247.15,212.42l-56-112a8,8,0,0,0-14.31,0l-21.71,43.43A88,88,0,0,1,108,126.93,103.65,103.65,0,0,0,135.69,64H160a8,8,0,0,0,0-16H104V32a8,8,0,0,0-16,0V48H32a8,8,0,0,0,0,16h87.63A87.7,87.7,0,0,1,96,116.35a87.74,87.74,0,0,1-19-31,8,8,0,1,0-15.08,5.34A103.63,103.63,0,0,0,84,127a87.55,87.55,0,0,1-52,17,8,8,0,0,0,0,16,103.46,103.46,0,0,0,64-22.08,104.18,104.18,0,0,0,51.44,21.31l-26.6,53.19a8,8,0,0,0,14.31,7.16L148.94,192h70.11l13.79,27.58A8,8,0,0,0,240,224a8,8,0,0,0,7.15-11.58ZM156.94,176,184,121.89,211.05,176Z"/>',
 run:'<path d="M176,56a24,24,0,1,1-24-24A24,24,0,0,1,176,56Z" opacity=".2"/><path d="M152,88a32,32,0,1,0-32-32A32,32,0,0,0,152,88Zm0-48a16,16,0,1,1-16,16A16,16,0,0,1,152,40Zm67.31,100.68c-.61.28-7.49,3.28-19.67,3.28-13.85,0-34.55-3.88-60.69-20a169.31,169.31,0,0,1-15.41,32.34,104.29,104.29,0,0,1,31.31,15.81C173.92,186.65,184,207.35,184,232a8,8,0,0,1-16,0c0-41.7-34.69-56.71-54.14-61.85-.55.7-1.12,1.41-1.69,2.1-19.64,23.8-44.25,36.18-71.63,36.18A92.29,92.29,0,0,1,31.2,208,8,8,0,0,1,32.8,192c25.92,2.59,48.47-7.49,67-30,12.49-15.14,21-33.61,25.25-47C86.13,92.34,61.27,111.63,61,111.84A8,8,0,1,1,51,99.36c1.5-1.2,37.22-29,89.51,6.57,45.47,30.91,71.93,20.31,72.18,20.19a8,8,0,1,1,6.63,14.56Z"/>',
 scale2:'<path d="M229.66,90.34,90.34,229.66a8,8,0,0,1-11.31,0L26.34,177a8,8,0,0,1,0-11.31L165.66,26.34a8,8,0,0,1,11.31,0L229.66,79A8,8,0,0,1,229.66,90.34Z" opacity=".2"/><path d="M235.32,73.37,182.63,20.69a16,16,0,0,0-22.63,0L20.68,160a16,16,0,0,0,0,22.63l52.69,52.68a16,16,0,0,0,22.63,0L235.32,96A16,16,0,0,0,235.32,73.37ZM84.68,224,32,171.31l32-32,26.34,26.35a8,8,0,0,0,11.32-11.32L75.31,128,96,107.31l26.34,26.35a8,8,0,0,0,11.32-11.32L107.31,96,128,75.31l26.34,26.35a8,8,0,0,0,11.32-11.32L139.31,64l32-32L224,84.69Z"/>',
-tab:'<circle cx="128" cy="128" r="88" opacity=".2"/><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><circle cx="128" cy="128" r="88"/><path d="M78 178 178 78"/></g>',
+tab:'<ellipse cx="128" cy="104" rx="92" ry="56" opacity=".2"/><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="128" cy="104" rx="92" ry="56"/><path d="M36 104v44c0 31 41 56 92 56s92-25 92-56v-44M96 124l64-40"/></g>',
 fluid:'<path d="M72 112h112v40a40 40 0 0 1-40 40h-32a40 40 0 0 1-40-40z" opacity=".2"/><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M72 40h112v112a40 40 0 0 1-40 40h-32a40 40 0 0 1-40-40z"/><path d="M112 40V24h32v16M128 192v40M72 112h112M104 76h24"/></g>',
 syr:'<path d="M72 136h112v80a16 16 0 0 1-16 16H88a16 16 0 0 1-16-16z" opacity=".2"/><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M104 24h48v32h-48zM104 56c0 24-32 28-32 56v104a16 16 0 0 0 16 16h80a16 16 0 0 0 16-16V112c0-28-32-32-32-56"/><path d="M72 136h112M72 192h112"/></g>',
 inh:'<path d="M96 120h64v88a24 24 0 0 1-24 24h-16a24 24 0 0 1-24-24z" opacity=".2"/><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><rect x="100" y="24" width="56" height="72" rx="12"/><path d="M88 96h80v112a24 24 0 0 1-24 24H56a16 16 0 0 1-16-16v-24a16 16 0 0 1 16-16h32z"/><path d="M200 60h24M200 32l20-10M200 88l20 10"/></g>',
@@ -1026,7 +1027,7 @@ hrec:'<path d="M128 216S32 160 32 96a48 48 0 0 1 96-8 48 48 0 0 1 96 8c0 64-96 1
 const ico=(f,c='')=>`<svg${c?` class="${c}"`:''} viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${IC[f]||IC.tab}</svg>`;
 
 let G={},P={},PBYG={},COMBO={},XP={},IDX=[],BSET={},D=null,IMGS=null,IMAP={},PR=null;
-const norm=s=>String(s||'').toLowerCase().replace(/β/g,'beta').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[ً-ٟـ]/g,'').replace(/[^a-z0-9ء-ي]+/g,'');
+const norm=s=>String(s||'').toLowerCase().replace(/β/g,'beta').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[ً-ٟـ]/g,'').replace(/[^a-z0-9ء-ي]+/g,'').replace(/بنادول/g,'بانادول');
 const words=s=>String(s||'').split(/[^A-Za-z0-9؀-ۿÀ-ɏ]+/).map(norm).filter(w=>w.length>1);
 function lev(a,b){if(a===b)return 0;const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p=Array.from({length:n+1},(_,i)=>i);for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
 const cls=g=>lang==='ar'&&g.ca?g.ca:g.c;
@@ -1051,7 +1052,7 @@ function score(it,q){
   for(const k of it.aka){if(!k)continue;if(k===q)s=Math.max(s,95);else if(k.startsWith(q))s=Math.max(s,86-Math.min(10,(k.length-q.length)*.5));else if(k.includes(q))s=Math.max(s,58)}
   for(const w of it.w)if(w.startsWith(q))s=Math.max(s,84-Math.min(10,(w.length-q.length)*.5));
   if(s&&it.c&&s<100)s-=9;
-  if(!s&&q.length>=3){const al=q.length<5?1:q.length<9?2:3;for(const w of [...it.w,...it.keys,...it.aka]){if(!w)continue;let d=lev(q,w.slice(0,q.length));if(Math.abs(w.length-q.length)<=al)d=Math.min(d,lev(q,w));if(d<=al)s=Math.max(s,48-d*8)}}
+  if(!s&&q.length>=3){const al=q.length<5?1:q.length<9?2:3;for(const w of [...it.w,...it.keys,...it.aka]){if(!w)continue;let d=lev(q,w.slice(0,q.length));if(Math.abs(w.length-q.length)<=al)d=Math.min(d,lev(q,w));if(d<=al)s=Math.max(s,48-d*8)}if(s&&it.c)s-=3}
   if(s&&it.t==='p')s-=2;
   return s;
 }
@@ -1300,6 +1301,7 @@ function renderBashirList(){
     gs.innerHTML=`<option value="">${tt('Arranged by drug group','مرتّبة حسب المجموعة')}</option><option value="az"${BS.g==='az'?' selected':''}>${tt('As on the hospital sheet','متل كشف المستشفى')}</option><optgroup label="${tt('Show one group','اعرض مجموعة وحدة')}">${TGG().filter(x=>c[x[0]]).map(x=>`<option value="${x[0]}"${BS.g===x[0]?' selected':''}>${esc(tgN(x[0]))} (${c[x[0]]})</option>`).join('')}</optgroup>`}
   if(BS.g&&BS.g!=='az')for(let i=hits.length-1;i>=0;i--)if(!G[hits[i][0].id]||tgSub(G[hits[i][0].id])[1]!==BS.g)hits.splice(i,1);
   const grpd=BS.g!=='az'&&TGS().length>0;if(grpd&&!q)hits.sort((x,y)=>((G[x[0].id]||{}).tg??999)-((G[y[0].id]||{}).tg??999)||x[0].n.localeCompare(y[0].n));
+  if(q){const nr=(s,k)=>{const n=norm(s||'');return n===q?k:n.startsWith(q)?k+1:n.includes(q)?k+2:99},rk=new Map(hits.map(([b,m])=>{const g=G[b.id];let r=nr(b.n,0);if(g)for(const x of [g.n,g.ar,...(g.aka||[])])r=Math.min(r,nr(x,.5));if(m.length)for(const [p] of tradesFor(b.id))r=Math.min(r,Math.min(nr(p.n,3),nr(p.ar,3))+(p.g===b.id?0:4));return [b,r]}));hits.sort((x,y)=>rk.get(x[0])-rk.get(y[0]))}
   const SL={tab:'bTab',inj:'bInj',misc:'bMisc'};
   const items=hits.map(x=>x[0]),MB=new Map(hits);
   const bRow=(b,i)=>{const g=G[b.id],mb=MB.get(b)||[],where=q?` · ${esc(depL(b.dep||'im'))} · ${t(SL[b.sec])}`:'';
