@@ -378,6 +378,7 @@ beclomethasone asthma|budesonide asthma|fluticasone-salmeterol asthma|budesonide
 ipratropium-salbutamol copd|ipratropium-fenoterol copd|dornase-alfa cf
 carbetocin labour|oxytocin labour|dinoprostone labour|ergometrine labour
 ivig vacc|tetanus-ig vacc|pneumococcal-vaccine vacc|influenza-vaccine vacc
+alfuzosin uro|mirabegron uro|finasteride uro|amylase-lipase-protease pancreas|botulinum-toxin pain|ceftizoxime pneum|cyclophosphamide onco|doxorubicin onco|ifosfamide onco|pcc bleed|zoledronic-acid osteo
 """
 
 def lb_data(gen_ids):

@@ -8,6 +8,7 @@ DEPS = [
     ('er', 'Emergency', 'الطوارئ'),
     ('gyn', 'Obstetrics & gynaecology', 'النسائية والتوليد'),
     ('ped', 'Paediatrics', 'الأطفال'),
+    ('surg', 'Surgery', 'الجراحة'),
 ]
 
 BASHIR2 = r"""
@@ -928,4 +929,218 @@ er|misc|Hypertonic saline 3%|sodium-chloride|fluid|Hypertonic saline – high-al
 er|misc|Normal saline 0.9%|sodium-chloride|fluid|
 er|misc|Ringer's lactate|ringer-lactate|fluid|
 er|misc|Novocin|-|other|Written "Novocin" – not identified; please confirm§مكتوب "Novocin"، ما قدرت أحدده؛ يحتاج تأكيد
+surg|inj|Acetylcysteine|acetylcysteine|inj|
+surg|inj|Adenosine|adenosine|inj|
+surg|inj|Albumin|albumin|inj|
+surg|inj|Amikacin|amikacin|inj|
+surg|inj|Amino acid|amino-acids|inj|
+surg|inj|Aminophylline|aminophylline|inj|
+surg|inj|Amiodarone (Cordarone)|amiodarone|inj|
+surg|inj|Amphotericin B|amphotericin-b|inj|
+surg|inj|Ampicillin 1 g|ampicillin|inj|
+surg|inj|Ampicillin 500 mg|ampicillin|inj|
+surg|inj|Anidulafungin (Ecalta)|anidulafungin|inj|
+surg|inj|Atracurium|atracurium|inj|
+surg|inj|Atropine|atropine|inj|
+surg|inj|Bemiparin (Hibor)|bemiparin|inj|
+surg|inj|Bleomycin|bleomycin|inj|
+surg|inj|Botox 100 mg|botulinum-toxin|inj|
+surg|inj|Botox 500 mg (Dysport)|botulinum-toxin|inj|
+surg|inj|Bupivacaine (Mercaine)|bupivacaine|inj|
+surg|inj|Calcium gluconate|calcium-gluconate|inj|
+surg|inj|Caspofungin|caspofungin|inj|
+surg|inj|Cefazolin|cefazolin|inj|
+surg|inj|Cefepime (Maxipime)|cefepime|inj|
+surg|inj|Cefotaxime (Claforan)|cefotaxime|inj|
+surg|inj|Ceftazidime (Fortum)|ceftazidime|inj|
+surg|inj|Ceftazidime-avibactam (Zavicefta)|ceftazidime-avibactam|inj|
+surg|inj|Ceftizoxime (Cefizox)|ceftizoxime|inj|
+surg|inj|Ceftolozane-tazobactam (Zerbaxa)|ceftolozane-tazobactam|inj|
+surg|inj|Ceftriaxone (Rocephin)|ceftriaxone|inj|
+surg|inj|Cefuroxime (Zinacef)|cefuroxime|inj|
+surg|inj|Chlorpheniramine (Allerfin)|chlorpheniramine|inj|
+surg|inj|Ciprofloxacin|ciprofloxacin|inj|
+surg|inj|Cisatracurium (Nimbex)|cisatracurium|inj|
+surg|inj|Cloxacillin|cloxacillin|inj|
+surg|inj|Colistin (Colomycin)|colistimethate|inj|
+surg|inj|Cyclophosphamide|cyclophosphamide|inj|
+surg|inj|Insulin degludec (Toujeo)|insulin-degludec|inj|
+surg|misc|Desflurane|-|other|
+surg|inj|Dexamethasone (Decadron)|dexamethasone|inj|
+surg|inj|Diazepam (Valium)|diazepam|inj|
+surg|inj|Diclofenac (Votrex)|diclofenac|inj|
+surg|inj|Digoxin|digoxin|inj|
+surg|inj|Sterile water (distilled)|sterile-water|inj|
+surg|inj|Dobutamine|dobutamine|inj|
+surg|inj|Dopamine|dopamine|inj|
+surg|inj|Doxorubicin (Adriamycin)|doxorubicin|inj|
+surg|inj|Enoxaparin 40 mg (Clexane)|enoxaparin|inj|
+surg|inj|Enoxaparin 60 mg (Clexane)|enoxaparin|inj|
+surg|inj|Enoxaparin 80 mg (Clexane)|enoxaparin|inj|
+surg|inj|Ephedrine|ephedrine|inj|
+surg|inj|Epinephrine (Adrenaline)|adrenaline|inj|
+surg|inj|Ertapenem (Invanz)|ertapenem|inj|
+surg|inj|Esmolol|esmolol|inj|
+surg|inj|Factor VII|factor-viia|inj|
+surg|inj|Factor VIII|factor-viii|inj|
+surg|inj|Filgrastim (Neopagin)|filgrastim|inj|
+surg|inj|Fluconazole (Diflucan)|fluconazole|inj|
+surg|inj|Flumazenil (Anexate)|flumazenil|inj|
+surg|inj|Furosemide (Lasix)|furosemide|inj|
+surg|inj|Gentamicin|gentamicin|inj|
+surg|inj|Hydrocortisone|hydrocortisone|inj|
+surg|inj|Prothrombin complex (Octaplex)|pcc|inj|
+surg|inj|Haloperidol (Haldol)|haloperidol|inj|
+surg|misc|Halothane|halothane|other|
+surg|inj|Heparin vial|heparin|inj|
+surg|inj|Hydralazine (Apresoline)|hydralazine|inj|
+surg|inj|Hyoscine butylbromide (Buscopan)|hyoscine-butylbromide|inj|
+surg|inj|Ifosfamide|ifosfamide|inj|
+surg|inj|Imipenem-cilastatin (Tienam)|imipenem-cilastatin|inj|
+surg|inj|Immunoglobulin 2.5 g|ivig|inj|
+surg|inj|Immunoglobulin 5 g|ivig|inj|
+surg|inj|Immunoglobulin 10 g|ivig|inj|
+surg|inj|Intralipid|lipid-emulsion|inj|
+surg|misc|Isoflurane|isoflurane|other|
+surg|inj|Potassium chloride (KCl)|potassium-chloride|inj|
+surg|inj|Ketamine|ketamine|inj|
+surg|inj|Labetalol|labetalol|inj|
+surg|inj|Levetiracetam (Keppra)|levetiracetam|inj|
+surg|inj|Levofloxacin (Tavanic)|levofloxacin|inj|
+surg|inj|Lidocaine (Xylocaine)|lidocaine|inj|
+surg|inj|Linezolid|linezolid|inj|
+surg|inj|Mannitol|mannitol|inj|
+surg|inj|Meropenem|meropenem|inj|
+surg|inj|Methylprednisolone 40 mg|methylprednisolone|inj|
+surg|inj|Methylprednisolone 500 mg|methylprednisolone|inj|
+surg|inj|Metoclopramide (Plasil)|metoclopramide|inj|
+surg|inj|Metoprolol|metoprolol|inj|
+surg|inj|Metronidazole (Flagyl)|metronidazole|inj|
+surg|inj|Magnesium sulfate|magnesium-sulfate|inj|
+surg|inj|Midazolam (Dormicum)|midazolam|inj|
+surg|inj|Mixtard insulin|insulin-nph-regular|inj|
+surg|inj|Sodium bicarbonate (NaHCO3)|sodium-bicarbonate|inj|
+surg|inj|Neostigmine|neostigmine|inj|
+surg|inj|Nitroglycerin (Nitrocin)|nitroglycerin|inj|
+surg|inj|Noradrenaline|norepinephrine|inj|
+surg|inj|Octreotide (Sandostatin)|octreotide|inj|
+surg|inj|Omeprazole|omeprazole|inj|
+surg|inj|Ondansetron (Zofran)|ondansetron|inj|
+surg|inj|Paracetamol (Perfalgan)|paracetamol|inj|
+surg|inj|Phenobarbitone (Luminal)|phenobarbital|inj|
+surg|inj|Phenytoin (Epanutin)|phenytoin|inj|
+surg|inj|Piperacillin-tazobactam (Tazocin)|piperacillin-tazobactam|inj|
+surg|inj|Pneumococcal vaccine|pneumococcal-vaccine|inj|
+surg|inj|Propofol (Diprivan)|propofol|inj|
+surg|inj|Prostaglandin|-|inj|
+surg|inj|Protamine sulphate|protamine|inj|
+surg|inj|Regular insulin|insulin-regular|inj|
+surg|inj|Rocuronium (Esmeron)|rocuronium|inj|
+surg|misc|Sevoflurane|sevoflurane|other|
+surg|inj|Starch (HES)|hes|inj|
+surg|inj|Sugammadex (Bridion)|sugammadex|inj|
+surg|inj|Suxamethonium (Scoline)|suxamethonium|inj|
+surg|inj|Teicoplanin (Targocid)|teicoplanin|inj|
+surg|inj|Thiopental (Pentothal)|thiopental|inj|
+surg|inj|Tigecycline|tigecycline|inj|
+surg|inj|Tinzaparin 14000 IU p.f.s|tinzaparin|inj|
+surg|inj|Tinzaparin 4500 IU p.f.s (Innohep)|tinzaparin|inj|
+surg|inj|Tinzaparin vial|tinzaparin|inj|
+surg|inj|Tranexamic acid|tranexamic-acid|inj|
+surg|inj|Valproic acid (Depakine)|valproate|inj|
+surg|inj|Vancomycin|vancomycin|inj|
+surg|inj|Vitamin B complex|vitamin-b-complex|inj|
+surg|inj|Vitamin B12|vitamin-b12|inj|
+surg|inj|Vitamin K|phytonadione|inj|
+surg|inj|Zoledronic acid (Zometa)|zoledronic-acid|inj|
+surg|inj|Acyclovir (Zovirax)|acyclovir|inj|
+surg|inj|Insulin glargine|insulin-glargine|inj|
+surg|tab|Acetazolamide (Diamox)|acetazolamide|tab|
+surg|tab|Acetylcysteine|acetylcysteine|tab|
+surg|tab|Acyclovir (Zovirax)|acyclovir|tab|
+surg|tab|Alfacalcidol (One-Alpha)|alfacalcidol|cap|
+surg|tab|Alfuzosin (Xatral)|alfuzosin|tab|
+surg|tab|Allopurinol (Zyloric)|allopurinol|tab|
+surg|tab|Amiodarone (Cordaron)|amiodarone|tab|
+surg|tab|Amitriptyline|amitriptyline|tab|
+surg|tab|Amlodipine (Norvasc)|amlodipine|tab|
+surg|tab|Amoxicillin (Ultramox)|amoxicillin|cap|
+surg|tab|Amoxicillin-clavulanate (Amoclan)|amoxicillin-clavulanate|tab|
+surg|tab|Amantadine|amantadine|tab|
+surg|tab|Amylase+lipase+protease (Creon)|amylase-lipase-protease|cap|
+surg|tab|Atorvastatin (Zocor)|atorvastatin|tab|
+surg|tab|Azithromycin (Zomax)|azithromycin|tab|
+surg|tab|Betahistine (Betaserc)|betahistine|tab|
+surg|tab|Bisacodyl (Dulcolax)|bisacodyl|tab|
+surg|tab|Bisoprolol (Concor)|bisoprolol|tab|
+surg|tab|Bromazepam (Lexotanil)|bromazepam|tab|
+surg|tab|Calcium carbonate|calcium-carbonate|tab|
+surg|tab|Candesartan (Blopress)|candesartan|tab|
+surg|tab|Carbamazepine (Tegretol)|carbamazepine|tab|
+surg|tab|Carbimazole (Neomercazole)|carbimazole|tab|
+surg|tab|Carvedilol (Dilatrend)|carvedilol|tab|
+surg|tab|Cefuroxime (Zinnat)|cefuroxime|tab|
+surg|tab|Cephalexin (Ultrasporin)|cephalexin|cap|
+surg|tab|Chlordiazepoxide+clidinium (Poxidium)|chlordiazepoxide-clidinium|cap|
+surg|tab|Chlorpheniramine (Allerfin)|chlorpheniramine|tab|
+surg|tab|Ciprofloxacin|ciprofloxacin|tab|
+surg|tab|Clarithromycin (Klacid)|clarithromycin|tab|
+surg|tab|Clindamycin (Dalacin)|clindamycin|cap|
+surg|tab|Clopidogrel (Plavix)|clopidogrel|tab|
+surg|tab|Dabigatran (Pradaxa)|dabigatran|cap|
+surg|tab|Desmopressin (Minirin)|desmopressin|tab|
+surg|tab|Dexamethasone (Decadron)|dexamethasone|tab|
+surg|tab|Diclofenac (Diclogesic)|diclofenac|tab|
+surg|tab|Digoxin|digoxin|tab|
+surg|tab|Doxycycline|doxycycline|cap|
+surg|tab|Enalapril (Renetic)|enalapril|tab|
+surg|tab|Famotidine|famotidine|tab|
+surg|tab|Ferrous gluconate|ferrous-gluconate|tab|
+surg|tab|Finasteride (Prostacare)|finasteride|cap|
+surg|tab|Fluconazole (Diflucan)|fluconazole|cap|
+surg|tab|Folic acid|folic-acid|tab|
+surg|tab|Furosemide (Lasix)|furosemide|tab|
+surg|tab|Gabapentin|gabapentin|cap|
+surg|tab|Hydrochlorothiazide|hydrochlorothiazide|tab|
+surg|tab|Hyoscine butylbromide (Buscopan)|hyoscine-butylbromide|tab|
+surg|tab|Ibuprofen (Brufen)|ibuprofen|tab|
+surg|tab|Indapamide (Natrilix)|indapamide|tab|
+surg|tab|Isavuconazole (Cresemba)|isavuconazole|cap|
+surg|tab|Isosorbide dinitrate|isosorbide-dinitrate|tab|
+surg|tab|Lansoprazole|lansoprazole|cap|
+surg|tab|Levetiracetam (Keppra)|levetiracetam|tab|
+surg|tab|Levofloxacin (Tavanic)|levofloxacin|tab|
+surg|tab|Levothyroxine|levothyroxine|tab|
+surg|tab|Linezolid|linezolid|tab|
+surg|tab|Metronidazole (Flagyl)|metronidazole|tab|
+surg|tab|Metformin (Glucophage)|metformin|tab|
+surg|tab|Methyldopa (Aldomet)|methyldopa|tab|
+surg|tab|Metoclopramide (Plasil)|metoclopramide|tab|
+surg|tab|Metoprolol (Betalock)|metoprolol|tab|
+surg|tab|Mirabegron (Betmiga)|mirabegron|tab|
+surg|tab|Moxonidine (Cynt)|moxonidine|tab|
+surg|tab|Valproate (Depakine)|valproate|tab|
+surg|tab|Nifedipine (Adalat)|nifedipine|tab|
+surg|tab|Nimodipine|nimodipine|cap|
+surg|tab|Orphenadrine+paracetamol (Myogesic)|orphenadrine-paracetamol|tab|
+surg|tab|Paracetamol (Revanin)|paracetamol|tab|
+surg|tab|Phenobarbital (Luminal)|phenobarbital|tab|
+surg|tab|Phenytoin (Epanutin)|phenytoin|cap|
+surg|tab|Prednisolone|prednisolone|tab|
+surg|tab|Propranolol (Inderal)|propranolol|tab|
+surg|tab|Rifampicin|rifampicin|cap|
+surg|tab|Rivaroxaban 15 mg (Xarelto)|rivaroxaban|tab|
+surg|tab|Rivaroxaban 20 mg (Xarelto)|rivaroxaban|tab|
+surg|tab|Solifenacin (Vesicare)|solifenacin|tab|
+surg|tab|Spironolactone (Aldacton)|spironolactone|tab|
+surg|tab|Tamsulosin (Omnic)|tamsulosin|cap|
+surg|tab|Trimetazidine (Vastarel)|trimetazidine|tab|
+surg|tab|Trimethoprim+sulfa (Balkatrin)|co-trimoxazole|tab|
+surg|tab|Valsartan (Diovan)|valsartan|tab|
+surg|tab|Valsartan+HCT (Co-Diovan)|valsartan-hctz|tab|
+surg|tab|Valsartan+sacubitril (Entresto)|sacubitril-valsartan|tab|
+surg|tab|Vitamin B complex (tablets)|vitamin-b-complex|tab|
+surg|tab|Vitamin D|cholecalciferol|tab|
+surg|tab|Warfarin|warfarin|tab|
+surg|tab|Voriconazole|voriconazole|tab|
 """
