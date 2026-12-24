@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name  "saydalani-bot"
           git config user.email "saydalani-bot@users.noreply.github.com"
-          for p in prices.json images/manifest.json reports data/jfda_catalog.json data/jfda/cache; do
+          for p in prices.json images/manifest.json reports user-photos data/jfda_catalog.json data/jfda/cache; do
             if [ -e "$p" ]; then git add -A "$p"; fi
           done
           if git diff --cached --quiet; then
@@ -53,12 +53,13 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp index.html data.json prices.json manifest.webmanifest apple-touch-icon.png icon-192.png icon-512.png _site/
+          cp index.html data.json prices.json manifest.webmanifest apple-touch-icon.png icon-192.png icon-512.png sw.js _site/
           mkdir -p _site/images && cp images/manifest.json _site/images/
           [ -d Medicines ] && cp -r Medicines _site/ || true
           [ -d By_scientific_name ] && cp -r By_scientific_name _site/ || true
           [ -d Jordan_v4 ] && cp -r Jordan_v4 _site/ || true
           [ -d Photos ] && cp -r Photos _site/ || true
+          [ -d user-photos ] && cp -r user-photos _site/ || true
           touch _site/.nojekyll
 
       - name: Publish site (gh-pages branch)

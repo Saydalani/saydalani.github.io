@@ -462,6 +462,9 @@ td a{color:var(--br);font-weight:700;text-decoration:none}
 <section class="view" id="v-jlist"></section>
 <section class="view" id="v-saved"></section>
 <section class="view" id="v-tools"></section>
+<section class="view" id="v-refs"></section>
+<section class="view" id="v-photos"></section>
+<section class="view" id="v-quiz"></section>
 <div class="wrap"><footer class="foot" id="foot"></footer></div>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -532,6 +535,85 @@ select.tin.tu{width:auto;min-width:78px}
 .uext{color:var(--acc);font-weight:700;margin-top:-4px}
 .ucv .fld{margin-bottom:8px}
 </style>
+<style>
+#v-home .hero{position:relative;padding-bottom:74px}
+/* v6: therapeutic groups (one colour each), references, own photos, notes, quiz, liquid hero */
+.gx{--gt:light-dark(oklch(.95 .035 var(--h)),oklch(.29 .05 var(--h)));--gi:light-dark(oklch(.46 .13 var(--h)),oklch(.84 .09 var(--h)))}
+.gx .ci,.ci.gx{background:var(--gt);color:var(--gi)}
+.ggrid{display:grid;gap:10px;margin-top:14px}
+@media(min-width:680px){.ggrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gcard{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px;text-align:start;cursor:pointer;width:100%;transition:border-color .2s,transform .2s;animation:up .3s both;animation-delay:calc(var(--i,0)*12ms)}
+.gcard:hover{border-color:color-mix(in srgb,var(--gi) 40%,var(--line));transform:translateY(-1px)}
+.gcard .ci{width:52px;height:52px;border-radius:17px}.gcard .ci svg{width:25px;height:25px}
+.gcard b{display:block;font-size:16.5px;line-height:1.5}
+.gcard small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mute);font-size:13.5px;line-height:1.6}
+.gcard .n{font-weight:700;font-size:14px;color:var(--gi);background:var(--gt);border-radius:999px;padding:2px 11px}
+.ghead{display:flex;align-items:center;gap:14px;margin-top:16px}
+.ghead .ci{width:56px;height:56px;border-radius:18px;flex:none}.ghead .ci svg{width:28px;height:28px}
+.ghead h2{font:700 23px/1.45 var(--disp)}.ghead span.mut{font-size:14px}
+.ghead .btn{margin-inline-start:auto;min-height:44px;padding:4px 16px;flex:none}
+.sgh{display:flex;align-items:baseline;gap:8px;padding:11px 18px 9px;border-top:1px solid var(--line);background:var(--gt);color:var(--gi);font-size:14.5px;line-height:1.55;font-weight:700;scroll-margin-top:170px}
+.sgh:first-child{border-top:0}.sgh i{font-style:normal;font-weight:600;font-size:13px;opacity:.85}.sgh em{font-style:normal;margin-inline-start:auto;font-size:13px}
+.sgh+.dr{border-top:0}
+.jump{display:flex;gap:7px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none}.jump::-webkit-scrollbar{display:none}
+.jump button,.jump a{flex:none;min-height:44px;display:inline-flex;align-items:center;padding:4px 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:14px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.jump button:hover{background:var(--brs)}
+.gchips{display:flex;flex-wrap:wrap;gap:8px}
+.gchips button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 16px;padding-inline-start:12px;border-radius:999px;border:0;background:var(--gt);color:var(--gi);font-weight:600;font-size:14.5px;cursor:pointer;line-height:1.4}
+.gchips button svg{width:19px;height:19px;flex:none}
+.gchips button.all{background:none;border:1.5px solid var(--line);color:var(--ink)}
+.bflt{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:12px}
+@media(min-width:620px){.bflt{grid-template-columns:minmax(0,1fr) minmax(0,300px)}}
+.bflt .filt{margin-top:0}
+.bflt select{width:100%;height:52px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);padding:0 18px;font-weight:600;font-size:15px;color:var(--ink)}
+.bflt select:focus{outline:none;border-color:color-mix(in srgb,var(--br) 50%,var(--line))}
+.gline{display:inline-flex;align-items:center;gap:8px;margin-top:12px;min-height:44px;padding:5px 15px;padding-inline-start:10px;border-radius:15px;border:0;background:var(--gt);color:var(--gi);font-weight:700;font-size:14.5px;line-height:1.5;text-align:start;cursor:pointer}
+.dr .b:empty{display:none}
+.gline small{display:block;font-size:12.5px;font-weight:600;opacity:.85;line-height:1.4}
+.gline svg{width:21px;height:21px;flex:none}
+.qn{position:sticky;top:calc(77px + env(safe-area-inset-top));z-index:20;margin-inline:-16px;padding:9px 16px;background:color-mix(in srgb,var(--bg) 93%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+@media(min-width:900px){.qn{top:141px}}
+.acc{scroll-margin-top:150px}@media(min-width:900px){.acc{scroll-margin-top:215px}}
+.sib{display:flex;flex-wrap:wrap;gap:8px}
+.sib a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:4px 16px;border-radius:999px;background:var(--bg);border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:14.5px}
+.sib a:hover{background:var(--brs)}.sib a i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.rfl{display:grid;gap:8px;margin-top:10px}
+@media(min-width:620px){.rfl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rfl a{display:grid;gap:1px;padding:12px 16px;border-radius:18px;background:var(--bg);border:1px solid var(--line);text-decoration:none;transition:background .2s}
+.rfl a:hover{background:var(--brs)}
+.rfl b{color:var(--br);font-size:15.5px;line-height:1.5}.rfl b::after{content:" ↗";font-weight:600}
+.rfl b.nob::after{content:none}
+.rfl small{color:var(--mute);font-size:13.5px;line-height:1.6}.rfl em{font-style:normal;color:var(--acc);font-weight:600}
+.note2 textarea{width:100%;min-height:110px;border-radius:18px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:12px 16px;resize:vertical;line-height:1.7}
+.note2 textarea:focus{outline:none;border-color:color-mix(in srgb,var(--br) 50%,var(--line))}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}
+.pcard{overflow:hidden;display:grid;align-content:start}
+.pcard img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;display:block}
+.pcard div{padding:9px 12px 12px;display:grid;gap:3px}.pcard a{font-weight:700;font-size:14.5px;line-height:1.45;text-decoration:none;overflow-wrap:anywhere}
+.pcard small{font-size:12.5px;line-height:1.5;color:var(--mute)}.pcard small.ok{color:light-dark(#1f6b45,#7fd6a8);font-weight:600}
+.pcard button{justify-self:start;min-height:40px;border:0;background:none;color:var(--red);font-weight:600;font-size:13.5px;cursor:pointer;padding:0}
+.steps{margin:12px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;line-height:1.75}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--brs);color:var(--br);font-weight:700;font-size:15px}
+.steps .btn{margin-top:8px}
+.box h2.bh{font-size:18.5px;margin-bottom:6px}.box p.bp{margin:0;color:var(--mute);font-size:15px;line-height:1.8}
+.qz{margin-top:16px;padding:22px 20px}
+.qbar{height:8px;border-radius:99px;background:color-mix(in srgb,var(--line) 75%,var(--bg));overflow:hidden;margin-top:16px}.qbar i{display:block;height:100%;border-radius:99px;background:var(--br);transition:width .4s cubic-bezier(.2,.7,.2,1)}
+.qz .qk{color:var(--mute);font-weight:600;font-size:14px}.qz h2{font-size:21px;line-height:1.6;margin-top:4px}
+.qo{display:grid;gap:9px;margin-top:16px}
+.qo button{min-height:54px;padding:9px 18px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);font-weight:600;font-size:15.5px;line-height:1.55;text-align:start;cursor:pointer;transition:background .15s,border-color .15s}
+.qo button:hover:not(:disabled){background:var(--brs)}.qo button:disabled{cursor:default;opacity:1;color:var(--ink)}
+.qo button.ok{background:light-dark(#e3f3ea,#17301f);border-color:light-dark(#3a9366,#4fae7d)}.qo button.no{background:var(--reds);border-color:var(--red)}
+.qx{margin-top:14px;padding:13px 16px;border-radius:18px;background:var(--bg);font-size:15px;line-height:1.75}
+.qrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.qscore{font:800 52px/1.2 var(--ar);color:var(--br)}
+.lbsub{padding:8px 16px;font-size:13.5px;font-weight:700;color:var(--gi);background:var(--gt);border-top:1px solid var(--line);line-height:1.55}.lbsub:first-child{border-top:0}.lbsub+.lbi{border-top:0}
+.lg-idx td.lg-ig{background:#00523A!important;color:#fff;font-weight:700}
+.lg-idx td.lg-is{background:#D6E8DF!important;font-weight:700}
+@media(min-width:900px){#v-home .hero{border-radius:0}}
+.liq{position:absolute;inset-inline:0;bottom:-1px;width:100%;height:96px;display:block;pointer-events:none}
+.offl{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:6px 14px;border-radius:999px;background:var(--ambs);color:var(--amb);font-weight:600;font-size:14px}
+</style>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s);
@@ -561,8 +643,8 @@ const T={ar:{
 app:'صيدلاني',appSub:'الدليل الدوائي الأردني',badge:'مرجع دوائي أردني',h1a:'الدليل الدوائي',h1b:'الأردني',heroL:'مرجع للأدوية بالعربي والإنجليزي، للصيادلة والطلاب: الجرعات، التداخلات، آلية العمل والترياق.',searchPh:'ابحث عن دواء، اسم تجاري أو علمي…',
 nHome:'الرئيسية',nSearch:'بحث',nTools:'الأدوات',tlT:'الأدوات والحاسبات',tlS:'حاسبات سريعة للصيدلي: الأطفال، الكلى، التسريب، الجسم والوحدات',nBrowse:'التصنيفات',nCheck:'التداخلات',nCompare:'المقارنة',nSaved:'المحفوظات',nBashirS:'البشير',
 qDrugs:'الأدوية',qCheck:'التداخلات',qCompare:'المقارنة',qBashir:'البشير',
-tools:'الأدوات',toolsH:'كل ما تحتاجه في مكان واحد',featT:'أدوية مستشفى البشير',featP:'1,134 صنف من قوائم 5 أقسام: الباطني (القسم والعيادات)، العناية المركزة، الطوارئ، النسائية والأطفال، مربوطة بصفحاتها.',explore:'استكشف',
-tBrowse:'التصنيفات',dBrowse:'حسب الجهاز والشكل الصيدلاني والحرف وتصنيف JFDA.',tSaved:'المحفوظات',dSaved:'الأدوية اللي حفظتها للرجوع السريع.',tCompare:'المقارنة',dCompare:'دوائين جنب بعض، بند ببند.',tPrices:'أسعار JFDA',dPrices:'الأسعار الرسمية والأسماء الأردنية، وبتتحدث تلقائياً كل شهر.',soon:'قريباً',
+tools:'الأدوات',toolsH:'كل ما تحتاجه في مكان واحد',featT:'أدوية مستشفى البشير',featP:'{n} صنف من كشوفات 6 أقسام: الباطني، العناية المركزة، الطوارئ، النسائية، الأطفال والجراحة، مرتّبة حسب المجموعة.',explore:'استكشف',
+tBrowse:'التصنيفات',dBrowse:'حسب المجموعة وآلية العمل، أو الجهاز، أو الشكل، أو الحرف.',tSaved:'المحفوظات',dSaved:'الأدوية اللي حفظتها للرجوع السريع.',tCompare:'المقارنة',dCompare:'دوائين جنب بعض، بند ببند.',tPrices:'أسعار JFDA',dPrices:'الأسعار الرسمية والأسماء الأردنية، وبتتحدث تلقائياً كل شهر.',soon:'قريباً',
 monoT:'الصفحات الكاملة بهالدفعة',jlT:'قائمة أدوية JFDA',aMo:'السجلات بالأردن: المصنّع والمستودع',moInfo:'من دليل Monitoreen للأدوية بالأردن، حسب كل مستودع. مش إثبات رسمي للتسجيل أو التوفر؛ تأكد من العبوة والنشرة.',moPack:'العبوة',moPh:'صفحة الصيدلية',jlS:'{n} صنف · {v} · مصدر رسمي',jlHome:'{n} صنف من قائمة المؤسسة العامة للغذاء والدواء، مع الأسماء التجارية المسجلة.',jlInfo:'قائمة منشورة من المؤسسة العامة للغذاء والدواء على بوابة البيانات المفتوحة (2024). لكل صنف: المادة والتركيز والشكل، والأسماء التجارية المسجلة، وتصنيف الوصف (غير مقيّد، مقيّد، بحاجة موافقة). ما فيها أسماء الشركات ولا الأسعار.',jlFilter:'فلترة بالاسم العلمي أو التجاري أو كود ATC…',jlItems:'صنف',jlPill:'مسجّل بقائمة JFDA',jlNR:'غير مسجّل',jlNew:'جديد',aJl:'بقائمة أدوية JFDA',jlSecInfo:'الأصناف والأسماء التجارية المسجلة لهالمادة بقائمة المؤسسة (2024).',jlOpen:'افتح القائمة كاملة',qTools:'الحاسبات',stPed:'دواء للأطفال',stTools:'حاسبات',libL:'المكتبة',libH:'تصفّح واحفظ',sysT:'حسب جهاز الجسم',recentT:'آخر ما فتحت',
 discT:'أداة تعليمية مساعدة، لا تُغني عن النشرة المعتمدة أو الحكم السريري. تحقق من كل معلومة قبل اتخاذ قرار علاجي.',credit:'عمل الطالب محمد ابولوز',copy:'© 2026 صيدلاني – الدليل الدوائي الأردني',
 sT:'البحث في الأدوية',sS:'فوري · عربي وإنجليزي · تجاري وعلمي',stG:'مادة فعالة',stP:'اسم تجاري',stB:'صنف بقائمة البشير',
@@ -583,10 +665,10 @@ rClass:'الفئة الدوائية',rSys:'الجهاز',rLegal:'التصنيف 
 kT:'فحص التداخلات',kS:'أضف دوائين أو أكثر · تداخلات محددة وتأثيرات مجموعات',addDrug:'أضف دواء…',clear:'امسح الكل',needTwo:'أضف دوائين على الأقل للفحص.',noIx:'ما لقينا تداخل بين هالأدوية بقاعدة البيانات.',
 spec:'تداخل محدد',cls:'تأثير مجموعة',dup:'تكرار علاج',also:'كمان',pairs:'زوج انفحص',chkNote:'بيغطي الأدوية الموجودة بالتطبيق: تداخلات محددة، وتكرار العلاج، وتأثيرات المجموعات (QT، النزيف، البوتاسيوم، CYP3A4…). أداة دراسة وفحص أولي، مش بديل كامل عن Lexicomp أو Micromedex.',
 ci:'ممنوع الجمع',major:'خطير',moderate:'متوسط',minor:'بسيط',
-bT:'التصنيفات',bS:'حسب الجهاز والشكل والحرف وتصنيف JFDA',tSys:'حسب الجهاز',tForm:'حسب الشكل',tAz:'أبجدياً',tLegal:'تصنيف JFDA',tWh:'حسب المستودع',all:'كل المجموعات',drugs:'دواء',open:'افتح القائمة',
+bT:'التصنيفات',bS:'حسب المجموعة وآلية العمل، والجهاز والشكل والحرف',tGrp:'حسب المجموعة',aSib:'أدوية ثانية من نفس المجموعة',aRefs:'تأكد من المراجع',aNote:'ملاحظاتي',lbRefs:'المراجع اللي استعملتها',lbRefsPh:'مثلاً: Lexicomp, BNF, DailyMed',tSys:'حسب الجهاز',tForm:'حسب الشكل',tAz:'أبجدياً',tLegal:'تصنيف JFDA',tWh:'حسب المستودع',all:'كل المجموعات',drugs:'دواء',open:'افتح القائمة',
 legalNote:'تصنيف مبدئي، ورح يتطابق مع قوائم JFDA.',whT:'المستودعات جاية مع بيانات JFDA',whP:'كل اسم تجاري رح ينربط بالمستودع أو الوكيل الأردني تبعه (مثل الحكمة، دار الدواء، …) من بيانات تسجيل JFDA. لحد هداك الوقت القسم فاضي بدل ما نحط تخمينات.',
 gCtrl:'أدوية مراقبة (مخدرات ومؤثرات)',gHa:'أدوية عالية الخطورة',gRx:'بوصفة طبية',gOtc:'بدون وصفة (OTC)',
-lbBtn:'اختيار أدوية للّوج بوك',lbDone:'خلصت التحديد',lbAll:'تحديد كل المعروض',lbNone:'إلغاء تحديد المعروض',lbOpen:'اللوج بوك',lbSelN:'دواء محدد',lbMake:'إنشاء اللوج بوك ←',lbTip:'اضغط على أي دواء لتحديده. بتقدر تتنقل بين الأقسام وتستعمل البحث وتكمل التحديد، وما في حد لعدد الأدوية.',lbT:'لوج بوك التدريب',lbS:'مستشفى البشير: عبّي بياناتك، راجع الأدوية، وصدّر ملف PDF مرتب',lbInfo:'بيانات الطالب',lbName:'اسم الطالب',lbId:'الرقم الجامعي',lbDep:'القسم اللي بتتدرب فيه',lbSite:'مكان التدريب',lbPeriod:'فترة التدريب',lbPeriodPh:'مثلاً 1/2/2027 – 28/2/2027',lbPrec:'المشرف / الصيدلاني',lbYear:'السنة الدراسية',lbDrugs:'الأدوية المختارة (مرتبة حسب المرض)',lbAdd:'إضافة أدوية',lbClr:'مسح الكل',lbClrQ:'أكيد بدك تمسح كل الأدوية المختارة؟',lbEmpty:'ما اخترت ولا دوا لسا. اضغط «إضافة أدوية» وحدد الأدوية من قائمة البشير.',lbDis:'المرض',lbRm:'إزالة',lbPdf:'تصدير PDF',lbPrev:'معاينة الملف وتعديله',lbHide:'إخفاء المعاينة',lbPdfHint:'رح تفتح نافذة الطباعة: اختار «حفظ كـ PDF» (Save as PDF). على الآيفون: من نافذة الطباعة اضغط زر المشاركة ثم «حفظ في الملفات». إذا ظهر التاريخ والرابط أعلى الصفحات، شيل علامة Headers and footers.',lbEditHint:'بتقدر تعدّل أي نص بالمعاينة قبل التصدير (مثلاً ملاحظات الطالب). التعديلات بتنمسح إذا غيّرت قائمة الأدوية.',lbNeedName:'اكتب اسم الطالب أول',lbOther:'أخرى (اكتبها بنفسك)',hT:'أدوية مستشفى البشير',bBrand:'الاسم التجاري',hS:'حسب القسم: الباطني (القسم والعيادات)، العناية المركزة، الطوارئ، النسائية، الأطفال',bTab:'حبوب',bInj:'حقن',bMisc:'متفرقات',filter:'ابحث بهالقائمة…',confirm:'يحتاج تأكيد',warn:'تنبيه',
+lbBtn:'اختيار أدوية للّوج بوك',lbDone:'خلصت التحديد',lbAll:'تحديد كل المعروض',lbNone:'إلغاء تحديد المعروض',lbOpen:'اللوج بوك',lbSelN:'دواء محدد',lbMake:'إنشاء اللوج بوك ←',lbTip:'اضغط على أي دواء لتحديده. بتقدر تتنقل بين الأقسام وتستعمل البحث وتكمل التحديد، وما في حد لعدد الأدوية.',lbT:'لوج بوك التدريب',lbS:'مستشفى البشير: عبّي بياناتك، راجع الأدوية، وصدّر ملف PDF مرتب',lbInfo:'بيانات الطالب',lbName:'اسم الطالب',lbId:'الرقم الجامعي',lbDep:'القسم اللي بتتدرب فيه',lbSite:'مكان التدريب',lbPeriod:'فترة التدريب',lbPeriodPh:'مثلاً 1/2/2027 – 28/2/2027',lbPrec:'المشرف / الصيدلاني',lbYear:'السنة الدراسية',lbDrugs:'الأدوية المختارة (مرتبة حسب المرض)',lbAdd:'إضافة أدوية',lbClr:'مسح الكل',lbClrQ:'أكيد بدك تمسح كل الأدوية المختارة؟',lbEmpty:'ما اخترت ولا دوا لسا. اضغط «إضافة أدوية» وحدد الأدوية من قائمة البشير.',lbDis:'المرض',lbRm:'إزالة',lbPdf:'تصدير PDF',lbPrev:'معاينة الملف وتعديله',lbHide:'إخفاء المعاينة',lbPdfHint:'رح تفتح نافذة الطباعة: اختار «حفظ كـ PDF» (Save as PDF). على الآيفون: من نافذة الطباعة اضغط زر المشاركة ثم «حفظ في الملفات». إذا ظهر التاريخ والرابط أعلى الصفحات، شيل علامة Headers and footers.',lbEditHint:'بتقدر تعدّل أي نص بالمعاينة قبل التصدير (مثلاً ملاحظات الطالب). التعديلات بتنمسح إذا غيّرت قائمة الأدوية.',lbNeedName:'اكتب اسم الطالب أول',lbOther:'أخرى (اكتبها بنفسك)',hT:'أدوية مستشفى البشير',bBrand:'الاسم التجاري',hS:'الباطني، العناية، الطوارئ، النسائية، الأطفال، الجراحة',bTab:'حبوب',bInj:'حقن',bMisc:'متفرقات',filter:'ابحث بهالقائمة…',confirm:'يحتاج تأكيد',warn:'تنبيه',
 svT:'المحفوظات',svS:'الأدوية اللي حفظتها',svEmpty:'لسا ما حفظت أي دواء. افتح صفحة أي دواء واضغط على أيقونة الحفظ.',rm:'احذف',
 loadErr:'ما قدرنا نحمّل قاعدة الأدوية. حدّث الصفحة وجرّب مرة ثانية.',loading:'جاري تحميل قاعدة الأدوية…',
 dupBoth:'الدوائين فيهم {x}، فبصير تكرار للعلاج وخطر جرعة زائدة.',dupMan:'تجنب التكرار واحسب الجرعة اليومية الكلية من كل المستحضرات.',dupCls:'تكرار علاجي: الدوائين من نفس الفئة ({x}).',dupClsMan:'عادة يُتجنب استعمال دوائين من نفس الفئة مع بعض.'
@@ -594,8 +676,8 @@ dupBoth:'الدوائين فيهم {x}، فبصير تكرار للعلاج وخ
 app:'Saydalani',appSub:'Jordan drug guide',badge:'A Jordanian drug reference',h1a:'The Jordan',h1b:'Drug Guide',heroL:'A bilingual drug reference for pharmacists and students: doses, interactions, mechanism of action and antidotes.',searchPh:'Search a drug, trade or scientific name…',
 nHome:'Home',nSearch:'Search',nTools:'Tools',tlT:'Tools and calculators',tlS:'Quick calculators: children, kidneys, infusions, body and units',nBrowse:'Browse',nCheck:'Interactions',nCompare:'Compare',nSaved:'Saved',nBashirS:'Al-Bashir',
 qDrugs:'Drugs',qCheck:'Interactions',qCompare:'Compare',qBashir:'Al-Bashir',
-tools:'TOOLS',toolsH:'Everything you need in one place',featT:'Al-Bashir Hospital medicines',featP:'1,134 items from 5 departments: internal medicine (ward & clinics), ICU, ER, OB/GYN and paediatrics, linked to their pages.',explore:'Explore',
-tBrowse:'Browse',dBrowse:'By system, dosage form, A–Z and JFDA status.',tSaved:'Saved',dSaved:'Drugs you saved for quick access.',tCompare:'Compare',dCompare:'Two drugs side by side, row by row.',tPrices:'JFDA prices',dPrices:'Official prices and Jordanian brands, refreshed automatically every month.',soon:'Coming soon',
+tools:'TOOLS',toolsH:'Everything you need in one place',featT:'Al-Bashir Hospital medicines',featP:'{n} items from the lists of 6 departments: internal medicine, ICU, ER, OB/GYN, paediatrics and surgery, arranged by drug group.',explore:'Explore',
+tBrowse:'Browse',dBrowse:'By group and mechanism, system, form or letter.',tSaved:'Saved',dSaved:'Drugs you saved for quick access.',tCompare:'Compare',dCompare:'Two drugs side by side, row by row.',tPrices:'JFDA prices',dPrices:'Official prices and Jordanian brands, refreshed automatically every month.',soon:'Coming soon',
 monoT:'Full drug pages in this batch',jlT:'JFDA drug list',aMo:'Jordan records: manufacturer and distributor',moInfo:'From the Monitoreen Jordan drug directory, by distributor. Not official proof of registration or availability; check the pack and leaflet.',moPack:'Pack',moPh:'Pharmacy page',jlS:'{n} items · {v} · official source',jlHome:'{n} items from the JFDA list, with the brand names registered in Jordan.',jlInfo:'A list published by the Jordan Food and Drug Administration on the open-data portal (2024). For each item: ingredient, strength, form, registered brand names and prescribing class (unrestricted, restricted, authority required). It does not include companies or prices.',jlFilter:'Filter by generic or brand name or ATC code…',jlItems:'items',jlPill:'In the JFDA list',jlNR:'Not registered',jlNew:'New',aJl:'In the JFDA drug list',jlSecInfo:'Items and registered brand names for this ingredient in the JFDA list (2024).',jlOpen:'Open the full list',qTools:'Calculators',stPed:'paediatric drugs',stTools:'calculators',libL:'LIBRARY',libH:'Browse and keep',sysT:'By body system',recentT:'Recently viewed',
 discT:'A study aid. It does not replace the approved leaflet or clinical judgement. Verify every detail before a treatment decision.',credit:'Made by student محمد ابولوز',copy:'© 2026 Saydalani – Jordan drug guide',
 sT:'Search medicines',sS:'Instant · Arabic & English · trade & scientific',stG:'active ingredients',stP:'trade names',stB:'Al-Bashir items',
@@ -616,10 +698,10 @@ rClass:'Drug class',rSys:'System',rLegal:'Legal status',rForms:'Dosage forms',rM
 kT:'Interaction checker',kS:'Two or more drugs · specific interactions & class effects',addDrug:'Add a drug…',clear:'Clear all',needTwo:'Add at least two drugs to check.',noIx:'No interactions found between these drugs in this database.',
 spec:'Specific interaction',cls:'Class effect',dup:'Duplicate therapy',also:'Also',pairs:'pairs checked',chkNote:'Covers the drugs in this app: specific interactions, duplicate therapy and class effects (QT, bleeding, potassium, CYP3A4…). A study and screening aid, not a full replacement for Lexicomp or Micromedex.',
 ci:'Contraindicated',major:'Major',moderate:'Moderate',minor:'Minor',
-bT:'Browse',bS:'By system, form, A–Z and JFDA status',tSys:'By system',tForm:'By form',tAz:'A–Z',tLegal:'JFDA status',tWh:'By warehouse',all:'All groups',drugs:'drugs',open:'Open list',
+bT:'Browse',bS:'By drug group, system, form, A–Z and JFDA status',tGrp:'By drug group',aSib:'Other drugs in the same group',aRefs:'Check in the references',aNote:'My notes',lbRefs:'References used',lbRefsPh:'e.g. Lexicomp, BNF, DailyMed',tSys:'By system',tForm:'By form',tAz:'A–Z',tLegal:'JFDA status',tWh:'By warehouse',all:'All groups',drugs:'drugs',open:'Open list',
 legalNote:'Initial classification — it will be matched to JFDA lists.',whT:'Warehouses come with the JFDA data',whP:'Each trade name will be linked to its Jordanian warehouse/agent (e.g., Hikma, Dar Al Dawa, …) from JFDA registration data. Until then this view stays empty rather than showing guesses.',
 gCtrl:'Controlled (narcotic & psychotropic)',gHa:'High-alert medications',gRx:'Prescription-only',gOtc:'OTC (no prescription)',
-lbBtn:'Select drugs for the logbook',lbDone:'Done selecting',lbAll:'Select all shown',lbNone:'Unselect shown',lbOpen:'Logbook',lbSelN:'drugs selected',lbMake:'Create logbook →',lbTip:'Tap any drug to select it. You can switch departments and use the search to keep selecting — there is no limit on the number of drugs.',lbT:'Training logbook',lbS:'Al-Bashir Hospital: fill in your details, review the drugs and export a tidy PDF',lbInfo:'Student details',lbName:'Student name',lbId:'Student ID',lbDep:'Training department',lbSite:'Training site',lbPeriod:'Training period',lbPeriodPh:'e.g. 1 Feb – 28 Feb 2027',lbPrec:'Preceptor / pharmacist',lbYear:'Academic year',lbDrugs:'Selected drugs (grouped by disease)',lbAdd:'Add drugs',lbClr:'Clear all',lbClrQ:'Remove all selected drugs?',lbEmpty:'No drugs selected yet. Tap “Add drugs” and pick them from the Al-Bashir list.',lbDis:'Disease',lbRm:'Remove',lbPdf:'Export PDF',lbPrev:'Preview & edit document',lbHide:'Hide preview',lbPdfHint:'The print window will open: choose “Save as PDF”. On iPhone, tap the Share button in the print window, then “Save to Files”. If the date and link appear on the pages, untick “Headers and footers”.',lbEditHint:'You can edit any text in the preview before exporting (e.g., student learning notes). Edits are cleared if you change the drug list.',lbNeedName:'Enter the student name first',lbOther:'Other (write your own)',hT:'Al-Bashir Hospital medicines',bBrand:'Brand',hS:'By department: internal medicine (ward & clinics), ICU, ER, OB/GYN, paediatrics',bTab:'Tablets',bInj:'Injections',bMisc:'Misc.',filter:'Search this list…',confirm:'Needs confirmation',warn:'Warning',
+lbBtn:'Select drugs for the logbook',lbDone:'Done selecting',lbAll:'Select all shown',lbNone:'Unselect shown',lbOpen:'Logbook',lbSelN:'drugs selected',lbMake:'Create logbook →',lbTip:'Tap any drug to select it. You can switch departments and use the search to keep selecting — there is no limit on the number of drugs.',lbT:'Training logbook',lbS:'Al-Bashir Hospital: fill in your details, review the drugs and export a tidy PDF',lbInfo:'Student details',lbName:'Student name',lbId:'Student ID',lbDep:'Training department',lbSite:'Training site',lbPeriod:'Training period',lbPeriodPh:'e.g. 1 Feb – 28 Feb 2027',lbPrec:'Preceptor / pharmacist',lbYear:'Academic year',lbDrugs:'Selected drugs (grouped by disease)',lbAdd:'Add drugs',lbClr:'Clear all',lbClrQ:'Remove all selected drugs?',lbEmpty:'No drugs selected yet. Tap “Add drugs” and pick them from the Al-Bashir list.',lbDis:'Disease',lbRm:'Remove',lbPdf:'Export PDF',lbPrev:'Preview & edit document',lbHide:'Hide preview',lbPdfHint:'The print window will open: choose “Save as PDF”. On iPhone, tap the Share button in the print window, then “Save to Files”. If the date and link appear on the pages, untick “Headers and footers”.',lbEditHint:'You can edit any text in the preview before exporting (e.g., student learning notes). Edits are cleared if you change the drug list.',lbNeedName:'Enter the student name first',lbOther:'Other (write your own)',hT:'Al-Bashir Hospital medicines',bBrand:'Brand',hS:'Internal medicine, ICU, ER, OB/GYN, paediatrics, surgery',bTab:'Tablets',bInj:'Injections',bMisc:'Misc.',filter:'Search this list…',confirm:'Needs confirmation',warn:'Warning',
 svT:'Saved',svS:'Drugs you saved',svEmpty:'Nothing saved yet. Open any drug page and tap the bookmark icon.',rm:'Remove',
 loadErr:'Could not load the drug database. Refresh the page to try again.',loading:'Loading the drug database…',
 dupBoth:'Both contain {x} → duplicate therapy / overdose risk.',dupMan:'Avoid duplication; count the total daily dose from all products.',dupCls:'Therapeutic duplication — both are {x}.',dupClsMan:'Usually avoid using two drugs of the same class together.'
@@ -751,25 +833,29 @@ function renderHome(){
   const sys=Object.keys(SYS).map(k=>[k,D.g.filter(g=>g.s.includes(k)).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
   $('#home').innerHTML=`<div class="qt">${qt.map(([h,i,k],n)=>`<a class="card" style="--i:${n}" href="${h}"><span class="ci">${ico(i)}</span>${t(k)}</a>`).join('')}</div>
   <div class="hst">${[[D.g.length,'stG'],[D.p.length,'stP'],[(D.k&&D.k.d||[]).length,'stPed'],[TOOLS.length,'stTools']].map(([n,k])=>`<div><b>${n}</b><span>${t(k)}</span></div>`).join('')}</div>
+  <div class="card blk"><h2>${tt('Browse by drug group','تصفّح حسب مجموعة الدوا')}</h2>${groupChips(HOMEG)}</div>
   <div class="lbl">${t('tools')}</div><h2 class="hd2">${t('toolsH')}</h2>
   <a class="feat" href="#tool-ped"><span class="ci">${ico('calc')}</span><div><h3>${tt('Paediatric dose calculator','حاسبة جرعات الأطفال')}</h3><p>${tt('Enter the weight or age, pick the product you have, and get the dose in mg and mL.','أدخل الوزن أو العمر، اختار المستحضر اللي معك، وبتطلعلك الجرعة بالملغ والمل.')}</p><span class="go">${tt('Open the calculator','افتح الحاسبة')} ${ico('arrow')}</span></div></a>
   <div class="hts">${TOOLS.slice(1).map(([k,i,n,d],x)=>`<a class="card" style="--i:${x}" href="#tool-${k}"><span class="ci">${ico(i)}</span><b>${esc(L(n))}</b><span>${esc(L(d))}</span></a>`).join('')}</div>
   <div class="lbl">${t('libL')}</div><h2 class="hd2">${t('libH')}</h2>
   <div class="g2">
     <a class="card tile wide bsh" style="--i:0" href="#jlist"><span class="ci">${ico('list')}</span><div><b>${t('jlT')}</b><span>${t('jlHome').replace('{n}',D.j?D.j.r.length:0)}</span></div></a>
-    <a class="card tile wide bsh" style="--i:0" href="#bashir"><span class="ci a">${ico('hosp')}</span><div><b>${t('featT')}</b><span>${t('featP')}</span></div></a>
+    <a class="card tile wide bsh" style="--i:0" href="#bashir"><span class="ci a">${ico('hosp')}</span><div><b>${t('featT')}</b><span>${t('featP').replace('{n}',D.b.length)}</span></div></a>
     <a class="card tile" style="--i:1" href="#browse"><span class="ci">${ico('grid')}</span><b>${t('tBrowse')}</b><span>${t('dBrowse')}</span></a>
     <a class="card tile" style="--i:2" href="#saved"><span class="ci">${ico('bm')}</span><b>${t('tSaved')}</b><span>${t('dSaved')}</span></a>
+    <a class="card tile" style="--i:3" href="#quiz"><span class="ci">${ico('quiz')}</span><b>${tt('Test yourself','اختبر حالك')}</b><span>${tt('10 quick questions about groups, brands and antidotes.','10 أسئلة سريعة عن المجموعات والأسماء التجارية والترياقات.')}</span></a>
+    <a class="card tile" style="--i:4" href="#refs"><span class="ci">${ico('book')}</span><b>${tt('References','المراجع')}</b><span>${tt('Trusted sources for each hospital department.','المصادر الموثوقة لكل قسم بالمستشفى.')}</span></a>
+    <a class="card tile" style="--i:5" href="#logbook"><span class="ci">${ico('pen')}</span><b>${tt('Training logbook','لوج بوك التدريب')}</b><span>${tt('Choose the drugs and export a PDF.','اختار الأدوية وصدّر PDF.')}</span></a>
+    <a class="card tile" style="--i:6" href="#photos"><span class="ci">${ico('cam')}</span><b>${tt('My photos and data','صوري وبياناتي')}</b><span>${tt('Keep your photos for good, and a backup.','احفظ صورك على طول، ومعها نسخة احتياطية.')}</span></a>
   </div>
   ${rec?`<div class="card blk"><h2>${t('recentT')}</h2><div class="chips">${rec}</div></div>`:''}
-  <div class="card blk"><h2>${t('sysT')}</h2><div class="hsys">${sys.map(([k,n])=>`<button type="button" data-act="hsys" data-sel="${k}"><span>${esc(L(SYS[k]))}</span><b>${n}</b></button>`).join('')}</div></div>
   ${disc()}`;
 }
 
 /* ---------- search ---------- */
 function renderResults(){
   const q=$('#q').value,box=$('#results');
-  if(!q.trim()){box.innerHTML=`<div class="card rlist"><p class="empty">${t('typeHint')}<br><span style="font-size:14px">${D.g.length} ${t('stG')} · ${D.p.length} ${t('stP')} · ${D.b.length} ${t('stB')}</span></p></div>`;return}
+  if(!q.trim()){box.innerHTML=`<div class="card rlist"><p class="empty">${t('typeHint')}<br><span style="font-size:14px">${D.g.length} ${t('stG')} · ${D.p.length} ${t('stP')} · ${D.b.length} ${t('stB')}</span></p></div><div class="card blk" style="margin-top:14px"><h2>${tt('Or open a group','أو افتح مجموعة')}</h2>${groupChips(HOMEG)}</div>`;return}
   const r=search(q);
   if(!r.length){box.innerHTML=`<div class="card rlist"><p class="empty">${t('noRes')}</p></div>`;return}
   box.innerHTML=`<div class="card rlist">${r.map((it,i)=>{
@@ -784,15 +870,16 @@ function renderResults(){
 const imgSrc=path=>{if(!path)return null;if(path.startsWith('Photos/'))return path.split('/').map(encodeURIComponent).join('/');const real=IMAP[path]||(IMGS&&IMGS.has(path)?path:null);return real?real.split('/').map(encodeURIComponent).join('/'):null};
 const vcap=(pp,v)=>`${v.lbl||pp.n} ${v.s||''}`.trim();
 function gallery(g,p){
-  const out=[],seen=new Set(),own=store.get('sd_img_'+(p?'p-'+p.id:'d-'+g.id),null);
+  const ky=p?'p-'+p.id:'d-'+g.id,out=[],seen=new Set(),own=store.get('sd_img_'+ky,null);
   if(own)out.push({src:own,cap:t('myPhoto'),own:1});
+  out.push(...ownAll(ky));if(!p)for(const [pp,c] of tradesFor(g.id))if(!c)out.push(...ownAll('p-'+pp.id).map(x=>({...x,cap:pp.n+' · '+x.cap})));
   const add=(path,cap)=>{const s=imgSrc(path);if(s&&!seen.has(s)){seen.add(s);out.push({src:s,cap})}};
   const addP=pp=>(pp.ph||[]).forEach(x=>{const s=imgSrc(x[0]);if(s&&!seen.has(s)){seen.add(s);out.push({src:s,cap:`${x[3]||pp.n} · ${x[1]}`,url:x[2]})}});
   if(p){(p.v||[]).forEach(v=>add(v.img,vcap(p,v)));addP(p)}
   else{tradesFor(g.id).filter(x=>!x[1]).forEach(([pp])=>(pp.v||[]).forEach(v=>add(v.img,vcap(pp,v))));tradesFor(g.id).filter(x=>!x[1]).forEach(([pp])=>addP(pp));(BSET[g.id]||[]).forEach(b=>add(b.img,b.n))}
   return out;
 }
-const firstImg=p=>{for(const v of p.v||[]){const s=imgSrc(v.img);if(s)return s}if(p.ph&&p.ph.length)return imgSrc(p.ph[0][0]);return null};
+const firstImg=p=>{const o=ownFirst('p-'+p.id);if(o)return o;for(const v of p.v||[]){const s=imgSrc(v.img);if(s)return s}if(p.ph&&p.ph.length)return imgSrc(p.ph[0][0]);return null};
 const thumbCi=(src,icon,c='')=>src?`<span class="ci im"><img src="${src}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('im');this.remove()"></span>`:`<span class="ci${c}">${ico(icon)}</span>`;
 let GAL=[];
 const PI=vid=>PR&&PR.items&&PR.items[vid]||null;
@@ -805,6 +892,8 @@ const coOf=pp=>{if(pp.co)return pp.co;for(const v of pp.v||[]){const it=PI(v.id)
 /* ---------- drug page ---------- */
 const isSaved=k=>store.get('sd_saved',[]).includes(k);
 function pairsOf(gid){return D.x.filter(x=>x[0]===gid||x[1]===gid).map(x=>({o:x[0]===gid?x[1]:x[0],sev:x[2],eff:lang==='ar'?x[5]:x[3]})).sort((a,b)=>SEV[b.sev]-SEV[a.sev])}
+const QNO=['dose','ind','ix','ade','ci','safe','preg','trade','sib','refs','note'];
+const QNL={dose:['Dose','الجرعة'],ind:['Uses','الاستعمالات'],ix:['Interactions','التداخلات'],ade:['Side effects','الأعراض الجانبية'],ci:['Contraindications','موانع الاستعمال'],safe:['Overdose','الجرعة الزايدة'],preg:['Pregnancy','الحمل والرضاعة'],trade:['Brands & prices','الأسماء والأسعار'],sib:['Same group','نفس المجموعة'],refs:['References','المراجع'],note:['My notes','ملاحظاتي']};
 function renderDrug(gid,pid){
   const g=G[gid];if(!g){location.hash='#home';return}
   const p=pid?P[pid]:null,m=mono(g),key=p?'p-'+p.id:'d-'+g.id;
@@ -839,19 +928,24 @@ function renderDrug(gid,pid){
   if(bl.length)A.push(['bash','aBash',list(bl.map(b=>b.n+' · '+depL(b.dep))),{}]);
   const exs=p?[]:(g.ex||[]).map(([path,f])=>({src:imgSrc(path),f})).filter(x=>x.src);
   if(exs.length)A.push(['ex','aEx',`<p class="info" style="margin-top:0">${t('exNote')}</p><div class="exg">${exs.map(x=>`<button type="button" class="exi" data-act="zoom" data-src="${esc(x.src)}" data-cap="${esc(g.n+(x.f?' · '+x.f:''))} · ${esc(t('exCap'))}"><img src="${esc(x.src)}" alt="" loading="lazy"><span>${esc(x.f)}</span></button>`).join('')}</div>`,{}]);
+  const sb=tgSub(g),sibs=D.g.filter(x=>x.tg===g.tg&&x.id!==g.id&&g.tg!=null&&sb[0]!=='other').sort((a,b)=>(b.m?1:0)-(a.m?1:0)||a.n.localeCompare(b.n)),bsh=x=>!!BSET[x.id];
+  if(sibs.length)A.push(['sib','aSib',`<p class="info" style="margin-top:0">${esc(tgS(sb))}</p><div class="sib" style="margin-top:10px">${sibs.slice(0,24).map(x=>`<a href="#d-${x.id}">${bsh(x)?'<i></i>':''}${esc(x.n)}</a>`).join('')}</div>${sibs.some(bsh)?`<p class="info"><span class="sib" style="display:inline-flex"><i style="width:8px;height:8px;border-radius:50%;background:var(--acc);display:inline-block"></i></span> ${tt('Stocked at Al-Bashir. Same group does not mean automatic substitution: check the dose and the indication.','موجود بالبشير. نفس المجموعة مش معناها بديل تلقائي: راجع الجرعة والاستطباب.')}</p>`:''}`,{}]);
+  A.push(['refs','aRefs',`<p class="info" style="margin-top:0">${tt('Opens each site on this drug. Confirm the dose here before relying on it.','كل رابط بيفتحلك الموقع على هالدوا مباشرة. تأكد من الجرعة من هون قبل ما تعتمد عليها.')}</p><div class="rfl">${drugRefs(g).map(k=>rfCard(k,refName(g))).join('')}</div><div style="margin-top:12px"><a class="btn b2" href="#refs">${ico('book')}${tt('All references by department','كل المراجع حسب القسم')}</a></div>`,{}]);
+  A.push(['note','aNote',`<div class="note2"><textarea data-note="${g.id}" dir="auto" aria-label="${t('aNote')}" placeholder="${tt('Write what you learned about this drug… It also appears in your logbook.','اكتب اللي تعلمته عن هالدوا… وبيطلع كمان باللوج بوك.')}">${esc(noteOf(g.id))}</textarea></div>`,{open:!!noteOf(g.id)}]);
   const sv=isSaved(key);
   const extra=`<button class="ib${sv?' on':''}" type="button" data-act="save" data-key="${key}" aria-label="${t('save')}" aria-pressed="${sv}">${ico('bm')}</button><button class="ib" type="button" data-act="share" aria-label="${t('share')}">${ico('share')}</button>`;
   const head=`<div class="phd"><div class="wrap phdi"><button class="ib bk" type="button" data-act="back" aria-label="${t('back')}">${ico('back')}</button><div class="tt"><div class="dn"><bdi>${esc(lang==='ar'?arN:(p?p.n:g.n))}</bdi></div><div class="sub">${esc(p?g.n:(lang==='ar'?g.n:g.ar))}</div></div>${extra}</div></div>`;
   const tchips=(p?[]:trades).slice(0,8).map(([pp])=>`<a href="#p-${pp.id}">${esc(pp.n)}</a>`).join('');
   $('#v-drug').innerHTML=head+`<div class="wrap">
   <div class="card sumc"><div class="sumg">
-    <div class="picw"><div class="pic">${img?`<img id="pimg" src="${esc(img.src)}" alt="${esc(img.cap)}" data-act="zoomMain" onerror="this.remove()">`:`${ico(g.f[0]||'tab','fi')}<span class="nl">${t('noPhoto')}</span>`}<label class="add">${ico('cam')}${t('addPhoto')}<input type="file" accept="image/*" data-img="${key}" hidden></label>${img&&img.own?`<button class="rm" type="button" data-act="rmimg" data-key="${key}">${t('rmPhoto')}</button>`:''}</div>
-    ${img?`<div class="pcap"><b id="pcap" dir="ltr">${esc(img.cap)}</b><span id="pref">${img.own?'':t('refImg')+(img.url?` · <a href="${esc(img.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>`:'')}</span></div>`:''}
-    ${gal.length>1?`<div class="thumbs">${gal.slice(0,14).map((x,i)=>`<button type="button" class="th${i?'':' on'}" data-act="thumb" data-i="${i}" aria-label="${esc(x.cap)}"><img src="${esc(x.src)}" alt="" loading="lazy"></button>`).join('')}</div>`:''}</div>
+    <div class="picw"><div class="pic">${img?`<img id="pimg" src="${esc(img.src)}" alt="${esc(img.cap)}" data-act="zoomMain" onerror="this.remove()">`:`${ico(g.f[0]||'tab','fi')}<span class="nl">${t('noPhoto')}</span>`}<label class="add">${ico('cam')}${t('addPhoto')}<input type="file" accept="image/*" multiple data-img="${key}" hidden></label>${img&&img.own?`<button class="rm" type="button" data-act="rmimg" data-key="${key}" data-id="${esc(img.id||'')}">${t('rmPhoto')}</button>`:''}</div>
+    ${img?`<div class="pcap"><b id="pcap" dir="ltr">${esc(img.cap)}</b><span id="pref">${img.own||img.site?'':t('refImg')+(img.url?` · <a href="${esc(img.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>`:'')}</span></div>`:''}
+    ${gal.some(x=>x.own)?`<a class="lnk" style="text-decoration:none" href="#photos">${tt('Publish my photos on the site','انشر صوري على الموقع للأبد')} ${ico('arrow')}</a>`:''}${gal.length>1?`<div class="thumbs">${gal.slice(0,14).map((x,i)=>`<button type="button" class="th${i?'':' on'}" data-act="thumb" data-i="${i}" aria-label="${esc(x.cap)}"><img src="${esc(x.src)}" alt="" loading="lazy"></button>`).join('')}</div>`:''}</div>
     <div>
       <div class="nm"><h2 dir="auto">${esc(p?p.n:(lang==='ar'?g.ar:g.n))}</h2>${p?'':`<span class="en" dir="auto">${esc(lang==='ar'?g.n:g.ar)}</span>`}</div>
       ${p&&p.ar?`<div class="clsl" dir="rtl" style="margin-top:0">${esc(p.ar)}</div>`:''}${p?`<div class="comp" dir="ltr" style="text-align:start">${esc(p.comp)}</div>`:''}
       <div class="clsl">${esc(cls(g))}</div>${lang==='ar'?`<div class="clsl" dir="ltr" style="font-size:14px;margin-top:0">${esc(g.c)}</div>`:''}
+      <button type="button" class="gline gx" style="${gxs(sb[1])}" data-act="hgrp" data-sel="${sb[1]}">${gIco(sb[1])}<span><small>${esc(tgN(sb[1]))}</small>${esc(tgS(sb))}</span></button>
       ${tchips?`<div class="tchips">${tchips}</div>`:''}
       <div class="pills">${legalPill(g)}${haPill(g)}${(p?p.jl:(JBYG[g.id]||[]).length)?`<span class="pill p-jl">${t('jlPill')}</span>`:''}${bl.length?`<span class="pill p-bs">${t('inBashir')}</span>`:''}${g.m?`<span class="pill p-full">${t('full')}</span>`:''}</div>
       <div class="meta"><span>${ico('shield')}${t('updated')}: ${esc(D.v)}</span></div>
@@ -861,6 +955,7 @@ function renderDrug(gid,pid){
   </div></div>
   ${p&&p.jo?`<div class="pend jo"><b>${t('joPill')}</b> · ${t('joNote')}${p.v.map(v=>`<div style="margin-top:6px"><span dir="ltr">${esc([v.s,v.f,...(v.pk||[])].filter(Boolean).join(' · '))}</span> — ${esc(lang==='ar'?v.rva:v.rv)}${v.na&&lang==='ar'?`<br>${esc(v.na)}`:''}${(v.src||[]).length?`<br>${v.src.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t('source')} ${i+1}</a>`).join(' · ')}`:''}</div>`).join('')}</div>`:''}
   ${m?'':`<div class="pend">${t('monoPend')}</div>`}
+  <div class="qn"><div class="jump" style="padding:0">${A.filter(x=>['dose','ind','ade','ci','ix','safe','preg','trade','sib','refs','note'].includes(x[0])).sort((a,b)=>QNO.indexOf(a[0])-QNO.indexOf(b[0])).map(x=>`<button type="button" data-act="jump" data-to="s-${x[0]}">${QNL[x[0]]?tt(...QNL[x[0]]):t(x[1])}</button>`).join('')}</div></div>
   <div class="ctrl"><button type="button" data-act="toggleall">${t('openAll')}</button></div>
   ${A.map((s,i)=>`<details class="acc${s[3].c?' '+s[3].c:''}" style="--i:${i}" id="s-${s[0]}"${s[3].open?' open':''}><summary><span class="t">${t(s[1])}</span>${s[3].ph?`<span class="tag">${t('forPh')}</span>`:''}${ico('chev','chev')}</summary><div class="accb">${s[2]}</div></details>`).join('')}
   ${disc('warnBox',1)}</div>`;
@@ -943,16 +1038,17 @@ function renderCheck(){
 }
 
 /* ---------- browse ---------- */
-let BR=store.get('sd_br',{tab:'sys',sel:null});
+let BR=store.get('sd_grp1',0)?store.get('sd_br',{tab:'grp',sel:null}):(store.set('sd_grp1',1),{tab:'grp',sel:null});
 const byName=(a,b)=>a.n.localeCompare(b.n);
 const drow=(g,i)=>`<div class="dr" style="--i:${Math.min(i,30)}" data-go="#d-${g.id}" tabindex="0"><span class="ci">${ico(g.f[0]||'tab')}</span><div><div class="t" dir="ltr" style="text-align:start">${esc(g.n)}</div><div class="s">${esc(g.ar)} · ${esc(cls(g))}</div></div><div class="b">${lb(g)}</div></div>`;
 function renderBrowse(){
   store.set('sd_br',BR);
-  const tabs=[['sys','tSys'],['form','tForm'],['az','tAz'],['legal','tLegal'],['wh','tWh']];
+  const tabs=[['grp','tGrp'],['sys','tSys'],['form','tForm'],['az','tAz'],['legal','tLegal'],['wh','tWh']];
   const groups={sys:Object.keys(SYS).map(k=>[k,L(SYS[k]),D.g.filter(g=>g.s.includes(k))]),form:Object.keys(FORMS).map(k=>[k,L(FORMS[k]),D.g.filter(g=>g.f.includes(k))]),
     legal:[['ctrl',t('gCtrl'),D.g.filter(g=>g.l==='ctrl')],['ha',t('gHa'),D.g.filter(g=>g.fl.includes('ha'))],['rx',t('gRx'),D.g.filter(g=>g.l==='rx')],['otc',t('gOtc'),D.g.filter(g=>g.l==='otc')]]};
   let body='';
-  if(BR.tab==='wh'){const W={};for(const p of D.p)for(const v of p.v||[]){const it=PI(v.id);if(it&&it.agent){const a=agName(it);(W[a]=W[a]||new Set()).add(p.g)}}
+  if(BR.tab==='grp')body=browseGroups();
+  else if(BR.tab==='wh'){const W={};for(const p of D.p)for(const v of p.v||[]){const it=PI(v.id);if(it&&it.agent){const a=agName(it);(W[a]=W[a]||new Set()).add(p.g)}}
     if(D.m)for(const r of D.m.r){const a=agL(r[6]),pp=P[r[0]];if(a&&pp)(W[a]=W[a]||new Set()).add(pp.g)}
     const ws=Object.keys(W).sort((a,b)=>a.localeCompare(b)),cur=BR.sel&&W[BR.sel];
     if(!ws.length)body=`<div class="card box"><h2 style="font-size:18px;margin-bottom:6px">${t('whT')}</h2><p class="mut" style="margin:0">${t('whP')}</p></div>`;
@@ -965,7 +1061,7 @@ function renderBrowse(){
     <div class="lh"><h2>${sel}</h2><span class="mut">${items.length} ${t('drugs')}</span></div><div class="card lst">${items.map(drow).join('')}</div>`;
   } else {
     const gs=groups[BR.tab].filter(x=>x[2].length),cur=gs.find(x=>x[0]===BR.sel);
-    if(cur)body=`<div class="lh"><h2>${esc(cur[1])}</h2><span class="mut">${cur[2].length} ${t('drugs')}</span><button class="btn b2" type="button" data-act="sel" data-sel="">${t('all')}</button></div>${BR.tab==='legal'?`<p class="info" style="margin-top:4px">${t('legalNote')}</p>`:''}<div class="card lst">${cur[2].slice().sort(byName).map(drow).join('')}</div>`;
+    if(cur)body=`<div class="lh"><h2>${esc(cur[1])}</h2><span class="mut">${cur[2].length} ${t('drugs')}</span><button class="btn b2" type="button" data-act="sel" data-sel="">${t('all')}</button></div>${BR.tab==='legal'?`<p class="info" style="margin-top:4px">${t('legalNote')}</p>`:''}<div class="card lst">${tgRows(cur[2].slice().sort(tgCmp),g=>g,drow,1)}</div>`;
     else body=`<div class="gl">${gs.map((x,i)=>`<button class="card gc" type="button" style="--i:${i}" data-act="sel" data-sel="${x[0]}"><span class="gtag">${x[2].length} ${t('drugs')}</span><b>${esc(x[1])}</b><small dir="ltr" style="text-align:start">${esc(x[2].slice().sort(byName).slice(0,4).map(g=>g.n).join(', '))}…</small><span class="lnk">${t('open')} ${ico('arrow')}</span></button>`).join('')}</div>${BR.tab==='legal'?`<p class="info">${t('legalNote')}</p>`:''}`;
   }
   $('#v-browse').innerHTML=phd(t('bT'),t('bS'))+`<div class="wrap"><div class="fp" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" class="${BR.tab===k?'on':''}" aria-selected="${BR.tab===k}" data-act="tab" data-tab="${k}">${t(l)}</button>`).join('')}</div>${body}</div>`;
@@ -973,7 +1069,7 @@ function renderBrowse(){
 }
 
 /* ---------- Al-Bashir ---------- */
-let BS={dep:store.get('sd_bsd','im'),sec:store.get('sd_bs','tab'),q:''};
+let BS={dep:store.get('sd_bsd','im'),sec:store.get('sd_bs','tab'),q:'',g:'',ord:store.get('sd_bso','grp')};
 const depL=k=>{const x=(D.bd||[]).find(d=>d[0]===k);return x?(lang==='ar'?x[2]:x[1]):k};
 function renderBashirList(){
   const q=norm(BS.q);
@@ -981,18 +1077,23 @@ function renderBashirList(){
   const bm=b=>{if(!q)return [];const g=G[b.id];if(norm(b.n).includes(q))return [];if(!g)return null;if([g.n,g.ar,...(g.aka||[])].some(x=>norm(x).includes(q)))return [];
     const br=tradesFor(b.id).map(([p])=>p).filter(p=>norm(p.n).includes(q)||(p.ar&&norm(p.ar).includes(q)));return br.length?[...new Set(br.map(p=>p.n))]:null};
   const hits=[];for(const b of D.b){if(!q&&(b.sec!==BS.sec||(b.dep||'im')!==BS.dep))continue;const m=bm(b);if(m)hits.push([b,m])}
+  const gs=$('#bsg');if(gs){const c={};for(const [b] of hits)if(b.id&&G[b.id]){const k=tgSub(G[b.id])[1];c[k]=(c[k]||0)+1}if(BS.g&&BS.g!=='az'&&!c[BS.g])BS.g='';
+    gs.innerHTML=`<option value="">${tt('Arranged by drug group','مرتّبة حسب المجموعة')}</option><option value="az"${BS.g==='az'?' selected':''}>${tt('As on the hospital sheet','متل كشف المستشفى')}</option><optgroup label="${tt('Show one group','اعرض مجموعة وحدة')}">${TGG().filter(x=>c[x[0]]).map(x=>`<option value="${x[0]}"${BS.g===x[0]?' selected':''}>${esc(tgN(x[0]))} (${c[x[0]]})</option>`).join('')}</optgroup>`}
+  if(BS.g&&BS.g!=='az')for(let i=hits.length-1;i>=0;i--)if(!G[hits[i][0].id]||tgSub(G[hits[i][0].id])[1]!==BS.g)hits.splice(i,1);
+  const grpd=BS.g!=='az'&&TGS().length>0;if(grpd&&!q)hits.sort((x,y)=>((G[x[0].id]||{}).tg??999)-((G[y[0].id]||{}).tg??999)||x[0].n.localeCompare(y[0].n));
   const SL={tab:'bTab',inj:'bInj',misc:'bMisc'};
   const items=hits.map(x=>x[0]),MB=new Map(hits);
-  $('#bsl').innerHTML=items.length?items.map((b,i)=>{const g=G[b.id],mb=MB.get(b)||[],where=q?` · ${esc(depL(b.dep||'im'))} · ${t(SL[b.sec])}`:'';
+  const bRow=(b,i)=>{const g=G[b.id],mb=MB.get(b)||[],where=q?` · ${esc(depL(b.dep||'im'))} · ${t(SL[b.sec])}`:'';
     if(!g)return `<div class="dr" style="--i:${Math.min(i,30)}">${thumbCi(null,b.f)}<div><div class="t" dir="ltr" style="text-align:start">${esc(b.n)}</div><div class="s" dir="auto">${esc(lang==='ar'?(b.na||''):(b.note||''))}${where}</div></div></div>`;
-    const lbo=LB.on,lbs=lbo&&LB.sel.includes(b.bid);return `<div class="dr${lbo?' lbr'+(lbs?' on':''):''}" style="--i:${Math.min(i,30)}" ${lbo?`data-act="lbtog" data-bid="${b.bid}" role="checkbox" aria-checked="${lbs}"`:`data-go="#d-${g.id}"`} tabindex="0">${thumbCi(imgSrc(b.img)||(b.jp||[]).map(id=>P[id]&&firstImg(P[id])).find(Boolean),b.f)}<div><div class="t" dir="ltr" style="text-align:start">${esc(b.n)}</div><div class="s">${esc(g.ar)} · ${esc(cls(g))}${where}</div>${mb.length?`<span class="bnote tn" dir="auto">${t('bBrand')}: <bdi dir="ltr">${mb.slice(0,6).map(esc).join('، ')}</bdi></span>`:''}${b.jp&&(b.dep||'im')==='im'?`<span class="bnote jo" dir="auto">${t('joSug')}: <bdi>${b.jp.map(id=>esc(P[id].n)).join('، ')}</bdi></span>`:''}${b.note?`<span class="bnote ${b.nk}" dir="auto">${t(b.nk==='w'?'warn':'confirm')}: ${esc(lang==='ar'?b.na:b.note)}</span>`:''}</div><div class="b">${lbo?`<span class="lbck" aria-hidden="true">${lbs?'✓':''}</span>`:lb(g)}</div></div>`}).join(''):`<p class="empty">${t('noRes')}</p>`;
+    const lbo=LB.on,lbs=lbo&&LB.sel.includes(b.bid);return `<div class="dr${lbo?' lbr'+(lbs?' on':''):''}" style="--i:${Math.min(i,30)}" ${lbo?`data-act="lbtog" data-bid="${b.bid}" role="checkbox" aria-checked="${lbs}"`:`data-go="#d-${g.id}"`} tabindex="0">${thumbCi(ownFirst('d-'+b.id)||imgSrc(b.img)||(b.jp||[]).map(id=>P[id]&&firstImg(P[id])).find(Boolean),b.f)}<div><div class="t" dir="ltr" style="text-align:start">${esc(b.n)}</div><div class="s">${esc(g.ar)} · ${esc(cls(g))}${where}</div>${mb.length?`<span class="bnote tn" dir="auto">${t('bBrand')}: <bdi dir="ltr">${mb.slice(0,6).map(esc).join('، ')}</bdi></span>`:''}${b.jp&&(b.dep||'im')==='im'?`<span class="bnote jo" dir="auto">${t('joSug')}: <bdi>${b.jp.map(id=>esc(P[id].n)).join('، ')}</bdi></span>`:''}${b.note?`<span class="bnote ${b.nk}" dir="auto">${t(b.nk==='w'?'warn':'confirm')}: ${esc(lang==='ar'?b.na:b.note)}</span>`:''}</div><div class="b">${lbo?`<span class="lbck" aria-hidden="true">${lbs?'✓':''}</span>`:(g.l!=='rx'?legalPill(g):'')+haPill(g)}</div></div>`};
+  $('#bsl').innerHTML=items.length?(grpd&&!q?tgRows(items,b=>G[b.id]||{tg:undefined},bRow,1):items.map(bRow).join('')):`<p class="empty">${t('noRes')}</p>`;
 }
 function renderBashir(){
   const deps=(D.bd||[['im','','']]).map(d=>d[0]);if(!deps.includes(BS.dep))BS.dep=deps[0];
   store.set('sd_bs',BS.sec);store.set('sd_bsd',BS.dep);
   const c=k=>D.b.filter(b=>b.sec===k&&(b.dep||'im')===BS.dep).length,cd=k=>D.b.filter(b=>(b.dep||'im')===k).length;
   $('#v-bashir').innerHTML=phd(t('hT'),t('hS'))+`<div class="wrap"><div class="fp" role="tablist">${deps.map(k=>`<button type="button" role="tab" class="${BS.dep===k?'on':''}" aria-selected="${BS.dep===k}" data-act="bdep" data-dep="${k}">${esc(depL(k))} <b>${cd(k)}</b></button>`).join('')}</div><div class="segw">${[['tab','bTab'],['inj','bInj'],['misc','bMisc']].map(([k,l])=>`<button type="button" class="${BS.sec===k?'on':''}" data-act="bsec" data-sec="${k}">${t(l)} <b>${c(k)}</b></button>`).join('')}</div>
-  <div class="lbctl" id="lbctl"></div><div class="filt"><input id="bsq" type="search" autocomplete="off" value="${esc(BS.q)}" placeholder="${t('filter')}" aria-label="${t('filter')}"></div><div class="card lst" id="bsl"></div></div><div class="lbbar" id="lbbar" hidden></div>`;
+  <div class="lbctl" id="lbctl"></div><div class="bflt"><div class="filt"><input id="bsq" type="search" autocomplete="off" value="${esc(BS.q)}" placeholder="${t('filter')}" aria-label="${t('filter')}"></div><select id="bsg" aria-label="${tt('Order and group','الترتيب والمجموعة')}"></select></div><div class="card lst" id="bsl"></div></div><div class="lbbar" id="lbbar" hidden></div>`;
   $('#v-bashir .fp .on')?.scrollIntoView({inline:'nearest',block:'nearest'});
   renderBashirList();lbCtl();
 }
@@ -1001,7 +1102,7 @@ function renderBashir(){
 const LB={on:false,sel:store.get('sd_lb',[]),pv:false};
 let LBO=store.get('sd_lbo',{});
 const lbYear=()=>{const d=new Date(),y=d.getFullYear();return d.getMonth()>=7?`${y}/${y+1}`:`${y-1}/${y}`};
-let LBF=Object.assign({site:'Al-Bashir Hospital',year:lbYear(),dep:''},store.get('sd_lbf',{}));
+let LBF=Object.assign({site:'Al-Bashir Hospital',year:lbYear(),dep:'',refs:'',ord:'grp'},store.get('sd_lbf',{}));
 let BIDM=null;const bidMap=()=>BIDM||(BIDM=new Map(D.b.filter(b=>b.bid).map(b=>[b.bid,b])));
 const lbSave=()=>store.set('sd_lb',LB.sel);
 /* unique generics in selection order; the same drug picked in two departments becomes one record */
@@ -1017,12 +1118,18 @@ function lbCtl(){
     :`<button type="button" class="btn b2 sm" data-act="lbmode">📒 ${t('lbBtn')}</button>${n?`<a class="btn b2 sm" href="#logbook">${t('lbOpen')} <b>${n}</b></a>`:''}`;
   if(bar){bar.hidden=!(LB.on&&n);bar.innerHTML=`<span><b>${n}</b> ${t('lbSelN')}</span><a href="#logbook">${t('lbMake')}</a>`}
 }
-/* sections ordered by body system, then disease; records by generic name */
+/* two arrangements: by drug group (default) or by disease. Inside a section the records follow the pharmacological sub-group (e.g. β1 blockers, then β1+β2) */
+const lbOrd=()=>LBF.ord==='dis'?'dis':'grp';
 function lbSections(){
-  const secs=new Map();for(const x of lbGroups()){const did=lbDis(x.g.id);if(!secs.has(did))secs.set(did,[]);secs.get(did).push(x)}
-  const so=Object.keys(SYS);
-  return [...secs.entries()].map(([did,xs])=>({did,d:lbDisRec(did,xs[0].g),xs:xs.slice().sort((a,b)=>a.g.n.localeCompare(b.g.n))}))
-    .sort((a,b)=>((so.indexOf(a.d[1])+1||99)-(so.indexOf(b.d[1])+1||99))||a.d[2].localeCompare(b.d[2]));
+  const secs=new Map(),byG=lbOrd()==='grp'&&TGS().length>0;
+  for(const x of lbGroups()){const k=byG?tgSub(x.g)[1]:lbDis(x.g.id);if(!secs.has(k))secs.set(k,[]);secs.get(k).push(x)}
+  const dOrd=(D.lb?D.lb.d:[]).map(d=>d[0]),gOrd=TGG().map(g=>g[0]);
+  return [...secs.entries()].map(([k,xs])=>{xs=xs.slice().sort((a,b)=>tgCmp(a.g,b.g));
+    if(!byG)return {did:k,k,d:lbDisRec(k,xs[0].g),ds:[lbDisRec(k,xs[0].g)],xs,title:lbDisRec(k,xs[0].g)[2],name:lbDisName(k,xs[0].g)};
+    const c=new Map();for(const x of xs){const d=lbDis(x.g.id);c.set(d,(c.get(d)||0)+1)}
+    const top=[...c.entries()].sort((a,b)=>b[1]-a[1]),known=top.filter(z=>z[0]!=='other'),ds=(known.length?known:top).map(z=>lbDisRec(z[0],xs.find(x=>lbDis(x.g.id)===z[0]).g));
+    return {did:known.length?known[0][0]:'other',k,d:ds[0],ds:ds.slice(0,3),more:ds.slice(3).map(d=>d[2]),xs,title:tgGrp(k)[1],name:tgN(k),grp:1}})
+    .sort((a,b)=>byG?gOrd.indexOf(a.k)-gOrd.indexOf(b.k):((dOrd.indexOf(a.k)+1||99)-(dOrd.indexOf(b.k)+1||99)));
 }
 function renderLogbook(){
   if(!LBF.dep)LBF.dep=BS.dep;
@@ -1032,11 +1139,13 @@ function renderLogbook(){
   const bySys={};for(const d of (D.lb?D.lb.d:[]))(bySys[d[1]]=bySys[d[1]]||[]).push(d);
   const opts=Object.keys(SYS).filter(k=>bySys[k]).map(k=>`<optgroup label="${esc(SYS[k][lang==='ar'?1:0])}">${bySys[k].map(d=>`<option value="${d[0]}">${esc(lang==='ar'?d[3]:d[2])}</option>`).join('')}</optgroup>`).join('')+`<option value="other">${esc(t('lbOther'))}</option>`;
   const sel=did=>opts.replace(`value="${did}"`,`value="${did}" selected`);
-  const list=lbSections().map(({did,xs})=>`<h3 class="lbdh">${esc(lbDisName(did,xs[0].g))} <span class="pill p-tr">${xs.length}</span></h3><div class="card">${xs.map(x=>`<div class="lbi"><div><b dir="ltr" style="text-align:start">${esc(x.g.n)}</b><small>${x.items.map(b=>`<bdi dir="ltr">${esc(b.n)}</bdi> · ${esc(depL(b.dep||'im'))}`).join('<br>')}</small></div><select data-lbdis="${x.g.id}" aria-label="${t('lbDis')}">${sel(did)}</select><button type="button" data-act="lbrm" data-gid="${x.g.id}" aria-label="${t('lbRm')}">×</button></div>`).join('')}</div>`).join('');
+  const lbiH=x=>`<div class="lbi"><div><b dir="ltr" style="text-align:start">${esc(x.g.n)}</b><small>${x.items.map(b=>`<bdi dir="ltr">${esc(b.n)}</bdi> · ${esc(depL(b.dep||'im'))}`).join('<br>')}</small></div><select data-lbdis="${x.g.id}" aria-label="${t('lbDis')}">${sel(lbDis(x.g.id))}</select><button type="button" data-act="lbrm" data-gid="${x.g.id}" aria-label="${t('lbRm')}">×</button></div>`;
+  const list=lbSections().map(S=>{let cur=-1;return `<h3 class="lbdh">${esc(S.name)} <span class="pill p-tr">${S.xs.length}</span></h3><div class="card" style="overflow:hidden">${S.xs.map(x=>{const s=tgSub(x.g),h=x.g.tg!==cur?`<div class="lbsub gx" style="${gxs(s[1])}">${esc(tgS(s))}</div>`:'';cur=x.g.tg;return h+lbiH(x)}).join('')}</div>`}).join('');
+  const ordH=`<div class="segw" style="grid-template-columns:repeat(2,minmax(0,1fr))">${[['grp',tt('By drug group','حسب مجموعة الدوا')],['dis',tt('By disease','حسب المرض')]].map(([v,l])=>`<button type="button" class="${lbOrd()===v?'on':''}" aria-pressed="${lbOrd()===v}" data-act="lbord" data-v="${v}">${l}</button>`).join('')}</div>`;
   $('#v-logbook').innerHTML=phd(t('lbT'),t('lbS'),true)+`<div class="wrap">
-  <div class="card box"><h2 class="lbh">${t('lbInfo')}</h2><div class="lbgrid">${fld('name','lbName')}${fld('sid','lbId')}${dsel}${fld('site','lbSite')}${fld('period','lbPeriod',t('lbPeriodPh'))}${fld('prec','lbPrec')}${fld('year','lbYear')}</div></div>
+  <div class="card box"><h2 class="lbh">${t('lbInfo')}</h2><div class="lbgrid">${fld('name','lbName')}${fld('sid','lbId')}${dsel}${fld('site','lbSite')}${fld('period','lbPeriod',t('lbPeriodPh'))}${fld('prec','lbPrec')}${fld('year','lbYear')}${fld('refs','lbRefs',t('lbRefsPh'))}</div></div>
   <div class="lh"><h2>${t('lbDrugs')}</h2><span class="mut">${gs.length} ${t('drugs')}</span><button type="button" class="btn b2 sm" data-act="lbadd">＋ ${t('lbAdd')}</button>${gs.length?`<button type="button" class="btn b2 sm" data-act="lbclr">${t('lbClr')}</button>`:''}</div>
-  ${gs.length?list:`<div class="card"><p class="empty">${t('lbEmpty')}</p></div>`}
+  ${gs.length?ordH+list:`<div class="card"><p class="empty">${t('lbEmpty')}</p></div>`}
   ${gs.length?`<div class="lbact"><button type="button" class="btn b1" data-act="lbpdf">📄 ${t('lbPdf')}</button><button type="button" class="btn b2" data-act="lbpv">${t(LB.pv?'lbHide':'lbPrev')}</button></div><p class="info">${t('lbPdfHint')}</p>`:''}
   <div id="lbpv" class="lbpv"${LB.pv&&gs.length?'':' hidden'}></div></div>`;
   if(LB.pv&&gs.length)$('#lbpv').innerHTML=`<p class="info">${t('lbEditHint')}</p>`+lbDoc(true);
@@ -1086,16 +1195,17 @@ function lbDoc(edit){
   const ins=['Complete the assigned drug records during community/hospital pharmacy training.','For every drug, record the generic name, trade name, indication, dose, side effects and contraindications.','Use reliable drug-information references and verify doses before writing.','Add patient counseling points and important precautions when relevant.','Do not include any patient-identifying information.','The preceptor may review and sign completed records.'];
   let h=`<section class="lg-page">${top}<h2 class="lg-h2">General information</h2><table class="lg-t lg-gi">${gi.map(([l,k])=>`<tr><th>${l}</th><td data-lbv="${k}" dir="auto"${ce}>${E(k==='dep'?lbDepEn():LBF[k])}</td></tr>`).join('')}</table>
   <h2 class="lg-h2 mt">Student Instructions</h2><ul class="lg-ins">${ins.map(x=>`<li>${x}</li>`).join('')}</ul>
-  <h2 class="lg-h2 mt">Drug Records Index</h2><table class="lg-idx"><thead><tr><th>#</th><th>Generic name</th><th>As stocked at Al-Bashir</th><th>Disease / topic</th></tr></thead><tbody>${order.map(([x,s],i)=>`<tr><td>${i+1}</td><td><b>${E(x.g.n)}</b></td><td>${E([...new Set(x.items.map(b=>b.n))].join('; '))}</td><td>${E(s.d[2])}</td></tr>`).join('')}</tbody></table>
+  <h2 class="lg-h2 mt">Drug Records Index</h2><table class="lg-idx"><thead><tr><th>#</th><th>Generic name</th><th>As stocked at Al-Bashir</th><th>Disease / topic</th></tr></thead><tbody>${(()=>{let cs=null,cg=null;return order.map(([x,s],i)=>{let h='';if(s!==cs){cs=s;cg=null;h+=`<tr><td colspan="4" class="lg-ig">${E(s.title)}</td></tr>`}if(x.g.tg!==cg){cg=x.g.tg;h+=`<tr><td colspan="4" class="lg-is">${E(tgSub(x.g)[2])}</td></tr>`}return h+`<tr><td>${i+1}</td><td><b>${E(x.g.n)}</b></td><td>${E([...new Set(x.items.map(b=>b.n))].join('; '))}</td><td>${E(lbDisRec(lbDis(x.g.id),x.g)[2])}</td></tr>`}).join('')})()}</tbody></table>
   <p class="lg-sum">Total: ${total} drug record${total===1?'':'s'} in ${secs.length} section${secs.length===1?'':'s'}.</p></section>`;
   let no=0;
-  for(const {did,d,xs} of secs){
-    const cls=[...new Set(xs.map(x=>x.g.c))].join(' · ');
-    h+=`<section class="lg-page">${top}<div class="lg-dn"${ce}>${E(d[2])}</div><div class="lg-dc"${ce}>${E(cls)}</div><table class="lg-t lg-tall">${[['Brief Definition / Clinical Overview',d[4]],['Common Symptoms / Clinical Features',d[5]],['Main Treatment Goals',d[6]],['Non-pharmacological Management / Lifestyle Advice',d[7]]].map(([l,v])=>`<tr><th>${l}</th><td${ce}>${E(v)}</td></tr>`).join('')}</table>
-    <p class="lg-b">Number of drug records in this section: ${xs.length}</p><p class="lg-note">Drugs: ${E(xs.map(x=>x.g.n).join(', '))}</p></section>`;
+  for(const {d,ds,more,xs,title,grp} of secs){
+    const cls=[...new Set(xs.map(x=>tgSub(x.g)[2]))].join(' · ');
+    const dv=i=>ds.length>1?ds.map(z=>`<p><b>${E(z[2])}:</b> ${E(z[i]||'—')}</p>`).join(''):(grp?`<b>${E(d[2])}:</b> `:'')+E(d[i]);
+    h+=`<section class="lg-page">${top}<div class="lg-dn"${ce}>${E(title)}</div><div class="lg-dc"${ce}>${E(cls)}</div><table class="lg-t lg-tall">${[['Brief Definition / Clinical Overview',4],['Common Symptoms / Clinical Features',5],['Main Treatment Goals',6],['Non-pharmacological Management / Lifestyle Advice',7]].map(([l,v])=>`<tr><th>${l}</th><td${ce}>${dv(v)}</td></tr>`).join('')}</table>
+    <p class="lg-b">Number of drug records in this section: ${xs.length}</p><p class="lg-note">Drugs: ${E(xs.map(x=>x.g.n).join(', '))}</p>${more&&more.length?`<p class="lg-note">Other conditions covered by these drugs: ${E(more.join(', '))}</p>`:''}</section>`;
     for(const x of xs){
       const g=x.g,m=g.m||{};no++;
-      const sysEn=(SYS[d[1]]||SYS[(g.s||[])[0]]||['—'])[0];
+      const dr=lbDisRec(lbDis(g.id),g),sg=tgSub(g);
       const stocked=[...new Set(x.items.map(b=>b.n))];
       const brands=[...new Set((PBYG[g.id]||[]).map(p=>p.n))].filter(n=>norm(n)!==norm(g.n)).slice(0,6);
       const dose=(m.dose||[]).length?`<ul>${m.dose.map(([l,v])=>`<li><b>${E(l)}:</b> ${E(v)}</li>`).join('')}</ul>`:'—';
@@ -1113,9 +1223,9 @@ function lbDoc(edit){
         ['Precautions / Warnings',ul(m.prec)+(m.preg?`<p><b>Pregnancy & lactation:</b> ${E(m.preg)}</p>`:'')+(m.mon?`<p><b>Monitoring:</b> ${E(m.mon)}</p>`:'')],
         ['Drug / Food Interactions',ul(m.ix)],
         ['Patient Counseling Points',ul(lbCouns(x))],
-        ['Student Learning Notes',(m.tox?`<p><b>Overdose / toxicity:</b> ${E(m.tox)}</p>`:'')+(m.anti?`<p><b>Management / antidote:</b> ${E(m.anti)}</p>`:'')+'<div class="lg-lines"></div>']];
-      h+=`<section class="lg-page">${top}<div class="lg-rt">DRUG RECORD<span class="lg-no">${no} / ${total}</span></div><div class="lg-rs">${E(sysEn)} | ${E(d[2])} | ${E(g.c)}</div><table class="lg-t lg-rec">${rows.map(([l,v])=>`<tr><th>${l}</th><td${ce}>${v}</td></tr>`).join('')}</table>
-      <div class="lg-foot"><p><b>Reference(s) used:</b> <span${ce}>Saydalani drug monograph – saydalani.github.io/#d-${E(g.id)}</span></p><p class="lg-ul"></p><p><b>Preceptor Signature:</b> <span class="lg-blank"></span> &nbsp; <b>Date:</b> <span class="lg-blank sm"></span></p></div></section>`;
+        ['Student Learning Notes',(m.tox?`<p><b>Overdose / toxicity:</b> ${E(m.tox)}</p>`:'')+(m.anti?`<p><b>Management / antidote:</b> ${E(m.anti)}</p>`:'')+(noteOf(g.id)?`<p dir="auto">${E(noteOf(g.id)).replace(/\n/g,'<br>')}</p>`:'')+'<div class="lg-lines"></div>']];
+      h+=`<section class="lg-page">${top}<div class="lg-rt">DRUG RECORD<span class="lg-no">${no} / ${total}</span></div><div class="lg-rs">${E(tgGrp(sg[1])[1])} | ${E(sg[2])} | ${E(dr[2])}</div><table class="lg-t lg-rec">${rows.map(([l,v])=>`<tr><th>${l}</th><td${ce}>${v}</td></tr>`).join('')}</table>
+      <div class="lg-foot"><p><b>Reference(s) used:</b> <span${ce}>${LBF.refs?E(LBF.refs)+'; ':''}Saydalani drug monograph – saydalani.github.io/#d-${E(g.id)}</span></p><p class="lg-ul"></p><p><b>Preceptor Signature:</b> <span class="lg-blank"></span> &nbsp; <b>Date:</b> <span class="lg-blank sm"></span></p></div></section>`;
     }
   }
   return `<div class="lgdoc" lang="en" dir="ltr">${h}</div>`;
@@ -1162,11 +1272,284 @@ function renderSaved(){
   $('#v-saved').innerHTML=phd(t('svT'),t('svS'))+`<div class="wrap">${ks.length?`<div class="card lst">${ks.map((k,i)=>{const isP=k[0]==='p',o=isP?P[k.slice(2)]:G[k.slice(2)],g=isP?G[o.g]:o;return `<div class="dr" style="--i:${i}" data-go="#${k}" tabindex="0">${thumbCi(isP?firstImg(o):null,(isP?o.f[0]:g.f[0])||'tab',isP?' a':'')}<div><div class="t" dir="ltr" style="text-align:start">${esc(o.n)}</div><div class="s">${esc(isP?o.comp:g.ar+' · '+cls(g))}</div></div><div class="b"><button class="ib x" type="button" data-act="unsave" data-key="${k}" aria-label="${t('rm')}">${ico('x')}</button></div></div>`}).join('')}</div>`:`<div class="card box"><p class="empty" style="padding:6px">${t('svEmpty')}</p></div>`}</div>`;
 }
 
+/* ---------- therapeutic groups: group → what the drug acts on ---------- */
+Object.assign(IC,{
+heart:'<path d="M12 20.2S3.8 15.4 3.8 9.3A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 8.200 2.100c0 6.100-8.200 10.900-8.200 10.900z"/>',
+pulse:'<path d="M2.500 12.500h4.300l2.400-6.500 4.300 12.500 2.600-6h5.400"/>',
+drop:'<path d="M12 3s6.500 7 6.500 11.500a6.500 6.500 0 0 1-13 0C5.500 10 12 3 12 3z"/>',
+bolt:'<path d="M13 3 5.500 13.500H11L10.500 21 18.500 10.500H13z"/>',
+moon:'<path d="M19.800 14.300A8 8 0 1 1 9.700 4.200a6.500 6.500 0 0 0 10.100 10.100z"/>',
+sun:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400"/>',
+leaf:'<path d="M5 19.500C4 10 10 4.500 20 4c.3 9.500-4.500 15.500-12 15.500-1 0-2-.300-3-1"/><path d="M5 20c2.500-5 5.500-8 9.500-10"/>',
+germ:'<circle cx="12" cy="12" r="5"/><path d="M12 3.500V7M12 17v3.500M3.500 12H7M17 12h3.500M6 6l2.500 2.500M15.500 15.500 18 18M6 18l2.500-2.500M15.500 8.500 18 6"/><path d="M10.800 11h.01M13.300 13.200h.01"/>',
+flame:'<path d="M12 3c.8 4 5.800 6 5.800 11.200a5.800 5.800 0 0 1-11.600 0c0-2.500 1.300-4 2.500-5.200.2 1.600.9 2.500 2 2.800C10.300 8.800 10.900 5.600 12 3z"/>',
+fem:'<circle cx="12" cy="8.800" r="5.300"/><path d="M12 14.100V21M9 17.800h6"/>',
+book:'<path d="M5.500 4H15a3 3 0 0 1 3 3v13.500H8.500a3 3 0 0 1-3-3z"/><path d="M5.500 17.500a3 3 0 0 1 3-3H18"/>',
+pen:'<path d="m4 20 1-4L15.500 5.500l3 3L8 19z"/><path d="m13.500 7.500 3 3"/>',
+quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.500 9.800a2.500 2.500 0 1 1 3.600 2.200c-.8.4-1.100.900-1.100 1.700M12 16.700h.01"/>',
+down:'<path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/>',up:'<path d="M12 19V8M7 12.500l5-5 5 5M5 4h14"/>'});
+const GX={htn:[28,'gauge'],heart:[12,'heart'],angina:[355,'pulse'],diur:[225,'drop'],lipid:[85,'coin'],clot:[18,'drop'],bleed:[8,'shield'],anaem:[30,'drop'],dm:[250,'gauge'],horm:[310,'flask'],bone:[75,'sun'],women:[345,'fem'],uro:[205,'fluid'],resp:[220,'inh'],cough:[190,'syr'],alle:[145,'leaf'],acid:[55,'flame'],gut:[110,'pulse'],bowel:[95,'sach'],liver:[60,'shield'],pain:[40,'flame'],immu:[285,'shield'],neuro:[275,'bolt'],psych:[265,'moon'],anaes:[240,'inj'],abx:[155,'germ'],afun:[125,'germ'],avir:[175,'germ'],apar:[105,'germ'],onco:[325,'cols'],fluid:[215,'fluid'],vita:[90,'sun'],derm:[50,'top'],eye:[200,'eye'],vacc:[165,'inj'],antd:[295,'skull'],oth:[260,'tab']};
+const TGS=()=>(D.tg&&D.tg.s)||[],TGG=()=>(D.tg&&D.tg.g)||[];
+const tgSub=g=>TGS()[g.tg]||['other','oth','Other products','منتجات ثانية'];
+const tgGrp=id=>TGG().find(x=>x[0]===id)||['oth','Not classified yet','لسا مش مصنّف'];
+const tgN=g=>lang==='ar'?tgGrp(g)[2]:tgGrp(g)[1];
+const tgS=s=>lang==='ar'?s[3].replace(/(?:[A-Z][A-Z0-9-]*\s)?\(?–[a-z]+\)?/g,'\u2066$&\u2069'):s[2];
+const gxs=id=>`--h:${(GX[id]||GX.oth)[0]}`;
+const gIco=id=>ico((GX[id]||GX.oth)[1]);
+const tgCmp=(a,b)=>((a.tg??999)-(b.tg??999))||((b.m?1:0)-(a.m?1:0))||a.n.localeCompare(b.n);
+/* a list with a coloured heading for every sub-group; items keep the order inside their sub-group */
+function tgRows(items,getG,row,showGroup){
+  let cur=null,h='';const cnt={};for(const x of items){const k=getG(x).tg??-1;cnt[k]=(cnt[k]||0)+1}
+  items.forEach((x,i)=>{const g=getG(x),k=g.tg??-1;if(k!==cur){cur=k;const s=tgSub(g);h+=`<h3 class="sgh gx" style="${gxs(s[1])}" id="sg-${s[0]}"><span>${showGroup?`<i>${esc(tgN(s[1]))} › </i>`:''}${esc(tgS(s))}</span><em>${cnt[k]}</em></h3>`}h+=row(x,i)});
+  return h;
+}
+function browseGroups(){
+  const by={};for(const g of D.g){const s=tgSub(g);(by[s[1]]=by[s[1]]||[]).push(g)}
+  const cur=BR.sel&&by[BR.sel]?BR.sel:null;
+  if(!cur)return `<div class="ggrid">${TGG().filter(x=>by[x[0]]).map((x,i)=>`<button type="button" class="card gcard gx" style="${gxs(x[0])};--i:${i}" data-act="sel" data-sel="${x[0]}"><span class="ci">${gIco(x[0])}</span><span><b>${esc(tgN(x[0]))}</b><small>${esc(TGS().filter(s=>s[1]===x[0]&&by[x[0]].some(g=>tgSub(g)[0]===s[0])).map(tgS).join(' · '))}</small></span><span class="n">${by[x[0]].length}</span></button>`).join('')}</div>`;
+  const items=by[cur].slice().sort(tgCmp),subs=TGS().filter(s=>s[1]===cur&&items.some(g=>tgSub(g)[0]===s[0]));
+  return `<div class="ghead gx" style="${gxs(cur)}"><span class="ci">${gIco(cur)}</span><div><h2>${esc(tgN(cur))}</h2><span class="mut">${items.length} ${t('drugs')}</span></div><button class="btn b2" type="button" data-act="sel" data-sel="">${t('all')}</button></div>
+  ${subs.length>2?`<div class="jump">${subs.map(s=>`<button type="button" data-act="jump" data-to="sg-${s[0]}">${esc(tgS(s))}</button>`).join('')}</div>`:''}
+  <div class="card lst">${tgRows(items,g=>g,drow)}</div>`;
+}
+const HOMEG=['htn','heart','angina','clot','lipid','dm','abx','pain','alle','resp','acid','neuro','psych','anaes'];
+const HOMES={htn:['Blood pressure','الضغط'],heart:['Heart: β / α','القلب: β و α'],angina:['Angina and rhythm','الذبحة والنظم'],clot:['Blood thinners','المميعات'],lipid:['Cholesterol','الكوليسترول'],dm:['Diabetes','السكري'],abx:['Antibiotics','المضادات الحيوية'],pain:['Pain and fever','الألم والحرارة'],alle:['Allergy','الحساسية'],resp:['Asthma, COPD','الربو'],acid:['Stomach acid','الحموضة'],neuro:['Epilepsy, nerves','الصرع والأعصاب'],psych:['Mental health','النفسية والنوم'],anaes:['Anaesthesia','التخدير']};
+const groupChips=(ids,all=1)=>`<div class="gchips">${ids.map(id=>`<button type="button" class="gx" style="${gxs(id)}" data-act="hgrp" data-sel="${id}">${gIco(id)}${esc(HOMES[id]?tt(...HOMES[id]):tgN(id))}</button>`).join('')}${all?`<button type="button" class="all" data-act="hgrp" data-sel="">${ico('grid')}${tt('All groups','كل المجموعات')}</button>`:''}</div>`;
+
+/* ---------- trusted references (from the owner's reference sheet) ---------- */
+/* id: [name, home page, search URL (drug name is appended), EN use, AR use, needs sign-in] */
+const RF={
+lexi:['Lexicomp','https://www.wolterskluwer.com/en/solutions/lexicomp',0,'Most complete source for doses and interactions, with renal, hepatic and paediatric dosing','أشمل مرجع للجرعات والتداخلات، وفيه جرعات الكلى والكبد والأطفال',1],
+msc:['Medscape Drugs','https://reference.medscape.com/drugs','https://search.medscape.com/search/?q=','Quick dose, indication and interaction lookup','جرعة أو استطباب أو تداخل بسرعة',1],
+dcom:['Drugs.com','https://www.drugs.com','https://www.drugs.com/search.php?searchterm=','Interaction checker, patient information and pill identifier','فحص التداخلات ومعلومات المريض وتعريف الحبوب'],
+dmed:['DailyMed (NIH)','https://dailymed.nlm.nih.gov','https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=human&query=','Official labels of FDA medicines','النشرات الرسمية للأدوية المعتمدة من FDA'],
+mdx:['Micromedex','https://www.micromedexsolutions.com',0,'Doses and interactions; strong in toxicology and IV compatibility','جرعات وتداخلات، ومميز بالسموم والتوافق الوريدي',1],
+utd:['UpToDate','https://www.uptodate.com','https://www.uptodate.com/contents/search?search=','Full treatment plan for the disease','خطة العلاج الكاملة للمرض',1],
+dfda:['Drugs@FDA','https://www.accessdata.fda.gov/scripts/cder/daf/',0,'Approvals and boxed warnings','الموافقات والتحذيرات (Black Box)'],
+bnf:['BNF','https://bnf.nice.org.uk','https://bnf.nice.org.uk/search/?q=','British doses and guidance','جرعات وإرشادات بريطانية'],
+bnfc:['BNF for Children','https://bnfc.nice.org.uk','https://bnfc.nice.org.uk/search/?q=','Children\'s doses by weight and age','جرعات الأطفال حسب الوزن والعمر'],
+pm:['PubMed','https://pubmed.ncbi.nlm.nih.gov','https://pubmed.ncbi.nlm.nih.gov/?term=','Original studies','البحث عن الدراسات الأصلية'],
+jfda:['JFDA','https://www.jfda.jo',0,'Medicines registered in Jordan','الأدوية المسجلة بالأردن'],
+acr:['ACR','https://rheumatology.org',0,'Rheumatology guidelines','إرشادات الروماتيزم'],
+aga:['AGA','https://gastro.org',0,'Gastroenterology guidelines','إرشادات الجهاز الهضمي'],
+nccn:['NCCN','https://www.nccn.org',0,'Cancer treatment protocols','بروتوكولات علاج السرطان',1],
+hemo:['HemOnc.org','https://hemonc.org','https://hemonc.org/w/index.php?search=','Chemotherapy regimens','بروتوكولات الكيماوي'],
+chemo:['Chemocare','https://chemocare.com',0,'Chemotherapy side effects','الأعراض الجانبية للكيماوي'],
+asco:['ASCO','https://www.asco.org',0,'Cancer guidelines','إرشادات علاج السرطان'],
+esmo:['ESMO','https://www.esmo.org',0,'European cancer guidelines','إرشادات أوروبية للسرطان'],
+acc:['AHA / ACC','https://www.acc.org',0,'Coronary, heart-failure and rhythm guidelines','إرشادات الجلطات والفشل القلبي والإيقاع'],
+esc:['ESC','https://www.escardio.org',0,'European cardiology guidelines','الإرشادات الأوروبية للقلب'],
+cred:['CredibleMeds','https://www.crediblemeds.org',0,'Drugs that prolong QT','الأدوية التي تطيل QT',1],
+chest:['CHEST','https://www.chestnet.org',0,'Antithrombotic guidelines, including around surgery','إرشادات مضادات التخثر، ومنها حول العمليات'],
+ada:['ADA Standards of Care','https://diabetesjournals.org/care',0,'Diabetes guidelines','إرشادات السكري'],
+kdigo:['KDIGO','https://kdigo.org',0,'Kidney guidelines','إرشادات الكلى'],
+beers:['AGS Beers Criteria','https://geriatricscareonline.org',0,'Medicines to avoid in older adults','الأدوية غير المناسبة لكبار السن'],
+lact:['LactMed (NIH)','https://www.ncbi.nlm.nih.gov/books/NBK501922/','https://www.ncbi.nlm.nih.gov/books/NBK501922/?term=','Medicines and breastfeeding','الأدوية والرضاعة'],
+repro:['Reprotox','https://reprotox.org',0,'Medicines, pregnancy and fertility','الأدوية والحمل والخصوبة'],
+briggs:['Briggs (book)',0,0,'Drugs in pregnancy and lactation','كتاب الأدوية في الحمل والرضاعة'],
+acog:['ACOG','https://www.acog.org',0,'Obstetrics and gynaecology guidelines','إرشادات النسائية والتوليد'],
+hl:['Harriet Lane (book)',0,0,'Paediatric dosing handbook','كتاب جرعات الأطفال'],
+neo:['NeoFax (Micromedex)','https://www.micromedexsolutions.com',0,'Newborn medicines','أدوية حديثي الولادة',1],
+aap:['AAP','https://www.aap.org',0,'Paediatric guidelines','إرشادات طب الأطفال'],
+ashp:['ASHP Surgical Prophylaxis','https://www.ashp.org',0,'Preventive antibiotics before surgery','المضادات الوقائية قبل العمليات'],
+idsa:['IDSA','https://www.idsociety.org',0,'Infection treatment guidelines','إرشادات علاج العدوى'],
+sanf:['Sanford Guide','https://www.sanfordguide.com',0,'Choosing the antibiotic','اختيار المضاد الحيوي',1],
+ssc:['Surviving Sepsis','https://www.sccm.org/survivingsepsiscampaign',0,'Sepsis guidelines','إرشادات الإنتان'],
+padis:['PADIS (SCCM)','https://www.sccm.org',0,'Pain, agitation and delirium in ICU','الألم والهياج والـ Delirium'],
+triss:['Trissel / King Guide',0,0,'IV compatibility (inside Lexicomp and Micromedex)','التوافق الوريدي (داخل Lexicomp و Micromedex)'],
+renal:['Renal Drug Handbook (book)',0,0,'Dose adjustment in renal failure','تعديل الجرعات بالفشل الكلوي'],
+pois:['Poison Control + Poisindex','https://www.poison.org',0,'Poisoning','التسممات'],
+ltox:['LiverTox (NIH)','https://www.ncbi.nlm.nih.gov/books/NBK547852/','https://www.ncbi.nlm.nih.gov/books/NBK547852/?term=','Liver toxicity of medicines','سمية الأدوية على الكبد'],
+emc:['EMCrit','https://emcrit.org',0,'Emergency and critical-care topics','مواضيع الطوارئ والعناية الحرجة'],
+wik:['WikEM','https://wikem.org','https://wikem.org/w/index.php?search=','Fast emergency reference','مرجع طوارئ سريع']};
+const RFS=[['Core references for every department','المراجع الأساسية لكل الأقسام','lexi msc dcom dmed mdx utd dfda bnf pm jfda','book',250],
+['Internal medicine – biologics','الباطني: العلاج البيولوجي','lexi dmed acr aga','shield',285],['Internal medicine – cancer','الباطني: السرطان','nccn hemo chemo asco esmo','cols',325],['Internal medicine – CCU','الباطني: CCU','acc esc cred chest','heart',12],
+['Outpatient clinics','العيادات الخارجية (باطني)','ada kdigo beers dcom','hosp',225],['Obstetrics & gynaecology pharmacy','الصيدلية النسائية','lact repro briggs acog','fem',345],['Paediatric pharmacy','صيدلية الأطفال','hl lexi bnfc neo aap','syr',190],
+['Surgery pharmacy','صيدلية الجراحة','ashp idsa sanf chest','inj',240],['ICU pharmacy','صيدلية ICU','ssc padis triss renal sanf','pulse',355],['Emergency pharmacy','صيدلية الطوارئ','pois ltox emc wik msc','warn',40]];
+const rfCard=(k,q)=>{const r=RF[k],u=q&&r[2]?r[2]+encodeURIComponent(q):r[1],in_=`<small>${esc(lang==='ar'?r[4]:r[3])}${r[5]?` · <em>${tt('needs sign-in','يحتاج تسجيل')}</em>`:''}</small>`;
+  return u?`<a href="${esc(u)}" target="_blank" rel="noopener"><b dir="ltr" style="text-align:start">${esc(r[0])}</b>${in_}</a>`:`<a><b dir="ltr" style="text-align:start" class="nob">${esc(r[0])}</b>${in_}</a>`};
+function drugRefs(g){
+  const s=tgSub(g),gr=s[1],fl=g.fl||[],a=['dmed','dcom','msc','bnf','pm'];
+  if(g.f.includes('syr')||(D.k&&D.k.d||[]).some(x=>x.id===g.id))a.push('bnfc');
+  a.push('lact','ltox');
+  if(gr==='onco')a.push('hemo','chemo');if(['abx','afun'].includes(gr))a.push('idsa','sanf');if(fl.includes('qt'))a.push('cred');
+  if(['clot'].includes(gr))a.push('chest');if(gr==='dm')a.push('ada');if(['heart','angina','htn'].includes(gr))a.push('acc','esc');if(['women'].includes(gr))a.push('acog');if(gr==='antd')a.push('pois');
+  return a;
+}
+const refName=g=>g.n.replace(/\s*\(.*?\)/g,'').replace(/\s*\/\s*/g,' ').trim();
+function renderRefs(){
+  $('#v-refs').innerHTML=phd(tt('Trusted references','المراجع الموثوقة'),tt('By hospital department','حسب قسم المستشفى'),true)+`<div class="wrap">${RFS.map(([en,ar,ids,ic,h],i)=>`<div class="card box gx" style="--h:${h}"><div class="ghead" style="margin:0"><span class="ci">${ico(ic)}</span><h2 style="font-size:19px">${esc(lang==='ar'?ar:en)}</h2></div><div class="rfl">${ids.split(' ').map(k=>rfCard(k)).join('')}</div></div>`).join('')}
+  <p class="info">${tt('Every drug page also has a "Check in the references" section that opens these sites on the drug you are reading.','وبكل صفحة دوا في قسم «تأكد من المراجع» بيفتحلك هاي المواقع على نفس الدوا مباشرة.')}</p></div>`;
+}
+
+/* ---------- own photos: IndexedDB on the device, plus photos published in the repository (user-photos/) ---------- */
+let OWN=new Map(),UPH={},IDB=null;
+const idb=()=>IDB||(IDB=new Promise((ok,no)=>{let r;try{r=indexedDB.open('saydalani',1)}catch(e){no(e);return}r.onupgradeneeded=()=>{r.result.createObjectStore('ph',{keyPath:'id'})};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}));
+const idbDo=(mode,fn)=>idb().then(db=>new Promise((ok,no)=>{const tx=db.transaction('ph',mode),rq=fn(tx.objectStore('ph'));tx.oncomplete=()=>ok(rq&&rq.result);tx.onerror=tx.onabort=()=>no(tx.error)}));
+const ownAdd=r=>{const l=OWN.get(r.key)||[];if(!l.some(x=>x.id===r.id)){l.unshift({id:r.id,key:r.key,t:r.t,blob:r.blob,src:URL.createObjectURL(r.blob)});OWN.set(r.key,l)}};
+const phPut=(key,blob,id)=>{const r={id:id||key+'__'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),key,blob,t:Date.now()};return idbDo('readwrite',s=>s.put(r)).then(()=>{ownAdd(r);return r})};
+const phDel=id=>idbDo('readwrite',s=>s.delete(id)).then(()=>{for(const [k,l] of OWN){const n=l.filter(x=>x.id!==id);if(n.length)OWN.set(k,n);else OWN.delete(k)}});
+const pubIds=()=>new Set(Object.values(UPH).flat().map(f=>f.split('/').pop().replace(/\.\w+$/,'')));
+const siteImg=key=>(UPH[key]||[]).map(f=>f.split('/').map(encodeURIComponent).join('/'));
+const ownFirst=key=>{const o=OWN.get(key);if(o&&o.length)return o[0].src;const s=siteImg(key);return s[0]||null};
+const ownAll=key=>{const pub=pubIds();return [...(OWN.get(key)||[]).filter(x=>!pub.has(x.id)).map(x=>({src:x.src,cap:t('myPhoto'),own:1,id:x.id})),...siteImg(key).map(s=>({src:s,cap:tt('Photo added by the site owner','صورة أضافها صاحب الموقع'),site:1}))]};
+const b64Blob=u=>{const [h,b]=u.split(','),s=atob(b),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return new Blob([a],{type:(h.match(/:(.*?);/)||[])[1]||'image/jpeg'})};
+async function ownInit(){
+  try{
+    for(const r of await idbDo('readonly',s=>s.getAll())||[])ownAdd(r);
+    /* photos from before this version lived in localStorage: move them once, then free the space */
+    for(const k of Object.keys(localStorage).filter(k=>k.startsWith('sd_img_'))){const u=store.get(k,null),key=k.slice(7);if(typeof u==='string'&&u.startsWith('data:')){await phPut(key,b64Blob(u),key+'__old');localStorage.removeItem(k)}}
+    if(OWN.size&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
+  }catch(e){}
+}
+function shrink(file,max=1280){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const s=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?ok(b):no(new Error('blob')),'image/jpeg',.86)};im.onerror=()=>{URL.revokeObjectURL(u);no(new Error('img'))};im.src=u})}
+async function addPhotos(key,files){
+  let n=0;for(const f of files){try{await phPut(key,await shrink(f));n++}catch(e){}}
+  if(n){if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});toast(tt('Photo saved on this device','انحفظت الصورة على جهازك'));route(true)}
+  else toast(tt('Could not save the photo','ما قدرت أحفظ الصورة'));
+}
+/* minimal ZIP writer (stored, no compression – photos are already JPEG) */
+const CRC=(()=>{const c=new Uint32Array(256);for(let n=0;n<256;n++){let x=n;for(let k=0;k<8;k++)x=x&1?0xEDB88320^(x>>>1):x>>>1;c[n]=x>>>0}return c})();
+function zipOf(files){
+  const enc=new TextEncoder(),out=[],cd=[];let off=0;
+  for(const [name,data] of files){
+    const nb=enc.encode(name);let c=0xFFFFFFFF;for(let i=0;i<data.length;i++)c=CRC[(c^data[i])&255]^(c>>>8);c=(c^0xFFFFFFFF)>>>0;
+    const h=new DataView(new ArrayBuffer(30));h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x800,true);h.setUint16(12,33,true);h.setUint32(14,c,true);h.setUint32(18,data.length,true);h.setUint32(22,data.length,true);h.setUint16(26,nb.length,true);
+    const d=new DataView(new ArrayBuffer(46));d.setUint32(0,0x02014b50,true);d.setUint16(4,20,true);d.setUint16(6,20,true);d.setUint16(8,0x800,true);d.setUint16(14,33,true);d.setUint32(16,c,true);d.setUint32(20,data.length,true);d.setUint32(24,data.length,true);d.setUint16(28,nb.length,true);d.setUint32(42,off,true);
+    out.push(h.buffer,nb,data);cd.push(d.buffer,nb);off+=30+nb.length+data.length}
+  const cs=cd.reduce((a,x)=>a+(x.byteLength??x.length),0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
+  return new Blob([...out,...cd,e.buffer],{type:'application/zip'});
+}
+function saveFile(blob,name){
+  const f=typeof File==='function'?new File([blob],name,{type:blob.type}):null;
+  if(f&&/iP(hone|ad|od)/.test(navigator.userAgent)&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(()=>{});return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),20000);
+}
+const allOwn=()=>[...OWN.values()].flat().sort((a,b)=>b.t-a.t);
+async function photosZip(){const pub=pubIds(),l=allOwn().filter(x=>!pub.has(x.id));if(!l.length){toast(tt('No new photos','ما في صور جديدة'));return}
+  const fs=[];for(const x of l)fs.push([x.id+'.jpg',new Uint8Array(await x.blob.arrayBuffer())]);saveFile(zipOf(fs),'saydalani-photos.zip')}
+const day=()=>new Date().toISOString().slice(0,10);
+async function backupSave(){
+  const ls={};for(const k of Object.keys(localStorage))if(k.startsWith('sd_')&&!k.startsWith('sd_img_'))ls[k]=localStorage.getItem(k);
+  const ph=[];for(const x of allOwn())ph.push({id:x.id,key:x.key,d:await new Promise(ok=>{const r=new FileReader();r.onload=()=>ok(r.result);r.readAsDataURL(x.blob)})});
+  saveFile(new Blob([JSON.stringify({app:'saydalani',v:1,at:day(),ls,ph})],{type:'application/json'}),`saydalani-backup-${day()}.json`);
+}
+async function backupLoad(file){
+  try{const o=JSON.parse(await file.text());if(o.app!=='saydalani'||!o.ls)throw 0;
+    for(const [k,v] of Object.entries(o.ls))if(/^sd_[a-z]+$/.test(k)&&typeof v==='string'){
+      if(k==='sd_notes'){store.set(k,Object.assign(JSON.parse(v),store.get(k,{})))}
+      else if(k==='sd_saved'||k==='sd_lb'){store.set(k,[...new Set([...store.get(k,[]),...JSON.parse(v)])])}
+      else localStorage.setItem(k,v)}
+    for(const x of o.ph||[])if(typeof x.key==='string'&&/^[dp]-[\w-]+$/.test(x.key)&&/^data:image\/(jpeg|png|webp);base64,/.test(x.d||''))await phPut(x.key,b64Blob(x.d),String(x.id));
+    toast(tt('Restored','رجعت كل بياناتك'));setTimeout(()=>location.reload(),900);
+  }catch(e){toast(tt('This is not a Saydalani backup file','هاد مش ملف نسخة احتياطية من صيدلاني'))}
+}
+const GHUP='https://github.com/Saydalani/saydalani.github.io/upload/main/user-photos';
+function keyName(k){const o=k[0]==='d'?G[k.slice(2)]:P[k.slice(2)];return o?o.n:k.slice(2)}
+function renderPhotos(){
+  const l=allOwn(),pub=pubIds(),nw=l.filter(x=>!pub.has(x.id)).length;
+  $('#v-photos').innerHTML=phd(tt('My photos and data','صوري وبياناتي'),tt('Keep them for good','احفظها على طول'),true)+`<div class="wrap">
+  <div class="card box"><h2 class="bh">${tt('Publish your photos on the site','انشر صورك على الموقع للأبد')}</h2>
+    <p class="bp">${tt('Photos you add stay on this device and site updates do not delete them. They are lost only if you clear the browser data or change phone. Publishing them puts them on the site itself, for every visitor.','الصور اللي بتضيفها بتنحفظ على جهازك، وتحديثات الموقع ما بتمسحها. بتروح بس إذا مسحت بيانات المتصفح أو غيّرت الجهاز. لما تنشرها بتصير جزء من الموقع نفسه، وبيشوفها كل الزوار.')}</p>
+    <ol class="steps"><li><div>${tt('Download the photos file.','نزّل ملف الصور.')}<br><button type="button" class="btn b1" data-act="phzip"${nw?'':' disabled'}>${ico('down')}${tt('Download','نزّل')} (${nw})</button></div></li>
+    <li><div>${tt('Open the upload page (site owner only), drop the ZIP file in as it is, and press "Commit changes".','افتح صفحة الرفع (لصاحب الموقع بس)، حط ملف الـ ZIP متل ما هو، واضغط «Commit changes».')}<br><a class="btn b2" href="${GHUP}" target="_blank" rel="noopener">${ico('up')}${tt('Open the upload page','افتح صفحة الرفع')}</a></div></li>
+    <li><div>${tt('Wait about 5 minutes and refresh: the photo is marked "Published".','استنى حوالي 5 دقايق وحدّث الصفحة: بتلاقي مكتوب على الصورة «منشورة».')}</div></li></ol></div>
+  <div class="lh"><h2>${tt('Photos','الصور')}</h2><span class="mut">${l.length}</span></div>
+  ${l.length?`<div class="pgrid">${l.map(x=>`<div class="card pcard"><img src="${x.src}" alt="${esc(keyName(x.key))}" loading="lazy"><div><a href="#${x.key}" dir="ltr">${esc(keyName(x.key))}</a>${pub.has(x.id)?`<small class="ok">✓ ${tt('Published on the site','منشورة على الموقع')}</small>`:`<small>${tt('On this device only','على جهازك بس')}</small>`}<button type="button" data-act="phdel" data-id="${esc(x.id)}">${tt('Delete','احذف')}</button></div></div>`).join('')}</div>`:`<div class="card"><p class="empty">${tt('No photos yet. Open any drug and tap "Add photo".','لسا ما في صور. افتح أي دوا واضغط «أضف صورة».')}</p></div>`}
+  <div class="card box" style="margin-top:18px"><h2 class="bh">${tt('Backup','نسخة احتياطية')}</h2><p class="bp">${tt('One file with your photos, notes, saved drugs and logbook. Use it to move to another phone.','ملف واحد فيه صورك وملاحظاتك والأدوية المحفوظة واللوج بوك. استعمله لتنقل كل إشي على جهاز ثاني.')}</p>
+    <div class="qrow"><button type="button" class="btn b1" data-act="bksave">${ico('down')}${tt('Save a backup','احفظ نسخة')}</button><label class="btn b2">${ico('up')}${tt('Restore from a file','رجّع من ملف')}<input type="file" id="bkf" accept=".json,application/json" hidden></label></div></div></div>`;
+}
+
+/* ---------- personal notes ---------- */
+const noteOf=gid=>(store.get('sd_notes',{})||{})[gid]||'';
+let noteT=0;function noteSave(gid,v){clearTimeout(noteT);noteT=setTimeout(()=>{const n=store.get('sd_notes',{});if(v.trim())n[gid]=v;else delete n[gid];store.set('sd_notes',n)},250)}
+
+/* ---------- quiz ---------- */
+const QANTI=[['heparin','Heparin','protamine','Protamine sulfate'],['warfarin','Warfarin','phytonadione','Vitamin K (phytonadione)'],['paracetamol','Paracetamol','acetylcysteine','Acetylcysteine'],['midazolam','Midazolam','flumazenil','Flumazenil'],['morphine','Morphine','naloxone','Naloxone'],['digoxin','Digoxin','','Digoxin immune Fab'],['ferrous-sulfate','Iron','deferoxamine','Deferoxamine'],['methotrexate','Methotrexate','calcium-folinate','Folinic acid (leucovorin)'],['dabigatran','Dabigatran','idarucizumab','Idarucizumab'],['rocuronium','Rocuronium','sugammadex','Sugammadex'],['magnesium-sulfate','Magnesium sulfate','calcium-gluconate','Calcium gluconate']];
+const QSKIP=new Set('hfoth antian apl rasc lipo lipc bono gyno uroo rbio muc laxs immo aeo nboo ado anxo abxo para2 onco2 dermo other bloth antic dilu mgel vita2 herb antx ccbn spas joint thro cold gutab diar mvit pit dabx woun edry este vasod osmd sali para meta weig gas cont uter cals vert park colo ivfl pnut'.split(' '));
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let QZ={scope:store.get('sd_qz','all'),qs:null,i:0,ans:null,ok:0,miss:[]};
+function quizPool(){const s=QZ.scope;let ids;if(s==='all')ids=D.g.filter(g=>g.m).map(g=>g.id);else if(s.startsWith('dep-'))ids=[...new Set(D.b.filter(b=>b.id&&(b.dep||'im')===s.slice(4)).map(b=>b.id))];else ids=D.g.filter(g=>tgSub(g)[1]===s.slice(4)&&g.m).map(g=>g.id);return ids.map(i=>G[i]).filter(g=>g&&g.m)}
+function quizMake(n=10){
+  const pool=quizPool(),qs=[],seen=new Set(),full=D.g.filter(g=>g.m&&!g.n.includes('/'));
+  const subs=TGS().filter(s=>!QSKIP.has(s[0])&&full.some(g=>tgSub(g)[0]===s[0]));
+  const near=(s,pred,all)=>[...shuf(all.filter(x=>pred(x)===s[1])),...shuf(all.filter(x=>pred(x)!==s[1]))];
+  for(const g of shuf(pool.slice())){
+    if(qs.length>=n)break;if(seen.has(g.id)||g.n.includes('/'))continue;
+    const s=tgSub(g),k=qs.length%5;const brands=(PBYG[g.id]||[]).filter(p=>(p.jl||p.jo||(p.v||[]).length)&&!norm(p.n).includes(norm(g.n).slice(0,5))&&norm(p.n).length>3&&norm(p.n).length<14);
+    const an=QANTI.find(a=>a[0]===g.id);
+    if(an&&!seen.has('anti')){seen.add('anti');seen.add(g.id);qs.push({k:tt('Antidote','الترياق'),q:tt(`What is the antidote for ${an[1]}?`,`شو الترياق لـ ${an[1]}؟`),a:an[3],o:shuf([an[3],...shuf(QANTI.filter(x=>x!==an).map(x=>x[3])).slice(0,3)]),g:g.id,x:(mono(g)||{}).anti,ltr:1});continue}
+    if(k%2&&brands.length){const p=brands[Math.floor(Math.random()*brands.length)];const others=near(s,x=>tgSub(x)[1],full.filter(x=>x.id!==g.id&&!(PBYG[x.id]||[]).some(q=>norm(q.n)===norm(p.n)))).slice(0,3);seen.add(g.id);
+      qs.push({k:tt('Trade name','الاسم التجاري'),q:tt(`${p.n} contains which ingredient?`,`شو المادة الفعالة بـ ${p.n}؟`),a:g.n,o:shuf([g.n,...others.map(x=>x.n)]),g:g.id,x:cls(g),ltr:1});continue}
+    if(QSKIP.has(s[0]))continue;seen.add(g.id);
+    if(k===2){const others=near(s,x=>tgSub(x)[1],full.filter(x=>tgSub(x)[0]!==s[0]&&!QSKIP.has(tgSub(x)[0]))).slice(0,3);
+      qs.push({k:tt('Drug group','مجموعة الدوا'),q:tt(`Which one belongs to: ${tgS(s)}?`,`مين منهم من مجموعة: ${tgS(s)}؟`),a:g.n,o:shuf([g.n,...others.map(x=>x.n)]),g:g.id,x:cls(g),ltr:1})}
+    else{const others=near(s,x=>x[1],subs.filter(x=>x[0]!==s[0])).slice(0,3);
+      qs.push({k:tt('Drug group','مجموعة الدوا'),q:tt(`Which group does ${g.n} belong to?`,`${g.n} من أي مجموعة؟`),a:tgS(s),o:shuf([tgS(s),...others.map(tgS)]),g:g.id,x:(mono(g)||{}).moa})}
+  }
+  return qs;
+}
+function renderQuiz(){
+  const sc=QZ.scope,opt=(v,l)=>`<option value="${v}"${sc===v?' selected':''}>${esc(l)}</option>`;let b;
+  if(!QZ.qs)b=`<div class="card box"><h2 class="bh">${tt('10 quick questions','10 أسئلة سريعة')}</h2><p class="bp">${tt('Drug groups, trade names and antidotes. After each answer you see the explanation and a link to the drug page.','عن مجموعات الأدوية والأسماء التجارية والترياقات. بعد كل جواب بيطلعلك الشرح ورابط صفحة الدوا.')}</p>
+    <label class="lbf" style="margin-top:14px"><span>${tt('Ask me about','اسألني عن')}</span><select id="qzs">${opt('all',tt('All drugs with a full page','كل الأدوية اللي إلها صفحة كاملة'))}<optgroup label="${tt('Al-Bashir departments','أقسام البشير')}">${(D.bd||[]).map(d=>opt('dep-'+d[0],lang==='ar'?d[2]:d[1])).join('')}</optgroup><optgroup label="${tt('Drug groups','مجموعات الأدوية')}">${TGG().filter(x=>D.g.filter(g=>g.m&&tgSub(g)[1]===x[0]).length>=8).map(x=>opt('grp-'+x[0],tgN(x[0]))).join('')}</optgroup></select></label>
+    <div class="qrow"><button type="button" class="btn b1" data-act="qzgo">${tt('Start','ابدأ')}</button></div></div>`;
+  else if(QZ.i>=QZ.qs.length){const n=QZ.qs.length;b=`<div class="card qz"><span class="qk">${tt('Your score','نتيجتك')}</span><div class="qscore" dir="ltr">${QZ.ok} / ${n}</div>${QZ.miss.length?`<p class="bp" style="margin:8px 0 10px">${tt('Review these:','راجع هدول:')}</p><div class="sib">${[...new Set(QZ.miss)].map(i=>`<a href="#d-${i}">${esc(G[i].n)}</a>`).join('')}</div>`:`<p class="bp">${tt('All correct!','كلهم صح، ممتاز!')}</p>`}<div class="qrow"><button type="button" class="btn b1" data-act="qzgo">${tt('Another 10','10 أسئلة ثانية')}</button><button type="button" class="btn b2" data-act="qzend">${tt('Change topic','غيّر الموضوع')}</button></div></div>`}
+  else{const q=QZ.qs[QZ.i],d=QZ.ans!=null;b=`<div class="qbar"><i style="width:${(QZ.i+(d?1:0))/QZ.qs.length*100}%"></i></div><div class="card qz"><span class="qk">${QZ.i+1} / ${QZ.qs.length} · ${esc(q.k)}</span><h2 dir="${lang==='ar'?'rtl':'ltr'}">${esc(q.q)}</h2><div class="qo">${q.o.map((o,i)=>`<button type="button" data-act="qza" data-i="${i}"${d?' disabled':''} class="${d?(o===q.a?'ok':i===QZ.ans?'no':''):''}"${q.ltr?' dir="ltr"':''}>${esc(o)}</button>`).join('')}</div>
+    <div aria-live="polite">${d?`<div class="qx"><b>${q.o[QZ.ans]===q.a?tt('Correct.','صح.'):tt('Not this one.','مش هاد.')}</b> <span dir="auto">${esc(q.x||'')}</span></div><div class="qrow"><button type="button" class="btn b1" data-act="qznext">${QZ.i+1<QZ.qs.length?tt('Next','التالي'):tt('See the score','شوف النتيجة')}</button><a class="btn b2" href="#d-${q.g}">${tt('Open the drug page','افتح صفحة الدوا')}</a></div>`:''}</div></div>`}
+  $('#v-quiz').innerHTML=phd(tt('Test yourself','اختبر حالك'),tt('Quiz from the drug pages','أسئلة من صفحات الأدوية'),true)+`<div class="wrap">${b}</div>`;
+}
+
+/* extra click actions; returns true when handled */
+function act2(a,ac){
+  if(a==='hgrp'){BR={tab:'grp',sel:ac.dataset.sel||null};store.set('sd_br',BR);if(location.hash==='#browse'){renderBrowse();scrollTo(0,0)}else location.hash='#browse'}
+  else if(a==='jump'){document.getElementById(ac.dataset.to)?.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});const d=document.getElementById(ac.dataset.to);if(d&&d.tagName==='DETAILS')d.open=true}
+  else if(a==='phzip')photosZip();
+  else if(a==='phdel'){if(confirm(tt('Delete this photo from your device?','تحذف هاي الصورة من جهازك؟')))phDel(ac.dataset.id).then(()=>route(true))}
+  else if(a==='bksave')backupSave();
+  else if(a==='lbord'){LBF.ord=ac.dataset.v;store.set('sd_lbf',LBF);renderLogbook()}
+  else if(a==='qzgo'){QZ.qs=quizMake();QZ.i=0;QZ.ok=0;QZ.ans=null;QZ.miss=[];if(!QZ.qs.length){QZ.qs=null;toast(tt('Not enough drugs in this topic','ما في أدوية كفاية بهالموضوع'))}renderQuiz();scrollTo(0,0)}
+  else if(a==='qzend'){QZ.qs=null;renderQuiz()}
+  else if(a==='qza'){if(QZ.ans!=null)return true;QZ.ans=+ac.dataset.i;const q=QZ.qs[QZ.i];if(q.o[QZ.ans]===q.a)QZ.ok++;else QZ.miss.push(q.g);renderQuiz()}
+  else if(a==='qznext'){QZ.i++;QZ.ans=null;renderQuiz();scrollTo(0,0)}
+  else return false;
+  return true;
+}
+
+/* ---------- liquid edge of the home hero: a small spring surface that ripples under the finger ---------- */
+function heroLiquid(){
+  const hero=$('#v-home .hero');if(!hero||$('.liq'))return;
+  const cv=document.createElement('canvas');cv.className='liq';cv.setAttribute('aria-hidden','true');hero.appendChild(cv);
+  const x=cv.getContext('2d'),N=72,y=new Float32Array(N),v=new Float32Array(N);let W=0,H=96,dpr=1,vis=true,raf=0,last=0,tm=0;
+  const size=()=>{W=hero.clientWidth;dpr=Math.min(2,devicePixelRatio||1);cv.width=W*dpr;cv.height=H*dpr;draw()};
+  const surf=(px,a,k,sp,ph)=>{const f=Math.max(0,Math.min(1,px/W))*(N-1),i=Math.floor(f),j=Math.min(N-1,i+1),r=y[i]+(y[j]-y[i])*(f-i);return r+Math.sin(px*k+tm*sp+ph)*a+Math.sin(px*k*.47-tm*sp*.7+ph*2)*a*.6};
+  const wave=(base,a,k,sp,ph,m,col)=>{x.beginPath();x.moveTo(0,H);for(let px=0;px<=W;px+=6)x.lineTo(px,base+surf(px,a,k,sp,ph)*m);x.lineTo(W,base+surf(W,a,k,sp,ph)*m);x.lineTo(W,H);x.closePath();x.fillStyle=col;x.fill()};
+  function draw(){
+    const cs=getComputedStyle(document.body);x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
+    wave(46,6,.011,.8,1.2,.7,'rgba(240,184,157,.30)');wave(56,5,.014,1,3.1,.85,'rgba(255,255,255,.16)');
+    /* the capsule floats on the front wave */
+    const px=W*(document.documentElement.dir==='rtl'?.2:.8),b=68,sy=q=>b+surf(q,4,.012,1.15,0),py=sy(px)-9,an=Math.atan2(sy(px+16)-sy(px-16),32)-.22;
+    x.save();x.translate(px,py);x.rotate(an);x.lineWidth=0;const cap=(l,c)=>{x.fillStyle=c;x.beginPath();if(l){x.arc(-12,0,9,Math.PI/2,Math.PI*1.5);x.lineTo(0,-9);x.lineTo(0,9)}else{x.arc(12,0,9,-Math.PI/2,Math.PI/2);x.lineTo(0,9);x.lineTo(0,-9)}x.closePath();x.fill()};cap(1,'#fdfbf8');cap(0,'#e3a68a');x.fillStyle='rgba(255,255,255,.45)';x.beginPath();x.roundRect?x.roundRect(-15,-6,28,2.600,1.300):x.rect(-15,-6,28,2.600);x.fill();x.restore();
+    wave(b,4,.012,1.15,0,1,cs.backgroundColor);
+  }
+  function step(ts){raf=0;const dt=Math.min(.033,(ts-last)/1000||.016);last=ts;tm+=dt;
+    const n=2,h=dt/n;for(let s=0;s<n;s++){for(let i=0;i<N;i++){const L=y[i?i-1:0],R=y[i<N-1?i+1:N-1];v[i]+=((L+R-2*y[i])*900-y[i]*26-v[i]*2.600)*h}for(let i=0;i<N;i++)y[i]=Math.max(-16,Math.min(16,y[i]+v[i]*h))}
+    draw();go()}
+  const go=()=>{if(!raf&&!RM&&vis&&!document.hidden&&curView==='home')raf=requestAnimationFrame(step)};
+  let px0=null;const poke=(e,f)=>{const r=hero.getBoundingClientRect(),i=Math.round((e.clientX-r.left)/r.width*(N-1));for(let k=-4;k<=4;k++)if(y[i+k]!==undefined)v[i+k]+=f*Math.exp(-k*k/7)};
+  hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),near=(e.clientY-r.top)/r.height;if(near<.35)return;const d=px0==null?0:Math.abs(e.clientX-px0);px0=e.clientX;poke(e,Math.min(60,d*5)*near)},{passive:true});
+  hero.addEventListener('pointerdown',e=>poke(e,190),{passive:true});
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis){last=performance.now();go()}}).observe(cv);
+  document.addEventListener('visibilitychange',go);addEventListener('hashchange',()=>setTimeout(()=>{last=performance.now();if(curView==='home'&&hero.clientWidth!==W)size();go()},60));
+  new ResizeObserver(()=>{if(hero.clientWidth&&hero.clientWidth!==W)size()}).observe(hero);
+  matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);size();go();
+}
+
 /* ---------- routing ---------- */
 let curView='';
 function show(v){
   for(const el of document.querySelectorAll('.view')){if(el.id==='v-'+v){el.classList.remove('on');void el.offsetWidth;el.classList.add('on')}else el.classList.remove('on')}
-  const nv=v==='drug'?'':v==='logbook'?'bashir':v;
+  const nv=v==='drug'?'':v==='logbook'?'bashir':['refs','quiz','photos'].includes(v)?'home':v;
   for(const a of document.querySelectorAll('[data-nav]'))a.classList.toggle('on',a.dataset.nav===nv);
   curView=v;
 }
@@ -1387,6 +1770,9 @@ function route(keep){
   else if(h==='logbook')renderLogbook();
   else if(h==='jlist')renderJList();
   else if(h==='saved')renderSaved();
+  else if(h==='refs')renderRefs();
+  else if(h==='photos')renderPhotos();
+  else if(h==='quiz')renderQuiz();
   else if(h==='tools'||h.startsWith('tool-')){v='tools';renderTools(h)}
   else{v='home';renderHome()}
   show(v);
@@ -1417,7 +1803,7 @@ document.addEventListener('click',e=>{
   if(e.target.id==='lb'||e.target.closest('#lb figure')){$('#lb').hidden=true;return}
   if(e.target.closest('a'))return;
   const ac=e.target.closest('[data-act]');
-  if(ac){const a=ac.dataset.act;
+  if(ac){const a=ac.dataset.act;if(act2(a,ac))return;
     if(a==='lang'){lang=lang==='ar'?'en':'ar';store.set('sd_lang',lang);applyLang()}
     else if(a==='back'){if(history.length>1)history.back();else location.hash='#home'}
     else if(a==='cmp'){const id=ac.dataset.id;if(CMP[0]&&CMP[0]!==id&&!CMP[1])CMP[1]=id;else if(!CMP.includes(id))CMP=[id,null];location.hash='#compare'}
@@ -1429,8 +1815,8 @@ document.addEventListener('click',e=>{
     else if(a==='tab'){BR={tab:ac.dataset.tab,sel:null};renderBrowse()}
     else if(a==='sel'){BR.sel=ac.dataset.sel||null;renderBrowse();window.scrollTo(0,0)}
     else if(a==='hsys'){BR={tab:'sys',sel:ac.dataset.sel};store.set('sd_br',BR);location.hash='#browse'}
-    else if(a==='bsec'){BS.sec=ac.dataset.sec;renderBashir()}
-    else if(a==='bdep'){BS.dep=ac.dataset.dep;renderBashir()}
+    else if(a==='bsec'){BS.sec=ac.dataset.sec;if(BS.g!=='az')BS.g='';renderBashir()}
+    else if(a==='bdep'){BS.dep=ac.dataset.dep;if(BS.g!=='az')BS.g='';renderBashir()}
     else if(a==='lbmode'){LB.on=!LB.on;renderBashirList();lbCtl()}
     else if(a==='lbtog'){const bid=ac.dataset.bid,i=LB.sel.indexOf(bid),on=i<0;if(on)LB.sel.push(bid);else LB.sel.splice(i,1);lbSave();ac.classList.toggle('on',on);ac.setAttribute('aria-checked',on);const ck=ac.querySelector('.lbck');if(ck)ck.textContent=on?'✓':'';lbCtl()}
     else if(a==='lball'){for(const r of document.querySelectorAll('#bsl [data-bid]'))if(!LB.sel.includes(r.dataset.bid))LB.sel.push(r.dataset.bid);lbSave();renderBashirList();lbCtl()}
@@ -1441,13 +1827,13 @@ document.addEventListener('click',e=>{
     else if(a==='lbpv'){LB.pv=!LB.pv;renderLogbook();if(LB.pv)$('#lbpv')?.scrollIntoView({behavior:'smooth',block:'start'})}
     else if(a==='lbpdf'){lbExport()}
     else if(a==='jch'){JS.c=ac.dataset.c===''?null:+ac.dataset.c;store.set('sd_jl',JS.c);renderJList();window.scrollTo(0,0)}
-    else if(a==='rmimg'){try{localStorage.removeItem('sd_img_'+ac.dataset.key)}catch(err){}route(true)}
+    else if(a==='rmimg'){try{localStorage.removeItem('sd_img_'+ac.dataset.key)}catch(err){}if(ac.dataset.id)phDel(ac.dataset.id).then(()=>route(true));else route(true)}
     else if(a==='save'){const k=ac.dataset.key;let s=store.get('sd_saved',[]);const on=!s.includes(k);s=on?[k,...s]:s.filter(x=>x!==k);store.set('sd_saved',s);ac.classList.toggle('on',on);ac.setAttribute('aria-pressed',on);toast(on?t('copied'):'✓')}
     else if(a==='unsave'){store.set('sd_saved',store.get('sd_saved',[]).filter(x=>x!==ac.dataset.key));renderSaved()}
     else if(a==='share'){const url=location.href,title=document.querySelector('#v-drug .dn')?.textContent||'';
       const copy=()=>navigator.clipboard?navigator.clipboard.writeText(url).then(()=>toast(t('linkCopied'))).catch(()=>toast(url)):toast(url);
       if(navigator.share)navigator.share({title,url}).catch(err=>{if(err&&err.name!=='AbortError')copy()});else copy()}
-    else if(a==='thumb'){const x=GAL[+ac.dataset.i];if(x){const im=$('#pimg');if(im){im.src=x.src;im.alt=x.cap}$('#pcap').textContent=x.cap;$('#pref').innerHTML=x.own?'':t('refImg')+(x.url?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>`:'');document.querySelectorAll('.th').forEach(b=>b.classList.toggle('on',b===ac))}}
+    else if(a==='thumb'){const x=GAL[+ac.dataset.i];if(x){const im=$('#pimg');if(im){im.src=x.src;im.alt=x.cap}$('#pcap').textContent=x.cap;$('#pref').innerHTML=x.own||x.site?'':t('refImg')+(x.url?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>`:'');document.querySelectorAll('.th').forEach(b=>b.classList.toggle('on',b===ac))}}
     else if(a==='zoom'||a==='zoomMain'){const src=a==='zoom'?ac.dataset.src:ac.getAttribute('src'),cap=a==='zoom'?ac.dataset.cap:($('#pcap')?.textContent||'');$('#lbimg').src=src;$('#lbcap').textContent=a==='zoom'&&ac.classList.contains('exi')?cap:cap+(cap?' · ':'')+t('refImg');$('#lb').hidden=false}
     else if(a==='lbclose'){$('#lb').hidden=true}
     else if(a==='toggleall'){const ds=[...document.querySelectorAll('#v-drug details.acc')],open=!ds.every(d=>d.open);ds.forEach(d=>d.open=open);ac.textContent=t(open?'closeAll':'openAll')}
@@ -1467,23 +1853,30 @@ document.addEventListener('input',e=>{
   if(e.target.closest('[data-pk]')&&e.target.tagName==='INPUT')pickerList(e.target);
   if(e.target.id==='bsq'){BS.q=e.target.value;renderBashirList()}
   const lf=e.target.closest&&e.target.closest('[data-lbf]');if(lf){LBF[lf.dataset.lbf]=lf.value;store.set('sd_lbf',LBF);lbSyncPv()}
+  if(e.target.dataset&&e.target.dataset.note)noteSave(e.target.dataset.note,e.target.value);
   if(e.target.id==='jlq'){JS.q=e.target.value;renderJListBody()}
 });
 document.addEventListener('focusout',e=>{const pk=e.target.closest&&e.target.closest('[data-pk]');if(pk)setTimeout(()=>{if(!pk.contains(document.activeElement))pk.querySelector('.pkl').hidden=true},150)});
 document.addEventListener('change',e=>{
   const ld=e.target.closest&&e.target.closest('[data-lbdis]');if(ld){LBO[ld.dataset.lbdis]=ld.value;store.set('sd_lbo',LBO);renderLogbook();return}
+  if(e.target.id==='bsg'){BS.g=e.target.value;renderBashirList();return}
+  if(e.target.id==='qzs'){QZ.scope=e.target.value;store.set('sd_qz',QZ.scope);return}
+  if(e.target.id==='bkf'){if(e.target.files[0])backupLoad(e.target.files[0]);return}
   const inp=e.target.closest('input[data-img]');if(!inp||!inp.files[0])return;
-  const key=inp.dataset.img,fr=new FileReader();
-  fr.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,720/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);store.set('sd_img_'+key,c.toDataURL('image/jpeg',.82));route(true)};im.src=fr.result};
-  fr.readAsDataURL(inp.files[0]);
+  const key=inp.dataset.img;
+  if(!('indexedDB' in window)){const fr=new FileReader();fr.onload=()=>{store.set('sd_img_'+key,fr.result);route(true)};shrink(inp.files[0],720).then(b=>fr.readAsDataURL(b)).catch(()=>{});return}
+  addPhotos(key,[...inp.files]);
 });
 
+if('serviceWorker' in navigator&&/github\.io$/.test(location.hostname))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+addEventListener('offline',()=>toast(tt('No internet – using the saved copy','ما في نت، الموقع شغال من النسخة المحفوظة')));
 applyLang();
 $('#home').innerHTML=`<p class="empty">${t('loading')}</p>`;
 show('home');
 const opt=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-Promise.all([fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),opt('prices.json'),opt('images/manifest.json')])
-.then(([d,pr,im])=>{PR=pr;IMGS=im&&Array.isArray(im.files)&&im.files.length?new Set(im.files):null;IMAP=(im&&im.map)||{};init(d)})
+const DV='9b2af40571';
+Promise.all([fetch('data.json?v='+DV).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),opt('prices.json'),opt('images/manifest.json')])
+.then(([d,pr,im])=>{PR=pr;IMGS=im&&Array.isArray(im.files)&&im.files.length?new Set(im.files):null;IMAP=(im&&im.map)||{};UPH=(im&&im.user)||{};return ownInit().then(()=>{init(d);heroLiquid()})})
 .catch(()=>{$('#home').innerHTML=`<p class="empty">${t('loadErr')}</p>`});
 }
 </script>

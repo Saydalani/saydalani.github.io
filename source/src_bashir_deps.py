@@ -944,8 +944,8 @@ surg|inj|Atracurium|atracurium|inj|
 surg|inj|Atropine|atropine|inj|
 surg|inj|Bemiparin (Hibor)|bemiparin|inj|
 surg|inj|Bleomycin|bleomycin|inj|
-surg|inj|Botox 100 mg|botulinum-toxin|inj|
-surg|inj|Botox 500 mg (Dysport)|botulinum-toxin|inj|
+surg|inj|Botox 100 units (onabotulinumtoxinA)|botulinum-toxin|inj|Written "100 mg" on the sheet – the vial is 100 UNITS. Botox and Dysport units are not interchangeable§مكتوب "100 mg" بالكشف، والصحيح 100 وحدة. ووحدات Botox مش متل وحدات Dysport، ما بصير تبدّل وحدة بوحدة
+surg|inj|Dysport 500 units (abobotulinumtoxinA)|botulinum-toxin|inj|Written "Botox 500 mg (Dysport)" on the sheet – the vial is 500 UNITS of Dysport. Units are not interchangeable with Botox§مكتوب "Botox 500 mg (Dysport)" بالكشف، والصحيح 500 وحدة Dysport. وحداته مش متل وحدات Botox
 surg|inj|Bupivacaine (Mercaine)|bupivacaine|inj|
 surg|inj|Calcium gluconate|calcium-gluconate|inj|
 surg|inj|Caspofungin|caspofungin|inj|
@@ -964,13 +964,13 @@ surg|inj|Cisatracurium (Nimbex)|cisatracurium|inj|
 surg|inj|Cloxacillin|cloxacillin|inj|
 surg|inj|Colistin (Colomycin)|colistimethate|inj|
 surg|inj|Cyclophosphamide|cyclophosphamide|inj|
-surg|inj|Insulin degludec (Toujeo)|insulin-degludec|inj|
-surg|misc|Desflurane|-|other|
+surg|inj|Insulin glargine 300 units/mL (Toujeo)|insulin-glargine|inj|Written "Degludec insulin (Toujeo)" on the sheet – Toujeo is insulin glargine 300 units/mL; degludec is Tresiba. Check the pen label§مكتوب بالكشف "Degludec insulin (Toujeo)"، بس Toujeo هو غلارجين 300 وحدة/مل، والـ degludec اسمه Tresiba. تأكد من اسم القلم
+surg|inj|Desflurane|desflurane|inh|
 surg|inj|Dexamethasone (Decadron)|dexamethasone|inj|
 surg|inj|Diazepam (Valium)|diazepam|inj|
 surg|inj|Diclofenac (Votrex)|diclofenac|inj|
 surg|inj|Digoxin|digoxin|inj|
-surg|inj|Sterile water (distilled)|sterile-water|inj|
+surg|inj|Distilled water|sterile-water|inj|Large-volume sterile water is hypotonic – never infuse directly (haemolysis)§الماء المعقم بحجم كبير ناقص التوتر، لا يُسرّب مباشرة أبداً (يسبب انحلال الدم)
 surg|inj|Dobutamine|dobutamine|inj|
 surg|inj|Dopamine|dopamine|inj|
 surg|inj|Doxorubicin (Adriamycin)|doxorubicin|inj|
@@ -981,9 +981,9 @@ surg|inj|Ephedrine|ephedrine|inj|
 surg|inj|Epinephrine (Adrenaline)|adrenaline|inj|
 surg|inj|Ertapenem (Invanz)|ertapenem|inj|
 surg|inj|Esmolol|esmolol|inj|
-surg|inj|Factor VII|factor-viia|inj|
+surg|inj|Factor VIIa|factor-viia|inj|
 surg|inj|Factor VIII|factor-viii|inj|
-surg|inj|Filgrastim (Neopagin)|filgrastim|inj|
+surg|inj|Filgrastim (Neupogen)|filgrastim|inj|
 surg|inj|Fluconazole (Diflucan)|fluconazole|inj|
 surg|inj|Flumazenil (Anexate)|flumazenil|inj|
 surg|inj|Furosemide (Lasix)|furosemide|inj|
@@ -991,18 +991,18 @@ surg|inj|Gentamicin|gentamicin|inj|
 surg|inj|Hydrocortisone|hydrocortisone|inj|
 surg|inj|Prothrombin complex (Octaplex)|pcc|inj|
 surg|inj|Haloperidol (Haldol)|haloperidol|inj|
-surg|misc|Halothane|halothane|other|
+surg|inj|Halothane|halothane|inh|
 surg|inj|Heparin vial|heparin|inj|
 surg|inj|Hydralazine (Apresoline)|hydralazine|inj|
-surg|inj|Hyoscine butylbromide (Buscopan)|hyoscine-butylbromide|inj|
+surg|inj|Hyoscine butylbromide (Buscopan)|hyoscine-butylbromide|inj|Written "Hyoscyamine (Buscopan)" on the sheet – Buscopan is hyoscine butylbromide, a different drug§مكتوب "Hyoscyamine (Buscopan)" بالكشف، وBuscopan هو hyoscine butylbromide، وهاد دوا تاني
 surg|inj|Ifosfamide|ifosfamide|inj|
 surg|inj|Imipenem-cilastatin (Tienam)|imipenem-cilastatin|inj|
 surg|inj|Immunoglobulin 2.5 g|ivig|inj|
 surg|inj|Immunoglobulin 5 g|ivig|inj|
 surg|inj|Immunoglobulin 10 g|ivig|inj|
 surg|inj|Intralipid|lipid-emulsion|inj|
-surg|misc|Isoflurane|isoflurane|other|
-surg|inj|Potassium chloride (KCl)|potassium-chloride|inj|
+surg|inj|Isoflurane|isoflurane|inh|
+surg|inj|Potassium chloride (KCl)|potassium-chloride|inj|Concentrated potassium chloride – high-alert, always dilute§كلوريد البوتاسيوم المركز، دواء عالي الخطورة، لازم يتخفف دايماً
 surg|inj|Ketamine|ketamine|inj|
 surg|inj|Labetalol|labetalol|inj|
 surg|inj|Levetiracetam (Keppra)|levetiracetam|inj|
@@ -1018,7 +1018,7 @@ surg|inj|Metoprolol|metoprolol|inj|
 surg|inj|Metronidazole (Flagyl)|metronidazole|inj|
 surg|inj|Magnesium sulfate|magnesium-sulfate|inj|
 surg|inj|Midazolam (Dormicum)|midazolam|inj|
-surg|inj|Mixtard insulin|insulin-nph-regular|inj|
+surg|inj|Mixtard (isophane / regular insulin)|insulin-nph-regular|inj|
 surg|inj|Sodium bicarbonate (NaHCO3)|sodium-bicarbonate|inj|
 surg|inj|Neostigmine|neostigmine|inj|
 surg|inj|Nitroglycerin (Nitrocin)|nitroglycerin|inj|
@@ -1032,19 +1032,19 @@ surg|inj|Phenytoin (Epanutin)|phenytoin|inj|
 surg|inj|Piperacillin-tazobactam (Tazocin)|piperacillin-tazobactam|inj|
 surg|inj|Pneumococcal vaccine|pneumococcal-vaccine|inj|
 surg|inj|Propofol (Diprivan)|propofol|inj|
-surg|inj|Prostaglandin|-|inj|
+surg|inj|Prostaglandin (product not specified)|-|inj|The sheet only says "Prostaglandin" – could be alprostadil (E1) or dinoprostone (E2); confirm§الكشف كاتب "Prostaglandin" بس، ممكن يكون alprostadil (E1) أو dinoprostone (E2)؛ يحتاج تأكيد
 surg|inj|Protamine sulphate|protamine|inj|
 surg|inj|Regular insulin|insulin-regular|inj|
 surg|inj|Rocuronium (Esmeron)|rocuronium|inj|
-surg|misc|Sevoflurane|sevoflurane|other|
+surg|inj|Sevoflurane|sevoflurane|inh|
 surg|inj|Starch (HES)|hes|inj|
 surg|inj|Sugammadex (Bridion)|sugammadex|inj|
 surg|inj|Suxamethonium (Scoline)|suxamethonium|inj|
 surg|inj|Teicoplanin (Targocid)|teicoplanin|inj|
 surg|inj|Thiopental (Pentothal)|thiopental|inj|
 surg|inj|Tigecycline|tigecycline|inj|
-surg|inj|Tinzaparin 14000 IU p.f.s|tinzaparin|inj|
-surg|inj|Tinzaparin 4500 IU p.f.s (Innohep)|tinzaparin|inj|
+surg|inj|Tinzaparin 14,000 IU pre-filled syringe|tinzaparin|inj|
+surg|inj|Tinzaparin 4500 IU pre-filled syringe (Innohep)|tinzaparin|inj|
 surg|inj|Tinzaparin vial|tinzaparin|inj|
 surg|inj|Tranexamic acid|tranexamic-acid|inj|
 surg|inj|Valproic acid (Depakine)|valproate|inj|
@@ -1056,29 +1056,29 @@ surg|inj|Zoledronic acid (Zometa)|zoledronic-acid|inj|
 surg|inj|Acyclovir (Zovirax)|acyclovir|inj|
 surg|inj|Insulin glargine|insulin-glargine|inj|
 surg|tab|Acetazolamide (Diamox)|acetazolamide|tab|
-surg|tab|Acetylcysteine|acetylcysteine|tab|
+surg|tab|Aspirin (written "Acetyl-cysteine")|aspirin|tab|Written "Acetyl-cysteine (Aspirin)" on the sheet – assumed aspirin (acetylsalicylic acid) from the brand; confirm§مكتوب "Acetyl-cysteine (Aspirin)" بالكشف، وافترضت إنه أسبرين (acetylsalicylic acid) من الاسم التجاري؛ يحتاج تأكيد
 surg|tab|Acyclovir (Zovirax)|acyclovir|tab|
-surg|tab|Alfacalcidol (One-Alpha)|alfacalcidol|cap|
+surg|tab|Alfacalcidol 0.25 mcg / 1 mcg (One-Alpha)|alfacalcidol|cap|
 surg|tab|Alfuzosin (Xatral)|alfuzosin|tab|
 surg|tab|Allopurinol (Zyloric)|allopurinol|tab|
-surg|tab|Amiodarone (Cordaron)|amiodarone|tab|
-surg|tab|Amitriptyline|amitriptyline|tab|
+surg|tab|Amiodarone (Cordarone)|amiodarone|tab|
+surg|tab|Amitriptyline 25 mg / 50 mg|amitriptyline|tab|
 surg|tab|Amlodipine (Norvasc)|amlodipine|tab|
 surg|tab|Amoxicillin (Ultramox)|amoxicillin|cap|
 surg|tab|Amoxicillin-clavulanate (Amoclan)|amoxicillin-clavulanate|tab|
 surg|tab|Amantadine|amantadine|tab|
 surg|tab|Amylase+lipase+protease (Creon)|amylase-lipase-protease|cap|
-surg|tab|Atorvastatin (Zocor)|atorvastatin|tab|
+surg|tab|Atorvastatin|atorvastatin|tab|Written "Atorvastatin (Zocor)" on the sheet – Zocor is simvastatin; check the box§مكتوب "Atorvastatin (Zocor)" بالكشف، وZocor هو simvastatin؛ تأكد من العلبة
 surg|tab|Azithromycin (Zomax)|azithromycin|tab|
 surg|tab|Betahistine (Betaserc)|betahistine|tab|
 surg|tab|Bisacodyl (Dulcolax)|bisacodyl|tab|
-surg|tab|Bisoprolol (Concor)|bisoprolol|tab|
+surg|tab|Bisoprolol 5 mg / 10 mg (Concor)|bisoprolol|tab|
 surg|tab|Bromazepam (Lexotanil)|bromazepam|tab|
 surg|tab|Calcium carbonate|calcium-carbonate|tab|
 surg|tab|Candesartan (Blopress)|candesartan|tab|
-surg|tab|Carbamazepine (Tegretol)|carbamazepine|tab|
+surg|tab|Carbamazepine 200 mg / 400 mg (Tegretol)|carbamazepine|tab|
 surg|tab|Carbimazole (Neomercazole)|carbimazole|tab|
-surg|tab|Carvedilol (Dilatrend)|carvedilol|tab|
+surg|tab|Carvedilol 6.25 mg / 25 mg (Dilatrend)|carvedilol|tab|
 surg|tab|Cefuroxime (Zinnat)|cefuroxime|tab|
 surg|tab|Cephalexin (Ultrasporin)|cephalexin|cap|
 surg|tab|Chlordiazepoxide+clidinium (Poxidium)|chlordiazepoxide-clidinium|cap|
@@ -1093,10 +1093,10 @@ surg|tab|Dexamethasone (Decadron)|dexamethasone|tab|
 surg|tab|Diclofenac (Diclogesic)|diclofenac|tab|
 surg|tab|Digoxin|digoxin|tab|
 surg|tab|Doxycycline|doxycycline|cap|
-surg|tab|Enalapril (Renetic)|enalapril|tab|
+surg|tab|Enalapril (Renitec)|enalapril|tab|
 surg|tab|Famotidine|famotidine|tab|
 surg|tab|Ferrous gluconate|ferrous-gluconate|tab|
-surg|tab|Finasteride (Prostacare)|finasteride|cap|
+surg|tab|Finasteride (Prostacare)|finasteride|tab|
 surg|tab|Fluconazole (Diflucan)|fluconazole|cap|
 surg|tab|Folic acid|folic-acid|tab|
 surg|tab|Furosemide (Lasix)|furosemide|tab|
@@ -1110,13 +1110,13 @@ surg|tab|Isosorbide dinitrate|isosorbide-dinitrate|tab|
 surg|tab|Lansoprazole|lansoprazole|cap|
 surg|tab|Levetiracetam (Keppra)|levetiracetam|tab|
 surg|tab|Levofloxacin (Tavanic)|levofloxacin|tab|
-surg|tab|Levothyroxine|levothyroxine|tab|
+surg|tab|Levothyroxine 50 mcg / 100 mcg|levothyroxine|tab|
 surg|tab|Linezolid|linezolid|tab|
 surg|tab|Metronidazole (Flagyl)|metronidazole|tab|
 surg|tab|Metformin (Glucophage)|metformin|tab|
 surg|tab|Methyldopa (Aldomet)|methyldopa|tab|
 surg|tab|Metoclopramide (Plasil)|metoclopramide|tab|
-surg|tab|Metoprolol (Betalock)|metoprolol|tab|
+surg|tab|Metoprolol (Betaloc)|metoprolol|tab|
 surg|tab|Mirabegron (Betmiga)|mirabegron|tab|
 surg|tab|Moxonidine (Cynt)|moxonidine|tab|
 surg|tab|Valproate (Depakine)|valproate|tab|
@@ -1127,19 +1127,19 @@ surg|tab|Paracetamol (Revanin)|paracetamol|tab|
 surg|tab|Phenobarbital (Luminal)|phenobarbital|tab|
 surg|tab|Phenytoin (Epanutin)|phenytoin|cap|
 surg|tab|Prednisolone|prednisolone|tab|
-surg|tab|Propranolol (Inderal)|propranolol|tab|
+surg|tab|Propranolol 10 mg / 40 mg (Inderal)|propranolol|tab|
 surg|tab|Rifampicin|rifampicin|cap|
 surg|tab|Rivaroxaban 15 mg (Xarelto)|rivaroxaban|tab|
 surg|tab|Rivaroxaban 20 mg (Xarelto)|rivaroxaban|tab|
 surg|tab|Solifenacin (Vesicare)|solifenacin|tab|
-surg|tab|Spironolactone (Aldacton)|spironolactone|tab|
+surg|tab|Spironolactone (Aldactone)|spironolactone|tab|
 surg|tab|Tamsulosin (Omnic)|tamsulosin|cap|
 surg|tab|Trimetazidine (Vastarel)|trimetazidine|tab|
 surg|tab|Trimethoprim+sulfa (Balkatrin)|co-trimoxazole|tab|
 surg|tab|Valsartan (Diovan)|valsartan|tab|
 surg|tab|Valsartan+HCT (Co-Diovan)|valsartan-hctz|tab|
 surg|tab|Valsartan+sacubitril (Entresto)|sacubitril-valsartan|tab|
-surg|tab|Vitamin B complex (tablets)|vitamin-b-complex|tab|
+surg|tab|Vitamin B complex|vitamin-b-complex|tab|
 surg|tab|Vitamin D|cholecalciferol|tab|
 surg|tab|Warfarin|warfarin|tab|
 surg|tab|Voriconazole|voriconazole|tab|

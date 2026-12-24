@@ -17,6 +17,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,6 +27,35 @@ EXTS = {".webp", ".jpg", ".jpeg", ".png", ".avif"}
 def key(path: str) -> str:
     p = Path(path)
     return re.sub(r"[\s_\-]+", "", str(p.with_suffix("")).lower())
+
+
+USER_NAME = re.compile(r"^([dp]-[A-Za-z0-9_-]+?)__[A-Za-z0-9]+\.(jpg|jpeg|png|webp)$")
+
+
+def user_photos(data: dict) -> dict[str, list[str]]:
+    """Photos the site owner added from the app ("My photos"). A ZIP uploaded to
+    user-photos/ is unpacked here; only files named <drug key>__<id>.jpg are taken."""
+    base = ROOT / "user-photos"
+    out: dict[str, list[str]] = {}
+    if not base.exists():
+        return out
+    known = {"d-" + g["id"] for g in data["g"]} | {"p-" + p["id"] for p in data["p"]}
+    for z in sorted(base.rglob("*.zip")):
+        try:
+            with zipfile.ZipFile(z) as zf:
+                for i in zf.infolist():
+                    name = Path(i.filename).name
+                    if USER_NAME.match(name) and i.file_size < 12_000_000:
+                        (base / name).write_bytes(zf.read(i))
+        except zipfile.BadZipFile:
+            print("not a ZIP file:", z.name)
+            continue
+        z.unlink()
+    for f in sorted(base.iterdir()):
+        m = USER_NAME.match(f.name)
+        if m and m.group(1) in known:
+            out.setdefault(m.group(1), []).append(f.relative_to(ROOT).as_posix())
+    return out
 
 
 def main() -> int:
@@ -65,7 +95,7 @@ def main() -> int:
             missing.append((vid, name, exp))
     extra = [f for f in files if f not in found and f not in examples]
 
-    out = {"files": files, "map": mapping}
+    out = {"files": files, "map": mapping, "user": user_photos(data)}
     (ROOT / "images").mkdir(exist_ok=True)
     (ROOT / "images" / "manifest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
 
@@ -79,6 +109,7 @@ def main() -> int:
         f"- ملفات الصور (Medicines + By_scientific_name + Jordan_v4): **{len(files)}**",
         f"- صور مربوطة بأدوية التطبيق: **{len(expected) - len(missing)} / {len(expected)}**"
         f" (منها {len(mapping)} بتسمية مختلفة شوي وانربطت تلقائياً)",
+        f"- صور صاحب الموقع (user-photos): {sum(len(v) for v in out['user'].values())} لـ {len(out['user'])} دوا",
         f"- ناقصة: {len(missing)} → reports/images_missing.csv",
         f"- صور أمثلة للمواد (By_scientific_name): {sum(1 for f in files if f in examples)}",
         f"- ملفات ما انربطت بأي دواء (راجع الاسم): {len(extra)}",
