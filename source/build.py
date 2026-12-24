@@ -662,6 +662,10 @@ from src_lb import lb_data as _lbd
 data['lb'] = _lbd({g['id'] for g in gens})
 _bids = {b['id'] for b in data['b'] if b.get('id')}
 print('logbook diseases', len(data['lb']['d']), 'mapped', len(data['lb']['m']), 'bashir unmapped', sorted(_bids - set(data['lb']['m'])))
+from src_refs import REFS as _RF
+for _g in gens:
+    if _g['id'] in _RF: _g['rf'] = [list(x) for x in _RF[_g['id']]]
+assert set(_RF) <= {g['id'] for g in gens}
 # therapeutic groups: every generic gets the index of its sub-group
 from src_groups import build as _tgb
 _tg, _un = _tgb(gens)
