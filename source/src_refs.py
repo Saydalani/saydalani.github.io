@@ -24,4 +24,8 @@ REFS = {
  'lidocaine-adrenaline': [('FDA label – Xylocaine with epinephrine', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/006488s100lbl.pdf')],
  'medroxyprogesterone': [('FDA label – Depo-Provera CI', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020246s074lbl021583s045lbl.pdf')],
  'ivermectin': [('CDC – scabies', 'https://www.cdc.gov/scabies/hcp/clinical-care/index.html')],
+ 'amisulpride': [('SmPC – amisulpride (eMC)', 'https://www.medicines.org.uk/emc/product/102274/smpc')],
+ 'vortioxetine': [('FDA label – Trintellix', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/204447s027lbl.pdf')],
+ 'paracetamol-codeine': [('SmPC – co-codamol 30/500 (eMC)', 'https://www.medicines.org.uk/emc/product/4457/smpc')],
+ 'alogliptin': [('DailyMed – alogliptin', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b25f155a-1259-47c2-aa3b-7c1356e4c7f6')],
 }
