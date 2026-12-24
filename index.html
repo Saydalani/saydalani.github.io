@@ -1847,7 +1847,7 @@ function ptOk(g){const f=g.f.filter(x=>x!=='other');return !!g.m&&(f.some(x=>x!=
 function ptText(g){
   const ar=lang==='ar',m=mono(g),fs=new Set(g.f),fl=new Set(g.fl||[]),o=[],J=ar?'، ':', ';
   const cl=x=>x.replace(/\s*\([^)]*\)/g,'').replace(/\s*(—|:\s).*$/,'').replace(/\.$/,'').trim();
-  const pick=(a,n)=>[...new Set((a||[]).map(cl))].filter(x=>x.length>2&&x.length<60&&!(ar&&/[A-Za-z]{3}/.test(x))).slice(0,n).join(J);
+  const pick=(a,n)=>[...new Set((a||[]).map(cl).map(x=>ar?x.replace(/وCOPD|و COPD/g,'والانسداد الرئوي').replace(/COPD/g,'الانسداد الرئوي'):x))].filter(x=>x.length>2&&x.length<60&&!(ar&&/[A-Za-z]{3}/.test(x))).slice(0,n).join(J);
   o.push(`*${ar?g.ar:g.n}*${ar?` (${g.n})`:''}`);
   const u=pick(m.ind,2);if(u)o.push((ar?'بينستعمل لـ: ':'Used for: ')+u);
   const how=(m.dose||[]).find(d=>/administration|طريقة/i.test(d[0]));const H=[];if(how)H.push(how[1].replace(/\.$/,''));
@@ -2264,7 +2264,7 @@ applyLang();
 $('#home').innerHTML=`<div class="ldr"><i></i><span>${t('loading')}</span></div>`;
 show('home');
 const opt=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-const DV='9b8ffdb534';
+const DV='aa9d507d2f';
 Promise.all([fetch('data.json?v='+DV).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),opt('prices.json'),opt('images/manifest.json')])
 .then(([d,pr,im])=>{PR=pr;IMGS=im&&Array.isArray(im.files)&&im.files.length?new Set(im.files):null;IMAP=(im&&im.map)||{};UPH=(im&&im.user)||{};return ownInit().then(()=>{init(d);heroLiquid();heroType()})})
 .catch(()=>{$('#home').innerHTML=`<p class="empty">${t('loadErr')}</p>`});
