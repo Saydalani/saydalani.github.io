@@ -72,7 +72,7 @@ pearl: People who turn codeine into morphine very fast are more common in the Mi
 frm: Tablets 500 mg (Fasigyn)
 moa: Nitroimidazole like metronidazole: reduced inside anaerobes and protozoa, then breaks their DNA. Its half-life is 12–14 hours, so short courses are enough.
 ind: Trichomoniasis; Giardiasis; Bacterial vaginosis; Intestinal amoebiasis and amoebic liver abscess; H. pylori in combination (alternative)
-dose: Trichomoniasis: 2 g single dose, treat the partner too | Giardiasis: 2 g single dose | Bacterial vaginosis: 2 g daily for 2 days, or 1 g daily for 5 days | Intestinal amoebiasis: 2 g daily for 3 days | Amoebic liver abscess: 2 g daily for 3–5 days | Children >3 years: 50 mg/kg single dose (max 2 g), for 3 days in amoebiasis | Administration: with food | Haemodialysis: extra half dose after the session
+dose: Trichomoniasis: 2 g single dose, treat the partner too | Giardiasis: 2 g single dose | Bacterial vaginosis: 2 g daily for 2 days, or 1 g daily for 5 days | Intestinal amoebiasis: 2 g daily for 3 days | Amoebic liver abscess: 2 g daily for 3–5 days | Children >3 years: 50 mg/kg single dose (max 2 g); daily for 3 days in intestinal amoebiasis, 3–5 days in liver abscess | Administration: with food | Haemodialysis: extra half dose after the session
 max: 2 g/day
 tox: Nausea, vomiting, metallic taste; seizures with high doses.
 anti: No antidote. Supportive care; removed by haemodialysis.
@@ -182,7 +182,7 @@ ade: Red eye; Longer, darker eyelashes; Burning or itching; Darker iris, permane
 sade: Macular oedema, mainly after cataract surgery; Uveitis; Herpes keratitis coming back; Asthma worsening (rare); Corneal calcium deposits with damaged cornea (rare)
 ci: Hypersensitivity, including to benzalkonium; Active herpes keratitis (avoid)
 prec: Tell the patient about the iris colour before starting, especially if one eye only; Remove contact lenses, put back after 15 minutes; Lens removed or torn capsule; Eye inflammation; Severe asthma; Wipe extra drops off the skin
-preg: Avoid unless needed. Breastfeeding: probably low risk; press the inner corner of the eye.
+preg: Avoid unless needed. Breastfeeding: the label says do not use it, or stop breastfeeding.
 mon: Eye pressure after 4–6 weeks, optic nerve and visual field yearly, iris colour
 ix: Another prostaglandin drop — pressure may rise, never two together; Thiomersal drops — precipitate, separate by 5 minutes; Timolol, dorzolamide, brimonidine — useful addition; NSAID eye drops — may change the effect
 pearl: Unopened bottle in the fridge, opened bottle at room temperature for 4 weeks. Write the opening date on the box.
@@ -197,9 +197,9 @@ tox: Slow heart rate, low BP, bronchospasm from absorbed timolol.
 anti: Stop the drops; atropine for a slow heart; salbutamol for bronchospasm; glucagon in severe cases.
 ade: Burning, stinging; Red eye; Longer eyelashes; Darker iris; Tiredness; Cold hands
 sade: Severe bronchospasm in asthma; Bradycardia, heart block and heart failure; Macular oedema; Hidden signs of low blood sugar; Depression; Uveitis
-ci: Asthma now or in the past, severe COPD; Sinus bradycardia; Second or third degree heart block; Overt heart failure, cardiogenic shock; Hypersensitivity
+ci: Asthma now or in the past, severe COPD; Sinus bradycardia or sick sinus syndrome; Second or third degree heart block; Overt heart failure, cardiogenic shock; Hypersensitivity
 prec: Ask about asthma before every first dispensing; Diabetes; Before surgery — tell the anaesthetist; Myasthenia gravis; Remove contact lenses for 15 minutes; Not with another beta-blocker drop
-preg: Avoid. Breastfeeding: avoid or watch the baby for slow heart rate.
+preg: Avoid. Breastfeeding: the label says do not use it.
 mon: Eye pressure, pulse and BP, breathing, iris colour
 ix: Oral beta-blockers — additive slow heart; Verapamil and diltiazem — heart block; Another prostaglandin drop — avoid; Digoxin and amiodarone — bradycardia; Adrenaline — weaker response in anaphylaxis; Clonidine — rebound hypertension
 pearl: It is a small drop with a whole beta-blocker inside: a cough or wheeze that starts after it is the drop until proven otherwise.
@@ -259,13 +259,13 @@ pearl: Take it before the meal that usually starts the cramp, not after the cram
 frm: Tablets 120 mg (De-Nol); capsule 140 mg with metronidazole and tetracycline (Pylera)
 moa: Forms a protective layer on the ulcer base and damages the wall of H. pylori; stops it from sticking and helps other antibiotics beat resistance.
 ind: H. pylori eradication, in quadruple therapy; Stomach and duodenal ulcer
-dose: Quadruple therapy: 120 mg four times daily (or 240 mg twice daily) + PPI twice daily + tetracycline 500 mg four times daily + metronidazole 500 mg three to four times daily, for 14 days (10–14) | Ulcer alone: 120 mg four times daily or 240 mg twice daily for 4 weeks, up to 8 | Administration: 30 minutes before meals and at bedtime, with water | Children: specialist only | Severe renal impairment: do not use
+dose: Quadruple therapy: 120 mg four times daily (or 240 mg twice daily) + PPI twice daily + tetracycline 500 mg four times daily + metronidazole 500 mg three to four times daily, for 14 days (10–14) | Ulcer alone: 120 mg four times daily or 240 mg twice daily for 4 weeks, up to 8 | Administration: 30 minutes before meals and at bedtime, with water | Children: specialist only; Pylera not under 12 years | Severe renal impairment: do not use
 max: 480 mg/day for up to 2 months; not for long-term use
 tox: Kidney injury, confusion, jerky movements, unsteady gait with large or prolonged doses.
 anti: Stomach lavage or charcoal early, hydration; chelation with DMSA or DMPS; haemodialysis if kidney failure.
 ade: Black stools and tongue, harmless; Nausea; Constipation or diarrhoea; Metallic taste
 sade: Encephalopathy with long or high-dose use; Kidney injury; Allergic reaction (rare)
-ci: Severe renal impairment; Hypersensitivity; Pregnancy (most labels)
+ci: Severe renal impairment (Pylera — any renal or hepatic impairment); Hypersensitivity; Pregnancy and breastfeeding
 prec: Black stools can hide a bleed — ask about tar-like, smelly stools and dizziness; No milk, antacids or fizzy drinks within 30 minutes; Not with another bismuth product; Stop before an abdominal X-ray
 preg: Avoid. Breastfeeding: avoid.
 mon: Test of cure 4 weeks or more after the antibiotics and 2 weeks after the PPI
@@ -345,7 +345,7 @@ pearl: اللي بيحولوا الكوديين لمورفين بسرعة كبي
 frm: أقراص 500 ملغ (Fasigyn)
 moa: نيتروإيميدازول متل الميترونيدازول: بيتفعّل جوا اللاهوائيات والأوليات وبيكسر DNA تبعها. ونصف عمره 12–14 ساعة، فالكورسات القصيرة بتكفي.
 ind: داء المشعرات; الجيارديا; التهاب المهبل البكتيري; أميبا الأمعاء وخراج الكبد الأميبي; جرثومة المعدة مع أدوية ثانية (بديل)
-dose: المشعرات: 2 غ جرعة وحدة، وعالج الزوج كمان | الجيارديا: 2 غ جرعة وحدة | التهاب المهبل البكتيري: 2 غ يومياً ليومين، أو 1 غ يومياً لـ 5 أيام | أميبا الأمعاء: 2 غ يومياً لـ 3 أيام | خراج الكبد الأميبي: 2 غ يومياً لـ 3–5 أيام | أطفال >3 سنين: 50 ملغ/كغ جرعة وحدة (لحد 2 غ)، ولـ 3 أيام بالأميبا | طريقة الأخذ: مع الأكل | غسيل الكلى: نص جرعة زيادة بعد الجلسة
+dose: المشعرات: 2 غ جرعة وحدة، وعالج الزوج كمان | الجيارديا: 2 غ جرعة وحدة | التهاب المهبل البكتيري: 2 غ يومياً ليومين، أو 1 غ يومياً لـ 5 أيام | أميبا الأمعاء: 2 غ يومياً لـ 3 أيام | خراج الكبد الأميبي: 2 غ يومياً لـ 3–5 أيام | أطفال >3 سنين: 50 ملغ/كغ جرعة وحدة (لحد 2 غ)؛ ويومياً لـ 3 أيام بأميبا الأمعاء، و3–5 أيام بخراج الكبد | طريقة الأخذ: مع الأكل | غسيل الكلى: نص جرعة زيادة بعد الجلسة
 max: 2 غ يومياً
 tox: غثيان، استفراغ، طعم معدني؛ وتشنجات مع الجرعات العالية.
 anti: لا يوجد ترياق. علاج داعم؛ وغسيل الكلى بيشيله.
@@ -455,7 +455,7 @@ ade: احمرار عين; رموش أطول وأغمق; حرقة أو حكة; ل
 sade: وذمة البقعة الصفرا، خصوصاً بعد عملية المي البيضا; التهاب العنبية; رجوع التهاب القرنية بالهربس; زيادة الربو (نادر); ترسب كالسيوم على قرنية متضررة (نادر)
 ci: فرط الحساسية، ومنه من benzalkonium; التهاب قرنية هربسي نشط (تجنّبه)
 prec: خبّر المريض عن تغير لون القزحية قبل ما يبدأ، خصوصاً إذا عين وحدة; شيل العدسات اللاصقة ورجعها بعد 15 دقيقة; عدسة العين مشالة أو محفظتها ممزقة; التهاب عين; ربو شديد; امسح القطرة الزيادة عن الجلد
-preg: تجنّبه إلا إذا لازم. الرضاعة: غالباً خطره قليل؛ واضغط على زاوية العين الداخلية.
+preg: تجنّبه إلا إذا لازم. الرضاعة: النشرة بتقول لا تستعمله، أو وقّفي الرضاعة.
 mon: ضغط العين بعد 4–6 أسابيع، العصب البصري ومجال النظر كل سنة، لون القزحية
 ix: قطرة بروستاغلاندين ثانية: ممكن يرتفع الضغط، ممنوع ثنتين مع بعض; قطرات فيها ثيومرسال: بتترسب، افصل 5 دقايق; التيمولول والدورزولاميد والبريمونيدين: إضافة مفيدة; قطرات مضادات الالتهاب: ممكن تغير التأثير
 pearl: العبوة المسكرة بالثلاجة، والمفتوحة برا الثلاجة لـ 4 أسابيع. اكتب تاريخ الفتح على العلبة.
@@ -470,9 +470,9 @@ tox: بطء قلب، نزول ضغط، تشنج قصبات من التيمولو
 anti: وقّف القطرة؛ أتروبين لبطء القلب؛ سالبوتامول لتشنج القصبات؛ وغلوكاغون بالحالات الشديدة.
 ade: حرقة ولسعة; احمرار عين; رموش أطول; قزحية أغمق; تعب; برودة إيدين
 sade: تشنج قصبات شديد بالربو; بطء قلب وحصار قلب وقصور قلب; وذمة البقعة الصفرا; بيخبي علامات نزول السكر; اكتئاب; التهاب العنبية
-ci: ربو حالي أو سابق، COPD شديد; بطء قلب جيبي; حصار قلب درجة ثانية أو ثالثة; قصور قلب واضح أو صدمة قلبية; فرط الحساسية
+ci: ربو حالي أو سابق، COPD شديد; بطء قلب جيبي أو مرض العقدة الجيبية; حصار قلب درجة ثانية أو ثالثة; قصور قلب واضح أو صدمة قلبية; فرط الحساسية
 prec: اسأل عن الربو قبل كل أول صرفة; السكري; قبل العمليات: خبّر طبيب التخدير; الوهن العضلي; شيل العدسات اللاصقة 15 دقيقة; مش مع قطرة حاصر بيتا ثانية
-preg: تجنّبه. الرضاعة: تجنّبه أو راقب الطفل من بطء القلب.
+preg: تجنّبه. الرضاعة: النشرة بتقول لا تستعمله.
 mon: ضغط العين، النبض والضغط، التنفس، لون القزحية
 ix: حاصرات بيتا الفموية: بطء قلب إضافي; الفيراباميل والديلتيازيم: حصار قلب; قطرة بروستاغلاندين ثانية: تجنّبها; الديجوكسين والأميودارون: بطء قلب; الأدرينالين: استجابة أضعف بالصدمة التحسسية; الكلونيدين: ارتفاع ضغط ارتدادي
 pearl: نقطة صغيرة وجواتها حاصر بيتا كامل: سعال أو صفير بدا بعدها سببه القطرة لحد ما يثبت العكس.
@@ -532,13 +532,13 @@ pearl: خذه قبل الوجبة اللي عادة بتبدأ المغص، مش
 frm: أقراص 120 ملغ (De-Nol)؛ كبسولة 140 ملغ مع ميترونيدازول وتتراسيكلين (Pylera)
 moa: بيعمل طبقة حماية على قاع القرحة وبيضر جدار جرثومة المعدة؛ وبيمنعها تلزق وبيساعد المضادات الثانية تتغلب على المقاومة.
 ind: القضاء على جرثومة المعدة بالعلاج الرباعي; قرحة المعدة والاثني عشر
-dose: العلاج الرباعي: 120 ملغ أربع مرات يومياً (أو 240 ملغ مرتين يومياً) + PPI مرتين يومياً + تتراسيكلين 500 ملغ أربع مرات يومياً + ميترونيدازول 500 ملغ ثلاث لأربع مرات يومياً، لـ 14 يوم (10–14) | القرحة لحالها: 120 ملغ أربع مرات يومياً أو 240 ملغ مرتين يومياً لـ 4 أسابيع، لحد 8 | طريقة الأخذ: قبل الأكل بـ 30 دقيقة وقبل النوم، مع مي | أطفال: بس اختصاصي | قصور كلوي شديد: لا تستعمله
+dose: العلاج الرباعي: 120 ملغ أربع مرات يومياً (أو 240 ملغ مرتين يومياً) + PPI مرتين يومياً + تتراسيكلين 500 ملغ أربع مرات يومياً + ميترونيدازول 500 ملغ ثلاث لأربع مرات يومياً، لـ 14 يوم (10–14) | القرحة لحالها: 120 ملغ أربع مرات يومياً أو 240 ملغ مرتين يومياً لـ 4 أسابيع، لحد 8 | طريقة الأخذ: قبل الأكل بـ 30 دقيقة وقبل النوم، مع مي | أطفال: بس اختصاصي؛ و Pylera ممنوع تحت 12 سنة | قصور كلوي شديد: لا تستعمله
 max: 480 ملغ يومياً لحد شهرين؛ ومش للاستعمال الطويل
 tox: أذية كلى، تشوش، حركات نفضية، مشية مش ثابتة مع الجرعات الكبيرة أو الطويلة.
 anti: غسيل معدة أو فحم بكير، سوائل؛ استخلاب بـ DMSA أو DMPS؛ وغسيل كلى إذا صار فشل كلوي.
 ade: براز ولسان أسود، مش مضر; غثيان; إمساك أو إسهال; طعم معدني
 sade: اعتلال دماغ مع الاستعمال الطويل أو الجرعات العالية; أذية كلى; تفاعل تحسسي (نادر)
-ci: قصور كلوي شديد; فرط الحساسية; الحمل (أغلب النشرات)
+ci: قصور كلوي شديد (Pylera: أي قصور كلوي أو كبدي); فرط الحساسية; الحمل والرضاعة
 prec: البراز الأسود ممكن يخبي نزيف: اسأل عن براز متل الزفتة وريحته قوية ودوخة; بدون حليب أو مضاد حموضة أو مشروب غازي خلال 30 دقيقة; مش مع منتج بزموت ثاني; وقّفه قبل صورة أشعة للبطن
 preg: تجنّبه. الرضاعة: تجنّبه.
 mon: فحص الشفاء بعد 4 أسابيع أو أكثر من المضادات وأسبوعين من إيقاف PPI
