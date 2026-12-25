@@ -442,7 +442,7 @@ clobetasol|Clobetasol propionate|كلوبيتازول بروبيونات|Very po
 dexamethasone-salicylic-acid|Dexamethasone / Salicylic acid (topical)|ديكساميثازون / حمض الساليسيليك (موضعي)|Topical corticosteroid|derm|top|rx||D07XB05|
 fluocinolone|Fluocinolone acetonide|فلوسينولون أسيتونايد|Topical corticosteroid|derm|top|rx||D07AC04|
 bss|Balanced salt solution (BSS)|محلول ملحي متوازن (BSS)|Eye lubricant and procedure drug|eye|eye|rx||B05CB|
-carmellose|Carmellose (artificial tears)|كارميلوز (دموع صناعية)|Eye lubricant and procedure drug|eye|eye|otc||S01KA02|
+carmellose|Artificial tears (carmellose and similar)|دموع صناعية (كارميلوز وما شابه)|Eye lubricant and procedure drug|eye|eye|otc||S01KA02|
 calf-blood-dialysate|Deproteinised calf-blood haemodialysate|خلاصة دم العجول منزوعة البروتين|Tissue-repair preparation|eye,derm|eye,inj,top|rx||D03AX|
 cyclopentolate|Cyclopentolate|سيكلوبنتولات|Mydriatic / cycloplegic|eye|eye|rx||S01FA04|
 tropicamide|Tropicamide|تروبيكامايد|Mydriatic / cycloplegic|eye|eye|rx||S01FA06|

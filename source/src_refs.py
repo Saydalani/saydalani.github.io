@@ -89,4 +89,11 @@ REFS = {
  'sevelamer': [('EMA – Renvela product information', 'https://ema.europa.eu/en/documents/product-information/renvela-epar-product-information_en.pdf'), ('FDA label – Renagel', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/021179s038lbl.pdf')],
  'tretinoin': [('DailyMed – tretinoin capsules', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=045258e2-5efb-4147-bf74-4c43af04dccc')],
  'azelaic-acid': [('eMC – Skinoren 20% cream SmPC', 'https://www.medicines.org.uk/emc/product/285/smpc')],
+ 'prilocaine-lidocaine': [('eMC – EMLA cream SmPC', 'https://www.medicines.org.uk/emc/product/871/smpc')],
+ 'calcipotriol-betamethasone': [('eMC – Dovobet ointment SmPC', 'https://www.medicines.org.uk/emc/product/1609/smpc'), ('Medsafe – Daivobet gel data sheet', 'https://medsafe.govt.nz/profs/Datasheet/d/daivobetgel.pdf')],
+ 'tolperisone': [('EMA – tolperisone review (2012)', 'https://www.ema.europa.eu/en/documents/referral/assessment-report-tolperisone-containing-medicinal-products_en.pdf')],
+ 'cefoxitin': [('FDA label – Mefoxin', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/050517s053lbl.pdf')],
+ 'fingolimod': [('DailyMed – fingolimod', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6301307-55c6-4b91-a505-ff93c865f859'), ('FDA label – Gilenya', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022527s26lbl.pdf')],
+ 'desogestrel': [('eMC – Cerazette SmPC', 'https://www.medicines.org.uk/emc/product/1698/smpc')],
+ 'linagliptin-empagliflozin': [('FDA label – Glyxambi', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/206073s036lbl.pdf'), ('EMA – Glyxambi product information', 'https://ema.europa.eu/en/documents/product-information/glyxambi-epar-product-information_en.pdf')],
 }
