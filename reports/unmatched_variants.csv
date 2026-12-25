@@ -226,7 +226,7 @@ jl-toprazole-20mg-tab,Toprazole,20 mg,Tablets
 jl-diapen-2mg-cap,Diapen,2 mg,Capsules/tablets
 jl-newidium-1mg-5ml-syr,Newidium,1 mg/5 mL,Syrup
 jl-mezacol-400mg-tab,Mezacol,400 mg,Tablets
-jl-entocort-2mg-syr,Entocort,2 mg,Solution
+jl-entocort-2mg-supp,Entocort,2 mg,Enema
 jl-laxadyl-5mg-tab,Laxadyl,5 mg,Tablets
 jl-jocerin-std-supp,Jocerin,,Suppositories
 jl-bekunis-std-tab,Bekunis,,Tablets
@@ -1069,7 +1069,6 @@ jl-bocatriol-0_25mcg-cap,Bocatriol,0.25 mcg,Capsules
 jl-poly-vit-std-syr,Poly-VIT,,Oral drops
 jl-poly-vi-sol-std-syr,Poly-VI-SOL,,Oral drops
 jl-adakveo-10mg-ml-inj,Adakveo,10 mg/mL,Injection
-jl-diclogesic-0_1pct-eye,Diclogesic,0.1 %,Eye drops
 jl-inflaban-75mg-inj,Inflaban,75 mg,Injection
 jl-inflaban-1pct-top,Inflaban,1 %,Gel
 jl-inflaban-12_5mg-supp,Inflaban,12.5 mg,Suppositories
@@ -1158,6 +1157,8 @@ jl-zaditen-0_025pct-eye,Zaditen,0.025 %,Eye drops
 jl-cusicrom-4pct-eye,Cusicrom,4 %,Eye drops
 jl-alomide-0_1pct-eye,Alomide,0.1 %,Eye drops
 jl-apiclof-0_1pct-eye,Apiclof,0.1 %,Eye drops
+jl-diclogesic-diclofenac-eye-0_1pct-eye,Diclogesic,0.1 %,Eye drops
+jl-voltaren-0_1pct-eye,Voltaren,0.1 %,Eye drops
 jl-acular-0_5pct-eye,Acular,0.5 %,Eye drops
 jl-f-m-l-0_1pct-eye,F.M.L,0.1 %,Eye drops
 jl-apicort-0_12pct-eye,Apicort,0.12 %,Eye drops
@@ -1568,7 +1569,6 @@ mo-d-vit-50000iu-other,D-Vit,50000 IU,Other
 mo-d-max-10000iu-cap,D max,10000 IU,Capsules
 mo-d-max-1_25mg-cap,D max,1.25 mg,Capsules
 mo-dacepton-in-cartridge-10mg-ml-inj,Dacepton in cartridge,10 mg/mL,Injection
-mo-dadcrome-std-syr,Dadcrome,,Drops
 mo-dainamed-scar-cushioned-std-other,Dainamed Scar Cushioned,,Other
 mo-dalacin-c-a-600mg-4ml-inj,Dalacin C A,600 mg/4 mL,Injection
 mo-dandasha-20mg-tab,dandasha,20 mg,Tablets
@@ -1683,7 +1683,7 @@ mo-ferasiro-dt-500_00mg-tab,Ferasiro DT,500.00 mg,Tablets
 mo-ferrasil-iv-100mg-5ml-inj,Ferrasil IV,100 mg /5 mL,Injection
 mo-fetazim-im-1g-inj,Fetazim IM,1 g,Injection
 mo-fetazim-iv-1g-inj,Fetazim IV,1 g,Injection
-mo-finjuve-2_275mg-1ml-nas,Finjuve,2.275 mg/1 mL,Spray
+mo-finjuve-2_275mg-1ml-top,Finjuve,2.275 mg/1 mL,Spray
 mo-flohale-cfc-free-inhaler-125mcg-actuation-inh,Flohale CFC Free Inhaler,125 mcg/Actuation,Inhalation
 mo-flohale-hfa-inhaler-250mcg-inh,Flohale HFA inhaler,250 mcg,Inhalation
 mo-fludarabine-ebewe-iv-25mg-ml-inj,Fludarabine Ebewe IV,25 mg/mL,Injection
@@ -2281,7 +2281,7 @@ dc-demenza-5mg-tab,Demenza,5 mg,Tablets
 dc-dex-iv-8mg-inj,Dex IV,8 mg,Injection
 dc-dexaealth-4mg-tab,Dexaealth,4 mg,Tablets
 dc-diprokwal-std-inj,Diprokwal,,Injection
-dc-diprover-2mg-inj,Diprover,2 mg,Injection
+dc-diprover-std-inj,Diprover,,Injection
 dc-durafos-std-inj,Durafos,,Injection
 dc-eno-lemon-std-sach,Eno Lemon,,Sachets/powder
 dc-eno-orange-std-sach,Eno Orange,,Sachets/powder
