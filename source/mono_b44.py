@@ -106,14 +106,14 @@ pearl: Two weeks on, one week off. Write the start and stop dates on the box: pa
 frm: Injection 50 mg/mL; cream 5% (Efudix)
 moa: Pyrimidine look-alike: blocks thymidylate synthase and enters RNA → DNA building stops. Folinic acid strengthens its binding.
 ind: Colorectal cancer; Stomach, pancreatic and breast cancer; Head and neck cancer, with cisplatin; Actinic keratosis and superficial basal cell cancer (cream)
-dose: FOLFOX or FOLFIRI: 400 mg/m² IV bolus, then 2,400 mg/m² over 46 hours, every 2 weeks | Head and neck: 1,000 mg/m² daily as a 4-day infusion every 3 weeks, by protocol | Actinic keratosis, cream: twice daily for 2–4 weeks | Superficial basal cell, cream: twice daily for 3–6 weeks | Partial DPD deficiency: start with half the dose or less
+dose: FOLFOX or FOLFIRI: 400 mg/m² IV bolus, then 2,400–3,000 mg/m² over 46 hours, every 2 weeks | Head and neck: 1,000 mg/m² daily as a 4-day infusion every 3 weeks, by protocol | Actinic keratosis, cream: twice daily for 2–4 weeks | Superficial basal cell, cream: twice daily for 3–6 weeks | Partial DPD deficiency: start with half the dose or less
 max: By protocol; check whether the dose is per day or for the whole infusion
 tox: Severe diarrhoea, mouth sores, marrow suppression, confusion, heart events.
 anti: Uridine triacetate as early as possible, within 96 hours of the end of the infusion.
 ade: Mouth sores; Diarrhoea; Nausea; Low white cells; Hand-foot syndrome; Hair thinning; Darker veins and skin; Cream — redness, crusting and pain, expected
-sade: Fatal toxicity with DPD deficiency; Angina, infarction, arrhythmia; High ammonia encephalopathy; Severe marrow suppression; Severe diarrhoea with dehydration
+sade: Fatal toxicity with complete DPD deficiency (boxed warning); Angina, infarction, arrhythmia; High ammonia encephalopathy; Severe marrow suppression; Severe diarrhoea with dehydration
 ci: Complete DPD deficiency; With brivudine or within 4 weeks of it; Severe marrow suppression or serious infection; Pregnancy (cream too); Hypersensitivity
-prec: Pump errors — a 46-hour dose over 4 hours has killed, double-check the rate in mL/hour; Chest pain — stop and do not restart; Avoid sun with the cream and wash hands after it; Keep the cream away from pets — deadly for dogs and cats; Mouth care from day one
+prec: Test DPYD before the first dose unless treatment cannot wait (US label, 2025); Pump errors — a 46-hour dose over 4 hours has killed, double-check the rate in mL/hour; Chest pain — stop and do not restart; Avoid sun with the cream and wash hands after it; Keep the cream away from pets — deadly for dogs and cats; Mouth care from day one
 preg: Contraindicated; contraception during treatment and for 3 months after. Do not breastfeed.
 mon: CBC before each cycle, mouth, diarrhoea, ECG if chest pain, INR with warfarin
 ix: Warfarin — bleeding; Phenytoin — toxic level; Folinic acid — stronger effect and more diarrhoea; Metronidazole and cimetidine — higher level; Live vaccines — avoid
@@ -259,7 +259,7 @@ pearl: The weak heart from trastuzumab usually recovers when it is held; the one
 frm: Concentrate 25 mg/mL (100 mg/4 mL, 400 mg/16 mL) (Avastin and biosimilars)
 moa: Monoclonal antibody that catches VEGF-A → the tumour cannot build new blood vessels.
 ind: Metastatic colorectal cancer; Non-small-cell lung cancer, non-squamous; Ovarian and cervical cancer; Glioblastoma, kidney and liver cancer; Wet macular degeneration (injection into the eye, off-label)
-dose: Colorectal: 5 mg/kg every 2 weeks or 7.5 mg/kg every 3 weeks (10 mg/kg every 2 weeks with some FOLFOX protocols) | Lung, ovary, cervix, liver: 15 mg/kg every 3 weeks | Glioblastoma, kidney: 10 mg/kg every 2 weeks | Infusion: first 90 minutes, second 60, then 30 | Surgery: stop at least 28 days before, restart at least 28 days after and when the wound has healed | Eye: 1.25 mg in 0.05 mL monthly (specialist)
+dose: Colorectal: 5 mg/kg every 2 weeks or 7.5 mg/kg every 3 weeks (10 mg/kg every 2 weeks with FOLFOX4) | Lung, ovary, cervix, liver: 15 mg/kg every 3 weeks | Platinum-resistant ovary: 10 mg/kg every 2 weeks with weekly paclitaxel, topotecan or liposomal doxorubicin | Glioblastoma, kidney: 10 mg/kg every 2 weeks | Infusion: first 90 minutes, second 60, then 30 | Surgery: stop at least 28 days before, restart at least 28 days after and when the wound has healed | Eye: 1.25 mg in 0.05 mL monthly (specialist)
 max: 15 mg/kg every 3 weeks
 tox: Severe headache at very high doses.
 anti: No antidote. Supportive care.
@@ -276,7 +276,7 @@ pearl: Sudden stomach pain on bevacizumab is a perforation until the CT says no.
 frm: Concentrate 10 mg/mL (100 mg/10 mL, 500 mg/50 mL) (MabThera and biosimilars); SC 1,400 mg
 moa: Antibody against CD20 on B lymphocytes → B cells are removed for 6–12 months; plasma cells stay.
 ind: B-cell non-Hodgkin lymphoma; Chronic lymphocytic leukaemia; Rheumatoid arthritis after a TNF blocker fails; Vasculitis with ANCA; Pemphigus vulgaris
-dose: Lymphoma: 375 mg/m² IV once per chemotherapy cycle, or weekly for 4 weeks alone | CLL: 375 mg/m² in cycle 1, then 500 mg/m² in cycles 2–6 | Rheumatoid arthritis: 1,000 mg IV, repeat after 2 weeks, with methotrexate; next course after 24 weeks (not before 16) | Vasculitis: 375 mg/m² weekly for 4 weeks | Before each dose: paracetamol and antihistamine; add methylprednisolone 100 mg IV in arthritis | First infusion: start 50 mg/hour, raise by 50 every 30 minutes, max 400 mg/hour
+dose: Lymphoma: 375 mg/m² IV once per chemotherapy cycle, or weekly for 4 weeks alone | CLL: 375 mg/m² in cycle 1, then 500 mg/m² in cycles 2–6, every 28 days | Rheumatoid arthritis: 1,000 mg IV, repeat after 2 weeks, with methotrexate; next course after 24 weeks (not before 16) | Vasculitis: 375 mg/m² weekly for 4 weeks | Pemphigus vulgaris: 1,000 mg, repeat after 2 weeks, with a steroid that is reduced slowly; then 500 mg every 6 months | Before each dose: paracetamol and antihistamine; add methylprednisolone 100 mg IV in arthritis | First infusion: start 50 mg/hour, raise by 50 every 30 minutes, max 400 mg/hour
 max: 400 mg/hour infusion rate
 tox: No specific signs known.
 anti: No antidote. Stop the infusion, supportive care.
@@ -396,14 +396,14 @@ pearl: أسبوعين علاج وأسبوع راحة. اكتب تاريخ الب
 frm: حقن 50 ملغ/مل؛ كريم 5% (Efudix)
 moa: شبيه البيريميدين: بيثبط thymidylate synthase وبيدخل بالـ RNA، فبيوقف بناء الـ DNA. وحمض الفولينيك بيقوّي ارتباطه.
 ind: سرطان القولون والمستقيم; سرطان المعدة والبنكرياس والثدي; سرطان الراس والرقبة مع سيسبلاتين; التقران الشمسي وسرطان الخلايا القاعدية السطحي (كريم)
-dose: FOLFOX أو FOLFIRI: 400 ملغ/م² دفعة وريدية، بعدين 2,400 ملغ/م² على 46 ساعة، كل أسبوعين | الراس والرقبة: 1,000 ملغ/م² يومياً تسريب 4 أيام كل 3 أسابيع، حسب البروتوكول | التقران الشمسي، كريم: مرتين يومياً لـ 2–4 أسابيع | الخلايا القاعدية السطحي، كريم: مرتين يومياً لـ 3–6 أسابيع | نقص DPD جزئي: ابدأ بنص الجرعة أو أقل
+dose: FOLFOX أو FOLFIRI: 400 ملغ/م² دفعة وريدية، بعدين 2,400–3,000 ملغ/م² على 46 ساعة، كل أسبوعين | الراس والرقبة: 1,000 ملغ/م² يومياً تسريب 4 أيام كل 3 أسابيع، حسب البروتوكول | التقران الشمسي، كريم: مرتين يومياً لـ 2–4 أسابيع | الخلايا القاعدية السطحي، كريم: مرتين يومياً لـ 3–6 أسابيع | نقص DPD جزئي: ابدأ بنص الجرعة أو أقل
 max: حسب البروتوكول؛ وتأكد الجرعة لليوم ولا للتسريب كله
 tox: إسهال شديد، تقرح فم، تثبيط نقي العظم، تشوش، مشاكل قلب.
 anti: يوريدين تراي أسيتات بأسرع وقت، خلال 96 ساعة من نهاية التسريب.
 ade: تقرح فم; إسهال; غثيان; نزول كريات الدم البيضا; متلازمة اليد والقدم; خفة الشعر; غمقان الأوردة والجلد; الكريم: احمرار وقشور وألم، وهاد متوقع
-sade: سمية قاتلة مع نقص DPD; ذبحة واحتشاء واضطراب نظم; اعتلال دماغ من ارتفاع الأمونيا; تثبيط نقي عظم شديد; إسهال شديد مع جفاف
+sade: سمية قاتلة مع نقص DPD الكامل (تحذير صندوقي); ذبحة واحتشاء واضطراب نظم; اعتلال دماغ من ارتفاع الأمونيا; تثبيط نقي عظم شديد; إسهال شديد مع جفاف
 ci: نقص DPD كامل; مع البريفودين أو خلال 4 أسابيع منه; تثبيط نقي عظم شديد أو عدوى خطيرة; الحمل (والكريم كمان); فرط الحساسية
-prec: أخطاء المضخة: جرعة 46 ساعة انعطت على 4 ساعات وقتلت، تأكد مرتين من السرعة بـ مل/ساعة; ألم صدر: وقّفه ولا ترجعه; ابعد عن الشمس مع الكريم واغسل إيديك بعده; ابعد الكريم عن الحيوانات الأليفة: قاتل للكلاب والقطط; عناية بالفم من أول يوم
+prec: افحص جين DPYD قبل أول جرعة إلا إذا العلاج ما بيستنى (النشرة الأمريكية 2025); أخطاء المضخة: جرعة 46 ساعة انعطت على 4 ساعات وقتلت، تأكد مرتين من السرعة بـ مل/ساعة; ألم صدر: وقّفه ولا ترجعه; ابعد عن الشمس مع الكريم واغسل إيديك بعده; ابعد الكريم عن الحيوانات الأليفة: قاتل للكلاب والقطط; عناية بالفم من أول يوم
 preg: ممنوع؛ ومنع حمل وقت العلاج و3 شهور بعده. لا رضاعة.
 mon: CBC قبل كل دورة، الفم، الإسهال، تخطيط قلب إذا في ألم صدر، INR مع الوارفارين
 ix: الوارفارين: نزيف; الفينيتوين: مستوى سام; حمض الفولينيك: تأثير أقوى وإسهال أكثر; الميترونيدازول والسيميتيدين: مستوى أعلى; اللقاحات الحية: تجنّبها
@@ -549,7 +549,7 @@ pearl: ضعف القلب من التراستوزوماب عادة بيرجع ل�
 frm: مركز 25 ملغ/مل (100 ملغ/4 مل، 400 ملغ/16 مل) (Avastin والبدائل الحيوية)
 moa: جسم مضاد بيمسك VEGF-A، فالورم ما بيقدر يعمل أوعية دم جديدة.
 ind: سرطان القولون والمستقيم المنتشر; سرطان الرئة غير صغير الخلايا غير الحرشفي; سرطان المبيض وعنق الرحم; ورم الدماغ glioblastoma وسرطان الكلى والكبد; التنكس البقعي الرطب (حقنة بالعين، خارج النشرة)
-dose: القولون: 5 ملغ/كغ كل أسبوعين أو 7.5 ملغ/كغ كل 3 أسابيع (10 ملغ/كغ كل أسبوعين مع بعض بروتوكولات FOLFOX) | الرئة والمبيض وعنق الرحم والكبد: 15 ملغ/كغ كل 3 أسابيع | الدماغ والكلى: 10 ملغ/كغ كل أسبوعين | التسريب: أول مرة 90 دقيقة، ثاني مرة 60، بعدين 30 | العمليات: وقّفه قبل بـ 28 يوم على الأقل، ورجّعه بعد 28 يوم على الأقل ولما يلتئم الجرح | العين: 1.25 ملغ في 0.05 مل كل شهر (اختصاصي)
+dose: القولون: 5 ملغ/كغ كل أسبوعين أو 7.5 ملغ/كغ كل 3 أسابيع (10 ملغ/كغ كل أسبوعين مع FOLFOX4) | الرئة والمبيض وعنق الرحم والكبد: 15 ملغ/كغ كل 3 أسابيع | المبيض المقاوم للبلاتين: 10 ملغ/كغ كل أسبوعين مع باكليتاكسيل أسبوعي أو توبوتيكان أو دوكسوروبيسين ليبوزومي | الدماغ والكلى: 10 ملغ/كغ كل أسبوعين | التسريب: أول مرة 90 دقيقة، ثاني مرة 60، بعدين 30 | العمليات: وقّفه قبل بـ 28 يوم على الأقل، ورجّعه بعد 28 يوم على الأقل ولما يلتئم الجرح | العين: 1.25 ملغ في 0.05 مل كل شهر (اختصاصي)
 max: 15 ملغ/كغ كل 3 أسابيع
 tox: صداع شديد مع الجرعات العالية كثير.
 anti: لا يوجد ترياق. علاج داعم.
@@ -566,7 +566,7 @@ pearl: ألم بطن مفاجئ على البيفاسيزوماب هو ثقب ل
 frm: مركز 10 ملغ/مل (100 ملغ/10 مل، 500 ملغ/50 مل) (MabThera والبدائل الحيوية)؛ تحت الجلد 1,400 ملغ
 moa: جسم مضاد لـ CD20 على اللمفاويات البائية، فبتختفي 6–12 شهر؛ وخلايا البلازما بتضل.
 ind: لمفوما غير هودجكن من الخلايا البائية; ابيضاض الدم اللمفاوي المزمن; الروماتويد بعد فشل حاصر TNF; التهاب الأوعية مع ANCA; الفقاع الشائع
-dose: اللمفوما: 375 ملغ/م² وريدي مرة بكل دورة كيماوي، أو كل أسبوع لـ 4 أسابيع لحاله | CLL: 375 ملغ/م² بأول دورة، بعدين 500 ملغ/م² بالدورات 2–6 | الروماتويد: 1,000 ملغ وريدي، وكررها بعد أسبوعين، مع ميثوتريكسات؛ والكورس الجاي بعد 24 أسبوع (مش قبل 16) | التهاب الأوعية: 375 ملغ/م² كل أسبوع لـ 4 أسابيع | قبل كل جرعة: باراسيتامول ومضاد هيستامين؛ وزيد ميثيل بريدنيزولون 100 ملغ وريدي بالروماتويد | أول تسريب: ابدأ 50 ملغ/ساعة، وزيد 50 كل 30 دقيقة، لحد 400 ملغ/ساعة
+dose: اللمفوما: 375 ملغ/م² وريدي مرة بكل دورة كيماوي، أو كل أسبوع لـ 4 أسابيع لحاله | CLL: 375 ملغ/م² بأول دورة، بعدين 500 ملغ/م² بالدورات 2–6، كل 28 يوم | الروماتويد: 1,000 ملغ وريدي، وكررها بعد أسبوعين، مع ميثوتريكسات؛ والكورس الجاي بعد 24 أسبوع (مش قبل 16) | التهاب الأوعية: 375 ملغ/م² كل أسبوع لـ 4 أسابيع | الفقاع الشائع: 1,000 ملغ، وكررها بعد أسبوعين، مع كورتيزون بينزل بالتدريج؛ بعدين 500 ملغ كل 6 شهور | قبل كل جرعة: باراسيتامول ومضاد هيستامين؛ وزيد ميثيل بريدنيزولون 100 ملغ وريدي بالروماتويد | أول تسريب: ابدأ 50 ملغ/ساعة، وزيد 50 كل 30 دقيقة، لحد 400 ملغ/ساعة
 max: سرعة التسريب 400 ملغ/ساعة
 tox: ما في علامات محددة معروفة.
 anti: لا يوجد ترياق. وقّف التسريب، علاج داعم.

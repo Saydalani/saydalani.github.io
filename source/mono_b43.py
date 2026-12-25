@@ -242,14 +242,14 @@ pearl: Ask any glaucoma patient about "eyelash serum": some contain a prostaglan
 frm: Tablets 20 mg, 40 mg (Spasmomen)
 moa: Quaternary ammonium antispasmodic: blocks calcium entry in bowel smooth muscle, with weak muscarinic and tachykinin blockade. Hardly absorbed, so it acts locally.
 ind: Irritable bowel syndrome — cramps, bloating; Bowel spasm
-dose: Adults: 40 mg two to three times daily, about 20 minutes before meals | Lower strength: 20 mg, 1–2 tablets two to three times daily | Duration: usually 4–15 weeks, then review | Children: not recommended | Elderly, renal or hepatic impairment: no specific change
+dose: Adults: 40 mg two to three times daily, about 20 minutes before meals | Lower strength: 20 mg, 1–2 tablets two to three times daily | Duration: usually 4 weeks, then review; studied for 15 weeks | Under 18 years: not recommended | Elderly, renal or hepatic impairment: no specific change
 max: 120 mg/day
 tox: Little toxicity — very low absorption.
 anti: No antidote. Supportive care.
 ade: Nausea; Dry mouth; Upper stomach discomfort; Tiredness; Headache or dizziness (uncommon)
 sade: Hives or angioedema (rare)
-ci: Hypersensitivity; Bowel obstruction
-prec: Glaucoma, enlarged prostate or pyloric stenosis — caution; New symptoms after age 50, bleeding or weight loss — investigate first; Lactose content in some brands
+ci: Hypersensitivity
+prec: Bowel obstruction — investigate, do not treat as a cramp; Glaucoma, enlarged prostate or pyloric stenosis — caution; New symptoms after age 50, bleeding or weight loss — investigate first; Lactose content in some brands
 preg: Only if clearly needed (no data). Breastfeeding: with caution.
 mon: Pain and bloating after 4 weeks
 ix: No important interactions known; Other anticholinergics — possible additive dryness
@@ -515,14 +515,14 @@ pearl: اسأل كل مريض جلوكوما عن «سيروم الرموش»: �
 frm: أقراص 20 ملغ، 40 ملغ (Spasmomen)
 moa: مضاد تشنج من الأمونيوم الرباعي: بيمنع دخول الكالسيوم لعضل الأمعاء الملساء، مع تأثير ضعيف على مستقبلات المسكارين والتاكيكينين. بالكاد بينمتص، فشغله موضعي.
 ind: القولون العصبي: مغص ونفخة; تشنج الأمعاء
-dose: بالغين: 40 ملغ مرتين لثلاث مرات يومياً، قبل الأكل بحوالي 20 دقيقة | العيار الأقل: 20 ملغ، 1–2 حبة مرتين لثلاث مرات يومياً | المدة: عادة 4–15 أسبوع، بعدين راجع | أطفال: ما بينصح فيه | كبار السن، قصور كلوي أو كبدي: ما في تعديل محدد
+dose: بالغين: 40 ملغ مرتين لثلاث مرات يومياً، قبل الأكل بحوالي 20 دقيقة | العيار الأقل: 20 ملغ، 1–2 حبة مرتين لثلاث مرات يومياً | المدة: عادة 4 أسابيع، بعدين راجع؛ واندرس لـ 15 أسبوع | تحت 18 سنة: ما بينصح فيه | كبار السن، قصور كلوي أو كبدي: ما في تعديل محدد
 max: 120 ملغ يومياً
 tox: سميته قليلة: امتصاصه قليل كثير.
 anti: لا يوجد ترياق. علاج داعم.
 ade: غثيان; جفاف فم; انزعاج فوق المعدة; تعب; صداع أو دوخة (مش شائع)
 sade: شرى أو وذمة وعائية (نادر)
-ci: فرط الحساسية; انسداد الأمعاء
-prec: الجلوكوما وتضخم البروستات وتضيق البواب: بحذر; أعراض جديدة بعد عمر 50 أو نزيف أو نزول وزن: افحص أول; في لاكتوز ببعض الأنواع
+ci: فرط الحساسية
+prec: انسداد الأمعاء: بده تقييم، مش علاج مغص; الجلوكوما وتضخم البروستات وتضيق البواب: بحذر; أعراض جديدة بعد عمر 50 أو نزيف أو نزول وزن: افحص أول; في لاكتوز ببعض الأنواع
 preg: بس إذا في حاجة واضحة (ما في معلومات). الرضاعة: بحذر.
 mon: المغص والنفخة بعد 4 أسابيع
 ix: ما في تداخلات مهمة معروفة; مضادات كولين ثانية: ممكن جفاف إضافي

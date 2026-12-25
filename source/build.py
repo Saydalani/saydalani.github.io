@@ -328,6 +328,22 @@ def parse_mono(txt):
         res.setdefault(gid,{}).update(d)
     return res
 MA=parse_mono(MONO_AR)
+# Arabic lines that begin with a Latin word (CrCl, Prolia…) get a right-to-left mark, so dir="auto" does not lay them out left to right
+import re as _re
+def _first_latin(x):
+    m=_re.search('[A-Za-zα-ωµ\u0600-\u06ff]',x); return bool(m) and not '\u0600'<=m.group(0)<='\u06ff'
+# "Prolia 60 ملغ": the mark before the number keeps the reading order name, number, unit
+_NUM=_re.compile(r'([A-Za-z][A-Za-z0-9/+.-]*\)?)(\s+)(?=\d[\d.,]*(?:\s*[–-]\s*\d[\d.,]*)?\s*(?:ملغ|غ[/ ؛،.)]|مل[/ ؛،.)]|ميكروغرام|وحد|نقط|يوم|أيام|ساع|حب|بخ|مرة|مرات))')
+def rl(x,label=False):
+    if x and _re.search('[\u0600-\u06ff]',x): x=_NUM.sub('\\1\\2\u200f',x)
+    return '\u200f'+x if x and _first_latin(x) and (label or _re.search('[\u0600-\u06ff]',x)) else x
+def rl_mono(m):
+    o={}
+    for k,v in m.items():
+        if k=='dose': o[k]=[[rl(d[0],True)]+[rl(y) for y in d[1:]] for d in v]
+        elif isinstance(v,list): o[k]=[rl(y) for y in v]
+        else: o[k]=rl(v)
+    return o
 for g in gens:
     if g['c'] not in CLS_AR: errs.append(('class ar missing', g['c']))
     else: g['ca']=CLS_AR[g['c']]
@@ -337,7 +353,7 @@ for g in gens:
             for k in g['m']:
                 if k not in MA[g['id']]: errs.append(('mono ar key', g['id'], k))
             if len(MA[g['id']]['dose'])!=len(g['m']['dose']): errs.append(('dose seg mismatch', g['id'], len(MA[g['id']]['dose']), len(g['m']['dose'])))
-            g['ma']=MA[g['id']]
+            g['ma']=rl_mono(MA[g['id']])
 PA={}
 for l in rows(PAIRS_AR):
     a,b,e,m=l.split('|'); PA[(a,b)]=(e,m)
