@@ -21615,21 +21615,6 @@
    "kind": "pub",
    "prev": 13.0
   },
-  "jl-ciprodar-0_3pct-eye": {
-   "price": 1.92,
-   "pack": "5 ml",
-   "name": "CIPRODAR E/E DROPS",
-   "src": "jfda",
-   "agent": "شركة دار الدواء للتنمية والأستثمار",
-   "agent_en": "Dar Al Dawa Development and Investment Co Ltd",
-   "maker": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
-   "country": "الاردن",
-   "mah": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
-   "atc": "S03AA07",
-   "code": 60488,
-   "kind": "pub",
-   "prev": 2.38
-  },
   "jl-ciproflacin-250mg-tab": {
    "price": 4.68,
    "pack": "10",
@@ -37343,20 +37328,6 @@
     }
    ]
   },
-  "mo-baneocin-250iu-g-top": {
-   "price": 3.31,
-   "pack": "20g",
-   "name": "BANEOCIN OINT",
-   "src": "jfda",
-   "agent": "مستودع ادوية النابلسي",
-   "agent_en": "Nabulsi Drug Store",
-   "maker": "Salutas Pharma GmbH",
-   "country": "المانيا",
-   "mah": "Sandoz GmbH Kundl",
-   "atc": "D06AX05",
-   "code": 4800,
-   "kind": "pub"
-  },
   "mo-baneocin-250iu-sach": {
    "price": 3.31,
    "pack": "20g",
@@ -41420,21 +41391,6 @@
    "atc": "R01AD01",
    "code": 2871,
    "kind": "pub"
-  },
-  "mo-clenil-50mcg-nas": {
-   "price": 2.35,
-   "pack": "200 Dose",
-   "name": "Clenil Spray",
-   "src": "jfda",
-   "agent": "مستودع أدويـة الكردي",
-   "agent_en": "Kurdi Drug Store",
-   "maker": "CHIESI FARMACEUTICAL S.P.A (San Leonardo)/ITALY",
-   "country": "ايطاليا",
-   "mah": "CHIESI FARMACEUTICAL S.P.A (San Leonardo)/ITALY",
-   "atc": "R01AD01",
-   "code": 2850,
-   "kind": "pub",
-   "prev": 2.36
   },
   "mo-clidacin-ba-free-600mg-4ml-inj": {
    "price": 1.81,
@@ -47365,20 +47321,6 @@
    "mah": "Al-Motakadema Pharmaceutical LTD.",
    "atc": "B01AF02",
    "code": 4276916,
-   "kind": "pub"
-  },
-  "mo-elmetacin-std-nas": {
-   "price": 2.56,
-   "pack": "50ml",
-   "name": "Elmetacin Spray",
-   "src": "jfda",
-   "agent": "مستودع السلام",
-   "agent_en": "Salam Drug Store",
-   "maker": "Mobilat Productions GmbH/Germany",
-   "country": "المانيا",
-   "mah": "DAIICHI SANKYO EUROPE GMBH/GERMANY",
-   "atc": "M02AA23",
-   "code": 4553,
    "kind": "pub"
   },
   "mo-elongo-30mg-tab": {
@@ -61783,20 +61725,6 @@
    "code": 954583,
    "kind": "pub"
   },
-  "mo-metlept-m-alogliptin-metformin-1000mg-tab": {
-   "price": 15.45,
-   "pack": "30 TAB /1 PKG",
-   "name": "Metlept M",
-   "src": "jfda",
-   "agent": "الشركة المتحدة لصناعة الأدوية",
-   "agent_en": "United Pharmaceutical Manufacturing Co. Ltd.",
-   "maker": "UNITED PHARM.MFG.CO.LTD(UPM)/JORDAN",
-   "country": "الاردن",
-   "mah": "United Pharmaceutical",
-   "atc": "A10BD13",
-   "code": 954584,
-   "kind": "pub"
-  },
   "mo-metoclopramide-s-a-l-f-10mg-2ml-inj": {
    "price": 1.05,
    "pack": "5 AMP X 2 ML",
@@ -63414,26 +63342,6 @@
    "kind": "pub"
   },
   "mo-multicin-z-center-3_5mg-top": {
-   "price": 1.01,
-   "pack": "15 g",
-   "name": "multicin Z center oint.",
-   "src": "jfda",
-   "agent": "شركة الشرق الاوسط للصناعات الدوائية",
-   "agent_en": "Middle East Pharmaceutical And Chemical Industries",
-   "maker": "MIDDLE EAST PHARMA&CHEMICAL IND/JORDAN",
-   "country": "الاردن",
-   "mah": "MIDDLE EAST PHARMA&CHEMICAL IND/JORDAN",
-   "atc": "D06AX04",
-   "code": 69539,
-   "kind": "pub",
-   "alts": [
-    {
-     "pack": "30 g",
-     "price": 1.91
-    }
-   ]
-  },
-  "mo-multicin-z-center-neomycin-polymyxin-b-bacitracin-zinc-3_5mg-g-sach": {
    "price": 1.01,
    "pack": "15 g",
    "name": "multicin Z center oint.",
@@ -90126,6 +90034,98 @@
    "mah": "Viatris Healthcare GmbH/Germany",
    "atc": "V03AX",
    "code": 2320,
+   "kind": "pub"
+  },
+  "jl-ciprodar-ciprofloxacin-eye-0_3pct-eye": {
+   "price": 1.92,
+   "pack": "5 ml",
+   "name": "CIPRODAR E/E DROPS",
+   "src": "jfda",
+   "agent": "شركة دار الدواء للتنمية والأستثمار",
+   "agent_en": "Dar Al Dawa Development and Investment Co Ltd",
+   "maker": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
+   "country": "الاردن",
+   "mah": "Dar Al Dawa Development and Investment Co Ltd/Jordan",
+   "atc": "S03AA07",
+   "code": 60488,
+   "kind": "pub",
+   "prev": 2.38
+  },
+  "mo-clenil-50mcg-inh": {
+   "price": 2.35,
+   "pack": "200 Dose",
+   "name": "Clenil Spray",
+   "src": "jfda",
+   "agent": "مستودع أدويـة الكردي",
+   "agent_en": "Kurdi Drug Store",
+   "maker": "CHIESI FARMACEUTICAL S.P.A (San Leonardo)/ITALY",
+   "country": "ايطاليا",
+   "mah": "CHIESI FARMACEUTICAL S.P.A (San Leonardo)/ITALY",
+   "atc": "R01AD01",
+   "code": 2850,
+   "kind": "pub",
+   "prev": 2.36
+  },
+  "mo-elmetacin-std-top": {
+   "price": 2.56,
+   "pack": "50ml",
+   "name": "Elmetacin Spray",
+   "src": "jfda",
+   "agent": "مستودع السلام",
+   "agent_en": "Salam Drug Store",
+   "maker": "Mobilat Productions GmbH/Germany",
+   "country": "المانيا",
+   "mah": "DAIICHI SANKYO EUROPE GMBH/GERMANY",
+   "atc": "M02AA23",
+   "code": 4553,
+   "kind": "pub"
+  },
+  "mo-metlept-m-1000mg-tab": {
+   "price": 15.45,
+   "pack": "30 TAB /1 PKG",
+   "name": "Metlept M",
+   "src": "jfda",
+   "agent": "الشركة المتحدة لصناعة الأدوية",
+   "agent_en": "United Pharmaceutical Manufacturing Co. Ltd.",
+   "maker": "UNITED PHARM.MFG.CO.LTD(UPM)/JORDAN",
+   "country": "الاردن",
+   "mah": "United Pharmaceutical",
+   "atc": "A10BD13",
+   "code": 954584,
+   "kind": "pub"
+  },
+  "mo-multicin-z-center-3_5mg-g-sach": {
+   "price": 1.01,
+   "pack": "15 g",
+   "name": "multicin Z center oint.",
+   "src": "jfda",
+   "agent": "شركة الشرق الاوسط للصناعات الدوائية",
+   "agent_en": "Middle East Pharmaceutical And Chemical Industries",
+   "maker": "MIDDLE EAST PHARMA&CHEMICAL IND/JORDAN",
+   "country": "الاردن",
+   "mah": "MIDDLE EAST PHARMA&CHEMICAL IND/JORDAN",
+   "atc": "D06AX04",
+   "code": 69539,
+   "kind": "pub",
+   "alts": [
+    {
+     "pack": "30 g",
+     "price": 1.91
+    }
+   ]
+  },
+  "jl-baneocin-0_5pct-250iu-g-top": {
+   "price": 3.31,
+   "pack": "20g",
+   "name": "BANEOCIN OINT",
+   "src": "jfda",
+   "agent": "مستودع ادوية النابلسي",
+   "agent_en": "Nabulsi Drug Store",
+   "maker": "Salutas Pharma GmbH",
+   "country": "المانيا",
+   "mah": "Sandoz GmbH Kundl",
+   "atc": "D06AX05",
+   "code": 4800,
    "kind": "pub"
   }
  }

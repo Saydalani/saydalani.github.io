@@ -1348,7 +1348,7 @@ function pairsOf(gid){return D.x.filter(x=>x[0]===gid||x[1]===gid).map(x=>({o:x[
 const QNO=['ind','dose','ix','ci','ade','safe','preg','trade','pt','sib','note','refs'];
 const QNL={dose:['Dose','الجرعة'],ind:['Uses','الاستعمالات'],ix:['Interactions','التداخلات'],ade:['Side effects','الأعراض الجانبية'],ci:['Contraindications','موانع الاستعمال'],safe:['Overdose','الجرعة الزايدة'],preg:['Pregnancy','الحمل والرضاعة'],trade:['Brands & prices','الأسماء والأسعار'],pt:['For the patient','للمريض'],sib:['Same group','نفس المجموعة'],refs:['References','المراجع'],note:['My notes','ملاحظاتي']};
 function renderDrug(gid,pid){
-  const g=G[gid];if(!g){location.hash='#home';return}
+  const g=G[gid];if(!g&&D.al&&D.al[gid]){location.replace('#d-'+D.al[gid]);return}if(!g){location.hash='#home';return}
   const p=pid?P[pid]:null,m=mono(g),key=p?'p-'+p.id:'d-'+g.id;
   let rec=store.get('sd_recent',[]).filter(h=>h!==key);rec.unshift(key);store.set('sd_recent',rec.slice(0,8));
   const arN=p?p.n:g.ar,enN=p?'':g.n;
@@ -2915,7 +2915,7 @@ applyLang();
 $('#home').innerHTML=`<div class="ldr"><i></i><span>${t('loading')}</span></div>`;
 show('home');
 const opt=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-const DV='695674aa1b';
+const DV='18f3f320a5';
 Promise.all([fetch('data.json?v='+DV).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),opt('prices.json'),opt('images/manifest.json')])
 .then(([d,pr,im])=>{PR=pr;IMGS=im&&Array.isArray(im.files)&&im.files.length?new Set(im.files):null;IMAP=(im&&im.map)||{};UPH=(im&&im.user)||{};return ownInit().then(()=>{init(d);heroLiquid();heroType()})})
 .catch(()=>{$('#home').innerHTML=`<p class="empty">${t('loadErr')}</p>`});

@@ -425,7 +425,7 @@ for _m in _XM:
 JL = json.load(open(pathlib.Path(__file__).resolve().parent/'src_jfda_list.json', encoding='utf-8'))
 MO = json.load(open(pathlib.Path(__file__).resolve().parent/'src_monitoreen.json', encoding='utf-8'))
 # rows that a source linked to the wrong ingredient go to the right page first (see src_x06_rowfix.py)
-from src_x06_rowfix import ROWFIX, BRANDFIX, BRANDTO, DROP
+from src_x06_rowfix import ROWFIX, BRANDFIX, BRANDTO, DROP, ROUTEFIX, FORMFIX, ATCFIX, NAMEFIX, ROUTE_G
 for r in JL['rows']: r['bt'].update(BRANDTO.get(r['c'], {}))
 def _split_rf(l):
     a = l.split('|'); return a[0], re.compile('|'.join(a[1:-1]), re.I), a[-1]
@@ -439,6 +439,20 @@ for _rows, _key in ((JL['rows'], 'it'), (MO['rows'], 'ing')):
             _moved[(old, new)] += 1; _bad_atc[old].add(r['atc']); r['g'] = new
             if _key == 'ing': r['atc'] = ''
         elif r['atc']: _keep_atc[old].add(r['atc'])
+_RTX = [_split_rf(l) for l in rows(ROUTEFIX)]; _nrt = 0
+for _rows in (JL['rows'], MO['rows']):
+    for r in _rows:
+        _k = (r['g'], r.get('b'), r['fc'])
+        if _k in FORMFIX: r['fc'], r['fl'] = FORMFIX[_k]
+        if _k[:2] in ATCFIX: r['atc'] = ''
+        if 'ENEMA' in r.get('it', '') and r['fc'] == 'syr': r['fc'], r['fl'] = 'supp', 'Enema'
+        t = r['it'] if 'it' in r else ' | '.join([r['b'], r.get('raw', ''), r['ing'], r['fl'], r['atc']])
+        new = next((n for o, rx, n in _RTX if o == r['g'] and rx.search(t)), None)
+        if new:
+            assert new in GN, new
+            _bad_atc[r['g']].add(r['atc']); _keep_atc[r['g']].discard(r['atc']); r['g'] = new; _nrt += 1
+        elif r['atc']: _keep_atc[r['g']].add(r['atc'])
+print('rows moved to the page of their route', _nrt)
 for _g, _a in _bad_atc.items():
     _x = {a for a in _a if a and a not in _keep_atc[_g]}
     for k in ('aka', 'atc'):
@@ -534,6 +548,7 @@ print('monitoreen records', len(MR), 'products now', len(P), 'new mo', sum(1 for
 JB = json.load(open(pathlib.Path(__file__).resolve().parent/'src_jfda_brands.json', encoding='utf-8'))
 njb = 0
 for e in JB:
+    e['g'] = NAMEFIX.get(_bn(e['n']), e['g'])
     if e['g'] not in GN or any(_bn(c['n']) == _bn(e['n']) for c in P if c['g'] == e['g']): continue
     pid_ = 'jf-' + slug(e['n'])
     b_, n_ = pid_, 2
@@ -567,25 +582,6 @@ MID2P = {}
 for r, m in zip(MO['rows'], MR): MID2P[r['id']] = m[0]
 PIDX = {p_['id']: p_ for p_ in P}
 def _norm(x): return re.sub(r'[^a-z0-9]', '', (x or '').lower())
-nph = 0
-for kind, path, page, name, tag, mid in PH:
-    pp = None
-    if mid and mid in MID2P: pp = PIDX.get(MID2P[mid])
-    if pp is None and kind != 'dcm':
-        cands = PBN.get(_bn(base_brand(name)), [])
-        if len(cands) > 1 and tag:
-            t1 = _norm(tag.split(',')[0].split()[0]) if tag.split() else ''
-            c2 = [c for c in cands if t1 and t1[:6] in _norm(GN[c['g']]['n'])]
-            cands = c2 or ([] if len({c['g'] for c in cands}) > 1 else cands)
-        if len(cands) >= 1 and len({c['g'] for c in cands}) == 1: pp = cands[0]
-    if pp is None: continue
-    ph = pp.setdefault('ph', [])
-    if not any(x[0] == path for x in ph):
-        ph.append([path, 'Drug Center' if kind.startswith('dc') else 'Altibbi', page, name]); nph += 1
-# second pass: photos still unlinked → match by shorter brand keys + ingredient tag, or add the
-# brand as a new trade name (Drug Center / Altibbi list products sold in Jordan)
-PTAG = json.load(open(pathlib.Path(__file__).resolve().parent/'src_photo_tags.json', encoding='utf-8'))
-_linked = {x[0] for p_ in P for x in p_.get('ph', [])}
 _FORMS = [(r'\b(e/?d|eye ?drops?|e/?o|eye oint|eye gel|e/?gel|ophth)', 'eye', 'Eye drops/ointment'),
           (r'\b(n/?s|nasal|nose)\b', 'nas', 'Nasal spray/drops'),
           (r'\b(inj|amp|amps|vial|vials|syringe|pre ?filled|penfill|pen|i\.?m\.?|i\.?v\.?|infusion)\b', 'inj', 'Injection'),
@@ -600,6 +596,28 @@ def _form_of(nm):
     for rx, fc, fl in _FORMS:
         if re.search(rx, nm, re.I): return fc, fl
     return 'other', 'Other'
+nph = 0
+for kind, path, page, name, tag, mid in PH:
+    pp = None
+    if mid and mid in MID2P: pp = PIDX.get(MID2P[mid])
+    if pp is None and kind != 'dcm':
+        cands = PBN.get(_bn(base_brand(name)), [])
+        if len(cands) > 1 and tag:
+            t1 = _norm(tag.split(',')[0].split()[0]) if tag.split() else ''
+            c2 = [c for c in cands if t1 and t1[:6] in _norm(GN[c['g']]['n'])]
+            cands = c2 or ([] if len({c['g'] for c in cands}) > 1 else cands)
+        if len({c['g'] for c in cands}) > 1:      # same brand on two pages: the form in the photo name decides
+            _f = _form_of(name)[0]; _rg = {ROUTE_G.get((c['g'], _f)) for c in cands} - {None}
+            cands = [c for c in cands if c['g'] in _rg] if _rg else [c for c in cands if c['g'] not in ROUTE_G.values()]
+        if len(cands) >= 1 and len({c['g'] for c in cands}) == 1: pp = cands[0]
+    if pp is None: continue
+    ph = pp.setdefault('ph', [])
+    if not any(x[0] == path for x in ph):
+        ph.append([path, 'Drug Center' if kind.startswith('dc') else 'Altibbi', page, name]); nph += 1
+# second pass: photos still unlinked → match by shorter brand keys + ingredient tag, or add the
+# brand as a new trade name (Drug Center / Altibbi list products sold in Jordan)
+PTAG = json.load(open(pathlib.Path(__file__).resolve().parent/'src_photo_tags.json', encoding='utf-8'))
+_linked = {x[0] for p_ in P for x in p_.get('ph', [])}
 def _strength(nm):
     m = re.search(r'(\d+(?:[.,]\d+)?)\s*(mg|mcg|µg|%|iu|units?)(?:\s*/\s*(\d+(?:[.,]\d+)?)\s*(ml|g|dose))?\b', nm, re.I)
     if not m: return ''
@@ -637,6 +655,7 @@ for kind, path, page, name, tag, mid in PH:
     if not ws: continue
     gid_ = PHOTO_BRAND_G.get(ws[0].lower(), gid_)
     name = _clean_nm(name)
+    gid_ = NAMEFIX.get(_bn(ws[0]), ROUTE_G.get((gid_, _form_of(name)[0]), gid_))
     keys = [_bn(' '.join(ws))]
     if len(ws) > 2: keys.append(_bn(' '.join(ws[:2])))
     if len(ws) > 1 and len(ws[0]) >= 4 and ws[0].lower() not in _COMPANY: keys.append(_bn(ws[0]))
@@ -702,6 +721,7 @@ for e in PEDS:
     if 'note' in e: e['note'] = list(e['note'])
     if 'unit' in e: e['unit'] = list(e['unit'])
 data = dict(v='2026-12-25', g=gens, p=P, b=B, bd=[list(d_) for d_ in DEPS], x=X, k=dict(cat={k: list(v) for k, v in PED_CAT.items()}, d=PEDS))
+data['al'] = {o: n for o, rx, n in _RTX if o in DROP}      # old page → page it was merged into
 data['j'] = dict(v=JL['v'], ch=CH, r=JROWS)
 data['m'] = dict(mk=MKL, ag=AGL, r=MR)
 from src_lb import lb_data as _lbd

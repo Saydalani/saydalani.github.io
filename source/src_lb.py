@@ -374,7 +374,7 @@ paromomycin parasite|mebendazole parasite
 paracetamol pain|orphenadrine-paracetamol pain|diclofenac pain|ibuprofen pain|colchicine gout|indomethacin gout|allopurinol gout
 amino-acids nutr|lipid-emulsion nutr|multivitamin nutr|cholecalciferol nutr|ascorbic-acid nutr|vitamin-b-complex nutr
 ringer-lactate fluid|calcium-gluconate fluid|sodium-chloride fluid|sterile-water fluid|potassium-chloride fluid|dextrose fluid|dextrose-saline fluid|potassium-gluconate fluid
-beclomethasone asthma|budesonide asthma|fluticasone-salmeterol asthma|budesonide-formoterol asthma|fluticasone asthma|formoterol asthma|theophylline asthma|aminophylline asthma|ipratropium asthma|salbutamol asthma
+beclomethasone-nasal allergy|budesonide-nasal allergy|beclomethasone asthma|budesonide asthma|fluticasone-salmeterol asthma|budesonide-formoterol asthma|fluticasone asthma|formoterol asthma|theophylline asthma|aminophylline asthma|ipratropium asthma|salbutamol asthma
 ipratropium-salbutamol copd|ipratropium-fenoterol copd|dornase-alfa cf
 carbetocin labour|oxytocin labour|dinoprostone labour|ergometrine labour
 ivig vacc|tetanus-ig vacc|pneumococcal-vaccine vacc|influenza-vaccine vacc

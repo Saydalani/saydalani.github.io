@@ -117,4 +117,9 @@ REFS = {
  'carmellose': [('eMC – Celluvisc 0.5% SmPC', 'https://www.medicines.org.uk/emc/product/265/smpc'), ('eMC – Celluvisc 1% SmPC', 'https://www.medicines.org.uk/emc/product/1430/smpc')],
  'ferrous-sulfate-folic-acid': [('Fefol Spansule leaflet', 'https://www.drugs.com/uk/pdf/leaflet/1081070.pdf?download=1')],
  'calamine': [('HPRA – Calamine lotion SmPC', 'https://assets.hpra.ie/products/Human/14669/LicenseSPC_PA0095-021-001_11072006102848.pdf'), ('eMC – Calamine lotion BP SmPC', 'https://www.medicines.org.uk/emc/product/4822/smpc')],
+ 'betamethasone-systemic': [('EFDA – Diprofos SmPC (depot injection)', 'https://www.efda.gov.et/wp-content/uploads/2023/08/Betamethasone-dipropionate-5-mg-and-betamethasone-2-mg-per-1-ml-suspension-for-injection_Diprofos_Organon-South-Africa-Pty-Ltd.pdf'), ('ANM Romania – Diprophos SmPC (depot injection)', 'https://www.anm.ro/_/_RCP/RCP_9844_31.03.17.pdf')],
+ 'budesonide-nasal': [('eMC – Budesonide 64 mcg nasal spray SmPC', 'https://www.medicines.org.uk/emc/product/445/smpc')],
+ 'budesonide-oral': [('eMC – Entocort CR SmPC', 'https://www.medicines.org.uk/emc/product/872/smpc'), ('eMC – Cortiment 9 mg SmPC', 'https://www.medicines.org.uk/emc/product/1895/smpc')],
+ 'ciclosporin-eye': [('AbbVie – Restasis prescribing information', 'https://www.rxabbvie.com/pdf/restasis_pi.pdf')],
+ 'prednisolone-eye': [('eMC – Pred Forte 1% SmPC', 'https://www.medicines.org.uk/emc/product/1354/smpc'), ('Medsafe – Pred Forte data sheet', 'https://www.Medsafe.govt.nz/profs/Datasheet/p/Predforteophthsoln.pdf')],
 }

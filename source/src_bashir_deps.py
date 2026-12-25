@@ -532,8 +532,8 @@ ped|misc|Tobramycin inhalation|tobramycin|inh|
 ped|misc|Dornase alfa (Pulmozyme)|dornase-alfa|inh|
 ped|misc|Flixonase nasal spray (fluticasone)|fluticasone|nas|
 ped|misc|Vibrocil nasal spray (dimetindene / phenylephrine)|dimetindene-phenylephrine|nas|
-ped|misc|Rhinocort nasal spray (budesonide)|budesonide|nas|
-ped|misc|Beconase nasal spray (beclomethasone)|beclomethasone|nas|
+ped|misc|Rhinocort nasal spray (budesonide)|budesonide-nasal|nas|
+ped|misc|Beconase nasal spray (beclomethasone)|beclomethasone-nasal|nas|
 ped|misc|Neocate infant formula|-|other|Medical nutrition (infant formula)§حليب علاجي للرضّع
 ped|misc|Neocate Junior|-|other|Medical nutrition (formula)§حليب علاجي
 ped|misc|PediaSure|-|other|Medical nutrition (formula)§حليب علاجي
