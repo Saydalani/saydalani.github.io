@@ -2915,7 +2915,7 @@ applyLang();
 $('#home').innerHTML=`<div class="ldr"><i></i><span>${t('loading')}</span></div>`;
 show('home');
 const opt=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-const DV='a0fa3d452e';
+const DV='172e4f0df5';
 Promise.all([fetch('data.json?v='+DV).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),opt('prices.json'),opt('images/manifest.json')])
 .then(([d,pr,im])=>{PR=pr;IMGS=im&&Array.isArray(im.files)&&im.files.length?new Set(im.files):null;IMAP=(im&&im.map)||{};UPH=(im&&im.user)||{};return ownInit().then(()=>{init(d);heroLiquid();heroType()})})
 .catch(()=>{$('#home').innerHTML=`<p class="empty">${t('loadErr')}</p>`});

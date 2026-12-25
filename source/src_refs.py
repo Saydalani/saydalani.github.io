@@ -96,4 +96,10 @@ REFS = {
  'fingolimod': [('DailyMed – fingolimod', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6301307-55c6-4b91-a505-ff93c865f859'), ('FDA label – Gilenya', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022527s26lbl.pdf')],
  'desogestrel': [('eMC – Cerazette SmPC', 'https://www.medicines.org.uk/emc/product/1698/smpc')],
  'linagliptin-empagliflozin': [('FDA label – Glyxambi', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/206073s036lbl.pdf'), ('EMA – Glyxambi product information', 'https://ema.europa.eu/en/documents/product-information/glyxambi-epar-product-information_en.pdf')],
+ 'nimesulide': [('EMA – nimesulide review (2012)', 'https://www.ema.europa.eu/en/documents/referral/nimesulide-article-31-referral-assessment-report_en.pdf'), ('EMA – nimesulide SmPC changes', 'https://www.ema.europa.eu/documents/other/amendments-be-included-relevant-sections-summary-product-characteristics-nimesulide-containing_en.pdf')],
+ 'vonoprazan': [('FDA label – Voquezna', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215151s009lbl.pdf')],
+ 'dienogest': [('Bayer – Visanne SmPC', 'https://www.bayer.com/sites/default/files/visanne-smpc-apr-2020.pdf'), ('eMC – Dienogest 2 mg SmPC', 'https://www.medicines.org.uk/emc/product/101366/smpc')],
+ 'testosterone': [('eMC – Testosterone Enantate 250 mg/ml SmPC', 'https://www.medicines.org.uk/emc/product/102733/smpc'), ('Bayer – Testoviron Depot SmPC', 'https://www.bayer.com/sites/default/files/testoviron-depot-smpc-sep-2020.pdf')],
+ 'telmisartan-amlodipine': [('EMA – Twynsta product information', 'https://www.ema.europa.eu/en/documents/product-information/twynsta-epar-product-information_en.pdf')],
+ 'paracetamol-ibuprofen': [('eMC – Nuromol SmPC', 'https://www.medicines.org.uk/emc/product/4967/smpc'), ('HPRA – Nuromol Dual Action SmPC', 'https://assets.hpra.ie/products/Human/41271/Licence_PA0979-086-001_17112025165058.pdf')],
 }
