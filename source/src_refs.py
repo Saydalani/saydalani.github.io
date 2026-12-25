@@ -65,4 +65,12 @@ REFS = {
  'roxithromycin': [('Medsafe – roxithromycin data sheet', 'https://www.medsafe.govt.nz/Profs/datasheet/a/ArrowRoxithromycintab.pdf')],
  'sulpiride': [('eMC – sulpiride 200 mg SmPC', 'https://www.medicines.org.uk/emc/product/2430/smpc')],
  'penicillin-v': [('eMC – phenoxymethylpenicillin SmPC', 'https://www.medicines.org.uk/emc/product/13526/smpc')],
+ 'tiotropium': [('eMC – Spiriva Respimat SmPC', 'https://www.medicines.org.uk/emc/medicine/20134/spc'), ('FDA label – Spiriva HandiHaler', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021395Orig1s078lbl.pdf')],
+ 'gemfibrozil': [('eMC – Lopid 600 mg SmPC', 'https://www.medicines.org.uk/emc/medicine/13316/spc')],
+ 'insulin-lispro': [('FDA label – Humalog', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020563s214,205747s038lbl.pdf')],
+ 'insulin-lispro-mix': [('DailyMed – insulin lispro protamine/lispro 75/25', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e49f701d-c19f-4cb2-b63f-01a917b33abc')],
+ 'pentoxifylline': [('eMC – pentoxifylline 400 mg SmPC', 'https://www.medicines.org.uk/emc/medicine/101766/spc')],
+ 'methylphenidate': [('FDA label – Concerta', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf')],
+ 'povidone-iodine': [('HPRA – Betadine gargle SmPC', 'https://assets.hpra.ie/products/Human/25282/Licence_PA1688-021-005_09072019143533.pdf'), ('HPRA – Betadine 10% solution SmPC', 'https://assets.hpra.ie/products/Human/25280/Licence_PA1688-021-010_09072019143534.pdf')],
+ 'tropicamide': [('eMC – Mydriacyl 1% SmPC', 'https://www.medicines.org.uk/emc/product/1610/smpc')],
 }

@@ -274,6 +274,7 @@ other|Other products|منتجات ثانية|
 """
 # generic id -> sub-group where the first ATC code is missing, shared or misleading
 OVR = """
+imiglucerase meta|aprepitant ht3|amoxicillin-flucloxacillin penn|diazepam-clidinium spas|paracetamol-propyphenazone-caffeine para|chloramphenicol-dexamethasone-tetrahydrozoline este|calcium-chloride cals|euphorbia-prostrata haem
 isosorbide-mononitrate nitr|rhze tbx|zinc mgel|paromomycin gutab|hbv-vaccine vac|remdesivir fluv|potassium-gluconate kpot|beta-sitosterol woun|b-sitosterol woun|sterile-water dilu|lipid-emulsion pnut|phenobarbital aeg|anakinra il|dornase-alfa muco|oxacillin penn
 tamsulosin a1uro|alfuzosin a1uro|silodosin a1uro|doxazosin a1htn|terazosin a1htn|aspirin apl|acetazolamide osmd|mannitol osmd|dextrose ivfl|calcium-gluconate cals|calcium-carbonate cals|hyoscine-butylbromide spas|atropine antx|hydralazine vasod|ephedrine abag|adrenaline abag|isoprenaline b1ag|dopamine abag|labetalol bba|carvedilol bba|sotalol bb12|nebivolol bb1
 insulin-aspart insr|insulin-nph-regular insm|insulin-nph insb|insulin-human insr|insulin-aspart-insulin-degludec insm|insulin-human-insulin-isophane insm|gliclazide su|empagliflozin sglt|dapagliflozin sglt|ertugliflozin sglt|liraglutide-insulin-degludec insm

@@ -55,7 +55,7 @@ pearl: Two ways to write the same syringe: 150 mg paliperidone is 234 mg paliper
 frm: Inhalation capsules 18 mcg (Spiriva HandiHaler); soft mist inhaler 2.5 mcg per puff (Spiriva Respimat)
 moa: Long-acting muscarinic blocker: stays on the M3 receptor for more than 24 hours → the airways stay open.
 ind: COPD, daily maintenance; Asthma from 6 years, added to an inhaled steroid (Respimat)
-dose: COPD, HandiHaler: one 18 mcg capsule once daily, breathed in twice from the same capsule | COPD, Respimat: 2 puffs (5 mcg) once daily | Asthma, Respimat: 2 puffs once daily by the strength on the local label | Same time every day; missed dose: take it when remembered, not two on the same day | CrCl below 60: use with monitoring | First use of Respimat: prime until mist is seen, then 3 more times
+dose: COPD, HandiHaler: one 18 mcg capsule once daily, breathed in twice from the same capsule | COPD, Respimat: 2 puffs (5 mcg) once daily | Asthma, Respimat: 2 puffs once daily — 5 mcg/day on the UK label, 2.5 mcg/day (1.25 mcg strength) on the US label | Same time every day; missed dose: take it when remembered, not two on the same day | CrCl below 60: use with monitoring | First use of Respimat: prime until mist is seen, then 3 more times
 max: One dose a day
 tox: Dry mouth, blurred vision, constipation, urinary retention.
 anti: No specific antidote needed as a rule. Supportive care.
@@ -78,7 +78,7 @@ tox: Stomach cramps, diarrhoea, muscle pain, high CK.
 anti: No antidote. Supportive care.
 ade: Indigestion; Stomach pain; Diarrhoea; Rash; Headache; Tiredness
 sade: Rhabdomyolysis, mostly with statins; Gallstones; Liver injury; Pancreatitis; Low blood counts
-ci: Severe kidney disease; Liver disease, including primary biliary cholangitis; Gallbladder disease; With repaglinide; With simvastatin; Hypersensitivity
+ci: Severe kidney disease; Liver disease, including primary biliary cholangitis; Gallbladder disease; With repaglinide; With simvastatin or rosuvastatin 40 mg; With dasabuvir or selexipag; Hypersensitivity
 prec: Treat diabetes, alcohol use and hypothyroidism first; Muscle pain — stop and check CK; Choose fenofibrate when a statin is needed; Anticoagulants — lower the dose at the start
 preg: Avoid. Do not breastfeed.
 mon: Triglycerides at 4–12 weeks, liver tests, CBC in the first year, creatinine, CK if muscle pain
@@ -113,7 +113,7 @@ anti: 15 g fast sugar if awake; glucagon or IV glucose if not.
 ade: Low glucose; Weight gain; Injection site redness; Fat lumps at the injection site
 sade: Severe hypoglycaemia, also in the night; Low potassium; Severe allergy
 ci: During an episode of low glucose; Hypersensitivity
-prec: Never into a vein or a pump; Roll 10 times and turn over 10 times until evenly cloudy; Meals must be at regular times; Do not mix with another insulin; Never share pens
+prec: Never into a vein or a pump; Roll 10 times and turn over 10 times until evenly cloudy; Meals must be at regular times; Do not mix with another insulin; Never share pens; After opening, check the days on the leaflet — the US pen lasts 10 days, not 28
 preg: Can be used, though separate insulins give better control in pregnancy. Breastfeeding: safe.
 mon: Glucose before breakfast and before dinner, HbA1c every 3 months
 ix: Sulfonylureas — low glucose; Beta-blockers — hide the shaking and fast heart; Steroids and thiazides — higher glucose; Alcohol — late low glucose; Pioglitazone — heart failure
@@ -164,7 +164,7 @@ anti: No antidote. Supportive care, BP and ECG.
 ade: Nausea; Indigestion; Vomiting; Dizziness; Headache; Flushing
 sade: Bleeding, including stomach and brain; Angina and arrhythmia; Low BP; Anaphylaxis
 ci: Recent brain or retinal bleeding; Intolerance to caffeine or theophylline; Acute heart attack or severe arrhythmia (EU); Hypersensitivity
-prec: Before surgery or with a peptic ulcer — bleeding; Low BP or severe coronary disease; Kidney or liver impairment; Walking exercise and stopping smoking do more than the tablet
+prec: Before surgery or with a peptic ulcer — bleeding; Low BP or severe coronary disease; Liver impairment — blood level 6–8 times higher; Kidney impairment; Walking exercise and stopping smoking do more than the tablet
 preg: Avoid. Breastfeeding: avoid.
 mon: Pain-free walking distance, BP, bleeding, INR with warfarin, creatinine
 ix: Warfarin, antiplatelets, NSAIDs — bleeding; Theophylline — toxic level; Ciprofloxacin — higher level; Antihypertensives — low BP; Insulin and sulfonylureas — lower glucose
@@ -191,14 +191,14 @@ pearl: Give it with or after breakfast so the child eats first: the appetite goe
 frm: Skin solution 10%; scrub 7.5%; mouthwash 1%; ointment 10%; vaginal forms (Betadine)
 moa: Releases free iodine that oxidises proteins and membranes: kills bacteria, fungi, viruses and some spores.
 ind: Skin disinfection before surgery and injections; Small wounds, burns and ulcers, short term; Sore throat and mouth infection (gargle); Vaginal infection (vaginal forms)
-dose: Skin before a procedure: 10% solution, leave to dry fully, about 2–3 minutes | Small wounds: thin layer once or twice daily | Gargle 1%: 10 mL for 30 seconds up to every 2–4 hours, no more than 14 days, not swallowed | Vaginal: by the product, usually at night, not during pregnancy without a doctor | Hand scrub 7.5%: 2–5 minutes
+dose: Skin before a procedure: 10% solution, leave to dry fully, about 2–3 minutes | Small wounds: thin layer once or twice daily | Gargle 1%: up to 10 mL for 30 seconds, up to 4 times daily, no more than 14 days, not swallowed | Vaginal: by the product, usually at night, not during pregnancy without a doctor | Hand scrub 7.5%: 2–5 minutes
 max: Up to 14 days on a large area or as a gargle
 tox: If swallowed or on large burns: metallic taste, vomiting, acidosis, kidney failure, thyroid changes.
 anti: Milk or starch by mouth after swallowing; supportive care; sodium thiosulfate in severe cases.
 ade: Skin irritation; Brown staining, washes off; Dryness; Metallic taste (gargle)
 sade: Severe allergy (rare); Under- or overactive thyroid with large areas or long use; Metabolic acidosis on severe burns; Chemical burn if it pools under the patient
-ci: Allergy to iodine or povidone; Overactive thyroid and other active thyroid disease; Newborns, especially premature; Before, during and after radioactive iodine treatment; Mouthwash under 6 years
-prec: Deep wounds and large burns — absorption; Kidney impairment — iodine builds up; Thyroid patients or goitre — short use only; Do not cover it tightly; Stop once the wound is granulating
+ci: Allergy to iodine or povidone; Overactive thyroid and other active thyroid disease; Newborns, especially premature; Before, during and after radioactive iodine treatment; Mouthwash at 6 years and under; Regular use with lithium (gargle label)
+prec: Deep wounds and large burns — absorption; Kidney impairment — iodine builds up; Thyroid patients or goitre — short use only; Do not cover it tightly; Take off white gold jewellery — permanent stain; Stop once the wound is granulating
 preg: Avoid regular use, especially after the third month — the baby's thyroid. Breastfeeding: avoid regular use.
 mon: Thyroid function if used long or on a large area, healing
 ix: Silver sulfadiazine, hydrogen peroxide, collagenase — cancel each other; Lithium — underactive thyroid; Chlorhexidine — do not mix on the same area; Thyroid scan — false result for weeks
@@ -225,7 +225,7 @@ pearl: Milk secretion or missed periods in a woman who takes a "stomach" or "ner
 frm: Eye drops 0.5%, 1% (Mydriacyl)
 moa: Short-acting muscarinic blocker on the eye: the pupil opens and focusing relaxes for a few hours.
 ind: Widening the pupil for retina examination; Measuring refraction (1%); Before and after some eye operations
-dose: Retina examination: 1–2 drops of 0.5%, 15–20 minutes before | Refraction: 1–2 drops of 1%, repeat after 5 minutes; one more drop if not examined within 20–30 minutes | Infants and small children: 0.5%, the smallest number of drops | Technique: press the inner corner of the eye for 2–3 minutes after the drop | Lasts: pupil 4–6 hours, sometimes up to 24
+dose: Retina examination: 1–2 drops of 0.5%, 15–20 minutes before | Refraction: 1–2 drops of 1%, repeat after 5 minutes; one more drop if not examined within 20–30 minutes | Infants and small children: 0.5%, the smallest number of drops | Technique: press the inner corner of the eye for 2–3 minutes after the drop | Lasts: 3–8 hours, sometimes up to 24
 max: By the examination; not for repeated daily use
 tox: Dry mouth, flushing, fast heart, confusion, hallucinations, mostly in children.
 anti: Physostigmine for severe poisoning, in hospital; supportive care.
@@ -328,7 +328,7 @@ pearl: في طريقتين لكتابة نفس السيرنج: 150 ملغ بال
 frm: كبسولات استنشاق 18 ميكروغرام (Spiriva HandiHaler)؛ بخاخ رذاذ 2.5 ميكروغرام بالبخة (Spiriva Respimat)
 moa: مضاد مسكارين طويل المفعول: بيضل على مستقبل M3 أكثر من 24 ساعة، فالقصبات بتضل مفتوحة.
 ind: الانسداد الرئوي المزمن COPD، علاج يومي ثابت; الربو من عمر 6 سنين، مع كورتيزون مستنشق (Respimat)
-dose: COPD، HandiHaler: كبسولة 18 ميكروغرام مرة يومياً، بتاخذ نفسين من نفس الكبسولة | COPD، Respimat: بختين (5 ميكروغرام) مرة يومياً | الربو، Respimat: بختين مرة يومياً بالعيار المكتوب بالنشرة المحلية | نفس الوقت كل يوم؛ وإذا نسيتها خذها لما تتذكر، مش جرعتين بنفس اليوم | تصفية أقل من 60: استعمله مع متابعة | أول استعمال للـ Respimat: جهّزه لحد ما تشوف الرذاذ، بعدين 3 مرات كمان
+dose: COPD، HandiHaler: كبسولة 18 ميكروغرام مرة يومياً، بتاخذ نفسين من نفس الكبسولة | COPD، Respimat: بختين (5 ميكروغرام) مرة يومياً | الربو، Respimat: بختين مرة يومياً: 5 ميكروغرام باليوم بالنشرة البريطانية، و2.5 ميكروغرام باليوم (عيار 1.25) بالنشرة الأمريكية | نفس الوقت كل يوم؛ وإذا نسيتها خذها لما تتذكر، مش جرعتين بنفس اليوم | تصفية أقل من 60: استعمله مع متابعة | أول استعمال للـ Respimat: جهّزه لحد ما تشوف الرذاذ، بعدين 3 مرات كمان
 max: جرعة وحدة باليوم
 tox: جفاف فم، زغللة، إمساك، احتباس بول.
 anti: عادة ما في داعي لترياق. علاج داعم.
@@ -351,7 +351,7 @@ tox: مغص، إسهال، ألم عضل، ارتفاع CK.
 anti: لا يوجد ترياق. علاج داعم.
 ade: عسر هضم; ألم بطن; إسهال; طفح; صداع; تعب
 sade: انحلال عضلات، أغلبه مع الستاتينات; حصى مرارة; أذى كبد; التهاب بنكرياس; نزول خلايا الدم
-ci: مرض كلى شديد; مرض كبد، ومنه التهاب الأقنية الصفراوية الأولي; مرض المرارة; مع الريباغلينيد; مع السيمفاستاتين; فرط الحساسية
+ci: مرض كلى شديد; مرض كبد، ومنه التهاب الأقنية الصفراوية الأولي; مرض المرارة; مع الريباغلينيد; مع السيمفاستاتين أو روزوفاستاتين 40 ملغ; مع داسابوفير أو سيليكسيباغ; فرط الحساسية
 prec: عالج السكري والكحول وكسل الغدة أول; ألم عضل: وقّفه وافحص CK; اختار فينوفايبريت إذا المريض بيحتاج ستاتين; المميعات: نزّل الجرعة بالبداية
 preg: تجنّبه. لا رضاعة.
 mon: الدهون الثلاثية بعد 4–12 أسبوع، إنزيمات الكبد، CBC بأول سنة، الكرياتينين، CK إذا في ألم عضل
@@ -386,7 +386,7 @@ anti: 15 غ سكر سريع إذا صاحي؛ وغلوكاغون أو غلوكو
 ade: هبوط سكر; زيادة وزن; احمرار مكان الحقنة; كتل دهنية مكان الحقنة
 sade: هبوط سكر شديد، وممكن بالليل; نزول بوتاسيوم; حساسية شديدة
 ci: وقت هبوط السكر; فرط الحساسية
-prec: ممنوع بالوريد أو بالمضخة; دحرجه 10 مرات واقلبه 10 مرات لحد ما يصير عكر بالتساوي; الوجبات لازم بمواعيد ثابتة; لا تخلطه مع إنسولين ثاني; لا تشارك القلم أبداً
+prec: ممنوع بالوريد أو بالمضخة; دحرجه 10 مرات واقلبه 10 مرات لحد ما يصير عكر بالتساوي; الوجبات لازم بمواعيد ثابتة; لا تخلطه مع إنسولين ثاني; لا تشارك القلم أبداً; بعد الفتح شوف عدد الأيام بالنشرة: القلم الأمريكي 10 أيام مش 28
 preg: بينستعمل، بس الإنسولين المنفصل بيضبط أحسن بالحمل. الرضاعة: آمن.
 mon: السكر قبل الفطور وقبل العشا، التراكمي كل 3 شهور
 ix: السلفونيل يوريا: هبوط سكر; حاصرات بيتا: بتخبي الرجفة وسرعة القلب; الكورتيزون والثيازايد: سكر أعلى; الكحول: هبوط سكر متأخر; بيوغليتازون: قصور قلب
@@ -437,7 +437,7 @@ anti: لا يوجد ترياق. علاج داعم، ضغط وتخطيط قلب.
 ade: غثيان; عسر هضم; استفراغ; دوخة; صداع; احمرار الوجه
 sade: نزيف، ومنه المعدة والدماغ; ذبحة واضطراب نظم; نزول ضغط; صدمة تحسسية
 ci: نزيف دماغ أو شبكية قريب; عدم تحمل الكافيين أو الثيوفيلين; احتشاء حاد أو اضطراب نظم شديد (أوروبا); فرط الحساسية
-prec: قبل العمليات أو مع قرحة معدة: نزيف; ضغط نازل أو مرض شرايين قلب شديد; قصور كلوي أو كبدي; المشي وترك الدخان بيفيدوا أكثر من الحبة
+prec: قبل العمليات أو مع قرحة معدة: نزيف; ضغط نازل أو مرض شرايين قلب شديد; قصور كبدي: مستواه بالدم أعلى 6–8 مرات; قصور كلوي; المشي وترك الدخان بيفيدوا أكثر من الحبة
 preg: تجنّبه. الرضاعة: تجنّبه.
 mon: مسافة المشي بدون ألم، الضغط، النزيف، INR مع الوارفارين، الكرياتينين
 ix: وارفارين، مضادات الصفائح، مضادات الالتهاب: نزيف; ثيوفيلين: مستوى سام; سيبروفلوكساسين: مستوى أعلى; أدوية الضغط: نزول ضغط; الإنسولين والسلفونيل يوريا: سكر أقل
@@ -464,14 +464,14 @@ pearl: اعطيه مع الفطور أو بعده عشان الطفل ياكل �
 frm: محلول جلد 10%؛ غسول جراحي 7.5%؛ غرغرة 1%؛ مرهم 10%؛ أشكال مهبلية (Betadine)
 moa: بيطلق يود حر بيأكسد البروتينات والأغشية: بيقتل البكتيريا والفطريات والفيروسات وبعض الأبواغ.
 ind: تعقيم الجلد قبل العمليات والحقن; جروح وحروق وقروح صغيرة، لفترة قصيرة; ألم الحلق والتهاب الفم (غرغرة); التهاب مهبلي (الأشكال المهبلية)
-dose: الجلد قبل إجراء: محلول 10%، واتركه ينشف كامل، حوالي 2–3 دقايق | جروح صغيرة: طبقة خفيفة مرة أو مرتين يومياً | غرغرة 1%: 10 مل لـ 30 ثانية لحد كل 2–4 ساعات، مش أكثر من 14 يوم، وبدون بلع | مهبلي: حسب المستحضر، عادة بالليل، ومش بالحمل بدون طبيب | غسيل اليدين الجراحي 7.5%: 2–5 دقايق
+dose: الجلد قبل إجراء: محلول 10%، واتركه ينشف كامل، حوالي 2–3 دقايق | جروح صغيرة: طبقة خفيفة مرة أو مرتين يومياً | غرغرة 1%: لحد 10 مل لـ 30 ثانية، لحد 4 مرات يومياً، مش أكثر من 14 يوم، وبدون بلع | مهبلي: حسب المستحضر، عادة بالليل، ومش بالحمل بدون طبيب | غسيل اليدين الجراحي 7.5%: 2–5 دقايق
 max: لحد 14 يوم على مساحة كبيرة أو كغرغرة
 tox: إذا انبلع أو على حروق كبيرة: طعم معدني، استفراغ، حماض، فشل كلوي، تغير بالغدة.
 anti: حليب أو نشا بالفم بعد البلع؛ علاج داعم؛ وثيوسلفات الصوديوم بالحالات الشديدة.
 ade: تهيج جلد; لون بني، بينغسل; جفاف; طعم معدني (الغرغرة)
 sade: حساسية شديدة (نادر); كسل أو نشاط الغدة مع مساحات كبيرة أو استعمال طويل; حماض استقلابي على الحروق الشديدة; حرق كيماوي إذا تجمع تحت المريض
-ci: حساسية من اليود أو البوفيدون; نشاط الغدة الدرقية وأي مرض غدة نشط; حديثي الولادة، خصوصاً الخدج; قبل ومع وبعد علاج اليود المشع; الغرغرة تحت 6 سنين
-prec: جروح عميقة وحروق كبيرة: امتصاص; قصور كلوي: اليود بيتراكم; مرضى الغدة أو تضخمها: استعمال قصير بس; لا تغطيه بإحكام; وقّفه لما الجرح يبدأ يلتئم
+ci: حساسية من اليود أو البوفيدون; نشاط الغدة الدرقية وأي مرض غدة نشط; حديثي الولادة، خصوصاً الخدج; قبل ومع وبعد علاج اليود المشع; الغرغرة لعمر 6 سنين وأقل; استعمال منتظم مع الليثيوم (نشرة الغرغرة)
+prec: جروح عميقة وحروق كبيرة: امتصاص; قصور كلوي: اليود بيتراكم; مرضى الغدة أو تضخمها: استعمال قصير بس; لا تغطيه بإحكام; اشلح الذهب الأبيض: بيتصبغ للأبد; وقّفه لما الجرح يبدأ يلتئم
 preg: تجنّب الاستعمال المنتظم، خصوصاً بعد الشهر الثالث: غدة الجنين. الرضاعة: تجنّب الاستعمال المنتظم.
 mon: وظيفة الغدة إذا الاستعمال طويل أو على مساحة كبيرة، التئام الجرح
 ix: سلفاديازين الفضة، ماء الأكسجين، كولاجيناز: بيلغوا بعض; ليثيوم: كسل غدة; كلورهيكسيدين: لا تخلطهم على نفس المكان; تصوير الغدة: نتيجة غلط لأسابيع
@@ -498,7 +498,7 @@ pearl: إفراز حليب أو انقطاع دورة عند وحدة بتوخذ
 frm: قطرة عين 0.5%، 1% (Mydriacyl)
 moa: مضاد مسكارين قصير المفعول على العين: البؤبؤ بيوسع والتركيز القريب بيرتخي كم ساعة.
 ind: توسيع البؤبؤ لفحص الشبكية; قياس النظر (1%); قبل وبعد بعض عمليات العين
-dose: فحص الشبكية: 1–2 نقطة من 0.5%، قبل بـ 15–20 دقيقة | قياس النظر: 1–2 نقطة من 1%، وكررها بعد 5 دقايق؛ ونقطة كمان إذا ما انفحص خلال 20–30 دقيقة | الرضع والأطفال الصغار: 0.5%، وأقل عدد نقط | الطريقة: اضغط زاوية العين الداخلية 2–3 دقايق بعد النقطة | بيضل: البؤبؤ 4–6 ساعات، وأحياناً لحد 24
+dose: فحص الشبكية: 1–2 نقطة من 0.5%، قبل بـ 15–20 دقيقة | قياس النظر: 1–2 نقطة من 1%، وكررها بعد 5 دقايق؛ ونقطة كمان إذا ما انفحص خلال 20–30 دقيقة | الرضع والأطفال الصغار: 0.5%، وأقل عدد نقط | الطريقة: اضغط زاوية العين الداخلية 2–3 دقايق بعد النقطة | بيضل: 3–8 ساعات، وأحياناً لحد 24
 max: حسب الفحص؛ مش للاستعمال اليومي المتكرر
 tox: جفاف فم، احمرار، قلب سريع، تشوش، هلوسة، أكثر شي عند الأطفال.
 anti: فيزوستيغمين للتسمم الشديد، بالمستشفى؛ علاج داعم.

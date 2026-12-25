@@ -422,6 +422,27 @@ for _m in _XM:
                       f=sorted({x['id'].rsplit('-', 1)[1] for x in vs}), co=co_, jo=1, v=vs))
 # ---------- JFDA drug list (Q2 2024): national list items, ATC codes and registered brand names ----------
 JL = json.load(open(pathlib.Path(__file__).resolve().parent/'src_jfda_list.json', encoding='utf-8'))
+MO = json.load(open(pathlib.Path(__file__).resolve().parent/'src_monitoreen.json', encoding='utf-8'))
+# rows that a source linked to the wrong ingredient go to the right page first (see src_x06_rowfix.py)
+from src_x06_rowfix import ROWFIX, BRANDFIX, BRANDTO, DROP
+for r in JL['rows']: r['bt'].update(BRANDTO.get(r['c'], {}))
+def _split_rf(l):
+    a = l.split('|'); return a[0], re.compile('|'.join(a[1:-1]), re.I), a[-1]
+_RFX = [_split_rf(l) for l in rows(ROWFIX)]
+_moved, _bad_atc, _keep_atc = collections.Counter(), collections.defaultdict(set), collections.defaultdict(set)
+for _rows, _key in ((JL['rows'], 'it'), (MO['rows'], 'ing')):
+    for r in _rows:
+        old = r['g']; new = BRANDFIX.get((old, r.get('b'))) or next((n for o, rx, n in _RFX if o == old and rx.search(r.get(_key) or '')), None)
+        if new:
+            assert new in GN, new
+            _moved[(old, new)] += 1; _bad_atc[old].add(r['atc']); r['g'] = new
+            if _key == 'ing': r['atc'] = ''
+        elif r['atc']: _keep_atc[old].add(r['atc'])
+for _g, _a in _bad_atc.items():
+    _x = {a for a in _a if a and a not in _keep_atc[_g]}
+    for k in ('aka', 'atc'):
+        if _x and GN[_g].get(k): GN[_g][k] = [a for a in GN[_g][k] if a not in _x]
+print('rows moved to the right drug', sum(_moved.values()), 'in', len(_moved), 'groups')
 def _bn(x): return re.sub(r'[^a-z0-9]', '', x.lower())
 PBYN = {}
 for p_ in P: PBYN.setdefault((_bn(p_['n']), p_['g']), p_)
@@ -469,7 +490,6 @@ for p_ in P:
         p_['comp'] = GN[p_['g']]['n'].split(' (')[0] + (' ' + ' / '.join(sts[:4]) + (' …' if len(sts) > 4 else '') if sts else '')
 print('jfda list rows', len(JROWS), 'products now', len(P), 'jl products', sum(1 for p_ in P if p_.get('jl')), 'new jl', sum(1 for p_ in P if p_['id'].startswith('jl-')))
 # ---------- Jordan distributor records (Monitoreen) + Arabic brand names (Altibbi) ----------
-MO = json.load(open(pathlib.Path(__file__).resolve().parent/'src_monitoreen.json', encoding='utf-8'))
 BA = json.load(open(pathlib.Path(__file__).resolve().parent/'src_altibbi_ar.json', encoding='utf-8'))
 MKL, AGL, MR = [], [], []
 def _ix(lst, x):
@@ -527,6 +547,15 @@ for e in JB:
     P.append(dict(id=pid_, n=e['n'], g=e['g'], comp=gn_ + (' ' + ' / '.join(sts[:3]) if sts else ''), f=fs, co=e.get('co', ''), v=vs, jf=1))
     njb += 1
 print('new trade names from the JFDA price search', njb)
+_used = {p_['g'] for p_ in P} | {b['id'] for b in B}
+for _g in list(gens):
+    if _g['id'] in DROP:
+        assert _g['id'] not in _used, _g['id']
+        gens.remove(_g); GN.pop(_g['id'])
+for _g in _bad_atc:
+    if _g in GN and _g not in {b['id'] for b in B}:
+        _fs = {f for p_ in P if p_['g'] == _g for f in p_['f']}
+        if _fs: GN[_g]['f'] = [f for f in GN[_g]['f'] if f in _fs] or sorted(_fs)
 # ---------- reference photos (Drug Center pharmacy catalogue, Altibbi) ----------
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from mon_import import base_brand
