@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-25",
  "source": "JFDA – البحث عن معلومات أسعار الأدوية (نسخة 2026-12-17)",
  "base": {
   "kind": "jfda-api-dump",
@@ -8,8 +8,8 @@
   "name": "JFDA – البحث عن معلومات أسعار الأدوية (نسخة 2026-12-17)"
  },
  "cuts": [],
- "matched": 5699,
- "variants": 8032,
+ "matched": 5686,
+ "variants": 8018,
  "items": {
   "panadol-500mg-tab": {
    "price": 1.03,
@@ -24219,34 +24219,6 @@
    "code": 91200,
    "kind": "pub"
   },
-  "jl-jardiance-10mg-tab": {
-   "price": 37.32,
-   "pack": "30 Tab",
-   "name": "Jardiance 10mg",
-   "src": "jfda",
-   "agent": "شركة مستودع الادوية العربي",
-   "agent_en": "THE ARAB DRUG STORE P.S.C",
-   "maker": "Rottendorf Pharma GmbH",
-   "country": "المانيا",
-   "mah": "Boehringer Ingelheim Internatioanl GmbH & Co.KG",
-   "atc": "A10BK03",
-   "code": 4268915,
-   "kind": "pub"
-  },
-  "jl-jardiance-25mg-tab": {
-   "price": 37.32,
-   "pack": "30 Tab",
-   "name": "Jardiance 25 mg",
-   "src": "jfda",
-   "agent": "شركة مستودع الادوية العربي",
-   "agent_en": "THE ARAB DRUG STORE P.S.C",
-   "maker": "Rottendorf Pharma GmbH",
-   "country": "المانيا",
-   "mah": "Boehringer Ingelheim Internatioanl GmbH & Co.KG",
-   "atc": "A10BK03",
-   "code": 4268916,
-   "kind": "pub"
-  },
   "jl-xigduo-xr-5mg-1000mg-tab": {
    "price": 33.22,
    "pack": "60 TAB /1 BOX",
@@ -28850,26 +28822,6 @@
    "code": 257614,
    "kind": "hosp"
   },
-  "jl-one-alpha-0_5mcg-cap": {
-   "price": 8.23,
-   "pack": "30",
-   "name": "One-Alpha caps.",
-   "src": "jfda",
-   "agent": "مستودع ادوية شاوي و رشيدات و مسنات",
-   "agent_en": "Shawi & Rushedat Drug Store",
-   "maker": "ليو فارما برودكتس",
-   "country": "الدانمارك",
-   "mah": "CHEPLAPHARM ARZNEIMITTEL GMBH/GERMANY",
-   "atc": "A11CC03",
-   "code": 3987,
-   "kind": "pub",
-   "alts": [
-    {
-     "pack": "100",
-     "price": 25.77
-    }
-   ]
-  },
   "jl-rocaltrol-0_25mcg-cap": {
    "price": 19.03,
    "pack": "100",
@@ -33069,6 +33021,26 @@
     }
    ]
   },
+  "mo-sodium-chloride-9mg-ml-inj": {
+   "price": 4.14,
+   "pack": "50 Amp X 5ml",
+   "name": "SODIUM CHLORIDE AMP",
+   "src": "jfda",
+   "agent": "مستودع أدوية الهلال",
+   "agent_en": "Al Hilal Drug Store",
+   "maker": "DEMO S.A PHARMACEUTICAL INDUSTRY/GREECE",
+   "country": "اليونان",
+   "mah": "DEMO S.A PHARMACEUTICAL INDUSTRY/GREECE",
+   "atc": "B05BA01",
+   "code": 7613,
+   "kind": "pub",
+   "alts": [
+    {
+     "pack": "50 Amp X 10ml",
+     "price": 4.86
+    }
+   ]
+  },
   "mo-lidocaine-hcl-std-inj": {
    "price": 1.58,
    "pack": "50ml",
@@ -33847,31 +33819,6 @@
     {
      "pack": "100",
      "price": 2.35
-    }
-   ]
-  },
-  "mo-aditor-20mg-tab": {
-   "price": 16.0,
-   "pack": "20",
-   "name": "Aditor Tablet",
-   "src": "jfda",
-   "agent": "الشركة العربية لصناعة الادوية المساهمة الخاصة",
-   "agent_en": "The Arab Pharmaceutical Manufacturing PSC 1",
-   "maker": "The Arab Pharmaceutical Manufacturing PSC/Salt",
-   "country": "الاردن",
-   "mah": "The Arab Pharmaceutical Manufacturing PSC/Salt",
-   "atc": "C10AA05",
-   "code": 38740,
-   "kind": "pub",
-   "prev": 17.78,
-   "alts": [
-    {
-     "pack": "30",
-     "price": 23.99
-    },
-    {
-     "pack": "1000",
-     "price": 663.62
     }
    ]
   },
@@ -35812,26 +35759,6 @@
    "atc": "B01AF02",
    "code": 2773228,
    "kind": "pub"
-  },
-  "mo-apisal-9mg-1ml-syr": {
-   "price": 0.83,
-   "pack": "10 ml",
-   "name": "Apisal eye nose drops 0.9%",
-   "src": "jfda",
-   "agent": "شركة عمان للصناعات الدوائية",
-   "agent_en": "Amman Pharmaceutical Indusries",
-   "maker": "شركة عمان للصناعات الدوائية",
-   "country": "الاردن",
-   "mah": "Amman Pharmaceutical Indusries",
-   "atc": "S01XA03",
-   "code": 4857,
-   "kind": "pub",
-   "alts": [
-    {
-     "pack": "15 ml",
-     "price": 1.25
-    }
-   ]
   },
   "mo-apistat-0_5mg-ml-syr": {
    "price": 4.65,
@@ -40515,6 +40442,20 @@
     }
    ]
   },
+  "mo-cerazette-0_075mg-tab": {
+   "price": 3.96,
+   "pack": "28",
+   "name": "Cerazette tab",
+   "src": "jfda",
+   "agent": "مستودع ادوية الصباغ",
+   "agent_en": "Sabbagh Drug Store",
+   "maker": "N.V.Organon",
+   "country": "هولندا",
+   "mah": "N.V.Organon",
+   "atc": "G03AC09",
+   "code": 1333,
+   "kind": "pub"
+  },
   "mo-cerebrolysin-215_2mg-ml-inj": {
    "price": 8.55,
    "pack": "10ampx1ml",
@@ -42722,20 +42663,6 @@
    "mah": "Hikma Pharmaceuticals Co.Ltd/Jordan",
    "atc": "H02AB10",
    "code": 5455,
-   "kind": "pub"
-  },
-  "mo-cosmofer-50mg-ml-inj": {
-   "price": 21.52,
-   "pack": "5 Amp X 2ml",
-   "name": "Cosmofer 50mg/ml Solution For Injection",
-   "src": "jfda",
-   "agent": "مستودع أدوية صادق",
-   "agent_en": "Sadeq Drug Store",
-   "maker": "Pharmacosmos A/S/Denmark",
-   "country": "الدانمارك",
-   "mah": "Pharmacosmos A/S/Denmark",
-   "atc": "B03AC",
-   "code": 41982,
    "kind": "pub"
   },
   "mo-cosopt-ophthalmic-std-syr": {
@@ -51691,21 +51618,6 @@
    "code": 29129,
    "kind": "pub"
   },
-  "mo-gabatrex-100mg-other": {
-   "price": 1.97,
-   "pack": "20",
-   "name": "Gabatrex",
-   "src": "jfda",
-   "agent": "شركة أدوية الحكمة",
-   "agent_en": "Hikma Pharmaceuticals",
-   "maker": "HIKMA PHARMACEUTICALS.IND/JORDAN",
-   "country": "الاردن",
-   "mah": "Hikma Pharmaceuticals Co.Ltd/Jordan",
-   "atc": "N03AX09",
-   "code": 19785,
-   "kind": "pub",
-   "prev": 3.31
-  },
   "mo-galica-150mg-cap": {
    "price": 30.75,
    "pack": "64",
@@ -52813,6 +52725,20 @@
    "code": 19678,
    "kind": "pub"
   },
+  "mo-glucophage-xr-1000mg-tab": {
+   "price": 5.31,
+   "pack": "30",
+   "name": "Glucophage XR 1000 mg Tab",
+   "src": "jfda",
+   "agent": "مستودع ادوية النابلسي",
+   "agent_en": "Nabulsi Drug Store",
+   "maker": "MERCK SANTE S.A.S(SEMOY)/FRANCE",
+   "country": "فرنسا",
+   "mah": "Merck Serono Limited",
+   "atc": "L03AB07",
+   "code": 84492,
+   "kind": "pub"
+  },
   "mo-glucophage-xr-750mg-tab": {
    "price": 4.44,
    "pack": "30 Tablet",
@@ -52825,20 +52751,6 @@
    "mah": "Merck Serono Ltd.",
    "atc": "A10BA02",
    "code": 23136,
-   "kind": "pub"
-  },
-  "mo-glucophage-xr-interferon-beta-1000mg-tab": {
-   "price": 5.31,
-   "pack": "30",
-   "name": "Glucophage XR 1000 mg Tab",
-   "src": "jfda",
-   "agent": "مستودع ادوية النابلسي",
-   "agent_en": "Nabulsi Drug Store",
-   "maker": "MERCK SANTE S.A.S(SEMOY)/FRANCE",
-   "country": "فرنسا",
-   "mah": "Merck Serono Limited",
-   "atc": "L03AB07",
-   "code": 84492,
    "kind": "pub"
   },
   "mo-glunorm-50mg-tab": {
@@ -55439,20 +55351,6 @@
    "mah": "WYETH Canada",
    "atc": "C01DA08",
    "code": 2802,
-   "kind": "pub"
-  },
-  "mo-isordil-30mg-tab": {
-   "price": 5.8,
-   "pack": "100",
-   "name": "ISORDIL TAB",
-   "src": "jfda",
-   "agent": "الشركة العربية للمستحضرات الطبية والزراعية",
-   "agent_en": "Arab Company for Medical & Agricultural Products",
-   "maker": "وايث كندا",
-   "country": "كندا",
-   "mah": "WYETH Canada",
-   "atc": "C08DA01",
-   "code": 2744,
    "kind": "pub"
   },
   "mo-isosorbide-dinitrate-40mg-tab": {
@@ -60957,34 +60855,6 @@
    "atc": "N02BE01",
    "code": 97448,
    "kind": "hosp"
-  },
-  "mo-maltofer-50mg-ml-syr": {
-   "price": 5.9,
-   "pack": "30ml",
-   "name": "Maltofer Drops",
-   "src": "jfda",
-   "agent": "مستودع أدويـة الكردي",
-   "agent_en": "Kurdi Drug Store",
-   "maker": "Vifor S.A",
-   "country": "سويسرا",
-   "mah": "Vifor International Inc",
-   "atc": "B03AB05",
-   "code": 7828,
-   "kind": "pub"
-  },
-  "mo-maltofer-10mg-ml-syr": {
-   "price": 5.9,
-   "pack": "150ml",
-   "name": "Maltofer Syrup",
-   "src": "jfda",
-   "agent": "مستودع أدويـة الكردي",
-   "agent_en": "Kurdi Drug Store",
-   "maker": "Vifor S.A",
-   "country": "سويسرا",
-   "mah": "Vifor International Inc",
-   "atc": "B03AB04",
-   "code": 7829,
-   "kind": "pub"
   },
   "mo-mamera-1mg-tab": {
    "price": 2.81,
@@ -72533,31 +72403,6 @@
    "code": 1115,
    "kind": "pub"
   },
-  "mo-pumpinox-20mg-other": {
-   "price": 4.0,
-   "pack": "14",
-   "name": "Pumpinox 20mg",
-   "src": "jfda",
-   "agent": "الشركة الدولية للدواء",
-   "agent_en": "Pharma International Company",
-   "maker": "Pharma International Company/Jordan",
-   "country": "الاردن",
-   "mah": "Pharma International Company/ Jordan",
-   "atc": "C03BA11",
-   "code": 103648,
-   "kind": "pub",
-   "prev": 4.71,
-   "alts": [
-    {
-     "pack": "20",
-     "price": 5.45
-    },
-    {
-     "pack": "28",
-     "price": 7.62
-    }
-   ]
-  },
   "mo-puregon-cartridges-300iu-0_36ml-other": {
    "price": 96.38,
    "pack": "1 Cartridge with 6 Pen Needles",
@@ -78261,26 +78106,6 @@
     }
    ]
   },
-  "mo-sodium-chloride-amino-acids-9mg-ml-inj": {
-   "price": 4.14,
-   "pack": "50 Amp X 5ml",
-   "name": "SODIUM CHLORIDE AMP",
-   "src": "jfda",
-   "agent": "مستودع أدوية الهلال",
-   "agent_en": "Al Hilal Drug Store",
-   "maker": "DEMO S.A PHARMACEUTICAL INDUSTRY/GREECE",
-   "country": "اليونان",
-   "mah": "DEMO S.A PHARMACEUTICAL INDUSTRY/GREECE",
-   "atc": "B05BA01",
-   "code": 7613,
-   "kind": "pub",
-   "alts": [
-    {
-     "pack": "50 Amp X 10ml",
-     "price": 4.86
-    }
-   ]
-  },
   "mo-sodium-valproate-aguettant-400mg-1amp-inj": {
    "price": 30.42,
    "pack": "10 AMP/1 BOX",
@@ -79222,40 +79047,6 @@
    "kind": "pub",
    "prev": 21.33
   },
-  "mo-sulpiren-50mg-tab": {
-   "price": 1.3,
-   "pack": "20 Tab",
-   "name": "SULPIREN TAB",
-   "src": "jfda",
-   "agent": "مستودع خوري",
-   "agent_en": "Khoury Drug Store",
-   "maker": "Medochemie Ltd",
-   "country": "قبرص",
-   "mah": "Medochemie Ltd",
-   "atc": "N05AL05",
-   "code": 2911,
-   "kind": "pub"
-  },
-  "mo-sulpiren-200mg-tab": {
-   "price": 3.21,
-   "pack": "20Tab",
-   "name": "SULPIREN TAB",
-   "src": "jfda",
-   "agent": "مستودع خوري",
-   "agent_en": "Khoury Drug Store",
-   "maker": "Medochemie Ltd",
-   "country": "قبرص",
-   "mah": "Medochemie Ltd",
-   "atc": "N05AL05",
-   "code": 2946,
-   "kind": "pub",
-   "alts": [
-    {
-     "pack": "1000 Tab",
-     "price": 136.65
-    }
-   ]
-  },
   "mo-sumadix-200mg-2ml-inj": {
    "price": 394.06,
    "pack": "10 Vial",
@@ -79568,20 +79359,6 @@
    "atc": "N01BB58",
    "code": 98991,
    "kind": "hosp"
-  },
-  "mo-sustanon-30mg-ml-inj": {
-   "price": 4.8,
-   "pack": "1 Amp X 1ml",
-   "name": "SUSTANON Amps",
-   "src": "jfda",
-   "agent": "مستودع ادوية الصباغ",
-   "agent_en": "Sabbagh Drug Store",
-   "maker": "Ever Pharma Jena GmbH",
-   "country": "المانيا",
-   "mah": "Aspen Pharmacare Australia pty,Ltd",
-   "atc": "G03BA03",
-   "code": 976094,
-   "kind": "pub"
   },
   "mo-suxacure-50mg-1ml-inj": {
    "price": 1.5,
@@ -84940,20 +84717,6 @@
    "code": 4267064,
    "kind": "hosp"
   },
-  "mo-veklury-100mg-inj": {
-   "price": 355.6,
-   "pack": "one vial",
-   "name": "Veklury",
-   "src": "jfda",
-   "agent": "مستودع أدوية بيتا",
-   "agent_en": "Beta Drug Store",
-   "maker": "الحكمة فارماسيوتيكل",
-   "country": "البرتغال",
-   "mah": "GILEAD SCIENCES IRELAND UC/IRELAND",
-   "atc": "J05AF13",
-   "code": 971950,
-   "kind": "hosp"
-  },
   "mo-veloce-8mg-other": {
    "price": 2.66,
    "pack": "10",
@@ -88389,6 +88152,21 @@
    "code": 10133,
    "kind": "pub",
    "prev": 26.0
+  },
+  "mo-zelax-10mg-other": {
+   "price": 9.79,
+   "pack": "30",
+   "name": "Zelax",
+   "src": "jfda",
+   "agent": "الشركة الأردنية السويدية",
+   "agent_en": "Jordan Sweden Medical & Sterilization Co.",
+   "maker": "JORDAN SWEDEN MEDICAL&STERILE.CO(JOSWE)/JORDAN",
+   "country": "الاردن",
+   "mah": "JORDAN SWEDEN MEDICAL & STERILization CO(JOSWE)/JORDAN",
+   "atc": "N06AB04",
+   "code": 12280,
+   "kind": "pub",
+   "prev": 18.73
   },
   "mo-zelboraf-240mg-tab": {
    "price": 1283.84,
