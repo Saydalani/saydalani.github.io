@@ -129,7 +129,7 @@ tox: High BP, agitation, fever, stiffness; may be delayed for 12 hours.
 anti: No antidote. BP control, cooling, benzodiazepine.
 ade: Headache; Joint pain; Indigestion; Dizziness on standing; Extra movements with levodopa; Dry mouth; Low mood
 sade: Serotonin syndrome with antidepressants; Hypertensive crisis; Hallucinations; Sudden sleep; Gambling, shopping or other impulses; Falls
-ci: With pethidine, tramadol, methadone or dextromethorphan; With another MAO inhibitor (including linezolid) or St John's wort; Severe hepatic impairment; Hypersensitivity
+ci: With pethidine, tramadol, methadone, dextromethorphan or cyclobenzaprine; With another MAO inhibitor (including linezolid) or St John's wort; Severe hepatic impairment; Hypersensitivity
 prec: Stop fluoxetine 5 weeks before, other antidepressants and MAO inhibitors 14 days before; Avoid very aged cheese in large amounts; Skin check — melanoma is more common in Parkinson disease; Planned surgery — tell the anaesthetist
 preg: Avoid (little data). Breastfeeding: may lower milk, avoid.
 mon: BP lying and standing, movements, mood and impulses, skin
@@ -174,7 +174,7 @@ pearl: Among the PDE5 drugs this is the one with a QT warning. For a patient on 
 frm: Gastro-resistant tablets 10 mg, 20 mg (Pariet)
 moa: Blocks the acid pump (H⁺/K⁺-ATPase) in the stomach for good; it works fastest of the older PPIs and depends less on CYP2C19.
 ind: Reflux disease, with or without erosions; Duodenal and gastric ulcer; H. pylori, with antibiotics; Zollinger-Ellison syndrome
-dose: Reflux with erosions: 20 mg once daily for 4–8 weeks | Reflux symptoms: 10–20 mg once daily for 4 weeks | Maintenance: 10–20 mg once daily | Duodenal ulcer: 20 mg once daily after breakfast for 4 weeks; gastric ulcer 6 weeks | H. pylori: 20 mg twice daily with two antibiotics for 14 days | Zollinger-Ellison: start 60 mg once daily, by acid output | 12 years and over, reflux: 20 mg once daily up to 8 weeks | Renal or mild to moderate hepatic impairment: no change
+dose: Reflux with erosions: 20 mg once daily for 4–8 weeks | Reflux symptoms: 10 mg once daily for 4 weeks (20 mg on the US label), then 10 mg when needed | Maintenance: 10–20 mg once daily | Duodenal ulcer: 20 mg once daily in the morning for 4 weeks; gastric ulcer 6 weeks | H. pylori: 20 mg twice daily with two antibiotics for 14 days | Zollinger-Ellison: start 60 mg once daily, by acid output | 12 years and over, reflux: 20 mg once daily up to 8 weeks | Renal or mild to moderate hepatic impairment: no change
 max: 20 mg twice daily as a rule; up to 120 mg/day in Zollinger-Ellison
 tox: Few symptoms.
 anti: No antidote. Supportive care; not dialysable.
@@ -182,22 +182,22 @@ ade: Headache; Diarrhoea; Stomach pain; Wind; Nausea; Sore throat
 sade: C. difficile diarrhoea; Low magnesium after months; Fractures with long use; Vitamin B12 deficiency; Kidney inflammation (interstitial nephritis); Severe skin reactions (rare)
 ci: Allergy to any PPI; With rilpivirine
 prec: Swallow whole, do not crush or split; Weight loss, bleeding or trouble swallowing — endoscopy first; Long treatment — review the need every year; Stopping after months — step down to avoid rebound acid
-preg: Omeprazole has more data and is preferred. Breastfeeding: little data.
+preg: The European label says not in pregnancy or breastfeeding. Omeprazole has more data and is preferred.
 mon: Symptoms at 4–8 weeks, magnesium and vitamin B12 with long use
 ix: Rilpivirine — contraindicated; Atazanavir — lower level; Ketoconazole, itraconazole, iron — less absorbed; Methotrexate high dose — higher level; Digoxin — slightly higher level; Warfarin — check INR; Clopidogrel — little effect
-pearl: Take it before breakfast like the other PPIs, except in duodenal ulcer, where the label says after breakfast. Either way: the same time every day.
+pearl: Take it in the morning before eating. Food does not change its effect; the fixed time is what keeps the patient from forgetting.
 
 @promethazine
 frm: Tablets 10 mg, 25 mg; syrup 5 mg/5 mL; injection 25 mg/mL (Phenergan)
 moa: First-generation H1 blocker from the phenothiazine family, with strong anticholinergic, sedative and antiemetic effect.
 ind: Allergy, hives and itching; Motion sickness; Nausea and vomiting; Short-term sedation, before surgery; Allergic reactions, after adrenaline
-dose: Allergy, adults: 25 mg at bedtime, or 10–20 mg two to three times daily | Motion sickness, adults: 25 mg 30–60 minutes before travel, repeat after 8–12 hours | Vomiting, adults: 12.5–25 mg every 4–6 hours | Children 5–9 years: 10–25 mg at bedtime or 5–10 mg twice daily | Children 2–4 years: 5–15 mg at bedtime, only if the doctor decides | Injection: 25 mg deep IM; IV only diluted to 1 mg/mL or less, as an infusion | Elderly: 10 mg at the start, or avoid
-max: 100 mg/day
+dose: Allergy, adults and over 10 years: 25 mg at bedtime, up to 25 mg twice daily if needed | Motion sickness, adults and over 10 years: 25 mg the night before travel, repeat after 6–8 hours if needed | Vomiting, adults (US label): 12.5–25 mg every 4–6 hours | Children 6–10 years: 10–25 mg at bedtime or 5–10 mg twice daily, no more than 25 mg/day; travel 10 mg | Children 2–5 years: not to be used (hallucinations, aggression) | Injection: 25 mg deep IM; IV only diluted to 1 mg/mL or less, as an infusion | Elderly: 10 mg at the start, or avoid
+max: By mouth 75 mg/day (Irish label), children 6–10 years 25 mg/day; by injection 100 mg
 tox: Deep sleep or agitation, dry mouth, wide pupils, fast heart, seizures, wide QRS; children may have hallucinations.
 anti: No antidote. Supportive care, benzodiazepine for seizures, bicarbonate for a wide QRS; do not give adrenaline for low BP.
 ade: Sleepiness; Dry mouth; Dizziness; Blurred vision; Constipation; Trouble passing urine
 sade: Fatal slow breathing in children under 2 years (boxed warning); Gangrene if the injection leaks or enters an artery (boxed warning); Neuroleptic malignant syndrome; Muscle spasms; Seizures; QT prolongation; Jaundice
-ci: Children under 2 years; Coma or marked sedation from other drugs; SC or intra-arterial injection; MAO inhibitor in the last 14 days (UK); Allergy to phenothiazines
+ci: Children under 2 years, and under 6 years on current UK and Irish labels; Coma or marked sedation from other drugs; SC or intra-arterial injection; MAO inhibitor in the last 14 days (UK); Allergy to phenothiazines
 prec: Sleep apnoea, asthma or COPD; Narrow-angle glaucoma, enlarged prostate, epilepsy; No driving, no alcohol; Child with vomiting — do not hide Reye syndrome or a head injury; Sun protection
 preg: Can be used if needed; avoid near delivery. Breastfeeding: avoid repeated doses, the baby may be sleepy.
 mon: Breathing and sedation in children, the injection site, movements
@@ -242,7 +242,7 @@ pearl: It only works on food that is in the stomach with it. The tablet goes to 
 frm: Cream or gel 0.025%, 0.05%, 0.1% (Retin-A); capsules 10 mg (Vesanoid)
 moa: Vitamin A acid. On the skin it speeds cell turnover and opens comedones; in promyelocytic leukaemia it makes the abnormal cells mature.
 ind: Acne with comedones (skin); Fine wrinkles and sun damage (skin); Acute promyelocytic leukaemia (capsules)
-dose: Acne: a pea-sized amount on the whole dry face at bedtime, 20–30 minutes after washing | First weeks: every second or third night, then nightly if tolerated | Effect: worse for 2–4 weeks, better after 6–12 weeks | Leukaemia: 45 mg/m²/day in two doses with food, by protocol | Leukaemia with renal or hepatic impairment: 25 mg/m²/day
+dose: Acne: a pea-sized amount on the whole dry face at bedtime, 20–30 minutes after washing | First weeks: every second or third night, then nightly if tolerated | Effect: worse for 2–4 weeks, better after 6–12 weeks | Leukaemia: 22.5 mg/m² twice daily with food until remission, stop 30 days after it or at 90 days | Leukaemia with renal or hepatic impairment: 25 mg/m²/day
 max: Skin: once a day; capsules by protocol
 tox: Skin: redness and peeling. Swallowed: headache, flushing, dry lips, stomach pain.
 anti: No antidote. Wash the skin; supportive care.
@@ -259,7 +259,7 @@ pearl: Most patients stop it in week 3 because the face looks worse. Tell them o
 frm: Cream 20%, gel 15% (Skinoren, Azelderm)
 moa: A natural acid that kills acne bacteria, opens blocked pores, calms redness and slows excess pigment.
 ind: Mild to moderate acne; Rosacea with papules (gel 15%); Melasma and marks left by acne (off-label)
-dose: Acne: thin layer twice daily, morning and evening; once daily for the first week if the skin is sensitive | Rosacea: gel 15% twice daily for up to 12 weeks | Melasma: cream 20% twice daily with sunscreen, for 3–6 months | Whole face: about 2.5 cm of cream or gel | Effect: from 4 weeks, best after months
+dose: Acne: thin layer twice daily, morning and evening; once daily for the first week if the skin is sensitive | Rosacea: gel 15% twice daily for up to 12 weeks | Melasma: cream 20% twice daily with sunscreen, for 3–6 months | Whole face: about 2.5 cm of cream or gel | Under 12 years: not studied | Effect: from 4 weeks, best after months
 max: 10 g/day
 tox: Very low; more irritation.
 anti: No antidote needed. Wash with water.
@@ -267,10 +267,10 @@ ade: Stinging or burning in the first minutes; Itching; Redness; Dryness and sca
 sade: Allergic skin reaction (rare); Worse asthma (rare); Lighter patches on dark skin (rare)
 ci: Allergy to azelaic acid or propylene glycol
 prec: Keep away from eyes, mouth and other wet areas; Rosacea — avoid heat, alcohol and spicy food that trigger it; Severe burning — once a day or stop; Apply to clean dry skin, then moisturiser
-preg: One of the first choices for acne in pregnancy. Breastfeeding: compatible, keep it off the breast.
+preg: Guidelines use it for acne in pregnancy because little is absorbed; the UK label asks for caution. Breastfeeding: possible, keep the baby away from treated skin.
 mon: Skin tolerance, response at 4 and 12 weeks
 ix: No important interactions known; Alcohol toners, scrubs, strong peels — more irritation; Tretinoin or adapalene — used at another time of day
-pearl: For a pregnant woman with acne, or acne that leaves dark marks, think of this first: no retinoid, no sun sensitivity, and it fades the marks too.
+pearl: For a pregnant woman with acne, or acne that leaves dark marks, suggest this to the doctor: no retinoid, no sun sensitivity, and it fades the marks too.
 """
 AR = r"""
 @adalimumab
@@ -402,7 +402,7 @@ tox: ضغط عالي، هيجان، حرارة، تيبس؛ وممكن يتأخ�
 anti: لا يوجد ترياق. ضبط الضغط، تبريد، بنزوديازيبين.
 ade: صداع; ألم مفاصل; عسر هضم; دوخة عند الوقوف; حركات زيادة مع ليفودوبا; جفاف فم; مزاج نازل
 sade: متلازمة السيروتونين مع مضادات الاكتئاب; نوبة ضغط; هلوسة; نوم مفاجئ; قمار أو تسوق أو اندفاعات ثانية; وقوع
-ci: مع بيثيدين أو ترامادول أو ميثادون أو ديكستروميثورفان; مع مثبط MAO ثاني (ومنه لينيزوليد) أو عشبة القديس يوحنا; قصور كبدي شديد; فرط الحساسية
+ci: مع بيثيدين أو ترامادول أو ميثادون أو ديكستروميثورفان أو سيكلوبنزابرين; مع مثبط MAO ثاني (ومنه لينيزوليد) أو عشبة القديس يوحنا; قصور كبدي شديد; فرط الحساسية
 prec: وقّف الفلوكسيتين قبله بـ 5 أسابيع، ومضادات الاكتئاب الثانية ومثبطات MAO بـ 14 يوم; تجنّب كميات كبيرة من الجبنة المعتقة كثير; فحص الجلد: الميلانوما أكثر عند مرضى الباركنسون; عملية مخطط إلها: احكي لطبيب التخدير
 preg: تجنّبه (معلومات قليلة). الرضاعة: ممكن يقلل الحليب، تجنّبه.
 mon: الضغط نايم وواقف، الحركات، المزاج والاندفاعات، الجلد
@@ -447,7 +447,7 @@ pearl: من بين أدوية PDE5 هاد اللي عليه تحذير QT. لم�
 frm: أقراص مقاومة لحمض المعدة 10 ملغ، 20 ملغ (Pariet)
 moa: بيسكّر مضخة الحمض (H⁺/K⁺-ATPase) بالمعدة بدون رجعة؛ وهو أسرع مثبطات المضخة القديمة وبيعتمد أقل على CYP2C19.
 ind: الارتجاع، مع أو بدون تآكل; قرحة الاثني عشر والمعدة; جرثومة المعدة مع مضادات حيوية; متلازمة زولينجر إليسون
-dose: ارتجاع مع تآكل: 20 ملغ مرة يومياً لـ 4–8 أسابيع | أعراض الارتجاع: 10–20 ملغ مرة يومياً لـ 4 أسابيع | الاستمرار: 10–20 ملغ مرة يومياً | قرحة الاثني عشر: 20 ملغ مرة يومياً بعد الفطور لـ 4 أسابيع؛ وقرحة المعدة 6 أسابيع | جرثومة المعدة: 20 ملغ مرتين يومياً مع مضادين حيويين لـ 14 يوم | زولينجر إليسون: ابدأ 60 ملغ مرة يومياً، حسب إفراز الحمض | 12 سنة وفوق، ارتجاع: 20 ملغ مرة يومياً لحد 8 أسابيع | قصور كلوي أو كبدي خفيف لمتوسط: ما في تعديل
+dose: ارتجاع مع تآكل: 20 ملغ مرة يومياً لـ 4–8 أسابيع | أعراض الارتجاع: 10 ملغ مرة يومياً لـ 4 أسابيع (20 ملغ بالنشرة الأمريكية)، بعدين 10 ملغ عند الحاجة | الاستمرار: 10–20 ملغ مرة يومياً | قرحة الاثني عشر: 20 ملغ مرة يومياً الصبح لـ 4 أسابيع؛ وقرحة المعدة 6 أسابيع | جرثومة المعدة: 20 ملغ مرتين يومياً مع مضادين حيويين لـ 14 يوم | زولينجر إليسون: ابدأ 60 ملغ مرة يومياً، حسب إفراز الحمض | 12 سنة وفوق، ارتجاع: 20 ملغ مرة يومياً لحد 8 أسابيع | قصور كلوي أو كبدي خفيف لمتوسط: ما في تعديل
 max: 20 ملغ مرتين يومياً عادة؛ ولحد 120 ملغ يومياً بزولينجر إليسون
 tox: أعراض قليلة.
 anti: لا يوجد ترياق. علاج داعم؛ وما بيطلع بالغسيل.
@@ -455,22 +455,22 @@ ade: صداع; إسهال; ألم بطن; غازات; غثيان; ألم حلق
 sade: إسهال C. difficile; نزول المغنيسيوم بعد شهور; كسور مع الاستعمال الطويل; نقص فيتامين ب12; التهاب كلى خلالي; تفاعلات جلد شديدة (نادر)
 ci: حساسية من أي مثبط مضخة; مع ريلبيفيرين
 prec: بينبلع كامل، لا تطحنه ولا تقسمه; نزول وزن أو نزيف أو صعوبة بلع: منظار أول; العلاج الطويل: راجع الحاجة كل سنة; الإيقاف بعد شهور: نزّل بالتدريج عشان ما يرجع الحمض بقوة
-preg: الأوميبرازول معلوماته أكثر وهو المفضل. الرضاعة: معلومات قليلة.
+preg: النشرة الأوروبية بتمنعه بالحمل والرضاعة. الأوميبرازول معلوماته أكثر وهو المفضل.
 mon: الأعراض بعد 4–8 أسابيع، المغنيسيوم وفيتامين ب12 مع الاستعمال الطويل
 ix: ريلبيفيرين: ممنوع; أتازانافير: مستوى أقل; كيتوكونازول، إيتراكونازول، الحديد: امتصاص أقل; ميثوتريكسات بجرعة عالية: مستوى أعلى; ديجوكسين: مستوى أعلى شوي; وارفارين: راقب INR; كلوبيدوغريل: تأثير قليل
-pearl: خذه قبل الفطور متل باقي مثبطات المضخة، إلا بقرحة الاثني عشر النشرة بتقول بعد الفطور. وبكل الحالات: نفس الوقت كل يوم.
+pearl: خذه الصبح قبل الأكل. الأكل ما بيغير مفعوله؛ بس الموعد الثابت هو اللي بيمنع النسيان.
 
 @promethazine
 frm: أقراص 10 ملغ، 25 ملغ؛ شراب 5 ملغ/5 مل؛ حقن 25 ملغ/مل (Phenergan)
 moa: حاصر H1 من الجيل الأول ومن عيلة الفينوثيازين، تأثيره قوي كمضاد كولين ومهدئ ومضاد غثيان.
 ind: الحساسية والشرى والحكة; دوار السفر; الغثيان والاستفراغ; تهدئة قصيرة قبل العمليات; التفاعلات التحسسية، بعد الأدرينالين
-dose: الحساسية، بالغين: 25 ملغ قبل النوم، أو 10–20 ملغ مرتين لثلاث مرات يومياً | دوار السفر، بالغين: 25 ملغ قبل السفر بـ 30–60 دقيقة، وكررها بعد 8–12 ساعة | الاستفراغ، بالغين: 12.5–25 ملغ كل 4–6 ساعات | أطفال 5–9 سنين: 10–25 ملغ قبل النوم أو 5–10 ملغ مرتين يومياً | أطفال 2–4 سنين: 5–15 ملغ قبل النوم، بس إذا الطبيب قرر | الحقن: 25 ملغ بالعضل عميق؛ والوريدي بس مخفف لـ 1 ملغ/مل أو أقل، تسريب | كبار السن: 10 ملغ بالبداية، أو تجنّبه
-max: 100 ملغ يومياً
+dose: الحساسية، بالغين وفوق 10 سنين: 25 ملغ قبل النوم، ولحد 25 ملغ مرتين يومياً عند الحاجة | دوار السفر، بالغين وفوق 10 سنين: 25 ملغ ليلة السفر، وكررها بعد 6–8 ساعات عند الحاجة | الاستفراغ، بالغين (النشرة الأمريكية): 12.5–25 ملغ كل 4–6 ساعات | أطفال 6–10 سنين: 10–25 ملغ قبل النوم أو 5–10 ملغ مرتين يومياً، ومش أكثر من 25 ملغ باليوم؛ وللسفر 10 ملغ | أطفال 2–5 سنين: ممنوع يستعملوه (هلوسة وعدوانية) | الحقن: 25 ملغ بالعضل عميق؛ والوريدي بس مخفف لـ 1 ملغ/مل أو أقل، تسريب | كبار السن: 10 ملغ بالبداية، أو تجنّبه
+max: بالفم 75 ملغ يومياً (النشرة الأيرلندية)، وأطفال 6–10 سنين 25 ملغ يومياً؛ وبالحقن 100 ملغ
 tox: نوم عميق أو هيجان، جفاف فم، توسع بؤبؤ، قلب سريع، اختلاجات، QRS عريض؛ والأطفال ممكن يهلوسوا.
 anti: لا يوجد ترياق. علاج داعم، بنزوديازيبين للاختلاجات، بيكربونات لـ QRS العريض؛ ولا تعطي أدرينالين لنزول الضغط.
 ade: نعاس; جفاف فم; دوخة; زغللة; إمساك; صعوبة تبول
 sade: بطء تنفس قاتل عند الأطفال تحت سنتين (تحذير صندوقي); غنغرينا إذا الحقنة تسربت أو دخلت شريان (تحذير صندوقي); المتلازمة الخبيثة للذهان (NMS); تشنج عضلات; اختلاجات; طول QT; يرقان
-ci: الأطفال تحت سنتين; غيبوبة أو تهدئة قوية من أدوية ثانية; الحقن تحت الجلد أو بالشريان; مثبط MAO بآخر 14 يوم (بريطانيا); حساسية من الفينوثيازين
+ci: الأطفال تحت سنتين، وتحت 6 سنين بالنشرات البريطانية والأيرلندية الحالية; غيبوبة أو تهدئة قوية من أدوية ثانية; الحقن تحت الجلد أو بالشريان; مثبط MAO بآخر 14 يوم (بريطانيا); حساسية من الفينوثيازين
 prec: انقطاع النفس وقت النوم أو ربو أو COPD; جلوكوما ضيقة الزاوية، تضخم بروستات، صرع; لا سواقة ولا كحول; طفل عم يستفرغ: لا تخبّي متلازمة راي أو ضربة راس; احمي حالك من الشمس
 preg: بينستعمل إذا في حاجة؛ وتجنّبه قرب الولادة. الرضاعة: تجنّب الجرعات المتكررة، الطفل ممكن ينعس.
 mon: التنفس والنعاس عند الأطفال، مكان الحقنة، الحركات
@@ -515,7 +515,7 @@ pearl: بيشتغل بس على الأكل اللي معه بالمعدة. ال�
 frm: كريم أو جل 0.025%، 0.05%، 0.1% (Retin-A)؛ كبسولات 10 ملغ (Vesanoid)
 moa: حمض فيتامين أ. على الجلد بيسرّع تجدد الخلايا وبيفتح الرؤوس السودا؛ وبابيضاض الدم من النوع النقوي بيخلي الخلايا المريضة تنضج.
 ind: حب الشباب مع رؤوس سودا (جلد); تجاعيد خفيفة وأثر الشمس (جلد); ابيضاض الدم النقوي الحاد APL (كبسولات)
-dose: حب الشباب: كمية قد حبة الحمص على كل الوجه وهو ناشف قبل النوم، بعد الغسيل بـ 20–30 دقيقة | أول أسابيع: ليلة بعد ليلة أو كل ثالث ليلة، وبعدها كل ليلة إذا انحمل | المفعول: أسوأ لـ 2–4 أسابيع، وأحسن بعد 6–12 أسبوع | ابيضاض الدم: 45 ملغ/م² يومياً على جرعتين مع الأكل، حسب البروتوكول | ابيضاض الدم مع قصور كلوي أو كبدي: 25 ملغ/م² يومياً
+dose: حب الشباب: كمية قد حبة الحمص على كل الوجه وهو ناشف قبل النوم، بعد الغسيل بـ 20–30 دقيقة | أول أسابيع: ليلة بعد ليلة أو كل ثالث ليلة، وبعدها كل ليلة إذا انحمل | المفعول: أسوأ لـ 2–4 أسابيع، وأحسن بعد 6–12 أسبوع | ابيضاض الدم: 22.5 ملغ/م² مرتين يومياً مع الأكل لحد ما يهدا المرض، وبينوقف بعدها بـ 30 يوم أو على 90 يوم | ابيضاض الدم مع قصور كلوي أو كبدي: 25 ملغ/م² يومياً
 max: الجلد: مرة باليوم؛ والكبسولات حسب البروتوكول
 tox: الجلد: احمرار وقشور. إذا انبلع: صداع، احمرار، شفايف ناشفة، ألم بطن.
 anti: لا يوجد ترياق. اغسل الجلد؛ علاج داعم.
@@ -532,7 +532,7 @@ pearl: أغلب المرضى بيتركوه بالأسبوع الثالث لأن
 frm: كريم 20%، جل 15% (Skinoren، Azelderm)
 moa: حمض طبيعي بيقتل بكتيريا حب الشباب، وبيفتح المسام، وبيهدّي الاحمرار، وبيخفف التصبغ الزايد.
 ind: حب شباب خفيف لمتوسط; الوردية مع حبوب (جل 15%); الكلف وآثار الحب (خارج النشرة)
-dose: حب الشباب: طبقة خفيفة مرتين يومياً، الصبح والمسا؛ ومرة يومياً بأول أسبوع إذا البشرة حساسة | الوردية: جل 15% مرتين يومياً لحد 12 أسبوع | الكلف: كريم 20% مرتين يومياً مع واقي شمس، لـ 3–6 شهور | كل الوجه: حوالي 2.5 سم من الكريم أو الجل | المفعول: من 4 أسابيع، وأحسن شي بعد شهور
+dose: حب الشباب: طبقة خفيفة مرتين يومياً، الصبح والمسا؛ ومرة يومياً بأول أسبوع إذا البشرة حساسة | الوردية: جل 15% مرتين يومياً لحد 12 أسبوع | الكلف: كريم 20% مرتين يومياً مع واقي شمس، لـ 3–6 شهور | كل الوجه: حوالي 2.5 سم من الكريم أو الجل | تحت 12 سنة: ما اندرس | المفعول: من 4 أسابيع، وأحسن شي بعد شهور
 max: 10 غ يومياً
 tox: قليلة كثير؛ تهيج أكثر.
 anti: ما في داعي لترياق. اغسله بالمي.
@@ -540,8 +540,8 @@ ade: لسعة أو حرقة بأول دقايق; حكة; احمرار; جفاف 
 sade: تفاعل تحسسي بالجلد (نادر); ربو أسوأ (نادر); بقع أفتح على البشرة الغامقة (نادر)
 ci: حساسية من حمض الأزيليك أو البروبيلين غليكول
 prec: ابعده عن العيون والفم والأماكن الرطبة; الوردية: تجنّب الحر والكحول والأكل الحار اللي بيزيدها; حرقة شديدة: مرة باليوم أو وقّفه; على جلد نظيف وناشف، وبعده مرطب
-preg: من أول الخيارات لحب الشباب بالحمل. الرضاعة: مناسب، وابعده عن الصدر.
+preg: الإرشادات بتستعمله لحب الشباب بالحمل لأن امتصاصه قليل؛ والنشرة البريطانية بتطلب حذر. الرضاعة: ممكن، وابعد الطفل عن الجلد المدهون.
 mon: تحمّل الجلد، الاستجابة بعد 4 و12 أسبوع
 ix: ما في تداخلات مهمة معروفة; تونر كحولي ومقشرات وتقشير قوي: تهيج أكثر; تريتينوين أو أدابالين: بينستعمل بوقت ثاني من اليوم
-pearl: حامل عندها حب شباب، أو حب بيترك آثار غامقة؟ فكر فيه أول: مش ريتينويد، وما بيعمل حساسية شمس، وبيخفف الآثار كمان.
+pearl: حامل عندها حب شباب، أو حب بيترك آثار غامقة؟ اقترحه على الطبيب: مش ريتينويد، وما بيعمل حساسية شمس، وبيخفف الآثار كمان.
 """

@@ -82,5 +82,11 @@ REFS = {
  'bromocriptine': [('eMC – bromocriptine 2.5 mg SmPC', 'https://www.medicines.org.uk/emc/product/1202/smpc'), ('EMA – bromocriptine referral', 'https://www.ema.europa.eu/en/documents/referral/bromocriptine-article-31-referral-annex-iii_en.pdf')],
  'varenicline': [('Pfizer label – Chantix', 'https://labeling.pfizer.com/ShowLabeling.aspx?id=557')],
  'vardenafil': [('DailyMed – vardenafil', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=083a3282-254f-4042-b0eb-70f76a279f10')],
- 'promethazine': [('DailyMed – promethazine injection', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c525cb2c-9a01-4a9b-ad2c-08630719953d')],
+ 'promethazine': [('eMC – Phenergan 25 mg tablets SmPC', 'https://www.medicines.org.uk/emc/product/5588/smpc'), ('HPRA – Phenergan oral solution SmPC', 'https://assets.hpra.ie/products/Human/18061/Licence_PA23180-011-001_19062025115648.pdf'), ('DailyMed – promethazine injection', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c525cb2c-9a01-4a9b-ad2c-08630719953d')],
+ 'rasagiline': [('DailyMed – Azilect', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60')],
+ 'rabeprazole': [('eMC – Pariet SmPC', 'https://www.medicines.org.uk/emc/product/7867/smpc')],
+ 'calcitriol': [('DailyMed – calcitriol capsules', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=167a669f-7b7e-46ea-9331-567bf19d8787')],
+ 'sevelamer': [('EMA – Renvela product information', 'https://ema.europa.eu/en/documents/product-information/renvela-epar-product-information_en.pdf'), ('FDA label – Renagel', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/021179s038lbl.pdf')],
+ 'tretinoin': [('DailyMed – tretinoin capsules', 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=045258e2-5efb-4147-bf74-4c43af04dccc')],
+ 'azelaic-acid': [('eMC – Skinoren 20% cream SmPC', 'https://www.medicines.org.uk/emc/product/285/smpc')],
 }
