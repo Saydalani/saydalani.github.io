@@ -5,3 +5,4 @@
 - قوائم التخفيض / cut lists: —
 - مطابق / matched: **5686 / 8018** variants · cuts applied: 0
 - غير مطابق / unmatched: 2332 → reports/unmatched_variants.csv
+- لا تغيير على الأسعار / no price changes.
