@@ -2,7 +2,7 @@
 EN = r"""
 @amisulpride
 frm: Tablets 50, 100, 200, 400 mg; oral solution 100 mg/mL (Solian)
-moa: Blocks dopamine D2 and D3 receptors. Low doses act mainly before the synapse and raise dopamine (helps negative symptoms); high doses block it after the synapse (helps hallucinations and delusions).
+moa: Substituted benzamide: selective D2/D3 antagonist with limbic preference and negligible affinity for 5-HT2A, H1, muscarinic and α-adrenergic receptors. Low doses (50–300 mg/day) block presynaptic autoreceptors → ↑ dopaminergic transmission (negative symptoms); higher doses (400–800 mg/day) block postsynaptic receptors (positive symptoms). Excreted mainly unchanged by the kidney.
 ind: Schizophrenia with positive symptoms; Schizophrenia with mainly negative symptoms
 dose: Positive symptoms: 400–800 mg daily, divided twice daily if above 300 mg | Mainly negative symptoms: 50–300 mg once daily, usually 100 mg | CrCl 30–60: half the dose | CrCl 10–30: one third of the dose | Elderly: with caution — low BP and sedation | Children before puberty: contraindicated
 max: 1,200 mg/day
@@ -15,11 +15,11 @@ prec: Kidney disease — it leaves through the kidneys; Low potassium or magnesi
 preg: Not recommended; newborn may have withdrawal in the third trimester. Do not breastfeed.
 mon: ECG, potassium, prolactin if symptoms, weight, glucose, kidney function, movements
 ix: Levodopa and dopamine agonists — oppose each other; Citalopram, amiodarone, methadone, macrolides — QT prolongation; Alcohol and sedatives — more sleepiness; Diuretics and laxatives — low potassium, arrhythmia; Antihypertensives — low BP
-pearl: The dose decides the job: 100 mg for a withdrawn, silent patient; 600 mg for voices and delusions.
+pearl: The dose determines receptor occupancy: 50–300 mg/day for predominant negative symptoms, 400–800 mg/day for positive symptoms. Reduce by half at CrCl 30–60 and to one third at 10–30 mL/min.
 
 @vortioxetine
 frm: Tablets 5, 10, 15, 20 mg (Brintellix, Trintellix)
-moa: Blocks serotonin reuptake and also acts on several serotonin receptors (activates 5-HT1A; blocks 5-HT3 and 5-HT7) → antidepressant effect with some benefit for concentration.
+moa: Multimodal antidepressant: inhibits SERT and modulates serotonin receptors directly (5-HT1A agonist, 5-HT1B partial agonist, 5-HT3, 5-HT7 and 5-HT1D antagonist) → secondary changes in noradrenergic, dopaminergic, cholinergic and glutamatergic transmission. Half-life ~66 hours; mainly CYP2D6.
 ind: Major depression in adults
 dose: Adults: 10 mg once daily, with or without food | Range: 5–20 mg daily by response | Elderly ≥65: start 5 mg | CYP2D6 poor metabolisers or strong CYP2D6 inhibitors: half the dose, max 10 mg | Renal impairment, mild to moderate hepatic impairment: no change | Stopping: from 15–20 mg, go down to 10 mg for a week first
 max: 20 mg/day
@@ -36,7 +36,7 @@ pearl: Fewer sexual problems than most SSRIs at low doses; the price is nausea, 
 
 @clomipramine
 frm: Tablets and capsules 10, 25, 50 mg; prolonged-release 75 mg (Anafranil)
-moa: Tricyclic with strong serotonin reuptake blockade (its metabolite blocks noradrenaline) → the tricyclic of choice for obsessive-compulsive disorder. Also blocks muscarinic, histamine and α1 receptors.
+moa: Tricyclic antidepressant: the parent drug is a potent SERT inhibitor and its metabolite desmethylclomipramine inhibits NET; the serotonergic potency underlies its efficacy in OCD. Also blocks muscarinic, H1 and α1 receptors (anticholinergic effects, sedation, orthostatic hypotension) and cardiac Na⁺ channels (QRS widening in overdose).
 ind: Obsessive-compulsive disorder; Depression; Panic disorder and phobias; Cataplexy with narcolepsy; Premature ejaculation (off-label)
 dose: Depression: start 10 mg daily, raise slowly to 30–150 mg daily, at bedtime or divided | OCD, adults: start 25 mg daily, raise to 100–150 mg over 2 weeks | OCD, children ≥10 years: start 25 mg daily, max 3 mg/kg or 200 mg | Panic: start 10 mg daily | Elderly: start 10 mg, usually 30–50 mg daily | Stopping: reduce over 4 weeks
 max: 250 mg/day
@@ -53,7 +53,7 @@ pearl: In OCD do not judge it before 10–12 weeks at a full dose; depression an
 
 @paracetamol-codeine
 frm: Tablets paracetamol 500 mg + codeine 8, 15 or 30 mg (Revacod, Solpadeine, co-codamol)
-moa: Paracetamol lowers pain and fever centrally; codeine is a weak opioid that CYP2D6 turns into morphine, the part that relieves pain.
+moa: Paracetamol: central analgesic and antipyretic (inhibition of CNS prostaglandin synthesis, activation of descending serotonergic pathways). Codeine: opioid prodrug with weak μ affinity, O-demethylated by CYP2D6 to morphine, which provides most of the analgesia. CYP2D6 poor metabolisers get little effect; ultra-rapid metabolisers risk morphine toxicity.
 ind: Short-term moderate pain not controlled by paracetamol or an NSAID alone
 dose: Adults: 1–2 tablets every 4–6 hours when needed | Daily limit: 8 tablets of 500 mg | 16–18 years: 1–2 tablets every 6 hours, max 8 daily | 12–15 years: 1 tablet every 6 hours, max 4 daily, only if other painkillers fail | Under 12 years: contraindicated | Low body weight, elderly, renal or hepatic impairment: smaller dose or longer interval | Duration: no more than 3 days without a doctor
 max: Paracetamol 4 g/day (3 g/day or less with low weight, alcohol use or liver disease); codeine 240 mg/day
@@ -66,11 +66,11 @@ prec: Ask about any other product with paracetamol; Not for chronic pain; Drivin
 preg: Avoid, especially late in pregnancy — newborn withdrawal and breathing depression. Breastfeeding: contraindicated.
 mon: Pain, bowel movements, sedation, number of tablets per day and days of use
 ix: Alcohol, benzodiazepines, sedatives — dangerous breathing depression; MAO inhibitors — avoid within 14 days; Paroxetine, fluoxetine, bupropion — codeine stops working; Warfarin — INR rises with regular use; Other paracetamol products — overdose; Anticholinergics — constipation, urinary retention
-pearl: People who turn codeine into morphine very fast are more common in the Middle East and North Africa than in Europe: unexpected sleepiness after a normal dose means stop it. If it does nothing at all, change the drug, not the dose.
+pearl: CYP2D6 ultra-rapid metabolisers are more frequent in Middle Eastern and North African populations than in Europeans: unexpected sedation after a normal dose means stop the drug. No response suggests a poor metaboliser: change the analgesic rather than raise the dose.
 
 @tinidazole
 frm: Tablets 500 mg (Fasigyn)
-moa: Nitroimidazole like metronidazole: reduced inside anaerobes and protozoa, then breaks their DNA. Its half-life is 12–14 hours, so short courses are enough.
+moa: 5-nitroimidazole prodrug: its nitro group is reduced by low-redox-potential electron carriers (ferredoxin) in anaerobes and protozoa → reactive intermediates that break DNA strands (bactericidal, amoebicidal, trichomonacidal). Half-life 12–14 hours, longer than metronidazole (~8 hours), which allows single-dose or short regimens.
 ind: Trichomoniasis; Giardiasis; Bacterial vaginosis; Intestinal amoebiasis and amoebic liver abscess; H. pylori in combination (alternative)
 dose: Trichomoniasis: 2 g single dose, treat the partner too | Giardiasis: 2 g single dose | Bacterial vaginosis: 2 g daily for 2 days, or 1 g daily for 5 days | Intestinal amoebiasis: 2 g daily for 3 days | Amoebic liver abscess: 2 g daily for 3–5 days | Children >3 years: 50 mg/kg single dose (max 2 g); daily for 3 days in intestinal amoebiasis, 3–5 days in liver abscess | Administration: with food | Haemodialysis: extra half dose after the session
 max: 2 g/day
@@ -87,7 +87,7 @@ pearl: One sentence for the counter: four tablets together with a meal, no alcoh
 
 @norfloxacin
 frm: Tablets 400 mg (Noroxin); eye drops 0.3%
-moa: Fluoroquinolone: inhibits bacterial DNA gyrase and topoisomerase IV. It reaches useful levels only in urine, gut and prostate, not in blood.
+moa: Fluoroquinolone: inhibits bacterial DNA gyrase (topoisomerase II) and topoisomerase IV → blocks DNA replication and stabilises strand breaks (bactericidal). Low serum levels but high concentrations in urine, prostate and gut lumen, so its use is limited to urinary, prostatic and enteric infections. CYP1A2 inhibitor.
 ind: Uncomplicated cystitis when there is no better option; Complicated urinary infection; Chronic bacterial prostatitis; Bacterial gastroenteritis, traveller's diarrhoea; Prevention of peritonitis in cirrhosis; Bacterial conjunctivitis (drops)
 dose: Uncomplicated cystitis: 400 mg twice daily for 3 days | Complicated urinary infection: 400 mg twice daily for 10–21 days | Prostatitis: 400 mg twice daily for 28 days | Peritonitis prevention: 400 mg once daily | CrCl ≤30: 400 mg once daily | Administration: 1 hour before or 2 hours after food or milk, with plenty of water | Eye drops: 1–2 drops four times daily for up to 7 days
 max: 800 mg/day
@@ -100,11 +100,11 @@ prec: Do not use for simple infections if another drug fits; Not for pyelonephri
 preg: Avoid. Breastfeeding: avoid or choose another drug.
 mon: Symptoms after 48–72 hours, urine culture, tendon pain, glucose in diabetics
 ix: Antacids, iron, zinc, calcium, sucralfate — block absorption, separate by 2 hours or more; Tizanidine — contraindicated; Theophylline and caffeine — higher level; Warfarin — higher INR; QT-prolonging drugs — arrhythmia; Glibenclamide — low glucose; NSAIDs — seizures
-pearl: Heel pain during the course is a red light: stop the tablet that day, before the tendon tears.
+pearl: Tendon pain or swelling requires immediate discontinuation; the risk of rupture is highest over age 60, with corticosteroids and in transplant recipients. Chelation with Ca²⁺, Mg²⁺, Fe²⁺ and Zn²⁺ markedly lowers absorption.
 
 @minocycline
 frm: Capsules and tablets 50 mg, 100 mg; prolonged-release for acne (Minocin)
-moa: Tetracycline: binds the 30S ribosomal subunit → stops protein synthesis. The most fat-soluble of the group, so it reaches skin and brain well; it also lowers inflammation.
+moa: Semisynthetic tetracycline: binds the 30S ribosomal subunit → blocks aminoacyl-tRNA binding to the A site → inhibits protein synthesis (bacteriostatic). The most lipophilic of the class → good penetration into sebum, skin and CNS (hence vestibular effects). Also anti-inflammatory: inhibits matrix metalloproteinases and neutrophil chemotaxis.
 ind: Moderate to severe acne; Rosacea (off-label); Skin infections including community MRSA; Respiratory and genital infections by susceptible bacteria
 dose: Adults, infection: 200 mg first, then 100 mg every 12 hours | Acne: 50 mg twice daily or 100 mg once daily, for up to 12 weeks then review | Acne, prolonged-release: about 1 mg/kg once daily | Children >8 years: 4 mg/kg first, then 2 mg/kg every 12 hours | CrCl <80: max 200 mg daily | Administration: full glass of water, sitting or standing, may be with food
 max: 200 mg/day after the first dose (400 mg in the first 24 hours for some infections)
@@ -121,7 +121,7 @@ pearl: Doxycycline does the same job in acne with less risk of lupus, hepatitis 
 
 @alogliptin
 frm: Tablets 6.25, 12.5, 25 mg (Vipidia, Nesina); with metformin; with pioglitazone
-moa: DPP-4 inhibitor: keeps GLP-1 and GIP longer → more insulin and less glucagon, only when glucose is high. No weight gain and little hypoglycaemia alone.
+moa: Highly selective DPP-4 inhibitor: prevents degradation of the incretins GLP-1 and GIP → glucose-dependent ↑ insulin and ↓ glucagon secretion. Weight-neutral with a low intrinsic risk of hypoglycaemia. Excreted 60–70% unchanged in urine, so the dose is reduced in renal impairment.
 ind: Type 2 diabetes with diet and exercise, alone or in combination
 dose: Adults: 25 mg once daily, with or without food | CrCl 30–59: 12.5 mg once daily | CrCl <30 or dialysis: 6.25 mg once daily, any time around dialysis | Mild to moderate hepatic impairment: no change | With a sulfonylurea or insulin: lower their dose to avoid hypoglycaemia
 max: 25 mg/day
@@ -134,11 +134,11 @@ prec: Heart failure — watch for swelling and breathlessness; History of pancre
 preg: Limited data, insulin is preferred. Breastfeeding: not known, avoid or choose another drug.
 mon: HbA1c every 3–6 months, kidney function, liver enzymes, stomach pain, signs of heart failure
 ix: Sulfonylureas and insulin — hypoglycaemia; GLP-1 agonists — no added benefit; ACE inhibitors — angioedema with DPP-4 inhibitors; Steroids and thiazides — raise glucose; Metformin and pioglitazone — useful combinations
-pearl: Three tablets, three kidneys: 25, 12.5 and 6.25 mg. Look at the creatinine before you choose the box.
+pearl: Dose follows creatinine clearance: ≥60 mL/min 25 mg; 30–59 mL/min 12.5 mg; <30 mL/min or dialysis 6.25 mg once daily. Persistent severe abdominal pain: stop and check lipase.
 
 @itopride
 frm: Tablets 50 mg; prolonged-release 150 mg (Ganaton)
-moa: Blocks dopamine D2 receptors and inhibits acetylcholinesterase → the stomach empties better, with little entry to the brain and no meaningful QT effect.
+moa: Prokinetic with a dual action: D2-receptor antagonism plus acetylcholinesterase inhibition → ↑ acetylcholine at the myenteric plexus → ↑ gastric motility and emptying. Metabolised by flavin mono-oxygenase (not CYP450), with low CNS penetration and no clinically relevant QT prolongation.
 ind: Functional dyspepsia — bloating, early fullness, upper stomach pain; Nausea and less appetite from chronic gastritis; Reflux symptoms, as an addition (off-label)
 dose: Adults: 50 mg three times daily before meals | Prolonged-release: 150 mg once daily before food | Elderly: may reduce the dose | Renal or hepatic impairment: with caution, stop if side effects appear | Duration: review after 2–4 weeks; no more than 8 weeks was studied
 max: 150 mg/day
@@ -155,7 +155,7 @@ pearl: The useful difference from domperidone: no known QT signal, so it suits a
 
 @tobramycin-dexamethasone
 frm: Eye drops and ointment, tobramycin 0.3% + dexamethasone 0.1% (Tobradex)
-moa: Tobramycin kills bacteria (30S ribosome); dexamethasone calms inflammation. The steroid helps the redness but can hide an infection.
+moa: Tobramycin (aminoglycoside): binds the 30S ribosomal subunit → mRNA misreading and inhibition of protein synthesis (bactericidal; includes Pseudomonas). Dexamethasone (glucocorticoid): ↓ phospholipase A2 activity and cytokine transcription → ↓ ocular inflammation, at the cost of masking infection and raising intraocular pressure.
 ind: Eye inflammation that needs a steroid with bacterial infection or risk of it; After cataract surgery; Blepharitis with inflammation
 dose: Drops: 1–2 drops every 4–6 hours | First 1–2 days, severe: every 2 hours | Ointment: 1 cm strip up to 3–4 times daily, or at night with the drops in the day | After surgery: 1 drop four times daily, up to 14–24 days by the surgeon's plan | Children ≥2 years: as adults | Several drops: wait 5 minutes between them, ointment last
 max: Not more than 20 mL (or 8 g ointment) in the first prescription without an eye check
@@ -172,7 +172,7 @@ pearl: Painful red eye, poor vision or light sensitivity? Send to an eye doctor.
 
 @latanoprost
 frm: Eye drops 0.005% (50 mcg/mL), 2.5 mL (Xalatan)
-moa: Prostaglandin F2α analogue: opens the uveoscleral outflow of aqueous humour → eye pressure falls by about 25–35%.
+moa: Prostaglandin F2α analogue (isopropyl-ester prodrug hydrolysed by corneal esterases): selective FP-receptor agonist → matrix metalloproteinase-mediated remodelling of the ciliary muscle → ↑ uveoscleral outflow → intraocular pressure falls by 25–35%. Onset 3–4 hours, peak effect 8–12 hours.
 ind: Open-angle glaucoma; High eye pressure
 dose: Adults: 1 drop in the affected eye once daily, in the evening | More than once daily: works less, not more | Children: as adults (specialist) | Missed dose: skip it, one drop the next evening | Other eye drops: wait at least 5 minutes | Onset: 3–4 hours, best at 8–12 hours
 max: 1 drop per eye per day
@@ -189,7 +189,7 @@ pearl: Unopened bottle in the fridge, opened bottle at room temperature for 4 we
 
 @latanoprost-timolol
 frm: Eye drops latanoprost 0.005% + timolol 0.5%, 2.5 mL (Xalacom)
-moa: Latanoprost drains more fluid, timolol (non-selective beta-blocker) makes less of it → lower pressure than either alone.
+moa: Complementary actions: latanoprost (FP-receptor agonist) ↑ uveoscleral outflow; timolol (non-selective β-blocker) ↓ cAMP in the ciliary epithelium → ↓ aqueous humour production. The combination lowers intraocular pressure more than either component. Timolol absorbed through the nasolacrimal duct can cause bronchospasm and bradycardia.
 ind: Open-angle glaucoma or high eye pressure not controlled by one drug
 dose: Adults: 1 drop in the affected eye once daily | Missed dose: the next dose as planned, never two | Other drops: wait at least 5 minutes | Technique: close the eye and press the inner corner for 2 minutes | Children: not established
 max: 1 drop per eye per day
@@ -202,11 +202,11 @@ prec: Ask about asthma before every first dispensing; Diabetes; Before surgery �
 preg: Avoid. Breastfeeding: the label says do not use it.
 mon: Eye pressure, pulse and BP, breathing, iris colour
 ix: Oral beta-blockers — additive slow heart; Verapamil and diltiazem — heart block; Another prostaglandin drop — avoid; Digoxin and amiodarone — bradycardia; Adrenaline — weaker response in anaphylaxis; Clonidine — rebound hypertension
-pearl: It is a small drop with a whole beta-blocker inside: a cough or wheeze that starts after it is the drop until proven otherwise.
+pearl: Systemic β-blockade follows nasolacrimal absorption: contraindicated in asthma, severe COPD, sinus bradycardia and second- or third-degree AV block. Nasolacrimal occlusion for 2 minutes lowers exposure. New cough or wheeze should be attributed to timolol until excluded.
 
 @travoprost
 frm: Eye drops 0.004% (40 mcg/mL), 2.5 mL (Travatan)
-moa: Prostaglandin F2α analogue (full FP agonist): increases the outflow of aqueous humour → eye pressure falls for more than 24 hours.
+moa: Prostaglandin F2α analogue (isopropyl-ester prodrug): the free acid is a highly selective full FP-receptor agonist → ↑ uveoscleral outflow (and to a lesser extent trabecular) → intraocular pressure falls within about 2 hours, with a maximum at 12 hours and an effect lasting more than 24 hours.
 ind: Open-angle glaucoma; High eye pressure
 dose: Adults: 1 drop in the affected eye once daily, in the evening | More than once daily: may work less | Children: from 2 months in Europe, 16 years in the US (specialist) | Other eye drops: wait at least 5 minutes | Renal or hepatic impairment: no change
 max: 1 drop per eye per day
@@ -219,11 +219,11 @@ prec: Pregnant women or those trying to conceive should not touch it — wash of
 preg: Contraindicated or avoid (it can pass through skin). Breastfeeding: not recommended.
 mon: Eye pressure after 4–6 weeks, optic nerve and visual field yearly
 ix: Another prostaglandin drop — avoid; Timolol, brinzolamide, brimonidine — useful addition; NSAID eye drops — may change the effect
-pearl: Two different eyelashes after one-eye treatment is expected: warn the patient before the mirror does.
+pearl: Unilateral treatment causes asymmetric eyelash growth and possible permanent iris and periocular pigmentation: counsel before starting. Preservative-free or polyquaternium formulations suit ocular surface disease.
 
 @bimatoprost
 frm: Eye drops 0.01%, 0.03% (Lumigan); eyelash solution 0.03% (Latisse)
-moa: Prostamide analogue: increases both outflow routes of aqueous humour → eye pressure falls by about 7–8 mmHg; also lengthens the growth phase of eyelashes.
+moa: Synthetic prostamide analogue: ↑ aqueous outflow by both the trabecular and uveoscleral routes → intraocular pressure falls by about 7–8 mmHg. Prolongs the anagen phase of eyelash follicles (hypertrichosis) and increases melanin in the iris and periocular skin.
 ind: Open-angle glaucoma; High eye pressure; Thin or short eyelashes (Latisse)
 dose: Glaucoma: 1 drop in the affected eye once daily, in the evening | Eyelashes: 1 drop on the base of the upper lashes nightly with a new applicator for each eye; result in 8–16 weeks | More than once daily: works less | Other eye drops: wait at least 5 minutes | Children: not recommended for glaucoma
 max: 1 drop per eye per day
@@ -240,7 +240,7 @@ pearl: Ask any glaucoma patient about "eyelash serum": some contain a prostaglan
 
 @otilonium
 frm: Tablets 20 mg, 40 mg (Spasmomen)
-moa: Quaternary ammonium antispasmodic: blocks calcium entry in bowel smooth muscle, with weak muscarinic and tachykinin blockade. Hardly absorbed, so it acts locally.
+moa: Quaternary ammonium spasmolytic: blocks L-type (and T-type) Ca²⁺ channels in colonic smooth muscle, with weak antimuscarinic and tachykinin NK2-receptor antagonism → ↓ contractility and visceral hypersensitivity. Systemic absorption is about 3%, so it acts locally.
 ind: Irritable bowel syndrome — cramps, bloating; Bowel spasm
 dose: Adults: 40 mg two to three times daily, about 20 minutes before meals | Lower strength: 20 mg, 1–2 tablets two to three times daily | Duration: usually 4 weeks, then review; studied for 15 weeks | Under 18 years: not recommended | Elderly, renal or hepatic impairment: no specific change
 max: 120 mg/day
@@ -257,7 +257,7 @@ pearl: Take it before the meal that usually starts the cramp, not after the cram
 
 @bismuth-subcitrate
 frm: Tablets 120 mg (De-Nol); capsule 140 mg with metronidazole and tetracycline (Pylera)
-moa: Forms a protective layer on the ulcer base and damages the wall of H. pylori; stops it from sticking and helps other antibiotics beat resistance.
+moa: At gastric pH it precipitates and chelates with proteins at the ulcer base, forming a protective barrier against acid and pepsin; stimulates mucosal prostaglandin and bicarbonate secretion. Bactericidal to H. pylori: disrupts the cell wall, inhibits urease and adherence, and raises eradication rates against resistant strains.
 ind: H. pylori eradication, in quadruple therapy; Stomach and duodenal ulcer
 dose: Quadruple therapy: 120 mg four times daily (or 240 mg twice daily) + PPI twice daily + tetracycline 500 mg four times daily + metronidazole 500 mg three to four times daily, for 14 days (10–14) | Ulcer alone: 120 mg four times daily or 240 mg twice daily for 4 weeks, up to 8 | Administration: 30 minutes before meals and at bedtime, with water | Children: specialist only; Pylera not under 12 years | Severe renal impairment: do not use
 max: 480 mg/day for up to 2 months; not for long-term use
@@ -275,7 +275,7 @@ pearl: Tell the patient about black stools on day one, or they will stop the the
 AR = r"""
 @amisulpride
 frm: أقراص 50، 100، 200، 400 ملغ؛ محلول فموي 100 ملغ/مل (Solian)
-moa: بيسكّر مستقبلات الدوبامين D2 و D3. الجرعات القليلة بتشتغل قبل المشبك وبترفع الدوبامين (بتفيد الأعراض السلبية)؛ والعالية بتسكّره بعد المشبك (بتفيد الهلوسة والأوهام).
+moa: بنزاميد مستبدل: مضاد انتقائي لمستقبلات D2/D3 مع تفضيل للجهاز الحوفي، وألفته مهملة لمستقبلات 5-HT2A وH1 والمسكارين وα. الجرعات القليلة (50–300 ملغ يومياً) بتحصر المستقبلات الذاتية قبل المشبكية فبيزيد النقل الدوباميني (الأعراض السلبية)، والجرعات الأعلى (400–800 ملغ يومياً) بتحصر المستقبلات بعد المشبكية (الأعراض الإيجابية). بينطرح أغلبه بدون تغيير عن طريق الكلى.
 ind: الفصام مع أعراض إيجابية; الفصام مع أعراض سلبية غالبة
 dose: الأعراض الإيجابية: 400–800 ملغ يومياً، على مرتين إذا أكثر من 300 ملغ | أعراض سلبية غالبة: 50–300 ملغ مرة يومياً، وعادة 100 ملغ | تصفية 30–60: نص الجرعة | تصفية 10–30: ثلث الجرعة | كبار السن: بحذر، نزول ضغط ونعاس | الأطفال قبل البلوغ: ممنوع
 max: 1,200 ملغ يومياً
@@ -288,11 +288,11 @@ prec: مرض الكلى: بيطلع عن طريقها; نقص البوتاسيو
 preg: ما بينصح فيه؛ وبآخر ثلاث شهور ممكن يعمل أعراض انسحاب للمولود. لا رضاعة.
 mon: تخطيط القلب، البوتاسيوم، البرولاكتين إذا في أعراض، الوزن، السكر، وظائف الكلى، الحركة
 ix: الليفودوبا ومحفزات الدوبامين: بيعاكسوا بعض; السيتالوبرام والأميودارون والميثادون والماكروليدات: تطويل QT; الكحول والمهدئات: نعاس أكثر; المدرات والملينات: نقص بوتاسيوم واضطراب نظم; أدوية الضغط: نزول ضغط
-pearl: الجرعة بتحدد الشغل: 100 ملغ للمريض المنعزل الساكت؛ و600 ملغ للأصوات والأوهام.
+pearl: الجرعة بتحدد إشغال المستقبلات: 50–300 ملغ يومياً للأعراض السلبية الغالبة، و400–800 ملغ يومياً للأعراض الإيجابية. نص الجرعة عند CrCl 30–60، وثلثها عند 10–30 مل/دقيقة.
 
 @vortioxetine
 frm: أقراص 5، 10، 15، 20 ملغ (Brintellix، Trintellix)
-moa: بيثبط رجوع السيروتونين وبيشتغل كمان على كم مستقبل سيروتونين (بيحفز 5-HT1A وبيسكّر 5-HT3 و 5-HT7)، فبيعالج الاكتئاب وبيفيد شوي بالتركيز.
+moa: مضاد اكتئاب متعدد الآليات: بيثبط SERT وبيعدّل مستقبلات السيروتونين مباشرة (ناهض 5-HT1A، ناهض جزئي 5-HT1B، ومضاد 5-HT3 و5-HT7 و5-HT1D)، فبيتغير النقل النورأدرينالي والدوباميني والكوليني والغلوتاماتي بشكل ثانوي. عمر النصف حوالي 66 ساعة؛ أيضه أساساً CYP2D6.
 ind: الاكتئاب الشديد عند البالغين
 dose: بالغين: 10 ملغ مرة يومياً، مع الأكل أو بدونه | المدى: 5–20 ملغ يومياً حسب الاستجابة | كبار السن ≥65: ابدأ 5 ملغ | ضعاف استقلاب CYP2D6 أو مع مثبطاته القوية: نص الجرعة، لحد 10 ملغ | قصور كلوي، أو كبدي خفيف لمتوسط: بدون تعديل | الإيقاف: من 15–20 ملغ انزل لـ 10 ملغ لأسبوع أول
 max: 20 ملغ يومياً
@@ -309,7 +309,7 @@ pearl: مشاكل جنسية أقل من أغلب أدوية SSRI بالجرعا
 
 @clomipramine
 frm: أقراص وكبسولات 10، 25، 50 ملغ؛ مديد الإطلاق 75 ملغ (Anafranil)
-moa: ثلاثي الحلقات بيثبط رجوع السيروتونين بقوة (وناتجه بيثبط النورأدرينالين)، فهو المختار من عائلته للوسواس القهري. وبيسكّر كمان مستقبلات المسكارين والهيستامين و α1.
+moa: مضاد اكتئاب ثلاثي الحلقة: الدواء الأصلي مثبط قوي لـ SERT ومستقلبه ديسميثيل كلوميبرامين بيثبط NET؛ وقوته السيروتونينية هي أساس فعاليته بالوسواس القهري. بيحصر كمان مستقبلات المسكارين وH1 وα1 (تأثيرات مضادة للكولين، تهدئة، هبوط ضغط انتصابي) وقنوات Na⁺ القلبية (توسع QRS بالجرعة الزائدة).
 ind: الوسواس القهري; الاكتئاب; نوبات الهلع والرهاب; الجمدة (cataplexy) مع النوم القهري; سرعة القذف (خارج النشرة)
 dose: الاكتئاب: ابدأ 10 ملغ يومياً، وزيد ببطء لـ 30–150 ملغ يومياً، قبل النوم أو مقسومة | الوسواس، بالغين: ابدأ 25 ملغ يومياً، وارفع لـ 100–150 ملغ على أسبوعين | الوسواس، أطفال ≥10 سنين: ابدأ 25 ملغ يومياً، لحد 3 ملغ/كغ أو 200 ملغ | الهلع: ابدأ 10 ملغ يومياً | كبار السن: ابدأ 10 ملغ، وعادة 30–50 ملغ يومياً | الإيقاف: قلل على 4 أسابيع
 max: 250 ملغ يومياً
@@ -326,7 +326,7 @@ pearl: بالوسواس لا تحكم عليه قبل 10–12 أسبوع بجر�
 
 @paracetamol-codeine
 frm: أقراص باراسيتامول 500 ملغ + كوديين 8 أو 15 أو 30 ملغ (Revacod، Solpadeine، co-codamol)
-moa: الباراسيتامول بيخفف الألم والحرارة مركزياً؛ والكوديين أفيون ضعيف بيحوله CYP2D6 لمورفين، وهاد الجزء اللي بيسكّن.
+moa: الباراسيتامول: مسكّن وخافض حرارة مركزي (تثبيط تصنيع البروستاغلاندين بالجهاز العصبي المركزي وتنشيط المسارات السيروتونينية النازلة). الكودايين: دواء أفيوني أولي ألفته ضعيفة لـ μ، بيحوّله CYP2D6 لمورفين وهو مصدر أغلب التسكين. بطيئو الأيض بـ CYP2D6 استفادتهم قليلة، وفائقو السرعة معرضين لسمّية المورفين.
 ind: ألم متوسط لفترة قصيرة ما استجاب للباراسيتامول أو مضاد التهاب لحاله
 dose: بالغين: 1–2 حبة كل 4–6 ساعات وقت الحاجة | الحد اليومي: 8 حبات من عيار 500 ملغ | 16–18 سنة: 1–2 حبة كل 6 ساعات، لحد 8 يومياً | 12–15 سنة: حبة كل 6 ساعات، لحد 4 يومياً، وبس إذا المسكنات الثانية ما نفعت | تحت 12 سنة: ممنوع | وزن قليل، كبار السن، قصور كلوي أو كبدي: جرعة أقل أو فترة أطول | المدة: مش أكثر من 3 أيام بدون طبيب
 max: باراسيتامول 4 غ يومياً (3 غ أو أقل مع الوزن القليل أو الكحول أو مرض الكبد)؛ كوديين 240 ملغ يومياً
@@ -339,11 +339,11 @@ prec: اسأل عن أي دوا ثاني فيه باراسيتامول; مش ل�
 preg: تجنّبه، خصوصاً بآخر الحمل: انسحاب وتثبيط تنفس للمولود. الرضاعة: ممنوع.
 mon: الألم، حركة الأمعاء، النعاس، عدد الحبات باليوم وعدد أيام الاستعمال
 ix: الكحول والبنزوديازيبينات والمهدئات: تثبيط تنفس خطير; مثبطات MAO: تجنّبه خلال 14 يوم; الباروكسيتين والفلوكسيتين والبوبروبيون: الكوديين بيبطل يشتغل; الوارفارين: بيرتفع INR مع الاستعمال المنتظم; أدوية ثانية فيها باراسيتامول: جرعة زائدة; مضادات الكولين: إمساك واحتباس بول
-pearl: اللي بيحولوا الكوديين لمورفين بسرعة كبيرة أكثر بالشرق الأوسط وشمال أفريقيا من أوروبا: نعاس مش متوقع بعد جرعة عادية يعني وقّفه. وإذا ما عمل إشي أبداً، غيّر الدوا مش الجرعة.
+pearl: فائقو سرعة الأيض بـ CYP2D6 أكثر بشعوب الشرق الأوسط وشمال أفريقيا من الأوروبيين: تهدئة غير متوقعة بعد جرعة عادية معناها إيقاف الدواء. عدم الاستجابة بيدل على أيض بطيء: غيّر المسكّن وما ترفع الجرعة.
 
 @tinidazole
 frm: أقراص 500 ملغ (Fasigyn)
-moa: نيتروإيميدازول متل الميترونيدازول: بيتفعّل جوا اللاهوائيات والأوليات وبيكسر DNA تبعها. ونصف عمره 12–14 ساعة، فالكورسات القصيرة بتكفي.
+moa: دواء أولي من 5-نيتروإيميدازول: مجموعة النيترو بتختزلها نواقل إلكترونات (الفيريدوكسين) باللاهوائيات والأوليات، فبتتكون مركبات وسيطة نشطة بتكسّر سلاسل DNA (قاتل للبكتيريا اللاهوائية والأميبا والمشعرات). عمر النصف 12–14 ساعة، أطول من الميترونيدازول (حوالي 8 ساعات)، فبيسمح بجرعة وحدة أو كورس قصير.
 ind: داء المشعرات; الجيارديا; التهاب المهبل البكتيري; أميبا الأمعاء وخراج الكبد الأميبي; جرثومة المعدة مع أدوية ثانية (بديل)
 dose: المشعرات: 2 غ جرعة وحدة، وعالج الزوج كمان | الجيارديا: 2 غ جرعة وحدة | التهاب المهبل البكتيري: 2 غ يومياً ليومين، أو 1 غ يومياً لـ 5 أيام | أميبا الأمعاء: 2 غ يومياً لـ 3 أيام | خراج الكبد الأميبي: 2 غ يومياً لـ 3–5 أيام | أطفال >3 سنين: 50 ملغ/كغ جرعة وحدة (لحد 2 غ)؛ ويومياً لـ 3 أيام بأميبا الأمعاء، و3–5 أيام بخراج الكبد | طريقة الأخذ: مع الأكل | غسيل الكلى: نص جرعة زيادة بعد الجلسة
 max: 2 غ يومياً
@@ -360,7 +360,7 @@ pearl: جملة وحدة عالكاونتر: أربع حبات مع بعض مع 
 
 @norfloxacin
 frm: أقراص 400 ملغ (Noroxin)؛ قطرة عين 0.3%
-moa: فلوروكينولون: بيثبط DNA gyrase و topoisomerase IV عند البكتيريا. بيوصل مستوى مفيد بس بالبول والأمعاء والبروستات، مش بالدم.
+moa: فلوروكينولون: بيثبط DNA gyrase (توبوإيزوميراز II) والتوبوإيزوميراز IV البكتيرية، فبيوقف تضاعف DNA وبيثبّت كسور السلاسل (قاتل للبكتيريا). تركيزه بالدم قليل وعالي بالبول والبروستات ولمعة الأمعاء، فاستعماله محصور بالتهابات المسالك والبروستات والأمعاء. مثبط لـ CYP1A2.
 ind: التهاب مثانة بسيط لما ما في خيار أحسن; التهاب بول معقد; التهاب بروستات بكتيري مزمن; التهاب أمعاء بكتيري وإسهال المسافرين; الوقاية من التهاب الصفاق بتشمع الكبد; التهاب ملتحمة بكتيري (قطرة)
 dose: التهاب مثانة بسيط: 400 ملغ مرتين يومياً لـ 3 أيام | التهاب بول معقد: 400 ملغ مرتين يومياً لـ 10–21 يوم | التهاب البروستات: 400 ملغ مرتين يومياً لـ 28 يوم | الوقاية من التهاب الصفاق: 400 ملغ مرة يومياً | تصفية ≤30: 400 ملغ مرة يومياً | طريقة الأخذ: قبل الأكل أو الحليب بساعة أو بعده بساعتين، مع مي كثير | قطرة العين: 1–2 نقطة أربع مرات يومياً لحد 7 أيام
 max: 800 ملغ يومياً
@@ -373,11 +373,11 @@ prec: لا تستعمله للالتهابات البسيطة إذا في دوا
 preg: تجنّبه. الرضاعة: تجنّبه أو اختار دوا ثاني.
 mon: الأعراض بعد 48–72 ساعة، زراعة البول، ألم الأوتار، السكر عند مرضى السكري
 ix: مضادات الحموضة والحديد والزنك والكالسيوم والسكرالفات: بيمنعوا الامتصاص، افصل ساعتين أو أكثر; التيزانيدين: ممنوع; الثيوفيلين والكافيين: مستوى أعلى; الوارفارين: INR أعلى; أدوية بتطوّل QT: اضطراب نظم; الغليبنكلاميد: نزول سكر; مضادات الالتهاب: تشنجات
-pearl: ألم بالكعب وقت الكورس ضو أحمر: وقّف الحبة بنفس اليوم، قبل ما يتمزق الوتر.
+pearl: ألم أو تورم وتر معناه إيقاف فوري؛ وخطر التمزق أعلى فوق 60 سنة ومع القشرانيات السكرية وبعد زراعة الأعضاء. الارتباط مع Ca²⁺ وMg²⁺ وFe²⁺ وZn²⁺ بيقلل الامتصاص كثير.
 
 @minocycline
 frm: كبسولات وأقراص 50 ملغ، 100 ملغ؛ مديد الإطلاق لحب الشباب (Minocin)
-moa: تتراسيكلين: بيرتبط بوحدة الريبوسوم 30S، فبيوقف تصنيع البروتين. وهو أكثر واحد بعائلته بيذوب بالدهن، فبيوصل الجلد والدماغ منيح؛ وبيخفف الالتهاب كمان.
+moa: تتراسيكلين نصف صناعي: بيرتبط بالوحدة 30S، فبيمنع ارتباط aminoacyl-tRNA بالموقع A وبيثبط تصنيع البروتين (كابح لنمو البكتيريا). أكثر أفراد الزمرة ذوباناً بالدهون، فاختراقه منيح للزهم والجلد والجهاز العصبي المركزي (ومن هون الأعراض الدهليزية). وإله تأثير مضاد للالتهاب: بيثبط الميتالوبروتيناز وانجذاب العدلات.
 ind: حب شباب متوسط لشديد; الوردية (خارج النشرة); التهابات جلد ومنها MRSA المجتمعية; التهابات تنفسية وتناسلية من بكتيريا حساسة إله
 dose: بالغين، التهاب: 200 ملغ أول مرة، بعدين 100 ملغ كل 12 ساعة | حب الشباب: 50 ملغ مرتين يومياً أو 100 ملغ مرة يومياً، لحد 12 أسبوع وبعدها راجع | حب الشباب، مديد الإطلاق: حوالي 1 ملغ/كغ مرة يومياً | أطفال >8 سنين: 4 ملغ/كغ أول مرة، بعدين 2 ملغ/كغ كل 12 ساعة | تصفية <80: لحد 200 ملغ يومياً | طريقة الأخذ: كاسة مي كاملة، قاعد أو واقف، وممكن مع الأكل
 max: 200 ملغ يومياً بعد أول جرعة (400 ملغ بأول 24 ساعة لبعض الالتهابات)
@@ -394,7 +394,7 @@ pearl: الدوكسيسيكلين بيعمل نفس الشغل بحب الشبا
 
 @alogliptin
 frm: أقراص 6.25، 12.5، 25 ملغ (Vipidia، Nesina)؛ مع ميتفورمين؛ مع بيوغليتازون
-moa: مثبط DPP-4: بيخلي GLP-1 و GIP يضلوا فترة أطول، فبيزيد الإنسولين وبيقل الغلوكاغون بس لما السكر يكون عالي. ما بيزيد الوزن ونزول السكر قليل لحاله.
+moa: مثبط عالي الانتقائية لـ DPP-4: بيمنع تحلل الإنكريتينات GLP-1 وGIP، فبيزيد إفراز الإنسولين وبيقل الغلوكاغون بشكل معتمد على الغلوكوز. محايد للوزن وخطر الهبوط لحاله قليل. 60–70% بينطرح بدون تغيير بالبول، فبتنزل الجرعة بالقصور الكلوي.
 ind: السكري من النوع الثاني مع حمية ورياضة، لحاله أو مع أدوية ثانية
 dose: بالغين: 25 ملغ مرة يومياً، مع الأكل أو بدونه | تصفية 30–59: 12.5 ملغ مرة يومياً | تصفية <30 أو غسيل كلى: 6.25 ملغ مرة يومياً، بأي وقت حوالين الجلسة | قصور كبدي خفيف لمتوسط: بدون تعديل | مع سلفونيل يوريا أو إنسولين: قلل جرعتهم حتى ما ينزل السكر
 max: 25 ملغ يومياً
@@ -407,11 +407,11 @@ prec: قصور القلب: انتبه للتورم وضيق النفس; الته
 preg: معلومات قليلة، والإنسولين أفضل. الرضاعة: مش معروف، تجنّبه أو اختار دوا ثاني.
 mon: التراكمي HbA1c كل 3–6 شهور، وظائف الكلى، إنزيمات الكبد، ألم البطن، علامات قصور القلب
 ix: السلفونيل يوريا والإنسولين: نزول سكر; محفزات GLP-1: ما في فائدة زيادة; مثبطات ACE: وذمة وعائية مع مثبطات DPP-4; الكورتيزون والثيازيد: بيرفعوا السكر; الميتفورمين والبيوغليتازون: تركيبات مفيدة
-pearl: ثلاث حبات لثلاث كلى: 25 و12.5 و6.25 ملغ. شوف الكرياتينين قبل ما تختار العلبة.
+pearl: الجرعة حسب تصفية الكرياتينين: 60 مل/دقيقة أو أكثر 25 ملغ؛ 30–59 مل/دقيقة 12.5 ملغ؛ أقل من 30 أو غسيل كلى 6.25 ملغ مرة يومياً. ألم بطن شديد مستمر: وقّفه وافحص الليباز.
 
 @itopride
 frm: أقراص 50 ملغ؛ مديد الإطلاق 150 ملغ (Ganaton)
-moa: بيسكّر مستقبلات الدوبامين D2 وبيثبط إنزيم الأستيل كولين إستراز، فالمعدة بتفضى أحسن، ودخوله للدماغ قليل وما إله تأثير مهم على QT.
+moa: محرّك للجهاز الهضمي بآلية مزدوجة: حصر مستقبلات D2 مع تثبيط الأسيتيل كولين إستراز، فبيزيد الأستيل كولين بالضفيرة العضلية المعوية وبتزيد حركة المعدة وتفريغها. أيضه بإنزيم flavin mono-oxygenase (مش CYP450)، ودخوله للجهاز العصبي المركزي قليل، وبدون إطالة QT مهمة سريرياً.
 ind: عسر هضم وظيفي: نفخة، شبع بكير، ألم فوق المعدة; غثيان وقلة شهية من التهاب معدة مزمن; أعراض الارتجاع، كإضافة (خارج النشرة)
 dose: بالغين: 50 ملغ ثلاث مرات يومياً قبل الأكل | مديد الإطلاق: 150 ملغ مرة يومياً قبل الأكل | كبار السن: ممكن تقلل الجرعة | قصور كلوي أو كبدي: بحذر، ووقّفه إذا طلعت أعراض جانبية | المدة: راجع بعد 2–4 أسابيع؛ واندرس لحد 8 أسابيع
 max: 150 ملغ يومياً
@@ -428,7 +428,7 @@ pearl: الفرق المفيد عن الدومبيريدون: ما في إشار
 
 @tobramycin-dexamethasone
 frm: قطرة ومرهم عين، توبرامايسين 0.3% + ديكساميثازون 0.1% (Tobradex)
-moa: التوبرامايسين بيقتل البكتيريا (ريبوسوم 30S)؛ والديكساميثازون بيهدي الالتهاب. الكورتيزون بيخفف الاحمرار بس ممكن يغطي على العدوى.
+moa: التوبراميسين (أمينوغلايكوزيد): بيرتبط بالوحدة 30S، فبيصير خطأ بقراءة mRNA وتثبيط لتصنيع البروتين (قاتل، وبيغطي Pseudomonas). الديكساميثازون (قشراني سكري): بيثبط فوسفوليباز A2 ونسخ السيتوكينات فبيقل التهاب العين، بس ممكن يخفي العدوى ويرفع ضغط العين.
 ind: التهاب عين بيحتاج كورتيزون مع عدوى بكتيرية أو خطر عدوى; بعد عملية المي البيضا; التهاب جفون
 dose: القطرة: 1–2 نقطة كل 4–6 ساعات | أول 1–2 يوم إذا شديد: كل ساعتين | المرهم: شريط 1 سم لحد 3–4 مرات يومياً، أو بالليل مع القطرة بالنهار | بعد العملية: نقطة أربع مرات يومياً، لحد 14–24 يوم حسب خطة الجراح | أطفال ≥سنتين: متل البالغين | أكثر من قطرة: استنى 5 دقايق بينهم، والمرهم آخر إشي
 max: مش أكثر من 20 مل (أو 8 غ مرهم) بأول وصفة بدون فحص عين
@@ -445,7 +445,7 @@ pearl: عين حمرا مع ألم أو ضعف نظر أو انزعاج من ا�
 
 @latanoprost
 frm: قطرة عين 0.005% (50 مكغ/مل)، 2.5 مل (Xalatan)
-moa: شبيه بروستاغلاندين F2α: بيفتح طريق التصريف العنبي الصلبي للسائل المائي، فبينزل ضغط العين حوالي 25–35%.
+moa: مشابه للبروستاغلاندين F2α (دواء أولي إستري بتحلله إسترازات القرنية): ناهض انتقائي لمستقبل FP، فبينشّط الميتالوبروتيناز وبيعيد تشكيل المادة بين خلايا العضلة الهدبية، وبيزيد التصريف العنبي الصلبي (uveoscleral)، وبينزل ضغط العين 25–35%. البداية 3–4 ساعات والذروة 8–12 ساعة.
 ind: الجلوكوما مفتوحة الزاوية; ارتفاع ضغط العين
 dose: بالغين: نقطة بالعين المصابة مرة يومياً، المسا | أكثر من مرة باليوم: بيشتغل أقل مش أكثر | أطفال: متل البالغين (اختصاصي) | جرعة منسية: اتركها، ونقطة وحدة مسا اليوم الثاني | قطرات ثانية: استنى 5 دقايق على الأقل | بداية المفعول: 3–4 ساعات، وأقواه بعد 8–12 ساعة
 max: نقطة وحدة لكل عين باليوم
@@ -462,7 +462,7 @@ pearl: العبوة المسكرة بالثلاجة، والمفتوحة برا 
 
 @latanoprost-timolol
 frm: قطرة عين لاتانوبروست 0.005% + تيمولول 0.5%، 2.5 مل (Xalacom)
-moa: اللاتانوبروست بيصرّف سائل أكثر، والتيمولول (حاصر بيتا غير انتقائي) بيقلل تصنيعه، فبينزل الضغط أكثر من كل واحد لحاله.
+moa: آليتين متكاملتين: اللاتانوبروست (ناهض FP) بيزيد التصريف العنبي الصلبي؛ والتيمولول (حاصر بيتا غير انتقائي) بيقلل cAMP بالظهارة الهدبية فبيقل إنتاج الخلط المائي. نزول ضغط العين أكثر من كل مادة لحالها. التيمولول الممتص عن طريق القناة الأنفية الدمعية ممكن يعمل تشنج قصبات وبطء قلب.
 ind: جلوكوما مفتوحة الزاوية أو ارتفاع ضغط عين ما انضبط على دوا واحد
 dose: بالغين: نقطة بالعين المصابة مرة يومياً | جرعة منسية: الجرعة الجاي بوقتها، وممنوع نقطتين | قطرات ثانية: استنى 5 دقايق على الأقل | الطريقة: سكّر العين واضغط على الزاوية الداخلية دقيقتين | أطفال: مش مثبت
 max: نقطة وحدة لكل عين باليوم
@@ -475,11 +475,11 @@ prec: اسأل عن الربو قبل كل أول صرفة; السكري; قبل
 preg: تجنّبه. الرضاعة: النشرة بتقول لا تستعمله.
 mon: ضغط العين، النبض والضغط، التنفس، لون القزحية
 ix: حاصرات بيتا الفموية: بطء قلب إضافي; الفيراباميل والديلتيازيم: حصار قلب; قطرة بروستاغلاندين ثانية: تجنّبها; الديجوكسين والأميودارون: بطء قلب; الأدرينالين: استجابة أضعف بالصدمة التحسسية; الكلونيدين: ارتفاع ضغط ارتدادي
-pearl: نقطة صغيرة وجواتها حاصر بيتا كامل: سعال أو صفير بدا بعدها سببه القطرة لحد ما يثبت العكس.
+pearl: في حصر بيتا جهازي عن طريق الامتصاص الأنفي الدمعي: ممنوع بالربو والانسداد الرئوي الشديد وبطء القلب الجيبي وإحصار AV درجة ثانية أو ثالثة. ضغط القناة الدمعية دقيقتين بيقلل التعرض. أي سعال أو صفير جديد بيُنسب للتيمولول لحد ما يُستبعد.
 
 @travoprost
 frm: قطرة عين 0.004% (40 مكغ/مل)، 2.5 مل (Travatan)
-moa: شبيه بروستاغلاندين F2α (محفز كامل لمستقبل FP): بيزيد تصريف السائل المائي، فبينزل ضغط العين لأكثر من 24 ساعة.
+moa: مشابه للبروستاغلاندين F2α (دواء أولي إستري): الحمض الحر ناهض كامل عالي الانتقائية لمستقبل FP، فبيزيد التصريف العنبي الصلبي (والتربيقي بدرجة أقل)، وبينزل ضغط العين خلال ساعتين تقريباً، والذروة عند 12 ساعة، والمفعول أكثر من 24 ساعة.
 ind: الجلوكوما مفتوحة الزاوية; ارتفاع ضغط العين
 dose: بالغين: نقطة بالعين المصابة مرة يومياً، المسا | أكثر من مرة باليوم: ممكن يشتغل أقل | أطفال: من عمر شهرين بأوروبا، و16 سنة بأمريكا (اختصاصي) | قطرات ثانية: استنى 5 دقايق على الأقل | قصور كلوي أو كبدي: بدون تعديل
 max: نقطة وحدة لكل عين باليوم
@@ -492,11 +492,11 @@ prec: الحامل أو اللي بتحاول تحمل ما لازم تلمسه:
 preg: ممنوع أو تجنّبه (ممكن يمر من الجلد). الرضاعة: ما بينصح فيه.
 mon: ضغط العين بعد 4–6 أسابيع، العصب البصري ومجال النظر كل سنة
 ix: قطرة بروستاغلاندين ثانية: تجنّبها; التيمولول والبرينزولاميد والبريمونيدين: إضافة مفيدة; قطرات مضادات الالتهاب: ممكن تغير التأثير
-pearl: رموش مختلفة بين العينين إذا العلاج لعين وحدة إشي متوقع: نبّه المريض قبل ما تنبّهه المراية.
+pearl: العلاج بعين وحدة بيعمل عدم تناظر بنمو الرموش وتصبغ ممكن يكون دائم بالقزحية والجلد حوالين العين: خبّر المريض قبل البدء. المستحضرات بدون مادة حافظة أو مع polyquaternium أنسب لأمراض سطح العين.
 
 @bimatoprost
 frm: قطرة عين 0.01%، 0.03% (Lumigan)؛ محلول رموش 0.03% (Latisse)
-moa: شبيه البروستاميد: بيزيد تصريف السائل المائي من الطريقين، فبينزل ضغط العين حوالي 7–8 ملم زئبق؛ وبيطوّل مرحلة نمو الرموش.
+moa: مشابه صناعي للبروستاميد: بيزيد تصريف الخلط المائي بالمسارين التربيقي والعنبي الصلبي، فبينزل ضغط العين حوالي 7–8 ملم زئبق. بيطوّل طور النمو (anagen) لبصيلات الرموش وبيزيد الميلانين بالقزحية والجلد حوالين العين.
 ind: الجلوكوما مفتوحة الزاوية; ارتفاع ضغط العين; رموش خفيفة أو قصيرة (Latisse)
 dose: الجلوكوما: نقطة بالعين المصابة مرة يومياً، المسا | الرموش: نقطة على أصل الرموش العلوية كل ليلة وبفرشاة جديدة لكل عين؛ والنتيجة بعد 8–16 أسبوع | أكثر من مرة باليوم: بيشتغل أقل | قطرات ثانية: استنى 5 دقايق على الأقل | أطفال: ما بينصح فيه للجلوكوما
 max: نقطة وحدة لكل عين باليوم
@@ -513,7 +513,7 @@ pearl: اسأل كل مريض جلوكوما عن «سيروم الرموش»: �
 
 @otilonium
 frm: أقراص 20 ملغ، 40 ملغ (Spasmomen)
-moa: مضاد تشنج من الأمونيوم الرباعي: بيمنع دخول الكالسيوم لعضل الأمعاء الملساء، مع تأثير ضعيف على مستقبلات المسكارين والتاكيكينين. بالكاد بينمتص، فشغله موضعي.
+moa: مضاد تشنج من مركبات الأمونيوم الرباعية: بيحصر قنوات Ca²⁺ من نوع L (وT) بعضلات القولون الملساء، مع حصر ضعيف للمسكارين ولمستقبل التاكيكينين NK2، فبتقل التقلصات وفرط الحساسية الحشوي. امتصاصه الجهازي حوالي 3%، فمفعوله موضعي.
 ind: القولون العصبي: مغص ونفخة; تشنج الأمعاء
 dose: بالغين: 40 ملغ مرتين لثلاث مرات يومياً، قبل الأكل بحوالي 20 دقيقة | العيار الأقل: 20 ملغ، 1–2 حبة مرتين لثلاث مرات يومياً | المدة: عادة 4 أسابيع، بعدين راجع؛ واندرس لـ 15 أسبوع | تحت 18 سنة: ما بينصح فيه | كبار السن، قصور كلوي أو كبدي: ما في تعديل محدد
 max: 120 ملغ يومياً
@@ -530,7 +530,7 @@ pearl: خذه قبل الوجبة اللي عادة بتبدأ المغص، مش
 
 @bismuth-subcitrate
 frm: أقراص 120 ملغ (De-Nol)؛ كبسولة 140 ملغ مع ميترونيدازول وتتراسيكلين (Pylera)
-moa: بيعمل طبقة حماية على قاع القرحة وبيضر جدار جرثومة المعدة؛ وبيمنعها تلزق وبيساعد المضادات الثانية تتغلب على المقاومة.
+moa: عند حموضة المعدة بيترسب وبيعمل معقدات مع بروتينات قاع القرحة، فبيكوّن حاجز واقي من الحمض والببسين؛ وبيحفز إفراز البروستاغلاندين والبيكربونات بالمخاطية. قاتل لـ H. pylori: بيخرّب جدار الخلية وبيثبط اليورياز والالتصاق، وبيرفع نسبة الاستئصال ضد السلالات المقاومة.
 ind: القضاء على جرثومة المعدة بالعلاج الرباعي; قرحة المعدة والاثني عشر
 dose: العلاج الرباعي: 120 ملغ أربع مرات يومياً (أو 240 ملغ مرتين يومياً) + PPI مرتين يومياً + تتراسيكلين 500 ملغ أربع مرات يومياً + ميترونيدازول 500 ملغ ثلاث لأربع مرات يومياً، لـ 14 يوم (10–14) | القرحة لحالها: 120 ملغ أربع مرات يومياً أو 240 ملغ مرتين يومياً لـ 4 أسابيع، لحد 8 | طريقة الأخذ: قبل الأكل بـ 30 دقيقة وقبل النوم، مع مي | أطفال: بس اختصاصي؛ و Pylera ممنوع تحت 12 سنة | قصور كلوي شديد: لا تستعمله
 max: 480 ملغ يومياً لحد شهرين؛ ومش للاستعمال الطويل

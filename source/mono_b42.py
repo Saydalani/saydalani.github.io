@@ -2,7 +2,7 @@
 EN = r"""
 @naloxone
 frm: Injection 0.4 mg/mL, 1 mg/mL; nasal spray 4 mg (Narcan)
-moa: Competitive opioid antagonist, strongest at the μ receptor: pushes the opioid off and restores breathing within 1–2 minutes IV. It has almost no effect if no opioid is present.
+moa: Competitive antagonist at opioid receptors (affinity μ > κ, δ) without agonist activity → displaces the agonist and reverses respiratory depression, sedation and miosis within 1–2 minutes IV. Its half-life (30–80 minutes) is shorter than that of most opioids, hence the risk of renarcotisation. Extensive first-pass metabolism, so oral bioavailability is negligible.
 ind: Opioid overdose with slow or absent breathing; Reversing opioid effect after anaesthesia; Suspected opioid cause in an unconscious patient
 dose: Overdose, adults: 0.4–2 mg IV, repeat every 2–3 minutes; no response after 10 mg — look for another cause | Opioid-dependent patient: start with 0.04–0.1 mg and increase, to avoid sudden withdrawal | After anaesthesia: 0.1–0.2 mg IV every 2–3 minutes until breathing is adequate | Children, overdose: 0.01 mg/kg IV, then 0.1 mg/kg if no response | Infusion: 2 mg in 500 mL (4 mcg/mL), rate by response | Nasal: 1 spray (4 mg) in one nostril, repeat every 2–3 minutes in the other nostril
 max: Question the diagnosis if there is no response after 10 mg in total
@@ -15,11 +15,11 @@ prec: Watch the patient for hours — it lasts 30–90 minutes, less than many o
 preg: Give when needed for a life-threatening overdose. Compatible with breastfeeding.
 mon: Breathing rate, oxygen saturation, level of consciousness, BP and ECG, for at least 2 hours after the last dose
 ix: Opioids — effect reversed; Buprenorphine and tramadol — only partial reversal
-pearl: The goal is a patient who breathes, not a patient who is fully awake and in pain: give small steps.
+pearl: Titrate to respiratory rate and oxygenation, not to full arousal: 0.04–0.1 mg increments in opioid-dependent patients avoid precipitated withdrawal. Observe for renarcotisation, especially with long-acting opioids.
 
 @lithium
 frm: Lithium carbonate tablets and capsules 300 mg; prolonged-release 400 mg, 450 mg (Priadel, Camcolit)
-moa: Not fully known: changes intracellular signalling (inositol, GSK-3) and stabilises neurotransmission → prevents mania and depression and lowers suicide risk.
+moa: Monovalent cation, mechanism not fully established: inhibits inositol monophosphatase (inositol depletion → ↓ Gq/phosphoinositide signalling) and glycogen synthase kinase-3β, with ↓ dopaminergic and glutamatergic and ↑ GABAergic transmission. Not metabolised; reabsorbed with sodium in the proximal tubule, so sodium or volume depletion raises its level.
 ind: Acute mania; Long-term prevention in bipolar disorder; Add-on in resistant depression (off-label)
 dose: Adults, start: 300 mg three times daily, then adjust by blood level | Acute mania: aim for 0.8–1.2 mmol/L | Maintenance: aim for 0.6–1 mmol/L | Elderly or eGFR 30–89: start low and go up slowly | eGFR <30: avoid | Blood sample: 12 hours after the last dose, first level after 3–7 days
 max: Set by the blood level, not the dose; toxicity starts at about 1.5 mmol/L
@@ -32,11 +32,11 @@ prec: Keep salt and fluid intake steady; Stop during vomiting, diarrhoea or feve
 preg: Raises the risk of heart defects in the first trimester; specialist decision. Usually avoid breastfeeding.
 mon: Level weekly until stable then every 3–6 months; creatinine, TSH, calcium and weight every 6 months; ECG over 40 years
 ix: ACE inhibitors, ARBs and thiazides — toxic levels; NSAIDs — toxic levels, paracetamol is safer; SSRIs and triptans — serotonin syndrome; Antipsychotics — neurotoxicity; Theophylline and high salt intake — lower the level
-pearl: Three words to teach: water, salt, painkillers. Dehydration, a sudden low-salt diet and ibuprofen are the classic roads to toxicity.
+pearl: Three factors precipitate toxicity: volume depletion, abrupt sodium restriction, and drugs that reduce lithium clearance (NSAIDs, thiazides, ACE inhibitors, ARBs). Take the level 12 hours after the last dose.
 
 @ivermectin
 frm: Tablets 3 mg, 6 mg (Stromectol); cream 1% (Soolantra); lotion 0.5%
-moa: Opens glutamate-gated chloride channels in parasites → paralysis and death. It hardly enters the human brain because P-glycoprotein pumps it out.
+moa: Macrocyclic lactone: binds glutamate-gated chloride channels in invertebrate nerve and muscle cells → ↑ Cl⁻ permeability → hyperpolarisation → paralysis and death of the parasite. Selective toxicity: mammals lack these channels, and P-glycoprotein limits entry into the CNS.
 ind: Scabies, including crusted scabies; Strongyloidiasis; River blindness (onchocerciasis); Head lice not responding to other treatment; Rosacea (cream)
 dose: Scabies: 200 mcg/kg once, repeat after 7–14 days | Crusted scabies: 200 mcg/kg on days 1, 2, 8, 9 and 15, with permethrin cream (add days 22 and 29 if severe) | Strongyloidiasis: 200 mcg/kg once (1–2 days) | River blindness: 150 mcg/kg once, repeat every 3–12 months | Rosacea: thin layer of cream once daily | Administration: with food for scabies; on an empty stomach for strongyloidiasis | Under 15 kg: not recommended by mouth
 max: Usually 200 mcg/kg per dose (400 mcg/kg in special regimens)
@@ -53,7 +53,7 @@ pearl: Itching can last 2–4 weeks after a successful scabies treatment: it is 
 
 @cisplatin
 frm: Injection 1 mg/mL (10 mg, 50 mg, 100 mg vials)
-moa: Platinum compound that cross-links DNA → blocks replication and triggers cell death, in any phase of the cell cycle.
+moa: Platinum coordination compound: aquated inside the cell, then forms covalent cross-links at N7 of guanine (mainly 1,2-intrastrand) → blocks replication and transcription → apoptosis. Cell-cycle non-specific. Uptake into proximal tubular cells (OCT2) explains its nephrotoxicity.
 ind: Testicular and ovarian cancer; Bladder cancer; Lung cancer; Head and neck and cervical cancer, with radiotherapy; Stomach and oesophageal cancer
 dose: Typical (IV): 50–100 mg/m² once every 3–4 weeks, or 20 mg/m² daily for 5 days, by protocol | With radiotherapy: 40 mg/m² weekly, or 100 mg/m² every 3 weeks | Hydration: 1–2 litres of saline before and after, with potassium and magnesium | CrCl 45–59: reduce, for example to 75% | CrCl <45: avoid, consider carboplatin | Vomiting prevention: 5-HT3 blocker + NK1 blocker + dexamethasone (with or without olanzapine)
 max: Doses above 100 mg/m² per cycle need a double check with the prescriber
@@ -70,7 +70,7 @@ pearl: The kidneys lose magnesium for weeks after cisplatin. Low potassium that 
 
 @dexmedetomidine
 frm: Concentrate 200 mcg/2 mL; ready-to-use 4 mcg/mL (Precedex)
-moa: Selective α2-adrenergic agonist in the brainstem (locus coeruleus) → sleep-like sedation with some pain relief, without depressing breathing much.
+moa: Highly selective α2-adrenoceptor agonist: α2A activation in the locus coeruleus → ↓ noradrenaline release → sedation resembling non-REM sleep, with spinal analgesia and an opioid-sparing effect. Central sympatholysis causes bradycardia and hypotension; a rapid bolus causes transient hypertension through peripheral α2B vasoconstriction. Minimal respiratory depression.
 ind: Sedation of ventilated patients in ICU; Sedation for procedures and surgery without intubation; Reducing agitation during ventilator weaning
 dose: ICU, loading (often skipped): 1 mcg/kg over 10 minutes | ICU, maintenance: 0.2–0.7 mcg/kg/hour, adjusted to the RASS target | Procedures: 1 mcg/kg over 10 minutes, then 0.2–1 mcg/kg/hour | Over 65 years: loading 0.5 mcg/kg over 10 minutes and a lower infusion | Hepatic impairment: reduce the dose | Dilution: 200 mcg in 50 mL saline = 4 mcg/mL
 max: 0.7 mcg/kg/hour for up to 24 hours on the label; ICU protocols go up to 1.4–1.5 mcg/kg/hour
@@ -87,7 +87,7 @@ pearl: The patient can be woken, follow a command and fall back to sleep: useful
 
 @remifentanil
 frm: Powder for injection 1 mg, 2 mg, 5 mg (Ultiva)
-moa: Very short-acting μ-opioid agonist broken down by blood and tissue esterases → half-life of 3–10 minutes whatever the length of the infusion.
+moa: Selective μ-opioid agonist with an ester linkage hydrolysed by non-specific plasma and tissue esterases → half-life 3–10 minutes and a context-sensitive half-time of about 3–4 minutes whatever the infusion duration, independent of hepatic and renal function. Analgesia ends within minutes of stopping, so longer-acting analgesia must be established beforehand.
 ind: Pain control during general anaesthesia; Analgesia and sedation in ventilated ICU patients (short term); Awake intubation and short painful procedures (expert use)
 dose: Anaesthesia, induction: 0.5–1 mcg/kg/min | Anaesthesia, maintenance: 0.05–2 mcg/kg/min (usually 0.1–0.3) | ICU: start 0.1 mcg/kg/min, range 0.01–0.3 | Elderly: half the starting dose | Obesity: dose on ideal body weight | Renal or hepatic impairment: no change, but watch breathing
 max: Titrate to effect; ICU use up to 3 days
@@ -100,11 +100,11 @@ prec: Only where intubation and ventilation are ready; Start another painkiller 
 preg: Only if clearly needed; newborn breathing depression near delivery. Breastfeeding: wait 24 hours.
 mon: Continuous ECG, BP, oxygen saturation, CO₂, sedation
 ix: Propofol, benzodiazepines and volatile anaesthetics — much deeper effect, lower the doses; Beta-blockers — bradycardia; MAO inhibitors — avoid
-pearl: It leaves nothing behind: ten minutes after it stops there is no pain relief at all, so give morphine or paracetamol before the end.
+pearl: No residual analgesia: the effect ends 5–10 minutes after stopping. Start a longer-acting opioid and multimodal analgesia before the end of surgery, and remember that high doses can cause opioid-induced hyperalgesia.
 
 @atomoxetine
 frm: Capsules 10, 18, 25, 40, 60, 80, 100 mg (Strattera)
-moa: Selective noradrenaline reuptake inhibitor → more noradrenaline and dopamine in the prefrontal cortex → better attention. Not a stimulant and not addictive.
+moa: Selective inhibitor of the presynaptic noradrenaline transporter (NET) → ↑ noradrenaline, and ↑ dopamine in the prefrontal cortex (where NET also clears dopamine) → better attention and impulse control. Does not raise dopamine in the nucleus accumbens, hence non-stimulant with low abuse potential. CYP2D6 substrate: exposure is about 10-fold higher in poor metabolisers.
 ind: ADHD in children from 6 years, adolescents and adults; ADHD when stimulants are unsuitable — tics, substance misuse, anxiety
 dose: Up to 70 kg: start 0.5 mg/kg daily, after at least 3 days raise to about 1.2 mg/kg daily | Over 70 kg and adults: start 40 mg daily, after at least 3 days raise to 80 mg | After 2–4 weeks if needed: up to 100 mg daily | Administration: once in the morning, or divided morning and late afternoon; swallow whole | Moderate hepatic impairment: 50% of the dose; severe — 25% | With strong CYP2D6 inhibitors: stay on the starting dose for 4 weeks before raising
 max: 1.4 mg/kg/day or 100 mg/day, whichever is less
@@ -121,7 +121,7 @@ pearl: Prepare the family: it needs 4–6 weeks to show its full effect. Many st
 
 @medroxyprogesterone
 frm: Injection 150 mg/mL IM (Depo-Provera), 104 mg SC; tablets 2.5, 5, 10 mg (Provera)
-moa: Progestogen: the injection stops ovulation, thickens cervical mucus and thins the uterine lining; tablets convert the lining and bring on a withdrawal bleed.
+moa: 17α-hydroxyprogesterone derivative, progesterone-receptor agonist. Depot injection: suppresses gonadotrophins (mid-cycle LH surge) → anovulation, thick cervical mucus and endometrial atrophy; the resulting fall in oestradiol explains the loss of bone mineral density. Oral: converts proliferative endometrium to secretory → withdrawal bleeding, and opposes oestrogen in HRT.
 ind: Contraception for 3 months; Absent or irregular periods; Protecting the uterus during oestrogen therapy; Endometriosis pain; Heavy bleeding
 dose: Contraception: 150 mg deep IM every 12–13 weeks | Start: first 5 days of the period (or any day with 7 days of condoms) | Late injection (more than 13–15 weeks): exclude pregnancy, condoms for 7 days | Absent periods: 5–10 mg daily for 5–10 days | With oestrogen: 5–10 mg daily for 12–14 days each month, or 2.5 mg daily | Endometriosis: 10 mg three times daily for 90 days, or the injection
 max: One 150 mg injection every 12 weeks
@@ -138,7 +138,7 @@ pearl: Tell her on day one: the periods will change and often stop, and that is 
 
 @dutasteride
 frm: Capsules 0.5 mg (Avodart); with tamsulosin 0.5/0.4 mg (Duodart, Combodart)
-moa: Inhibits 5α-reductase types 1 and 2 → dihydrotestosterone falls by more than 90% → the prostate shrinks over months.
+moa: Dual inhibitor of 5α-reductase types 1 and 2 (finasteride: mainly type 2) → ↓ conversion of testosterone to dihydrotestosterone (serum DHT falls by >90%) → ↓ prostate volume over months, lower risk of acute retention and surgery, and PSA reduced by about 50%. Half-life ~5 weeks at steady state; CYP3A4 substrate.
 ind: Benign prostatic hyperplasia with an enlarged prostate; With tamsulosin for moderate to severe symptoms; Male-pattern hair loss (off-label in most countries)
 dose: Adults: 0.5 mg once daily, with or without food | With tamsulosin: 0.5/0.4 mg once daily, 30 minutes after the same meal | Expected benefit: 3–6 months | Renal impairment: no change | Severe hepatic impairment: do not use
 max: 0.5 mg/day
@@ -155,7 +155,7 @@ pearl: Write "×2" next to every PSA of a man on dutasteride: a normal-looking n
 
 @eplerenone
 frm: Tablets 25 mg, 50 mg (Inspra)
-moa: Selective mineralocorticoid receptor antagonist: blocks aldosterone → less sodium and more potassium retained, less heart fibrosis; little action on sex hormone receptors.
+moa: Selective mineralocorticoid-receptor antagonist: competes with aldosterone in the distal nephron, myocardium and vessels → natriuresis, potassium retention and less myocardial fibrosis. Low affinity for androgen and progesterone receptors, so gynaecomastia is less frequent than with spironolactone. CYP3A4 substrate.
 ind: Heart failure after a heart attack (LVEF ≤40%); Chronic heart failure, NYHA II (LVEF ≤35%); Hypertension; Replacing spironolactone when it causes breast enlargement
 dose: Heart failure: 25 mg once daily, raise to 50 mg within 4 weeks if potassium <5 mmol/L | Hypertension: 50 mg once daily, max 50 mg twice daily | CrCl 30–59: start 25 mg every other day (heart failure) | CrCl <30: do not use | Potassium 5.5–5.9: halve the dose; ≥6 — stop | With moderate CYP3A4 inhibitors: max 25 mg daily
 max: 50 mg/day in heart failure; 100 mg/day in hypertension
@@ -168,11 +168,11 @@ prec: Elderly, diabetes, kidney disease; No salt substitutes with potassium; Sto
 preg: Only if clearly needed (limited data). Breastfeeding: not known, avoid or choose another drug.
 mon: Potassium and creatinine before, at 3–7 days, at 1 month, then every 3–4 months; BP
 ix: ACE inhibitors and ARBs — high potassium; Strong CYP3A4 inhibitors — contraindicated; NSAIDs — kidney injury and high potassium; Co-trimoxazole — high potassium; Lithium — toxicity; Rifampicin and carbamazepine — less effect
-pearl: Same benefit in heart failure with far less breast enlargement than spironolactone — but the same respect for potassium.
+pearl: Comparable mortality benefit in post-MI heart failure (EPHESUS) with less gynaecomastia than spironolactone; the hyperkalaemia risk is the same. Check K⁺ at 1 week and 1 month.
 
 @lercanidipine
 frm: Tablets 10 mg, 20 mg (Zanidip); with enalapril 10/10, 20/10 mg
-moa: Dihydropyridine calcium channel blocker, very fat-soluble: enters the vessel wall and relaxes it slowly → smooth fall in BP with less ankle swelling than amlodipine.
+moa: Dihydropyridine calcium channel blocker: blocks L-type Ca²⁺ channels in vascular smooth muscle → ↓ peripheral vascular resistance. Highly lipophilic, so it distributes into the cell membrane and has a gradual onset and an effect that outlasts its plasma half-life; less ankle oedema than amlodipine. CYP3A4 substrate with a high first-pass effect.
 ind: Mild to moderate hypertension; Hypertension when amlodipine causes ankle swelling
 dose: Adults: 10 mg once daily, at least 15 minutes before a meal | Increase: 20 mg once daily after 2 weeks | Elderly, mild to moderate renal or hepatic impairment: start with care | GFR <30 or severe hepatic impairment: do not use
 max: 20 mg/day
@@ -189,7 +189,7 @@ pearl: The rule is the opposite of many drugs: 15 minutes BEFORE food, every day
 
 @ketorolac
 frm: Injection 30 mg/mL; tablets 10 mg (Toradol); eye drops 0.4%, 0.5% (Acular)
-moa: Potent NSAID: inhibits COX-1 and COX-2, with pain relief close to low-dose morphine but no sedation or dependence.
+moa: Arylacetic-type NSAID: potent non-selective COX inhibitor with preference for COX-1 → ↓ prostaglandin synthesis → marked analgesia with an opioid-sparing effect and no action on opioid receptors. The COX-1 preference explains its high GI, renal and bleeding risk and the 5-day limit. Eliminated mainly by the kidney.
 ind: Moderate to severe acute pain, short term — after surgery, renal colic; Eye inflammation and pain after cataract surgery (drops); Allergic conjunctivitis itching (drops)
 dose: Adults <65, single dose: 30 mg IV or 60 mg IM | Adults <65, repeated: 30 mg IV or IM every 6 hours | ≥65 years, <50 kg or renal impairment: 15 mg every 6 hours | Oral, only after injection: 10 mg every 4–6 hours | Eye drops: 1 drop four times daily | Duration: no more than 5 days for injection and tablets together
 max: 120 mg/day by injection (60 mg/day if ≥65 years, <50 kg or renal impairment); 40 mg/day orally
@@ -206,7 +206,7 @@ pearl: Count the days on the chart: day 5 is the last day, injection and tablets
 
 @pethidine
 frm: Injection 50 mg/mL, 100 mg/2 mL (Meperidine, Demerol)
-moa: μ-opioid agonist, about one tenth the strength of morphine, with some anticholinergic action. Its metabolite norpethidine builds up and excites the brain.
+moa: Phenylpiperidine μ-opioid agonist, about one tenth as potent as parenteral morphine, with antimuscarinic and serotonin-reuptake-inhibiting activity. N-demethylated to norpethidine, a proconvulsant metabolite (half-life 15–30 hours) that accumulates in renal impairment and is not reversed by naloxone.
 ind: Severe acute pain when other opioids are unsuitable; Labour pain (where still used); Shivering after anaesthesia
 dose: Adults, SC or IM: 25–100 mg every 4 hours (US label 50–150 mg every 3–4 hours) | Adults, slow IV: 25–50 mg | Labour: 50–100 mg IM, repeat once after 1–3 hours | Shivering: 12.5–25 mg IV | Children: 0.5–2 mg/kg IM | Renal or hepatic impairment, elderly: avoid or halve, no repeated doses | Duration: no longer than 48 hours
 max: 600 mg in 24 hours, for no more than 48 hours
@@ -219,11 +219,11 @@ prec: Not for chronic or cancer pain; Elderly and sickle-cell patients — seizu
 preg: Labour use causes newborn breathing depression, worst when given 1–3 hours before birth. Breastfeeding: avoid repeated doses.
 mon: Breathing, sedation, pain, tremor or jerks, total dose in 24 hours
 ix: MAO inhibitors, linezolid — contraindicated; SSRIs, SNRIs and tramadol — serotonin syndrome; Benzodiazepines and alcohol — fatal breathing depression; Ritonavir and phenytoin — more norpethidine
-pearl: A tremor or a jumpy patient on day two is norpethidine talking: stop it and change the opioid.
+pearl: New tremor, myoclonus or agitation after 24–48 hours suggests norpethidine accumulation: stop and rotate to another opioid. Do not give naloxone, which can unmask seizures.
 
 @lidocaine-adrenaline
 frm: Injection lidocaine 1% or 2% with adrenaline 1:200,000, 1:100,000 or 1:80,000 (dental cartridges)
-moa: Lidocaine blocks sodium channels in the nerve; adrenaline narrows the vessels → slower absorption, longer numbness and less bleeding.
+moa: Lidocaine (amide local anaesthetic) blocks voltage-gated Na⁺ channels from the axoplasmic side → prevents depolarisation and impulse conduction. Adrenaline produces α1-mediated vasoconstriction → slower systemic absorption, longer block, lower peak plasma level and less bleeding in the field.
 ind: Dental anaesthesia; Local infiltration for wounds and minor surgery; Nerve block and epidural
 dose: Dental, adults: 1–2 cartridges (1.8 mL, 2% = 36 mg each) as needed | Infiltration: smallest effective volume, by area | Children: max 4.4 mg/kg for dental use (7 mg/kg absolute limit on some labels) | Onset: 2–5 minutes; numbness lasts 2–4 hours or more in soft tissue | Heart disease: limit adrenaline to 0.04 mg (about 2 cartridges of 1:100,000)
 max: Lidocaine 7 mg/kg, up to 500 mg, with adrenaline (4.5 mg/kg, up to 300 mg, without it); adrenaline 0.2 mg in healthy adults
@@ -240,7 +240,7 @@ pearl: A racing heart one minute after a dental injection is usually the adrenal
 
 @lincomycin
 frm: Capsules 500 mg; injection 300 mg/mL (Lincocin)
-moa: Lincosamide: binds the 50S ribosomal subunit → stops protein synthesis; active against Gram-positive cocci and some anaerobes.
+moa: Lincosamide: binds 23S rRNA of the 50S ribosomal subunit → inhibits peptidyl transfer and protein synthesis (bacteriostatic). Active against Gram-positive cocci and anaerobes; complete cross-resistance with clindamycin and partial with macrolides (MLSB methylation).
 ind: Serious infections from staphylococci, streptococci and pneumococci in penicillin-allergic patients; Bone and joint infections; Dental and soft-tissue infections
 dose: Oral, adults: 500 mg every 8 hours (every 6 hours if severe), 1 hour before or 2 hours after food | IM, adults: 600 mg every 24 hours (every 12 hours if severe) | IV, adults: 600 mg–1 g every 8–12 hours, diluted and over at least 1 hour per gram | Children >1 month, oral: 30–60 mg/kg daily in 3–4 doses | Children >1 month, injection: 10–20 mg/kg daily | Severe renal impairment: 25–30% of the usual dose
 max: IV 8 g/day in life-threatening infection
@@ -257,7 +257,7 @@ pearl: Severe diarrhoea during the course or even weeks after it means stop and 
 
 @calcium-folinate
 frm: Tablets 15 mg; injection 10 mg/mL (Leucovorin)
-moa: Active folate that skips the enzyme blocked by methotrexate → normal cells can make DNA again. With fluorouracil it does the opposite: strengthens its binding to the tumour enzyme.
+moa: Reduced folate (5-formyltetrahydrofolate) that enters the folate cycle without dihydrofolate reductase, bypassing the methotrexate block → restores thymidylate and purine synthesis in normal cells (rescue). With fluorouracil it raises 5,10-methylenetetrahydrofolate, which stabilises the FdUMP–thymidylate synthase complex → ↑ cytotoxicity.
 ind: Rescue after high-dose methotrexate; Methotrexate overdose; Colorectal cancer with fluorouracil; Megaloblastic anaemia from folate deficiency; Pyrimethamine or trimethoprim marrow toxicity
 dose: Rescue: 15 mg (about 10 mg/m²) every 6 hours, starting 24 hours after the methotrexate infusion begins, until the level is <0.05–0.1 µmol/L | Methotrexate overdose: as soon as possible, dose at least equal to the methotrexate dose | High methotrexate level or kidney injury: 100 mg/m² every 3–6 hours by protocol | With fluorouracil: 20–400 mg/m² IV before it, by protocol | Oral doses above 25 mg: give by injection — absorption is limited
 max: IV rate no faster than 160 mg/minute (calcium content)
@@ -275,7 +275,7 @@ pearl: Folic acid is not a substitute here: methotrexate blocks its activation. 
 AR = r"""
 @naloxone
 frm: حقن 0.4 ملغ/مل، 1 ملغ/مل؛ بخاخ أنف 4 ملغ (Narcan)
-moa: بيعاكس الأفيونات بالتنافس، وأقوى إشي على مستقبل μ: بيزيح الأفيون عن المستقبل وبيرجّع التنفس خلال 1–2 دقيقة وريدي. وإذا ما في أفيون بالجسم تقريباً ما بيعمل إشي.
+moa: مضاد تنافسي لمستقبلات الأفيون (ألفته μ أعلى من κ وδ) بدون فعالية ناهضة، فبيزيح الناهض وبيعكس تثبيط التنفس والتهدئة وتضيق الحدقة خلال 1–2 دقيقة وريدي. عمر نصفه (30–80 دقيقة) أقصر من أغلب الأفيونات، ومن هون خطر رجوع التسمم. استقلاب المرور الأول واسع، فتوافره الحيوي الفموي مهمل.
 ind: جرعة أفيونات زائدة مع نفس بطيء أو واقف; عكس تأثير الأفيونات بعد التخدير; مريض فاقد الوعي ومشتبه إنه السبب أفيون
 dose: جرعة زائدة، بالغين: 0.4–2 ملغ وريدي، وكرر كل 2–3 دقايق؛ وإذا ما استجاب بعد 10 ملغ دوّر على سبب ثاني | مريض معتمد على الأفيونات: ابدأ 0.04–0.1 ملغ وزيد، حتى ما يصير انسحاب مفاجئ | بعد التخدير: 0.1–0.2 ملغ وريدي كل 2–3 دقايق لحد ما يصير التنفس كافي | أطفال، جرعة زائدة: 0.01 ملغ/كغ وريدي، بعدين 0.1 ملغ/كغ إذا ما استجاب | تسريب: 2 ملغ في 500 مل (4 مكغ/مل)، والسرعة حسب الاستجابة | بخاخ الأنف: بخة وحدة (4 ملغ) بفتحة أنف، وكرر كل 2–3 دقايق بالفتحة الثانية
 max: إذا ما في استجابة بعد 10 ملغ بالمجموع، شك بالتشخيص
@@ -288,11 +288,11 @@ prec: راقب المريض لساعات: مفعوله 30–90 دقيقة، أق
 preg: بينعطى وقت الحاجة لجرعة زائدة بتهدد الحياة. مناسب مع الرضاعة.
 mon: عدد مرات التنفس، الأكسجين، مستوى الوعي، الضغط وتخطيط القلب، لساعتين على الأقل بعد آخر جرعة
 ix: الأفيونات: بيعكس تأثيرها; البوبرينورفين والترامادول: عكس جزئي بس
-pearl: الهدف مريض بيتنفس، مش مريض صاحي كلياً وموجوع: اعطيه خطوات صغيرة.
+pearl: المعايرة حسب معدل التنفس والأكسجة مش الصحو الكامل: زيادات 0.04–0.1 ملغ عند المعتمدين على الأفيون بتجنّب الانسحاب الحاد. راقب رجوع التسمم، خصوصاً مع الأفيونات مديدة المفعول.
 
 @lithium
 frm: كربونات الليثيوم أقراص وكبسولات 300 ملغ؛ مديد الإطلاق 400 ملغ، 450 ملغ (Priadel، Camcolit)
-moa: مش معروفة بالكامل: بيغيّر الإشارات جوا الخلية (الإينوزيتول و GSK-3) وبيثبّت النقل العصبي، فبيمنع الهوس والاكتئاب وبيقلل خطر الانتحار.
+moa: كاتيون أحادي التكافؤ، وآليته مش محسومة بالكامل: بيثبط إينوزيتول مونوفوسفاتاز (استنزاف الإينوزيتول، فبتقل إشارات Gq/فوسفوإينوزيتيد) وبيثبط GSK-3β، مع نقل دوباميني وغلوتاماتي أقل ونقل GABA أكثر. ما بيتأيض؛ وبينعاد امتصاصه مع الصوديوم بالنبيب الداني، فنقص الصوديوم أو السوائل بيرفع مستواه.
 ind: الهوس الحاد; الوقاية الطويلة باضطراب ثنائي القطب; إضافة بالاكتئاب المقاوم (خارج النشرة)
 dose: بالغين، بداية: 300 ملغ ثلاث مرات يومياً، بعدين حسب مستوى الدم | الهوس الحاد: الهدف 0.8–1.2 ملمول/لتر | الاستمرار: الهدف 0.6–1 ملمول/لتر | كبار السن أو eGFR 30–89: ابدأ بجرعة قليلة وزيد ببطء | eGFR <30: تجنّبه | عينة الدم: بعد آخر جرعة بـ 12 ساعة، وأول مستوى بعد 3–7 أيام
 max: بيحددها مستوى الدم مش الجرعة؛ والسمية بتبدأ من حوالي 1.5 ملمول/لتر
@@ -305,11 +305,11 @@ prec: خلي الملح والسوائل ثابتين; وقّفه مع الاس�
 preg: بيزيد خطر تشوهات القلب بأول ثلاث شهور؛ والقرار للاختصاصي. وعادة تجنّبه بالرضاعة.
 mon: المستوى كل أسبوع لحد ما يثبت، بعدين كل 3–6 شهور؛ الكرياتينين و TSH والكالسيوم والوزن كل 6 شهور؛ تخطيط قلب فوق عمر 40
 ix: مثبطات ACE و ARB والثيازيد: مستوى سام; مضادات الالتهاب: مستوى سام، والباراسيتامول أأمن; مضادات SSRI والتريبتان: متلازمة السيروتونين; مضادات الذهان: سمية عصبية; الثيوفيلين وكثرة الملح: بينزّلوا المستوى
-pearl: علّم المريض ثلاث كلمات: مي، ملح، مسكنات. الجفاف، ورجيم قليل الملح فجأة، والإيبوبروفين هم الطرق المعروفة للسمية.
+pearl: ثلاث عوامل بتحرّض السمّية: نقص السوائل، تقليل الملح المفاجئ، والأدوية اللي بتقلل تصفية الليثيوم (مضادات الالتهاب والثيازيدات ومثبطات ACE وARB). المستوى بينسحب بعد 12 ساعة من آخر جرعة.
 
 @ivermectin
 frm: أقراص 3 ملغ، 6 ملغ (Stromectol)؛ كريم 1% (Soolantra)؛ لوشن 0.5%
-moa: بيفتح قنوات الكلور المرتبطة بالغلوتامات عند الطفيلي، فبينشل وبيموت. وبالكاد بيدخل دماغ الإنسان لأنه P-glycoprotein بيرجّعه لبرا.
+moa: لاكتون حلقي كبير: بيرتبط بقنوات الكلوريد المبوّبة بالغلوتامات بأعصاب وعضلات اللافقاريات، فبتزيد نفاذية Cl⁻ وبيصير فرط استقطاب وشلل وموت للطفيلي. السمّية الانتقائية: هالقنوات مش موجودة عند الثدييات، وP-glycoprotein بيحد من دخوله للجهاز العصبي المركزي.
 ind: الجرب، ومنه الجرب المتقشر; داء الأسطوانيات (Strongyloides); العمى النهري (onchocerciasis); قمل الراس اللي ما استجاب لعلاج ثاني; الوردية (كريم)
 dose: الجرب: 200 مكغ/كغ مرة وحدة، وكررها بعد 7–14 يوم | الجرب المتقشر: 200 مكغ/كغ بالأيام 1 و2 و8 و9 و15، مع كريم بيرمثرين (وزيد يوم 22 و29 إذا شديد) | داء الأسطوانيات: 200 مكغ/كغ مرة وحدة (1–2 يوم) | العمى النهري: 150 مكغ/كغ مرة وحدة، وكررها كل 3–12 شهر | الوردية: طبقة رقيقة من الكريم مرة يومياً | طريقة الأخذ: مع الأكل للجرب؛ وعلى معدة فاضية لداء الأسطوانيات | تحت 15 كغ: ما بينصح فيه عن طريق الفم
 max: عادة 200 مكغ/كغ للجرعة (400 مكغ/كغ بأنظمة خاصة)
@@ -326,7 +326,7 @@ pearl: الحكة ممكن تضل 2–4 أسابيع بعد علاج جرب نا
 
 @cisplatin
 frm: حقن 1 ملغ/مل (فيال 10 ملغ، 50 ملغ، 100 ملغ)
-moa: مركب بلاتين بيربط سلاسل DNA ببعض، فبيوقف التضاعف وبتموت الخلية، بأي مرحلة من دورة الخلية.
+moa: مركب بلاتين تناسقي: بينحل فيه الكلوريد وبيحل محله الماء جوا الخلية، وبعدها بيعمل روابط تساهمية متصالبة على N7 بالغوانين (أغلبها ضمن نفس السلسلة)، فبيوقف التضاعف والنسخ وبيحرّض الاستماتة. مش نوعي لطور من دورة الخلية. دخوله لخلايا النبيب الداني عن طريق OCT2 بيفسر سمّيته الكلوية.
 ind: سرطان الخصية والمبيض; سرطان المثانة; سرطان الرئة; سرطان الراس والرقبة وعنق الرحم مع الأشعة; سرطان المعدة والمريء
 dose: المعتاد (وريدي): 50–100 ملغ/م² مرة كل 3–4 أسابيع، أو 20 ملغ/م² يومياً لـ 5 أيام، حسب البروتوكول | مع الأشعة: 40 ملغ/م² كل أسبوع، أو 100 ملغ/م² كل 3 أسابيع | السوائل: 1–2 لتر محلول ملحي قبل وبعد، مع بوتاسيوم ومغنيسيوم | تصفية 45–59: قلل، مثلاً لـ 75% | تصفية <45: تجنّبه، وفكر بالكاربوبلاتين | منع الاستفراغ: مضاد 5-HT3 + مضاد NK1 + ديكساميثازون (مع أو بدون أولانزابين)
 max: أي جرعة فوق 100 ملغ/م² بالدورة لازم تتأكد منها مع الطبيب
@@ -343,7 +343,7 @@ pearl: الكلى بتضل تخسر مغنيسيوم لأسابيع بعد ال�
 
 @dexmedetomidine
 frm: مركز 200 مكغ/2 مل؛ جاهز 4 مكغ/مل (Precedex)
-moa: محفز انتقائي لمستقبلات α2 بجذع الدماغ (locus coeruleus)، فبيعطي تهدئة بتشبه النوم مع شوية تسكين، وبدون ما يثبط التنفس كثير.
+moa: ناهض عالي الانتقائية لمستقبلات α2 الأدرينالية: تنشيط α2A بالموضع الأزرق (locus coeruleus) بيقلل إفراز النورأدرينالين، فبيعطي تهدئة شبيهة بالنوم غير الحالم (non-REM) مع تسكين نخاعي وتقليل للحاجة للأفيونات. تثبيط الودي المركزي بيعمل بطء قلب ونزول ضغط؛ والدفعة السريعة بترفع الضغط مؤقتاً بسبب α2B الطرفية. تثبيط التنفس قليل.
 ind: تهدئة مرضى التنفس الصناعي بالعناية; تهدئة للإجراءات والعمليات بدون أنبوب; تقليل الهياج وقت الفطام عن الجهاز
 dose: العناية، جرعة تحميل (كثير بينستغنى عنها): 1 مكغ/كغ على 10 دقايق | العناية، استمرار: 0.2–0.7 مكغ/كغ/ساعة، حسب هدف RASS | الإجراءات: 1 مكغ/كغ على 10 دقايق، بعدين 0.2–1 مكغ/كغ/ساعة | فوق 65 سنة: تحميل 0.5 مكغ/كغ على 10 دقايق وتسريب أقل | قصور كبدي: قلل الجرعة | التخفيف: 200 مكغ في 50 مل محلول ملحي = 4 مكغ/مل
 max: 0.7 مكغ/كغ/ساعة لحد 24 ساعة حسب النشرة؛ وبروتوكولات العناية بتوصل 1.4–1.5 مكغ/كغ/ساعة
@@ -360,7 +360,7 @@ pearl: المريض بتقدر تصحّيه، بينفذ أمر، وبيرجع �
 
 @remifentanil
 frm: بودرة للحقن 1 ملغ، 2 ملغ، 5 ملغ (Ultiva)
-moa: محفز μ أفيوني قصير المفعول كثير، بتكسره إنزيمات الإستراز بالدم والأنسجة، فنصف عمره 3–10 دقايق مهما طال التسريب.
+moa: ناهض انتقائي لمستقبل μ فيه رابطة إستر بتحللها إسترازات البلازما والأنسجة غير النوعية، فعمر نصفه 3–10 دقائق والـ context-sensitive half-time حوالي 3–4 دقائق مهما طال التسريب، وبدون اعتماد على الكبد أو الكلى. التسكين بينتهي خلال دقائق من الإيقاف، فلازم مسكّن أطول مفعولاً قبل ما يوقف.
 ind: تسكين وقت التخدير العام; تسكين وتهدئة لمرضى التنفس الصناعي بالعناية (فترة قصيرة); تنبيب والمريض صاحي وإجراءات مؤلمة قصيرة (للخبراء)
 dose: التخدير، بداية: 0.5–1 مكغ/كغ/دقيقة | التخدير، استمرار: 0.05–2 مكغ/كغ/دقيقة (عادة 0.1–0.3) | العناية: ابدأ 0.1 مكغ/كغ/دقيقة، والمدى 0.01–0.3 | كبار السن: نص جرعة البداية | السمنة: احسب على الوزن المثالي | قصور كلوي أو كبدي: بدون تعديل، بس راقب التنفس
 max: عاير حسب التأثير؛ وبالعناية لحد 3 أيام
@@ -373,11 +373,11 @@ prec: بس بمكان التنبيب والتنفس الصناعي فيه جاه
 preg: بس إذا في حاجة واضحة؛ وقرب الولادة بيثبط تنفس المولود. الرضاعة: استنى 24 ساعة.
 mon: تخطيط قلب مستمر، الضغط، الأكسجين، CO₂، مستوى التهدئة
 ix: البروبوفول والبنزوديازيبينات وغازات التخدير: تأثير أعمق بكثير، قلل الجرعات; حاصرات بيتا: بطء قلب; مثبطات MAO: تجنّبها
-pearl: ما بيترك إشي وراه: بعد ما توقفه بعشر دقايق ما في تسكين أبداً، فاعطي مورفين أو باراسيتامول قبل النهاية.
+pearl: ما إله تسكين متبقي: المفعول بينتهي بعد 5–10 دقائق من الإيقاف. ابدأ أفيوني أطول مفعولاً وتسكين متعدد الوسائط قبل نهاية الجراحة، وانتبه لفرط التألم المحرّض بالأفيون مع الجرعات العالية.
 
 @atomoxetine
 frm: كبسولات 10، 18، 25، 40، 60، 80، 100 ملغ (Strattera)
-moa: بيثبط رجوع النورأدرينالين بشكل انتقائي، فبيزيد النورأدرينالين والدوبامين بقشرة الدماغ الأمامية وبيتحسن التركيز. مش منشط وما بيعمل إدمان.
+moa: مثبط انتقائي لناقل النورأدرينالين قبل المشبكي (NET)، فبيرتفع النورأدرينالين، والدوبامين بالقشرة الجبهية الأمامية (لأن NET هو اللي بيزيل الدوبامين هناك)، فبيتحسن الانتباه وضبط الاندفاع. ما بيرفع الدوبامين بالنواة المتكئة، فهو غير منبّه واحتمال إساءة استعماله قليل. ركيزة لـ CYP2D6: التعرض أعلى بحوالي 10 أضعاف عند بطيئي الأيض.
 ind: فرط الحركة ونقص الانتباه (ADHD) للأطفال من 6 سنين والمراهقين والبالغين; ADHD لما المنشطات ما بتناسب: لزمات، إساءة استعمال، قلق
 dose: لحد 70 كغ: ابدأ 0.5 ملغ/كغ يومياً، وبعد 3 أيام على الأقل ارفع لحوالي 1.2 ملغ/كغ يومياً | فوق 70 كغ والبالغين: ابدأ 40 ملغ يومياً، وبعد 3 أيام على الأقل ارفع لـ 80 ملغ | بعد 2–4 أسابيع إذا لزم: لحد 100 ملغ يومياً | طريقة الأخذ: مرة الصبح، أو مقسومة الصبح وآخر العصر؛ وابلعها كاملة | قصور كبدي متوسط: 50% من الجرعة؛ شديد: 25% | مع مثبطات CYP2D6 القوية: ضل على جرعة البداية 4 أسابيع قبل ما ترفع
 max: 1.4 ملغ/كغ يومياً أو 100 ملغ يومياً، الأقل فيهم
@@ -394,7 +394,7 @@ pearl: جهّز الأهل: بيحتاج 4–6 أسابيع ليعطي كل مف
 
 @medroxyprogesterone
 frm: حقن 150 ملغ/مل عضل (Depo-Provera)، 104 ملغ تحت الجلد؛ أقراص 2.5، 5، 10 ملغ (Provera)
-moa: بروجستوجين: الإبرة بتوقف الإباضة وبتكثّف مخاط عنق الرحم وبترقق بطانة الرحم؛ والأقراص بتحوّل البطانة وبتنزّل الدورة بعد إيقافها.
+moa: مشتق من 17α-هيدروكسي بروجستيرون، ناهض لمستقبل البروجستيرون. الإبرة المديدة: بتثبط موجهات الغدد التناسلية (موجة LH)، فبتتوقف الإباضة وبيثخن مخاط عنق الرحم وبتضمر البطانة؛ ونزول الإستراديول الناتج بيفسر فقدان كثافة العظم. الفموي: بيحوّل البطانة من تكاثرية لإفرازية وبيصير نزف انسحابي، وبيوازن الإستروجين بالعلاج الهرموني البديل.
 ind: منع حمل لـ 3 شهور; انقطاع الدورة أو عدم انتظامها; حماية الرحم مع علاج الإستروجين; ألم بطانة الرحم المهاجرة; النزيف الغزير
 dose: منع الحمل: 150 ملغ عضل عميق كل 12–13 أسبوع | البداية: أول 5 أيام من الدورة (أو أي يوم مع واقي 7 أيام) | إبرة متأخرة (أكثر من 13–15 أسبوع): استبعد الحمل، وواقي 7 أيام | انقطاع الدورة: 5–10 ملغ يومياً لـ 5–10 أيام | مع الإستروجين: 5–10 ملغ يومياً لـ 12–14 يوم كل شهر، أو 2.5 ملغ يومياً | بطانة الرحم المهاجرة: 10 ملغ ثلاث مرات يومياً لـ 90 يوم، أو الإبرة
 max: إبرة 150 ملغ وحدة كل 12 أسبوع
@@ -411,7 +411,7 @@ pearl: احكيلها من أول يوم: الدورة رح تتغير وكثي�
 
 @dutasteride
 frm: كبسولات 0.5 ملغ (Avodart)؛ مع تامسولوسين 0.5/0.4 ملغ (Duodart، Combodart)
-moa: بيثبط إنزيم 5α-reductase نوع 1 و2، فبينزل الـ DHT أكثر من 90% وبتصغر البروستات على مدى شهور.
+moa: مثبط مزدوج لإنزيم 5α-ريدكتاز النوع 1 و2 (الفيناسترايد أساساً النوع 2)، فبيقل تحويل التستوستيرون لديهيدروتستوستيرون (DHT بالدم بينزل أكثر من 90%)، وبيصغر حجم البروستات خلال شهور وبيقل خطر الاحتباس الحاد والجراحة، والـ PSA بينزل حوالي 50%. عمر النصف حوالي 5 أسابيع؛ ركيزة لـ CYP3A4.
 ind: تضخم البروستات الحميد مع بروستات كبيرة; مع التامسولوسين للأعراض المتوسطة والشديدة; الصلع الذكوري (خارج النشرة بأغلب الدول)
 dose: بالغين: 0.5 ملغ مرة يومياً، مع الأكل أو بدونه | مع التامسولوسين: 0.5/0.4 ملغ مرة يومياً، بعد نفس الوجبة بـ 30 دقيقة | متى بيبين التحسن: 3–6 شهور | قصور كلوي: بدون تعديل | قصور كبدي شديد: لا تستعمله
 max: 0.5 ملغ يومياً
@@ -428,7 +428,7 @@ pearl: اكتب «×2» جنب كل PSA لرجل بيوخذ دوتاستيراي
 
 @eplerenone
 frm: أقراص 25 ملغ، 50 ملغ (Inspra)
-moa: بيعاكس مستقبل الألدوستيرون بشكل انتقائي، فالجسم بيحبس صوديوم أقل وبوتاسيوم أكثر وبيقل تليف القلب؛ وتأثيره قليل على مستقبلات الهرمونات الجنسية.
+moa: مضاد انتقائي لمستقبلات القشرانيات المعدنية: بينافس الألدوستيرون بالنفرون البعيد وعضلة القلب والأوعية، فبيزيد طرح الصوديوم وبيحتبس البوتاسيوم وبيقل تليّف القلب. ألفته لمستقبلات الأندروجين والبروجستيرون قليلة، فالتثدي أقل من السبيرونولاكتون. ركيزة لـ CYP3A4.
 ind: قصور قلب بعد احتشاء (LVEF ≤40%); قصور قلب مزمن، NYHA II (LVEF ≤35%); ارتفاع الضغط; بديل السبيرونولاكتون إذا عمل كبر بالثدي
 dose: قصور القلب: 25 ملغ مرة يومياً، وارفع لـ 50 ملغ خلال 4 أسابيع إذا البوتاسيوم <5 ملمول/لتر | الضغط: 50 ملغ مرة يومياً، لحد 50 ملغ مرتين يومياً | تصفية 30–59: ابدأ 25 ملغ يوم بعد يوم (قصور القلب) | تصفية <30: لا تستعمله | بوتاسيوم 5.5–5.9: نزّل الجرعة للنص؛ و6 أو أكثر: وقّفه | مع مثبطات CYP3A4 المتوسطة: لحد 25 ملغ يومياً
 max: 50 ملغ يومياً بقصور القلب؛ 100 ملغ يومياً بالضغط
@@ -441,11 +441,11 @@ prec: كبار السن، السكري، مرض الكلى; ممنوع بدائ�
 preg: بس إذا في حاجة واضحة (معلومات قليلة). الرضاعة: مش معروف، تجنّبه أو اختار دوا ثاني.
 mon: البوتاسيوم والكرياتينين قبل، وبعد 3–7 أيام، وبعد شهر، بعدين كل 3–4 شهور؛ الضغط
 ix: مثبطات ACE و ARB: ارتفاع بوتاسيوم; مثبطات CYP3A4 القوية: ممنوع; مضادات الالتهاب: أذية كلى وارتفاع بوتاسيوم; الكوتريموكسازول: ارتفاع بوتاسيوم; الليثيوم: سمية; الريفامبيسين والكاربامازيبين: تأثير أقل
-pearl: نفس الفائدة بقصور القلب مع كبر ثدي أقل بكثير من السبيرونولاكتون، بس البوتاسيوم بده نفس الانتباه.
+pearl: فائدة على الوفيات بقصور القلب بعد الاحتشاء (EPHESUS) مع تثدي أقل من السبيرونولاكتون؛ وخطر فرط البوتاسيوم نفسه. افحص K⁺ بعد أسبوع وبعد شهر.
 
 @lercanidipine
 frm: أقراص 10 ملغ، 20 ملغ (Zanidip)؛ مع إنالابريل 10/10، 20/10 ملغ
-moa: حاصر كالسيوم من عائلة الديهيدروبيريدين، ذوبانه بالدهن عالي: بيدخل جدار الوعاء وبيرخيه ببطء، فبينزل الضغط بنعومة مع تورم رجلين أقل من الأملوديبين.
+moa: حاصر قنوات كالسيوم من الديهيدروبيريدينات: بيحصر قنوات Ca²⁺ من نوع L بالعضلات الملساء الوعائية، فبتقل المقاومة الوعائية الطرفية. ذائبيته العالية بالدهون بتخليه يتوزع بغشاء الخلية، فبدايته تدريجية ومفعوله أطول من عمر نصفه بالبلازما؛ ووذمة الكاحل أقل من الأملوديبين. ركيزة لـ CYP3A4 مع مرور أول عالي.
 ind: ارتفاع الضغط الخفيف والمتوسط; ارتفاع الضغط لما الأملوديبين يعمل تورم رجلين
 dose: بالغين: 10 ملغ مرة يومياً، قبل الأكل بـ 15 دقيقة على الأقل | الزيادة: 20 ملغ مرة يومياً بعد أسبوعين | كبار السن، قصور كلوي أو كبدي خفيف لمتوسط: ابدأ بحذر | GFR <30 أو قصور كبدي شديد: لا تستعمله
 max: 20 ملغ يومياً
@@ -462,7 +462,7 @@ pearl: القاعدة عكس أدوية كثيرة: قبل الأكل بـ 15 د
 
 @ketorolac
 frm: حقن 30 ملغ/مل؛ أقراص 10 ملغ (Toradol)؛ قطرة عين 0.4%، 0.5% (Acular)
-moa: مضاد التهاب قوي: بيثبط COX-1 و COX-2، وتسكينه قريب من جرعة مورفين قليلة بس بدون تهدئة ولا اعتماد.
+moa: مضاد التهاب من زمرة حمض الأريل أسيتيك: مثبط قوي غير انتقائي لـ COX مع تفضيل لـ COX-1، فبيقل تصنيع البروستاغلاندينات وبيعطي تسكين قوي بيقلل الحاجة للأفيونات بدون تأثير على مستقبلاتها. تفضيله لـ COX-1 بيفسر خطره العالي على المعدة والكلى والنزف وحد الـ 5 أيام. بينطرح أساساً عن طريق الكلى.
 ind: ألم حاد متوسط لشديد لفترة قصيرة: بعد العمليات والمغص الكلوي; التهاب وألم العين بعد عملية المي البيضا (قطرة); حكة حساسية العين (قطرة)
 dose: بالغين <65، جرعة وحدة: 30 ملغ وريدي أو 60 ملغ عضل | بالغين <65، متكرر: 30 ملغ وريدي أو عضل كل 6 ساعات | ≥65 سنة أو <50 كغ أو قصور كلوي: 15 ملغ كل 6 ساعات | فموي، بس بعد الحقن: 10 ملغ كل 4–6 ساعات | قطرة العين: نقطة أربع مرات يومياً | المدة: مش أكثر من 5 أيام للحقن والأقراص مع بعض
 max: 120 ملغ يومياً حقن (60 ملغ يومياً إذا ≥65 سنة أو <50 كغ أو قصور كلوي)؛ 40 ملغ يومياً فموي
@@ -479,7 +479,7 @@ pearl: عدّ الأيام على الملف: يوم 5 هو آخر يوم، ال
 
 @pethidine
 frm: حقن 50 ملغ/مل، 100 ملغ/2 مل (Meperidine، Demerol)
-moa: محفز μ أفيوني، قوته حوالي عُشر المورفين، ومعه شوية تأثير مضاد كولين. وناتجه النوربيثيدين بيتراكم وبيهيّج الدماغ.
+moa: ناهض لمستقبل μ من الفينيل بيبيريدينات، قوته حوالي عُشر المورفين بالحقن، مع فعالية مضادة للمسكارين ومثبطة لاسترداد السيروتونين. بيتحول لنوربيثيدين، مستقلب محرّض للاختلاج (عمر نصفه 15–30 ساعة) بيتراكم بالقصور الكلوي وما بيعكسه النالوكسون.
 ind: ألم حاد شديد لما باقي الأفيونات ما بتناسب; ألم الولادة (بالأماكن اللي لسا بتستعمله); الرجفة بعد التخدير
 dose: بالغين، تحت الجلد أو عضل: 25–100 ملغ كل 4 ساعات (النشرة الأمريكية 50–150 ملغ كل 3–4 ساعات) | بالغين، وريدي بطيء: 25–50 ملغ | الولادة: 50–100 ملغ عضل، وكرر مرة بعد 1–3 ساعات | الرجفة: 12.5–25 ملغ وريدي | أطفال: 0.5–2 ملغ/كغ عضل | قصور كلوي أو كبدي وكبار السن: تجنّبه أو نص الجرعة، وبدون تكرار | المدة: مش أكثر من 48 ساعة
 max: 600 ملغ بـ 24 ساعة، ولمدة 48 ساعة بالكثير
@@ -492,11 +492,11 @@ prec: مش للألم المزمن ولا ألم السرطان; كبار الس
 preg: بالولادة بيثبط تنفس المولود، وأسوأ إشي إذا انعطى قبل الولادة بـ 1–3 ساعات. الرضاعة: تجنّب الجرعات المتكررة.
 mon: التنفس، التهدئة، الألم، الرجفة أو النفضات، مجموع الجرعة بـ 24 ساعة
 ix: مثبطات MAO واللينزوليد: ممنوع; مضادات SSRI و SNRI والترامادول: متلازمة السيروتونين; البنزوديازيبينات والكحول: تثبيط تنفس قاتل; الريتونافير والفينيتوين: نوربيثيدين أكثر
-pearl: رجفة أو نفضات بثاني يوم يعني النوربيثيدين تراكم: وقّفه وغيّر الأفيون.
+pearl: رعاش أو رمع عضلي أو هياج جديد بعد 24–48 ساعة بيدل على تراكم النوربيثيدين: وقّفه وحوّل لأفيوني ثاني. لا تعطي نالوكسون لأنه ممكن يكشف الاختلاج.
 
 @lidocaine-adrenaline
 frm: حقن ليدوكايين 1% أو 2% مع أدرينالين 1:200,000، 1:100,000 أو 1:80,000 (أمبولات أسنان)
-moa: الليدوكايين بيسكّر قنوات الصوديوم بالعصب؛ والأدرينالين بيضيّق الأوعية، فبيصير الامتصاص أبطأ والتخدير أطول والنزيف أقل.
+moa: الليدوكايين (مخدر موضعي أميدي) بيحصر قنوات Na⁺ المعتمدة على الجهد من الجهة الداخلية للمحوار، فبيمنع زوال الاستقطاب ونقل السيالة. الأدرينالين بيقبض الأوعية عن طريق α1، فبيبطئ الامتصاص الجهازي وبيطوّل الإحصار وبينزّل ذروة التركيز بالبلازما وبيقلل النزف بساحة العمل.
 ind: تخدير الأسنان; تخدير موضعي للجروح والعمليات الصغيرة; حصار الأعصاب وفوق الجافية
 dose: الأسنان، بالغين: 1–2 أمبولة (1.8 مل، 2% = 36 ملغ للوحدة) حسب الحاجة | تخدير موضعي: أقل حجم بيكفي، حسب المنطقة | أطفال: لحد 4.4 ملغ/كغ للأسنان (7 ملغ/كغ أقصى حد ببعض النشرات) | بداية المفعول: 2–5 دقايق؛ والخدر بيضل 2–4 ساعات أو أكثر بالأنسجة الطرية | مرض القلب: خلي الأدرينالين لحد 0.04 ملغ (حوالي أمبولتين 1:100,000)
 max: ليدوكايين 7 ملغ/كغ لحد 500 ملغ مع الأدرينالين (4.5 ملغ/كغ لحد 300 ملغ بدونه)؛ أدرينالين 0.2 ملغ للبالغ السليم
@@ -513,7 +513,7 @@ pearl: قلب بيدق بسرعة بعد إبرة الأسنان بدقيقة غ
 
 @lincomycin
 frm: كبسولات 500 ملغ؛ حقن 300 ملغ/مل (Lincocin)
-moa: لينكوزاميد: بيرتبط بوحدة الريبوسوم 50S، فبيوقف تصنيع البروتين؛ وبيشتغل على المكورات موجبة الغرام وبعض اللاهوائيات.
+moa: من اللينكوزاميدات: بيرتبط بـ 23S rRNA بالوحدة 50S، فبيثبط نقل الببتيديل وتصنيع البروتين (كابح لنمو البكتيريا). فعال على المكورات إيجابية الغرام واللاهوائيات؛ مقاومة متصالبة كاملة مع الكليندامايسين وجزئية مع الماكروليدات (مثيلة MLSB).
 ind: التهابات شديدة من العنقوديات والعقديات والمكورات الرئوية عند اللي عندهم حساسية بنسلين; التهابات العظم والمفاصل; التهابات الأسنان والأنسجة الطرية
 dose: فموي، بالغين: 500 ملغ كل 8 ساعات (كل 6 ساعات إذا شديد)، قبل الأكل بساعة أو بعده بساعتين | عضل، بالغين: 600 ملغ كل 24 ساعة (كل 12 ساعة إذا شديد) | وريدي، بالغين: 600 ملغ–1 غ كل 8–12 ساعة، مخفف وعلى ساعة على الأقل لكل غرام | أطفال >شهر، فموي: 30–60 ملغ/كغ يومياً على 3–4 جرعات | أطفال >شهر، حقن: 10–20 ملغ/كغ يومياً | قصور كلوي شديد: 25–30% من الجرعة المعتادة
 max: وريدي 8 غ يومياً بالالتهاب اللي بيهدد الحياة
@@ -530,7 +530,7 @@ pearl: إسهال شديد وقت الكورس أو حتى بعده بأسابي
 
 @calcium-folinate
 frm: أقراص 15 ملغ؛ حقن 10 ملغ/مل (Leucovorin)
-moa: فولات فعّال بيتخطى الإنزيم اللي بيسكّره الميثوتريكسات، فالخلايا السليمة بترجع تصنع DNA. ومع الفلورويوراسيل بيعمل العكس: بيقوّي ارتباطه بإنزيم الورم.
+moa: فولات مختزل (5-فورميل تتراهيدروفولات) بيدخل دورة الفولات بدون حاجة لإنزيم DHFR، فبيتجاوز إحصار الميثوتركسات وبيرجّع تصنيع الثايميديلات والبيورينات بالخلايا الطبيعية (إنقاذ). مع الفلورويوراسيل بيرفع 5,10-ميثيلين تتراهيدروفولات اللي بيثبّت معقد FdUMP مع thymidylate synthase، فبتزيد السمّية الخلوية.
 ind: إنقاذ بعد جرعة ميثوتريكسات عالية; جرعة ميثوتريكسات زائدة; سرطان القولون والمستقيم مع الفلورويوراسيل; فقر دم ضخم الأرومات من نقص الفولات; سمية نقي العظم من البيريميثامين أو التريميثوبريم
 dose: الإنقاذ: 15 ملغ (حوالي 10 ملغ/م²) كل 6 ساعات، وابدأ بعد 24 ساعة من بداية تسريب الميثوتريكسات، لحد ما يصير المستوى <0.05–0.1 ميكرومول/لتر | جرعة ميثوتريكسات زائدة: بأسرع وقت، وجرعته على الأقل قد جرعة الميثوتريكسات | مستوى ميثوتريكسات عالي أو أذية كلى: 100 ملغ/م² كل 3–6 ساعات حسب البروتوكول | مع الفلورويوراسيل: 20–400 ملغ/م² وريدي قبله، حسب البروتوكول | جرعات فموية فوق 25 ملغ: اعطيها حقن لأنه الامتصاص محدود
 max: سرعة الوريدي مش أكثر من 160 ملغ بالدقيقة (لأنه فيه كالسيوم)

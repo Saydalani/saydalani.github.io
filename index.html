@@ -2098,7 +2098,7 @@ function ptText(g){
   if(fl.has('nsaid'))H.push(ar?'خذه بعد الأكل':'take it after food');
   H.push(ar?'امشِ على الجرعة اللي كتبها الطبيب أو الصيدلي':'follow the dose your doctor or pharmacist wrote');
   o.push((ar?'كيف تاخذه: ':'How to take it: ')+H.join(ar?'. ':'. ')+'.');
-  const a=pick(m.ade,4);if(a)o.push((ar?'ممكن تحس بـ: ':'You may notice: ')+a+'.');
+  const a=pick(m.adl||m.ade,4);if(a)o.push((ar?'ممكن تحس بـ: ':'You may notice: ')+a+'.');
   const W=[];if(fl.has('cns'))W.push(ar?'ممكن ينعّس، لا تسوق إذا حسيت بدوخة':'it can make you sleepy: do not drive if you feel dizzy');
   if(fl.has('hypogly'))W.push(ar?'خلي معك سكر سريع، وانتبه للتعرق والرجفة':'keep fast sugar with you and watch for sweating and shaking');
   if(fl.has('bleed')||fl.has('ac'))W.push(ar?'أي نزيف أو كدمات غريبة خبّرنا، واحكي لطبيب الأسنان إنك بتاخذه':'tell us about unusual bleeding or bruises, and tell your dentist');
@@ -2915,7 +2915,7 @@ applyLang();
 $('#home').innerHTML=`<div class="ldr"><i></i><span>${t('loading')}</span></div>`;
 show('home');
 const opt=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-const DV='172e4f0df5';
+const DV='695674aa1b';
 Promise.all([fetch('data.json?v='+DV).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),opt('prices.json'),opt('images/manifest.json')])
 .then(([d,pr,im])=>{PR=pr;IMGS=im&&Array.isArray(im.files)&&im.files.length?new Set(im.files):null;IMAP=(im&&im.map)||{};UPH=(im&&im.user)||{};return ownInit().then(()=>{init(d);heroLiquid();heroType()})})
 .catch(()=>{$('#home').innerHTML=`<p class="empty">${t('loadErr')}</p>`});

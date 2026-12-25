@@ -337,6 +337,7 @@ _NUM=_re.compile(r'([A-Za-z][A-Za-z0-9/+.-]*\)?)(\s+)(?=\d[\d.,]*(?:\s*[–-]\s*
 def rl(x,label=False):
     if x and _re.search('[\u0600-\u06ff]',x): x=_NUM.sub('\\1\\2\u200f',x)
     return '\u200f'+x if x and _first_latin(x) and (label or _re.search('[\u0600-\u06ff]',x)) else x
+import src_x07_terms as TERM
 def rl_mono(m):
     o={}
     for k,v in m.items():
@@ -353,7 +354,7 @@ for g in gens:
             for k in g['m']:
                 if k not in MA[g['id']]: errs.append(('mono ar key', g['id'], k))
             if len(MA[g['id']]['dose'])!=len(g['m']['dose']): errs.append(('dose seg mismatch', g['id'], len(MA[g['id']]['dose']), len(g['m']['dose'])))
-            g['ma']=rl_mono(MA[g['id']])
+            g['ma']=rl_mono(TERM.apply(MA[g['id']], TERM.ar)); g['m']=TERM.apply(g['m'], TERM.en)
 PA={}
 for l in rows(PAIRS_AR):
     a,b,e,m=l.split('|'); PA[(a,b)]=(e,m)

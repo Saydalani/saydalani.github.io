@@ -2,7 +2,7 @@
 EN = r"""
 @gemcitabine
 frm: Powder 200 mg, 1 g vials; solution 38 mg/mL and 100 mg/mL (Gemzar)
-moa: Cytidine look-alike: enters DNA in place of cytidine and stops its elongation, and lowers the cell's supply of DNA building blocks → cell death in S phase.
+moa: Deoxycytidine analogue (prodrug) phosphorylated by deoxycytidine kinase: the diphosphate inhibits ribonucleotide reductase (↓ dNTP pool) and the triphosphate is incorporated into DNA → masked chain termination → apoptosis. S-phase specific; inactivated by cytidine deaminase. Potent radiosensitiser.
 ind: Pancreatic cancer; Non-small-cell lung cancer, with cisplatin; Breast cancer, with paclitaxel; Ovarian cancer, with carboplatin; Bladder and biliary cancer
 dose: Pancreas: 1,000 mg/m² IV over 30 minutes weekly for 7 weeks then a week off, then 3 weeks out of every 4 | Lung, with cisplatin: 1,250 mg/m² on days 1 and 8 every 21 days, or 1,000 mg/m² on days 1, 8 and 15 every 28 days | Breast: 1,250 mg/m² on days 1 and 8 every 21 days | Ovary: 1,000 mg/m² on days 1 and 8 every 21 days, with carboplatin AUC 4 on day 1 | Before each dose: adjust to neutrophils and platelets that day | Renal or hepatic impairment: with caution, no fixed dose
 max: Do not run longer than 60 minutes or more often than weekly outside a protocol — toxicity rises
@@ -15,11 +15,11 @@ prec: Breathlessness that is new or worse — stop and image the chest; With rad
 preg: Avoid. Contraception: women for 6 months after the last dose, men for 3 months. Do not breastfeed during and for one week after.
 mon: CBC before every dose, creatinine and liver function, breathing
 ix: Radiotherapy — severe tissue toxicity; Warfarin — higher INR; Live vaccines — avoid; Cisplatin and carboplatin — deeper marrow suppression
-pearl: Slower is not safer here: an infusion longer than one hour gives more marrow toxicity, not less.
+pearl: Infusion rate is a toxicity determinant: beyond 60 minutes, or more often than weekly, intracellular triphosphate accumulation increases myelosuppression without added efficacy.
 
 @docetaxel
 frm: Concentrate 20 mg, 80 mg, 160 mg vials (Taxotere)
-moa: Taxane: locks microtubules so they cannot come apart → the dividing cell stops in mitosis and dies.
+moa: Taxane: binds the β-tubulin subunit → promotes assembly and prevents depolymerisation of microtubules → arrest in G2/M and apoptosis. Higher affinity for β-tubulin than paclitaxel. Metabolised by CYP3A4 and excreted in bile, so hepatic impairment raises toxicity.
 ind: Breast cancer; Non-small-cell lung cancer; Prostate cancer, with prednisone; Stomach cancer; Head and neck cancer
 dose: Usual: 75 mg/m² IV over 1 hour every 3 weeks | Breast, single agent: 60–100 mg/m² every 3 weeks | Prevention of fluid retention: dexamethasone 8 mg twice daily for 3 days, starting the day before | Prostate (with prednisone): dexamethasone 8 mg at 12, 3 and 1 hours before | Bilirubin above normal, or ALT/AST >1.5× with ALP >2.5× normal: do not give | Severe neutropenia or skin reaction: lower the next dose
 max: 100 mg/m² per cycle
@@ -32,11 +32,11 @@ prec: Do not confuse with paclitaxel — doses and rates differ; Check liver tes
 preg: Avoid. Contraception: women for 2 months after the last dose, men for 4 months. Do not breastfeed during and for one week after.
 mon: CBC and liver function before each cycle, weight, signs of infection, first infusions closely
 ix: Strong CYP3A4 inhibitors (ketoconazole, clarithromycin, ritonavir) — toxic levels; Rifampicin and phenytoin — lower level; Live vaccines — avoid; Anthracyclines — more marrow suppression
-pearl: No dexamethasone, no docetaxel: check that the patient took the tablets the night before.
+pearl: Verify dexamethasone premedication (8 mg twice daily for 3 days, starting the day before) before every infusion: it reduces fluid retention and hypersensitivity. Do not give if bilirubin is above ULN, or transaminases >1.5 × ULN with ALP >2.5 × ULN.
 
 @paclitaxel
 frm: Concentrate 6 mg/mL (Taxol); albumin-bound powder 100 mg (Abraxane) — not interchangeable
-moa: Taxane: stabilises microtubules → mitosis stops and the cell dies.
+moa: Taxane: binds β-tubulin on the inner surface of the microtubule → stabilises the polymer against depolymerisation → abnormal mitotic spindle, arrest in G2/M and apoptosis. Metabolised by CYP2C8 (mainly) and CYP3A4. The polyoxyl castor oil vehicle accounts for most hypersensitivity reactions.
 ind: Ovarian cancer; Breast cancer; Non-small-cell lung cancer; Kaposi sarcoma; Pancreatic cancer (albumin-bound, with gemcitabine)
 dose: Every 3 weeks: 175 mg/m² IV over 3 hours | Weekly: 80 mg/m² IV over 1 hour | Ovary, 24-hour infusion: 135 mg/m² before cisplatin | Before it, conventional form: dexamethasone 20 mg (12 and 6 hours before by mouth, or IV 30 minutes before) + diphenhydramine 50 mg + H2 blocker | Hepatic impairment: lower the dose by bilirubin and enzymes | Albumin-bound: 260 mg/m² every 3 weeks, or 125 mg/m² on days 1, 8 and 15 every 28 days (pancreas)
 max: Usually 175 mg/m² every 3 weeks
@@ -53,7 +53,7 @@ pearl: Order to remember with a platinum: taxane first, platinum second. With do
 
 @carboplatin
 frm: Solution 10 mg/mL (50, 150, 450 mg vials) (Paraplatin)
-moa: Platinum compound: cross-links DNA like cisplatin, but gentler on kidneys, ears and nerves and harder on platelets.
+moa: Platinum(II) compound with a cyclobutane-dicarboxylate leaving group: aquated more slowly than cisplatin, then forms the same intra- and interstrand DNA cross-links → inhibits replication and transcription → apoptosis. Cleared by glomerular filtration, so it is dosed by AUC (Calvert). Less nephro-, neuro- and ototoxic than cisplatin; myelosuppression (thrombocytopenia) is dose-limiting.
 ind: Ovarian cancer; Lung cancer; Breast cancer, triple negative; Head and neck cancer; Bladder cancer when cisplatin is unsuitable
 dose: Calvert formula: dose in mg = target AUC × (GFR + 25) | Combination, every 3 weeks: AUC 5–6 | Weekly with radiotherapy or paclitaxel: AUC 2 | By surface area, single agent: 360 mg/m² every 4 weeks | CrCl 41–59: 250 mg/m²; CrCl 16–40: 200 mg/m² when dosing by surface area | Infusion: 15–60 minutes, in dextrose 5% or saline
 max: Cap GFR at 125 mL/min in the formula — so AUC 6 never exceeds 900 mg
@@ -70,7 +70,7 @@ pearl: Do the sum yourself: AUC 5 with GFR 75 = 5 × 100 = 500 mg. A result abov
 
 @oxaliplatin
 frm: Solution 5 mg/mL (50, 100, 200 mg vials) (Eloxatin)
-moa: Third-generation platinum: bulky DNA cross-links that repair proteins miss; works together with fluorouracil in bowel cancer.
+moa: Third-generation platinum with a 1,2-diaminocyclohexane (DACH) carrier: forms bulky DNA adducts that are poorly recognised by mismatch-repair proteins → inhibits DNA synthesis, active in cisplatin-resistant cells. Synergistic with fluorouracil (↓ thymidylate synthase expression). Acute cold-triggered neuropathy is attributed to altered voltage-gated Na⁺ channels in peripheral nerves.
 ind: Colorectal cancer, advanced or after surgery; Stomach cancer; Pancreatic cancer (FOLFIRINOX)
 dose: FOLFOX: 85 mg/m² IV over 2 hours every 2 weeks, with folinic acid then fluorouracil | CAPOX: 130 mg/m² IV over 2 hours every 3 weeks, with capecitabine | CrCl <30: 65 mg/m² | Lasting neuropathy grade 2: 65 mg/m² (advanced) or 75 mg/m² (after surgery) | Dilution: dextrose 5% only, never saline | After surgery: up to 12 cycles (6 months), 3 months for some patients
 max: Nerve damage becomes common above about 800 mg/m² in total
@@ -87,7 +87,7 @@ pearl: Never give ice chips to prevent mouth sores on an oxaliplatin day: cold s
 
 @capecitabine
 frm: Tablets 150 mg, 500 mg (Xeloda)
-moa: Oral pro-drug that becomes fluorouracil, mostly inside the tumour → blocks thymidylate synthase and DNA building.
+moa: Oral fluoropyrimidine prodrug converted in three steps (carboxylesterase, cytidine deaminase, thymidine phosphorylase) to fluorouracil; thymidine phosphorylase activity is higher in tumour tissue → relative tumour selectivity. FdUMP inhibits thymidylate synthase and FUTP is incorporated into RNA. Degraded by DPD: deficiency causes severe toxicity.
 ind: Colorectal cancer; Breast cancer; Stomach cancer; With radiotherapy in rectal cancer
 dose: Single agent: 1,250 mg/m² twice daily for 14 days, then 7 days off | With oxaliplatin: 1,000 mg/m² twice daily for 14 days every 21 days | With radiotherapy: 825 mg/m² twice daily | CrCl 30–50: 75% of the dose | CrCl <30: avoid | Administration: within 30 minutes after breakfast and dinner, whole with water
 max: 2,500 mg/m²/day
@@ -104,7 +104,7 @@ pearl: Two weeks on, one week off. Write the start and stop dates on the box: pa
 
 @fluorouracil
 frm: Injection 50 mg/mL; cream 5% (Efudix)
-moa: Pyrimidine look-alike: blocks thymidylate synthase and enters RNA → DNA building stops. Folinic acid strengthens its binding.
+moa: Pyrimidine antimetabolite: FdUMP forms a ternary complex with thymidylate synthase and 5,10-methylenetetrahydrofolate → ↓ dTMP → inhibition of DNA synthesis; FUTP and FdUTP are misincorporated into RNA and DNA. Mainly S-phase active. More than 80% is catabolised by dihydropyrimidine dehydrogenase (DPD).
 ind: Colorectal cancer; Stomach, pancreatic and breast cancer; Head and neck cancer, with cisplatin; Actinic keratosis and superficial basal cell cancer (cream)
 dose: FOLFOX or FOLFIRI: 400 mg/m² IV bolus, then 2,400–3,000 mg/m² over 46 hours, every 2 weeks | Head and neck: 1,000 mg/m² daily as a 4-day infusion every 3 weeks, by protocol | Actinic keratosis, cream: twice daily for 2–4 weeks | Superficial basal cell, cream: twice daily for 3–6 weeks | Partial DPD deficiency: start with half the dose or less
 max: By protocol; check whether the dose is per day or for the whole infusion
@@ -117,11 +117,11 @@ prec: Test DPYD before the first dose unless treatment cannot wait (US label, 20
 preg: Contraindicated; contraception during treatment and for 3 months after. Do not breastfeed.
 mon: CBC before each cycle, mouth, diarrhoea, ECG if chest pain, INR with warfarin
 ix: Warfarin — bleeding; Phenytoin — toxic level; Folinic acid — stronger effect and more diarrhoea; Metronidazole and cimetidine — higher level; Live vaccines — avoid
-pearl: Severe mouth sores and diarrhoea in the first week of the first cycle are DPD deficiency until proven otherwise: call for uridine triacetate now.
+pearl: Severe mucositis, diarrhoea and neutropenia early in the first cycle indicate DPD deficiency until proven otherwise: stop and give uridine triacetate within 96 hours of the last dose. DPYD testing before treatment is recommended in Europe.
 
 @irinotecan
 frm: Solution 20 mg/mL (40, 100 mg vials) (Campto, Camptosar)
-moa: Its metabolite SN-38 traps topoisomerase I on DNA → strand breaks during replication. UGT1A1 clears SN-38, so a weak enzyme means more toxicity.
+moa: Camptothecin prodrug hydrolysed by carboxylesterases to SN-38, which stabilises the topoisomerase I–DNA cleavage complex → double-strand breaks when the replication fork collides → S-phase cytotoxicity. SN-38 is glucuronidated by UGT1A1 (the *28 variant increases neutropenia). The early cholinergic syndrome reflects acetylcholinesterase inhibition; late diarrhoea reflects SN-38 in the gut.
 ind: Metastatic colorectal cancer; Pancreatic and stomach cancer (off-label or in combination); Small-cell lung cancer (some protocols)
 dose: FOLFIRI: 180 mg/m² IV over 90 minutes every 2 weeks | Single agent: 350 mg/m² every 3 weeks, or 125 mg/m² weekly for 4 weeks out of 6 | UGT1A1*28 homozygous: start one level lower | Over 70 years, poor general state or previous pelvic radiotherapy: lower starting dose | Early diarrhoea or cramps: atropine 0.25–1 mg SC or IV | Late diarrhoea (after 24 hours): loperamide 4 mg at once, then 2 mg every 2 hours until 12 hours without diarrhoea
 max: 350 mg/m² per dose
@@ -138,7 +138,7 @@ pearl: Two diarrhoeas, two treatments: during the infusion it is cholinergic →
 
 @vincristine
 frm: Injection 1 mg/mL (1 mg, 2 mg vials) (Oncovin)
-moa: Vinca alkaloid: binds tubulin and stops microtubules from forming → mitosis stops. Little marrow toxicity, a lot of nerve toxicity.
+moa: Vinca alkaloid: binds the vinca domain of β-tubulin → inhibits microtubule polymerisation → no functional mitotic spindle → metaphase arrest (M-phase specific) and apoptosis. Disruption of axonal microtubules explains the dose-limiting neurotoxicity. Metabolised by CYP3A4; excreted in bile.
 ind: Acute lymphoblastic leukaemia; Hodgkin and non-Hodgkin lymphoma (CHOP); Wilms tumour, neuroblastoma, rhabdomyosarcoma
 dose: Adults: 1.4 mg/m² IV once weekly or per cycle, usually capped at 2 mg | Children >10 kg: 1.5–2 mg/m² IV once weekly | Children ≤10 kg: 0.05 mg/kg once weekly | Bilirubin >3 mg/dL: 50% of the dose | Preparation: in a 25–50 mL minibag, not a syringe, over 5–10 minutes | Renal impairment: no change
 max: 2 mg per dose
@@ -151,11 +151,11 @@ prec: Label every bag "for IV use only — fatal by other routes"; Keep away fro
 preg: Avoid; contraception during treatment and for 6 months after (men 3 months). Do not breastfeed.
 mon: Gait and reflexes, bowels, sodium, bilirubin, vein during the injection
 ix: Itraconazole, voriconazole, posaconazole — severe neuropathy, avoid; Clarithromycin and ritonavir — higher level; Phenytoin — lower phenytoin and vincristine level; Asparaginase — give vincristine 12–24 hours before it; Mitomycin — bronchospasm
-pearl: The minibag is the safety device: nobody connects a 50 mL bag to a spinal needle by mistake.
+pearl: For intravenous use only; intrathecal administration is fatal. Dispense in a 50 mL minibag, never in a syringe (ISMP/WHO). Cap single doses at 2 mg.
 
 @bortezomib
 frm: Powder for injection 1 mg, 3.5 mg (Velcade)
-moa: Inhibits the 26S proteasome → waste proteins pile up in the myeloma cell and it dies.
+moa: Dipeptidyl boronic acid: reversible inhibitor of the chymotrypsin-like activity (β5 subunit) of the 26S proteasome → accumulation of ubiquitinated proteins, including IκB → ↓ NF-κB signalling, endoplasmic-reticulum stress and apoptosis. Myeloma cells are especially sensitive because of their high immunoglobulin output.
 ind: Multiple myeloma; Mantle cell lymphoma
 dose: Usual: 1.3 mg/m² SC or IV on days 1, 4, 8 and 11 every 21 days | Weekly schedule: 1.3 mg/m² on days 1, 8, 15 and 22 every 28–35 days | Between doses: at least 72 hours | Moderate or severe hepatic impairment (bilirubin >1.5× normal): 0.7 mg/m² in the first cycle | Neuropathy: reduce to 1 or 0.7 mg/m², or stop, by grade | Renal impairment: no change, give after dialysis
 max: 1.3 mg/m² per dose
@@ -172,7 +172,7 @@ pearl: Platelets fall and recover within each cycle. A count of 60,000 on day 11
 
 @imatinib
 frm: Tablets 100 mg, 400 mg (Glivec)
-moa: Inhibits the BCR-ABL tyrosine kinase made by the Philadelphia chromosome, and also KIT and PDGFR → the leukaemia or GIST cell loses its growth signal.
+moa: Tyrosine kinase inhibitor: occupies the ATP-binding site and stabilises the inactive conformation of BCR-ABL; also inhibits KIT (CD117) and PDGFR → blocks proliferative signalling → apoptosis of Ph-positive leukaemic and GIST cells. CYP3A4 substrate and inhibitor.
 ind: Chronic myeloid leukaemia (Ph+); Ph+ acute lymphoblastic leukaemia; Gastrointestinal stromal tumour (GIST, KIT positive); Dermatofibrosarcoma, some eosinophilic diseases
 dose: CML, chronic phase: 400 mg once daily | CML, accelerated or blast phase, and Ph+ ALL: 600 mg once daily | GIST: 400 mg once daily (3 years after surgery if high risk) | Children, CML or Ph+ ALL: 340 mg/m² once daily, max 600 mg | Severe hepatic impairment: 25% less | CrCl 20–39: half the starting dose, max 400 mg; CrCl 40–59 — max 600 mg | Administration: with a meal and a large glass of water; may be dissolved in water or apple juice
 max: 800 mg/day (400 mg twice daily)
@@ -185,11 +185,11 @@ prec: Test for hepatitis B before starting; Weigh every day at the start; Heart 
 preg: Avoid; contraception during treatment and for 14 days after. Do not breastfeed during and for one month after.
 mon: CBC weekly in the first month, liver function monthly, weight, BCR-ABL by PCR every 3 months, TSH if on levothyroxine
 ix: Rifampicin, phenytoin, carbamazepine, St John's wort — less effect; Ketoconazole, clarithromycin, grapefruit — higher level; Warfarin — use heparin instead; Simvastatin and ciclosporin — their level rises; Levothyroxine — needs a higher dose; Paracetamol — limit high doses
-pearl: Missing more than one dose in ten clearly lowers the chance of a deep response: adherence is the treatment. Ask about it at every refill.
+pearl: Adherence below 90% markedly lowers the probability of a major molecular response in CML: check refill intervals at each visit and monitor BCR-ABL transcripts every 3 months.
 
 @abiraterone
 frm: Tablets 250 mg, 500 mg (Zytiga)
-moa: Blocks CYP17 → no androgen from testis, adrenal or tumour. Cortisol falls and ACTH rises, so mineralocorticoids build up: that is why it goes with prednisone.
+moa: Selective irreversible inhibitor of CYP17A1 (17α-hydroxylase and C17,20-lyase) → blocks androgen synthesis in testes, adrenals and tumour tissue. Lower cortisol raises ACTH → accumulation of mineralocorticoid precursors (hypertension, hypokalaemia, oedema), hence co-administration with prednisone or prednisolone. Food markedly increases exposure.
 ind: Metastatic castration-resistant prostate cancer; Metastatic high-risk hormone-sensitive prostate cancer
 dose: Usual: 1,000 mg once daily on an empty stomach — 2 hours after food and 1 hour before it | Castration-resistant: with prednisone 5 mg twice daily | Hormone-sensitive: with prednisone 5 mg once daily | Testosterone suppression: continue GnRH analogue unless testes were removed | Moderate hepatic impairment (Child-Pugh B): 250 mg once daily | Severe hepatic impairment: do not use | Renal impairment: no change
 max: 1,000 mg/day
@@ -206,7 +206,7 @@ pearl: The empty stomach is a safety rule, not a detail: a fatty meal can raise 
 
 @bicalutamide
 frm: Tablets 50 mg, 150 mg (Casodex)
-moa: Non-steroidal antiandrogen: blocks the androgen receptor, so testosterone cannot drive the prostate cancer.
+moa: Non-steroidal antiandrogen: competitive antagonist at the androgen receptor (R-enantiomer active) → blocks receptor-mediated transcription and growth of prostate cancer cells. Does not suppress LH, so testosterone rises when used alone (aromatisation → gynaecomastia); combined with an LHRH agonist to cover the initial flare.
 ind: Metastatic prostate cancer, with a GnRH analogue; Preventing testosterone flare at the start of a GnRH analogue; Locally advanced prostate cancer (150 mg, some countries)
 dose: With a GnRH analogue: 50 mg once daily at the same time each day | Flare prevention: start at least 3 days before the first GnRH injection, for 3–4 weeks | Locally advanced, alone: 150 mg once daily | Renal impairment: no change | Moderate to severe hepatic impairment: with caution
 max: 50 mg/day in combination; 150 mg/day alone
@@ -223,7 +223,7 @@ pearl: PSA rising on it? Stopping bicalutamide alone lowers PSA in some men (ant
 
 @exemestane
 frm: Tablets 25 mg (Aromasin)
-moa: Steroidal aromatase inhibitor that disables the enzyme for good → oestrogen falls by about 85–95% in postmenopausal women.
+moa: Steroidal irreversible ("suicide") aromatase inactivator: androstenedione analogue that binds covalently to the active site of CYP19A1 → ↓ peripheral conversion of androgens to oestrogens (circulating oestrogen falls by 85–95% in postmenopausal women). No partial oestrogen-agonist activity. CYP3A4 substrate.
 ind: Early breast cancer (ER+) after menopause, after 2–3 years of tamoxifen; Advanced breast cancer after menopause; Before menopause with ovarian suppression (guidelines)
 dose: Adults: 25 mg once daily after a meal | Early cancer: continue to complete 5 years of hormone treatment | Advanced cancer: until it progresses | With strong CYP3A4 inducers: 50 mg once daily | Renal or hepatic impairment: no change
 max: 25 mg/day (50 mg with strong inducers)
@@ -240,7 +240,7 @@ pearl: Joint pain is the main reason women stop. Walking and strength exercise h
 
 @trastuzumab
 frm: Powder for infusion 150 mg, 420–440 mg (Herceptin and biosimilars); SC injection 600 mg/5 mL
-moa: Monoclonal antibody against HER2 on the tumour surface → blocks its growth signal and calls immune cells to kill it.
+moa: Humanised IgG1 monoclonal antibody against extracellular domain IV of HER2 (ErbB2) → inhibits ligand-independent HER2 dimerisation and PI3K/AKT signalling, prevents shedding of the extracellular domain and triggers antibody-dependent cellular cytotoxicity (ADCC). HER2 also supports cardiomyocyte survival, which explains the cardiotoxicity.
 ind: Breast cancer, HER2 positive, early or metastatic; Stomach cancer, HER2 positive, metastatic
 dose: Every 3 weeks, IV: 8 mg/kg over 90 minutes first, then 6 mg/kg over 30–90 minutes | Weekly, IV: 4 mg/kg over 90 minutes first, then 2 mg/kg over 30 minutes | SC: 600 mg fixed dose in the thigh over 2–5 minutes every 3 weeks | Early breast cancer: total one year | Dose late by more than 1 week: give the loading dose again | Dilution: saline only, never dextrose
 max: 8 mg/kg (loading dose)
@@ -253,11 +253,11 @@ prec: Never confuse with trastuzumab emtansine (Kadcyla) or deruxtecan (Enhertu)
 preg: Avoid. Contraception during treatment and for 7 months after the last dose. Breastfeeding: avoid, also for 7 months after.
 mon: LVEF before, every 3 months during, and every 6 months for 2 years after; symptoms during the first infusion
 ix: Doxorubicin and epirubicin — heart failure, avoid together and for 7 months after; Taxanes — higher level, used together under monitoring; Other cardiotoxic drugs — caution
-pearl: The weak heart from trastuzumab usually recovers when it is held; the one from doxorubicin does not. That is why the echo comes every 3 months.
+pearl: Trastuzumab cardiomyopathy (type II) is usually reversible on interruption, unlike anthracycline cardiotoxicity (type I, cumulative dose). Measure LVEF at baseline and every 3 months; hold for a ≥16-point fall, or ≥10 points to below normal.
 
 @bevacizumab
 frm: Concentrate 25 mg/mL (100 mg/4 mL, 400 mg/16 mL) (Avastin and biosimilars)
-moa: Monoclonal antibody that catches VEGF-A → the tumour cannot build new blood vessels.
+moa: Humanised IgG1 monoclonal antibody that neutralises circulating VEGF-A → prevents activation of VEGFR-1 and VEGFR-2 on endothelium → ↓ tumour angiogenesis and vascular permeability, and better delivery of chemotherapy. VEGF blockade also explains hypertension, proteinuria, bleeding, thrombosis and impaired wound healing.
 ind: Metastatic colorectal cancer; Non-small-cell lung cancer, non-squamous; Ovarian and cervical cancer; Glioblastoma, kidney and liver cancer; Wet macular degeneration (injection into the eye, off-label)
 dose: Colorectal: 5 mg/kg every 2 weeks or 7.5 mg/kg every 3 weeks (10 mg/kg every 2 weeks with FOLFOX4) | Lung, ovary, cervix, liver: 15 mg/kg every 3 weeks | Platinum-resistant ovary: 10 mg/kg every 2 weeks with weekly paclitaxel, topotecan or liposomal doxorubicin | Glioblastoma, kidney: 10 mg/kg every 2 weeks | Infusion: first 90 minutes, second 60, then 30 | Surgery: stop at least 28 days before, restart at least 28 days after and when the wound has healed | Eye: 1.25 mg in 0.05 mL monthly (specialist)
 max: 15 mg/kg every 3 weeks
@@ -270,11 +270,11 @@ prec: Coughing up blood recently — do not give; Protein in urine 2 g or more i
 preg: Avoid. Contraception during treatment and for 6 months after. Do not breastfeed during and for 6 months after.
 mon: BP every 2–3 weeks, urine protein before each dose, bleeding, wounds, stomach pain
 ix: Sunitinib — microangiopathic anaemia, avoid; Anthracyclines — heart failure; Anticoagulants — bleeding; Bisphosphonates and denosumab — jaw osteonecrosis
-pearl: Sudden stomach pain on bevacizumab is a perforation until the CT says no.
+pearl: Acute abdominal pain warrants immediate imaging for gastrointestinal perforation. Withhold for at least 28 days before and after major surgery and until the wound has healed.
 
 @rituximab
 frm: Concentrate 10 mg/mL (100 mg/10 mL, 500 mg/50 mL) (MabThera and biosimilars); SC 1,400 mg
-moa: Antibody against CD20 on B lymphocytes → B cells are removed for 6–12 months; plasma cells stay.
+moa: Chimeric IgG1 monoclonal antibody against CD20 on pre-B and mature B lymphocytes → depletion by complement-dependent cytotoxicity, ADCC and apoptosis; B cells recover after 6–12 months. Stem cells and plasma cells lack CD20, so immunoglobulin levels are largely preserved at first.
 ind: B-cell non-Hodgkin lymphoma; Chronic lymphocytic leukaemia; Rheumatoid arthritis after a TNF blocker fails; Vasculitis with ANCA; Pemphigus vulgaris
 dose: Lymphoma: 375 mg/m² IV once per chemotherapy cycle, or weekly for 4 weeks alone | CLL: 375 mg/m² in cycle 1, then 500 mg/m² in cycles 2–6, every 28 days | Rheumatoid arthritis: 1,000 mg IV, repeat after 2 weeks, with methotrexate; next course after 24 weeks (not before 16) | Vasculitis: 375 mg/m² weekly for 4 weeks | Pemphigus vulgaris: 1,000 mg, repeat after 2 weeks, with a steroid that is reduced slowly; then 500 mg every 6 months | Before each dose: paracetamol and antihistamine; add methylprednisolone 100 mg IV in arthritis | First infusion: start 50 mg/hour, raise by 50 every 30 minutes, max 400 mg/hour
 max: 400 mg/hour infusion rate
@@ -292,7 +292,7 @@ pearl: Positive anti-HBc alone is enough to need antiviral prevention: hepatitis
 AR = r"""
 @gemcitabine
 frm: بودرة فيال 200 ملغ، 1 غ؛ محلول 38 ملغ/مل و100 ملغ/مل (Gemzar)
-moa: شبيه السيتيدين: بيدخل بالـ DNA مكان السيتيدين وبيوقف طوله، وبيقلل مواد بناء الـ DNA بالخلية، فبتموت الخلية بمرحلة S.
+moa: مشابه للديوكسي سيتيدين (دواء أولي) بيفسفره إنزيم deoxycytidine kinase: ثنائي الفوسفات بيثبط ribonucleotide reductase (فبيقل مخزون dNTP)، وثلاثي الفوسفات بيندمج بالـ DNA وبينهي السلسلة (masked chain termination)، فبتصير استماتة. نوعي لطور S؛ بيعطّله cytidine deaminase. محسّس قوي للأشعة.
 ind: سرطان البنكرياس; سرطان الرئة غير صغير الخلايا مع سيسبلاتين; سرطان الثدي مع باكليتاكسيل; سرطان المبيض مع كاربوبلاتين; سرطان المثانة والقنوات الصفراوية
 dose: البنكرياس: 1,000 ملغ/م² وريدي على 30 دقيقة كل أسبوع لـ 7 أسابيع وبعدها أسبوع راحة، بعدين 3 أسابيع من كل 4 | الرئة مع سيسبلاتين: 1,250 ملغ/م² يوم 1 و8 كل 21 يوم، أو 1,000 ملغ/م² يوم 1 و8 و15 كل 28 يوم | الثدي: 1,250 ملغ/م² يوم 1 و8 كل 21 يوم | المبيض: 1,000 ملغ/م² يوم 1 و8 كل 21 يوم، مع كاربوبلاتين AUC 4 يوم 1 | قبل كل جرعة: عدّل حسب العدلات والصفائح بنفس اليوم | قصور كلوي أو كبدي: بحذر، وما في جرعة محددة
 max: لا تعطيه على أكثر من 60 دقيقة أو أكثر من مرة بالأسبوع برا البروتوكول: السمية بتزيد
@@ -305,11 +305,11 @@ prec: ضيق نفس جديد أو زاد: وقّفه وصوّر الصدر; مع
 preg: تجنّبه. منع حمل: النساء 6 شهور بعد آخر جرعة، والرجال 3 شهور. لا رضاعة وقت العلاج ولأسبوع بعده.
 mon: CBC قبل كل جرعة، الكرياتينين ووظائف الكبد، التنفس
 ix: الأشعة: سمية شديدة للأنسجة; الوارفارين: INR أعلى; اللقاحات الحية: تجنّبها; السيسبلاتين والكاربوبلاتين: تثبيط نقي عظم أعمق
-pearl: الأبطأ هون مش أأمن: تسريب أطول من ساعة بيعطي سمية نقي عظم أكثر، مش أقل.
+pearl: سرعة التسريب بتحدد السمّية: أكثر من 60 دقيقة، أو أكثر من مرة بالأسبوع، بيتراكم ثلاثي الفوسفات داخل الخلية وبيزيد تثبيط النقي بدون زيادة بالفعالية.
 
 @docetaxel
 frm: مركز فيال 20 ملغ، 80 ملغ، 160 ملغ (Taxotere)
-moa: تاكسان: بيثبّت الأنيبيبات الدقيقة وما بيخليها تتفكك، فالخلية بتوقف بالانقسام وبتموت.
+moa: تاكسان: بيرتبط بالوحدة β-توبيولين، فبيعزز تجمّع الأنيبيبات الدقيقة وبيمنع تفككها، فبيوقف الانقسام عند G2/M وبيحرّض الاستماتة. ألفته لـ β-توبيولين أعلى من الباكليتاكسيل. بيتأيض بـ CYP3A4 وبينطرح بالصفراء، فالقصور الكبدي بيزيد سمّيته.
 ind: سرطان الثدي; سرطان الرئة غير صغير الخلايا; سرطان البروستات مع بريدنيزون; سرطان المعدة; سرطان الراس والرقبة
 dose: المعتاد: 75 ملغ/م² وريدي على ساعة كل 3 أسابيع | الثدي، لحاله: 60–100 ملغ/م² كل 3 أسابيع | منع احتباس السوائل: ديكساميثازون 8 ملغ مرتين يومياً لـ 3 أيام، وابدأ قبل بيوم | البروستات (مع بريدنيزون): ديكساميثازون 8 ملغ قبل بـ 12 و3 وساعة وحدة | بيليروبين فوق الطبيعي، أو ALT/AST >1.5× مع ALP >2.5× الطبيعي: لا تعطيه | نزول عدلات شديد أو تفاعل جلد: نزّل الجرعة الجاي
 max: 100 ملغ/م² بالدورة
@@ -322,11 +322,11 @@ prec: لا تخلطه مع الباكليتاكسيل: الجرعات والسر
 preg: تجنّبه. منع حمل: النساء شهرين بعد آخر جرعة، والرجال 4 شهور. لا رضاعة وقت العلاج ولأسبوع بعده.
 mon: CBC ووظائف الكبد قبل كل دورة، الوزن، علامات العدوى، ومراقبة قريبة لأول تسريبات
 ix: مثبطات CYP3A4 القوية (كيتوكونازول، كلاريثروميسين، ريتونافير): مستوى سام; الريفامبيسين والفينيتوين: مستوى أقل; اللقاحات الحية: تجنّبها; الأنثراسيكلينات: تثبيط نقي عظم أكثر
-pearl: بدون ديكساميثازون ما في دوسيتاكسيل: تأكد إنه المريض أخذ الحبوب من الليلة اللي قبل.
+pearl: تأكد من تحضير الديكساميثازون (8 ملغ مرتين يومياً 3 أيام، بداية من اليوم السابق) قبل كل تسريب: بيقلل احتباس السوائل وفرط الحساسية. ما بينعطى إذا البيليروبين فوق الحد الطبيعي، أو الترانساميناز أكثر من 1.5 ضعف مع ALP أكثر من 2.5 ضعف.
 
 @paclitaxel
 frm: مركز 6 ملغ/مل (Taxol)؛ بودرة مرتبطة بالألبومين 100 ملغ (Abraxane)، وما بيتبدلوا ببعض
-moa: تاكسان: بيثبّت الأنيبيبات الدقيقة، فبيوقف الانقسام وبتموت الخلية.
+moa: تاكسان: بيرتبط بـ β-توبيولين على السطح الداخلي للأنيبيب الدقيق وبيثبّته ضد التفكك، فبيصير مغزل انقسامي غير طبيعي وتوقف عند G2/M واستماتة. بيتأيض بـ CYP2C8 (أساساً) وCYP3A4. الحامل polyoxyl castor oil مسؤول عن أغلب تفاعلات فرط الحساسية.
 ind: سرطان المبيض; سرطان الثدي; سرطان الرئة غير صغير الخلايا; ساركوما كابوزي; سرطان البنكرياس (المرتبط بالألبومين مع جيمسيتابين)
 dose: كل 3 أسابيع: 175 ملغ/م² وريدي على 3 ساعات | أسبوعي: 80 ملغ/م² وريدي على ساعة | المبيض، تسريب 24 ساعة: 135 ملغ/م² قبل السيسبلاتين | قبله، للشكل العادي: ديكساميثازون 20 ملغ (قبل بـ 12 و6 ساعات فموي، أو وريدي قبل بـ 30 دقيقة) + دايفنهيدرامين 50 ملغ + حاصر H2 | قصور كبدي: نزّل الجرعة حسب البيليروبين والإنزيمات | المرتبط بالألبومين: 260 ملغ/م² كل 3 أسابيع، أو 125 ملغ/م² يوم 1 و8 و15 كل 28 يوم (البنكرياس)
 max: عادة 175 ملغ/م² كل 3 أسابيع
@@ -343,7 +343,7 @@ pearl: الترتيب مع البلاتين: التاكسان أول والبل�
 
 @carboplatin
 frm: محلول 10 ملغ/مل (فيال 50، 150، 450 ملغ) (Paraplatin)
-moa: مركب بلاتين: بيربط سلاسل DNA متل السيسبلاتين، بس ألطف على الكلى والسمع والأعصاب وأقسى على الصفائح.
+moa: مركب بلاتين ثنائي بمجموعة مغادرة cyclobutane-dicarboxylate: تنشيطه بالماء أبطأ من السيسبلاتين، وبعدها بيعمل نفس الروابط المتصالبة ضمن سلسلة DNA وبين السلسلتين، فبيثبط التضاعف والنسخ وبيحرّض الاستماتة. تصفيته بالترشيح الكبيبي، فجرعته حسب AUC (معادلة Calvert). سمّيته الكلوية والعصبية والسمعية أقل من السيسبلاتين؛ والسمّية المحددة للجرعة تثبيط النقي (نقص الصفيحات).
 ind: سرطان المبيض; سرطان الرئة; سرطان الثدي ثلاثي السلبية; سرطان الراس والرقبة; سرطان المثانة إذا السيسبلاتين ما بيناسب
 dose: معادلة Calvert: الجرعة بالملغ = AUC المطلوب × (GFR + 25) | مع أدوية ثانية، كل 3 أسابيع: AUC 5–6 | أسبوعي مع الأشعة أو الباكليتاكسيل: AUC 2 | حسب مساحة الجسم، لحاله: 360 ملغ/م² كل 4 أسابيع | تصفية 41–59: 250 ملغ/م²؛ وتصفية 16–40: 200 ملغ/م² إذا بتحسب على مساحة الجسم | التسريب: 15–60 دقيقة، بدكستروز 5% أو محلول ملحي
 max: حط GFR لحد 125 مل/دقيقة بالمعادلة، يعني AUC 6 ما بيتعدى 900 ملغ
@@ -360,7 +360,7 @@ pearl: احسبها بإيدك: AUC 5 مع GFR 75 = 5 × 100 = 500 ملغ. وأ�
 
 @oxaliplatin
 frm: محلول 5 ملغ/مل (فيال 50، 100، 200 ملغ) (Eloxatin)
-moa: بلاتين جيل ثالث: بيعمل روابط كبيرة على DNA ما بتشوفها بروتينات التصليح؛ وبيشتغل مع الفلورويوراسيل بسرطان الأمعاء.
+moa: بلاتين من الجيل الثالث بحامل 1,2-diaminocyclohexane (DACH): بيكوّن نواتج DNA ضخمة ما بتتعرف عليها بروتينات mismatch repair منيح، فبيثبط تصنيع DNA وبيضل فعال بخلايا مقاومة للسيسبلاتين. تآزر مع الفلورويوراسيل (بيقلل thymidylate synthase). الاعتلال العصبي الحاد المحرّض بالبرد بيُعزى لتغير قنوات Na⁺ بالأعصاب الطرفية.
 ind: سرطان القولون والمستقيم، متقدم أو بعد العملية; سرطان المعدة; سرطان البنكرياس (FOLFIRINOX)
 dose: FOLFOX: 85 ملغ/م² وريدي على ساعتين كل أسبوعين، مع حمض الفولينيك بعدين فلورويوراسيل | CAPOX: 130 ملغ/م² وريدي على ساعتين كل 3 أسابيع، مع كابسيتابين | تصفية <30: 65 ملغ/م² | اعتلال أعصاب مستمر درجة 2: 65 ملغ/م² (متقدم) أو 75 ملغ/م² (بعد العملية) | التخفيف: دكستروز 5% بس، وممنوع محلول ملحي | بعد العملية: لحد 12 دورة (6 شهور)، و3 شهور لبعض المرضى
 max: أذية الأعصاب بتصير شائعة فوق حوالي 800 ملغ/م² بالمجموع
@@ -377,7 +377,7 @@ pearl: بيوم الأوكساليبلاتين ممنوع تعطي ثلج لمن
 
 @capecitabine
 frm: أقراص 150 ملغ، 500 ملغ (Xeloda)
-moa: دوا فموي بيتحول لفلورويوراسيل، وأغلبه جوا الورم، فبيثبط thymidylate synthase وبيوقف بناء الـ DNA.
+moa: دواء أولي فموي من الفلوروبيريميدينات بيتحول بثلاث خطوات (carboxylesterase ثم cytidine deaminase ثم thymidine phosphorylase) لفلورويوراسيل؛ وفعالية الإنزيم الأخير أعلى بنسيج الورم، فإله انتقائية نسبية. FdUMP بيثبط thymidylate synthase وFUTP بيندمج بالـ RNA. بيتحلل بإنزيم DPD، ونقصه بيعمل سمّية شديدة.
 ind: سرطان القولون والمستقيم; سرطان الثدي; سرطان المعدة; مع الأشعة بسرطان المستقيم
 dose: لحاله: 1,250 ملغ/م² مرتين يومياً لـ 14 يوم، بعدين 7 أيام راحة | مع أوكساليبلاتين: 1,000 ملغ/م² مرتين يومياً لـ 14 يوم كل 21 يوم | مع الأشعة: 825 ملغ/م² مرتين يومياً | تصفية 30–50: 75% من الجرعة | تصفية <30: تجنّبه | طريقة الأخذ: خلال 30 دقيقة بعد الفطور والعشا، حبة كاملة مع مي
 max: 2,500 ملغ/م² يومياً
@@ -394,7 +394,7 @@ pearl: أسبوعين علاج وأسبوع راحة. اكتب تاريخ الب
 
 @fluorouracil
 frm: حقن 50 ملغ/مل؛ كريم 5% (Efudix)
-moa: شبيه البيريميدين: بيثبط thymidylate synthase وبيدخل بالـ RNA، فبيوقف بناء الـ DNA. وحمض الفولينيك بيقوّي ارتباطه.
+moa: مضاد استقلاب بيريميديني: FdUMP بيكوّن معقد ثلاثي مع thymidylate synthase و5,10-ميثيلين تتراهيدروفولات، فبيقل dTMP وبيتوقف تصنيع DNA؛ وFUTP وFdUTP بيندمجوا غلط بالـ RNA والـ DNA. فعاليته أساساً بطور S. أكثر من 80% بيتحلل بإنزيم DPD.
 ind: سرطان القولون والمستقيم; سرطان المعدة والبنكرياس والثدي; سرطان الراس والرقبة مع سيسبلاتين; التقران الشمسي وسرطان الخلايا القاعدية السطحي (كريم)
 dose: FOLFOX أو FOLFIRI: 400 ملغ/م² دفعة وريدية، بعدين 2,400–3,000 ملغ/م² على 46 ساعة، كل أسبوعين | الراس والرقبة: 1,000 ملغ/م² يومياً تسريب 4 أيام كل 3 أسابيع، حسب البروتوكول | التقران الشمسي، كريم: مرتين يومياً لـ 2–4 أسابيع | الخلايا القاعدية السطحي، كريم: مرتين يومياً لـ 3–6 أسابيع | نقص DPD جزئي: ابدأ بنص الجرعة أو أقل
 max: حسب البروتوكول؛ وتأكد الجرعة لليوم ولا للتسريب كله
@@ -407,11 +407,11 @@ prec: افحص جين DPYD قبل أول جرعة إلا إذا العلاج م�
 preg: ممنوع؛ ومنع حمل وقت العلاج و3 شهور بعده. لا رضاعة.
 mon: CBC قبل كل دورة، الفم، الإسهال، تخطيط قلب إذا في ألم صدر، INR مع الوارفارين
 ix: الوارفارين: نزيف; الفينيتوين: مستوى سام; حمض الفولينيك: تأثير أقوى وإسهال أكثر; الميترونيدازول والسيميتيدين: مستوى أعلى; اللقاحات الحية: تجنّبها
-pearl: تقرح فم وإسهال شديد بأول أسبوع من أول دورة هو نقص DPD لحد ما يثبت العكس: اطلب يوريدين تراي أسيتات فوراً.
+pearl: التهاب مخاطية شديد وإسهال ونقص عدلات مبكر بالدورة الأولى بيدلوا على نقص DPD لحد ما يثبت العكس: وقّفه وأعطي uridine triacetate خلال 96 ساعة من آخر جرعة. فحص DPYD قبل العلاج موصى فيه بأوروبا.
 
 @irinotecan
 frm: محلول 20 ملغ/مل (فيال 40، 100 ملغ) (Campto، Camptosar)
-moa: ناتجه SN-38 بيمسك إنزيم topoisomerase I على الـ DNA، فبتنكسر السلاسل وقت التضاعف. وإنزيم UGT1A1 بينظف SN-38، فالإنزيم الضعيف يعني سمية أكثر.
+moa: دواء أولي من الكامبتوثيسين بتحلله carboxylesterases لـ SN-38 اللي بيثبّت معقد التوبوإيزوميراز I مع DNA، فبتصير كسور بالسلسلتين لما توصلها شوكة التضاعف (سمّية بطور S). الـ SN-38 بيقترن بـ UGT1A1 (المتغير ‎*28‎ بيزيد نقص العدلات). المتلازمة الكولينية المبكرة سببها تثبيط الأسيتيل كولين إستراز، والإسهال المتأخر من SN-38 بالأمعاء.
 ind: سرطان القولون والمستقيم المنتشر; سرطان البنكرياس والمعدة (خارج النشرة أو مع أدوية ثانية); سرطان الرئة صغير الخلايا (بعض البروتوكولات)
 dose: FOLFIRI: 180 ملغ/م² وريدي على 90 دقيقة كل أسبوعين | لحاله: 350 ملغ/م² كل 3 أسابيع، أو 125 ملغ/م² كل أسبوع لـ 4 أسابيع من 6 | UGT1A1*28 متماثل: ابدأ بدرجة أقل | فوق 70 سنة أو حالة عامة ضعيفة أو أشعة حوض سابقة: جرعة بداية أقل | إسهال بكير أو مغص: أتروبين 0.25–1 ملغ تحت الجلد أو وريدي | إسهال متأخر (بعد 24 ساعة): لوبيرامايد 4 ملغ فوراً، بعدين 2 ملغ كل ساعتين لحد 12 ساعة بدون إسهال
 max: 350 ملغ/م² بالجرعة
@@ -428,7 +428,7 @@ pearl: إسهالين وعلاجين: اللي وقت التسريب كولين�
 
 @vincristine
 frm: حقن 1 ملغ/مل (فيال 1 ملغ، 2 ملغ) (Oncovin)
-moa: قلويد الفينكا: بيرتبط بالتوبولين وبيمنع تكوّن الأنيبيبات، فبيوقف الانقسام. سميته على نقي العظم قليلة، وعلى الأعصاب كثيرة.
+moa: قلويد الفينكا: بيرتبط بموقع الفينكا على β-توبيولين، فبيثبط بلمرة الأنيبيبات الدقيقة وما بيتكون مغزل انقسامي فعال، فبيوقف الانقسام بالطور الاستوائي (نوعي لطور M) وبيحرّض الاستماتة. تعطيل أنيبيبات المحاور العصبية بيفسر سمّيته العصبية المحددة للجرعة. بيتأيض بـ CYP3A4 وبينطرح بالصفراء.
 ind: ابيضاض الدم اللمفاوي الحاد; لمفوما هودجكن وغير هودجكن (CHOP); ورم ويلمز، الورم الأرومي العصبي، الساركوما العضلية المخططة
 dose: بالغين: 1.4 ملغ/م² وريدي مرة بالأسبوع أو بالدورة، وعادة لحد 2 ملغ | أطفال >10 كغ: 1.5–2 ملغ/م² وريدي مرة بالأسبوع | أطفال ≤10 كغ: 0.05 ملغ/كغ مرة بالأسبوع | بيليروبين >3 ملغ/دل: 50% من الجرعة | التحضير: بكيس صغير 25–50 مل مش بسرنجة، على 5–10 دقايق | قصور كلوي: بدون تعديل
 max: 2 ملغ بالجرعة
@@ -441,11 +441,11 @@ prec: اكتب على كل كيس «وريدي فقط، قاتل بأي طريق
 preg: تجنّبه؛ ومنع حمل وقت العلاج و6 شهور بعده (الرجال 3 شهور). لا رضاعة.
 mon: المشية والمنعكسات، حركة الأمعاء، الصوديوم، البيليروبين، والوريد وقت الحقن
 ix: الإيتراكونازول والفوريكونازول والبوساكونازول: اعتلال أعصاب شديد، تجنّبهم; الكلاريثروميسين والريتونافير: مستوى أعلى; الفينيتوين: مستوى الفينيتوين والفينكريستين بينزل; الأسباراجيناز: اعطي الفينكريستين قبله بـ 12–24 ساعة; الميتومايسين: تشنج قصبات
-pearl: الكيس الصغير هو وسيلة الأمان: ما حدا رح يشبك كيس 50 مل بإبرة ظهر بالغلط.
+pearl: للوريد فقط؛ الإعطاء داخل القراب قاتل. بينصرف بكيس صغير 50 مل وأبداً مش بسرنجة (ISMP/WHO). الحد الأقصى للجرعة الواحدة 2 ملغ.
 
 @bortezomib
 frm: بودرة للحقن 1 ملغ، 3.5 ملغ (Velcade)
-moa: بيثبط البروتيازوم 26S، فالبروتينات التالفة بتتراكم بخلية المايلوما وبتموت.
+moa: ثنائي ببتيد بوروني: مثبط عكوس لفعالية الكيموتريبسين (الوحدة β5) بالبروتيازوم 26S، فبتتراكم البروتينات المقترنة باليوبيكويتين ومنها IκB، وبتقل إشارات NF-κB وبيصير إجهاد بالشبكة الإندوبلازمية واستماتة. خلايا المايلوما حساسة بشكل خاص لأن إنتاجها للغلوبولينات المناعية عالي.
 ind: المايلوما المتعددة; لمفوما خلايا المعطف
 dose: المعتاد: 1.3 ملغ/م² تحت الجلد أو وريدي يوم 1 و4 و8 و11 كل 21 يوم | أسبوعي: 1.3 ملغ/م² يوم 1 و8 و15 و22 كل 28–35 يوم | بين الجرعات: 72 ساعة على الأقل | قصور كبدي متوسط أو شديد (بيليروبين >1.5× الطبيعي): 0.7 ملغ/م² بأول دورة | اعتلال الأعصاب: نزّل لـ 1 أو 0.7 ملغ/م²، أو وقّف، حسب الدرجة | قصور كلوي: بدون تعديل، واعطيه بعد غسيل الكلى
 max: 1.3 ملغ/م² بالجرعة
@@ -462,7 +462,7 @@ pearl: الصفائح بتنزل وبترجع بكل دورة. 60,000 بيوم 1
 
 @imatinib
 frm: أقراص 100 ملغ، 400 ملغ (Glivec)
-moa: بيثبط إنزيم BCR-ABL اللي بيعمله كروموسوم فيلادلفيا، وكمان KIT و PDGFR، فخلية الابيضاض أو GIST بتخسر إشارة النمو.
+moa: مثبط تيروزين كيناز: بيشغل موقع ارتباط ATP وبيثبّت الشكل غير الفعال لـ BCR-ABL، وبيثبط كمان KIT (CD117) وPDGFR، فبتتوقف إشارات التكاثر وبتموت خلايا ابيضاض الدم إيجابي Ph وخلايا GIST. ركيزة ومثبط لـ CYP3A4.
 ind: ابيضاض الدم النقوي المزمن (Ph+); ابيضاض الدم اللمفاوي الحاد Ph+; ورم GIST إيجابي KIT; ساركوما DFSP وبعض أمراض الحمضات
 dose: CML، المرحلة المزمنة: 400 ملغ مرة يومياً | CML، المرحلة المتسارعة أو الأرومية، و Ph+ ALL: 600 ملغ مرة يومياً | GIST: 400 ملغ مرة يومياً (3 سنين بعد العملية إذا الخطر عالي) | أطفال، CML أو Ph+ ALL: 340 ملغ/م² مرة يومياً، لحد 600 ملغ | قصور كبدي شديد: أقل بـ 25% | تصفية 20–39: نص جرعة البداية، لحد 400 ملغ؛ وتصفية 40–59 لحد 600 ملغ | طريقة الأخذ: مع وجبة وكاسة مي كبيرة؛ وممكن تتذوب بمي أو عصير تفاح
 max: 800 ملغ يومياً (400 ملغ مرتين)
@@ -475,11 +475,11 @@ prec: افحص التهاب الكبد B قبل ما تبدأ; وزن كل يو�
 preg: تجنّبه؛ ومنع حمل وقت العلاج و14 يوم بعده. لا رضاعة وقت العلاج ولشهر بعده.
 mon: CBC كل أسبوع بأول شهر، وظائف الكبد كل شهر، الوزن، BCR-ABL بفحص PCR كل 3 شهور، TSH إذا بيوخذ ليفوثيروكسين
 ix: الريفامبيسين والفينيتوين والكاربامازيبين و St John's wort: تأثير أقل; الكيتوكونازول والكلاريثروميسين والجريب فروت: مستوى أعلى; الوارفارين: استعمل هيبارين بداله; السيمفاستاتين والسيكلوسبورين: مستواهم بيرتفع; الليفوثيروكسين: بيحتاج جرعة أعلى; الباراسيتامول: خفف الجرعات العالية
-pearl: اللي بينسى أكثر من جرعة من كل عشرة، فرصة استجابته العميقة بتقل بوضوح: الالتزام هو العلاج. اسأل عنه مع كل صرفة.
+pearl: التزام أقل من 90% بيقلل كثير احتمال الاستجابة الجزيئية الكبرى بابيضاض الدم النقوي المزمن: راجع مواعيد الصرف كل زيارة، وBCR-ABL كل 3 شهور.
 
 @abiraterone
 frm: أقراص 250 ملغ، 500 ملغ (Zytiga)
-moa: بيثبط CYP17، فما في أندروجين من الخصية ولا الكظر ولا الورم. الكورتيزول بينزل و ACTH بيرتفع وبتتراكم القشرانيات المعدنية، وعشان هيك بينعطى مع بريدنيزون.
+moa: مثبط انتقائي غير عكوس لـ CYP17A1 ‏(17α-hydroxylase وC17,20-lyase)، فبيمنع تصنيع الأندروجين بالخصية والكظر ونسيج الورم. نقص الكورتيزول بيرفع ACTH وبتتراكم طلائع القشرانيات المعدنية (ضغط عالي، نقص بوتاسيوم، وذمة)، ولهيك بينعطى مع بريدنيزون أو بريدنيزولون. الأكل بيرفع تركيزه كثير.
 ind: سرطان بروستات منتشر مقاوم للإخصاء; سرطان بروستات منتشر حساس للهرمون وخطره عالي
 dose: المعتاد: 1,000 ملغ مرة يومياً على معدة فاضية: بعد الأكل بساعتين وقبله بساعة | المقاوم للإخصاء: مع بريدنيزون 5 ملغ مرتين يومياً | الحساس للهرمون: مع بريدنيزون 5 ملغ مرة يومياً | تثبيط التستوستيرون: كمّل شبيه GnRH إلا إذا الخصيتين مشالين | قصور كبدي متوسط (Child-Pugh B): 250 ملغ مرة يومياً | قصور كبدي شديد: لا تستعمله | قصور كلوي: بدون تعديل
 max: 1,000 ملغ يومياً
@@ -496,7 +496,7 @@ pearl: المعدة الفاضية قاعدة أمان مش تفصيل: وجبة
 
 @bicalutamide
 frm: أقراص 50 ملغ، 150 ملغ (Casodex)
-moa: مضاد أندروجين غير ستيرويدي: بيسكّر مستقبل الأندروجين، فالتستوستيرون ما بيقدر يغذي سرطان البروستات.
+moa: مضاد أندروجين غير ستيرويدي: مضاد تنافسي لمستقبل الأندروجين (المتصاوغ R هو الفعال)، فبيمنع النسخ المعتمد على المستقبل ونمو خلايا سرطان البروستات. ما بيثبط LH، فالتستوستيرون بيرتفع إذا انعطى لحاله (وبيتحول لإستروجين: تثدي)؛ وبينعطى مع ناهض LHRH لتغطية التوهج الأولي.
 ind: سرطان بروستات منتشر مع شبيه GnRH; منع فورة التستوستيرون ببداية شبيه GnRH; سرطان بروستات متقدم موضعياً (150 ملغ، بعض الدول)
 dose: مع شبيه GnRH: 50 ملغ مرة يومياً بنفس الوقت كل يوم | منع الفورة: ابدأ قبل أول إبرة GnRH بـ 3 أيام على الأقل، ولـ 3–4 أسابيع | متقدم موضعياً، لحاله: 150 ملغ مرة يومياً | قصور كلوي: بدون تعديل | قصور كبدي متوسط لشديد: بحذر
 max: 50 ملغ يومياً مع دوا ثاني؛ 150 ملغ يومياً لحاله
@@ -513,7 +513,7 @@ pearl: PSA عم يرتفع وهو عليه؟ إيقاف البيكالوتامي
 
 @exemestane
 frm: أقراص 25 ملغ (Aromasin)
-moa: مثبط أروماتاز ستيرويدي بيعطّل الإنزيم للأبد، فبينزل الإستروجين حوالي 85–95% عند النساء بعد انقطاع الدورة.
+moa: معطّل ستيرويدي غير عكوس للأروماتاز (suicide inhibitor): مشابه للأندروستينديون بيرتبط تساهمياً بالموقع الفعال لـ CYP19A1، فبيقل التحويل الطرفي للأندروجينات لإستروجينات (الإستروجين بالدم بينزل 85–95% بعد سن اليأس). ما إله فعالية إستروجينية جزئية. ركيزة لـ CYP3A4.
 ind: سرطان ثدي مبكر (ER+) بعد انقطاع الدورة، بعد 2–3 سنين تاموكسيفين; سرطان ثدي متقدم بعد انقطاع الدورة; قبل انقطاع الدورة مع تثبيط المبيض (حسب الإرشادات)
 dose: بالغين: 25 ملغ مرة يومياً بعد الأكل | السرطان المبكر: كمّل لحد ما يصير مجموع العلاج الهرموني 5 سنين | السرطان المتقدم: لحد ما يتقدم المرض | مع محفزات CYP3A4 القوية: 50 ملغ مرة يومياً | قصور كلوي أو كبدي: بدون تعديل
 max: 25 ملغ يومياً (50 ملغ مع المحفزات القوية)
@@ -530,7 +530,7 @@ pearl: ألم المفاصل أكثر سبب بيخلي المريضة توقف�
 
 @trastuzumab
 frm: بودرة للتسريب 150 ملغ، 420–440 ملغ (Herceptin والبدائل الحيوية)؛ حقن تحت الجلد 600 ملغ/5 مل
-moa: جسم مضاد لـ HER2 على سطح الورم، فبيوقف إشارة النمو وبينادي الخلايا المناعية تقتله.
+moa: جسم مضاد وحيد النسيلة مؤنسن (IgG1) ضد الجزء الخارجي IV من HER2 ‏(ErbB2)، فبيثبط تثنّي HER2 المستقل عن الربيطة وإشارات PI3K/AKT، وبيمنع انفصال الجزء الخارجي، وبيحرّض السمّية الخلوية المعتمدة على الأجسام المضادة (ADCC). إشارات HER2 ضرورية كمان لخلايا عضلة القلب، وهاد بيفسر السمّية القلبية.
 ind: سرطان ثدي إيجابي HER2، مبكر أو منتشر; سرطان معدة منتشر إيجابي HER2
 dose: كل 3 أسابيع، وريدي: 8 ملغ/كغ على 90 دقيقة أول مرة، بعدين 6 ملغ/كغ على 30–90 دقيقة | أسبوعي، وريدي: 4 ملغ/كغ على 90 دقيقة أول مرة، بعدين 2 ملغ/كغ على 30 دقيقة | تحت الجلد: 600 ملغ جرعة ثابتة بالفخذ على 2–5 دقايق كل 3 أسابيع | سرطان الثدي المبكر: سنة بالمجموع | جرعة تأخرت أكثر من أسبوع: ارجع اعطي جرعة التحميل | التخفيف: محلول ملحي بس، وممنوع دكستروز
 max: 8 ملغ/كغ (جرعة التحميل)
@@ -543,11 +543,11 @@ prec: لا تخلطه أبداً مع trastuzumab emtansine (Kadcyla) أو derux
 preg: تجنّبه. منع حمل وقت العلاج و7 شهور بعد آخر جرعة. الرضاعة: تجنّبها، وكمان 7 شهور بعده.
 mon: LVEF قبل، وكل 3 شهور وقت العلاج، وكل 6 شهور لسنتين بعده؛ والأعراض وقت أول تسريب
 ix: الدوكسوروبيسين والإيبيروبيسين: قصور قلب، تجنّبهم مع بعض و7 شهور بعده; التاكسانات: مستوى أعلى، وبينعطوا مع بعض تحت المراقبة; أدوية ثانية سامة للقلب: بحذر
-pearl: ضعف القلب من التراستوزوماب عادة بيرجع لما توقفه؛ واللي من الدوكسوروبيسين لا. عشان هيك الإيكو كل 3 شهور.
+pearl: اعتلال عضلة القلب من التراستوزوماب (النوع II) عادة عكوس مع الإيقاف، بعكس سمّية الأنثراسيكلين (النوع I، حسب الجرعة التراكمية). LVEF قبل البدء وكل 3 شهور؛ وبيتوقف إذا نزل 16 نقطة أو أكثر، أو 10 نقاط لتحت الطبيعي.
 
 @bevacizumab
 frm: مركز 25 ملغ/مل (100 ملغ/4 مل، 400 ملغ/16 مل) (Avastin والبدائل الحيوية)
-moa: جسم مضاد بيمسك VEGF-A، فالورم ما بيقدر يعمل أوعية دم جديدة.
+moa: جسم مضاد وحيد النسيلة مؤنسن (IgG1) بيعادل VEGF-A بالدم، فبيمنع تنشيط VEGFR-1 وVEGFR-2 على البطانة الوعائية، وبتقل تولّد أوعية الورم ونفاذيتها وبيتحسن وصول العلاج الكيميائي. حصر VEGF بيفسر كمان ارتفاع الضغط والبيلة البروتينية والنزف والخثار وضعف التئام الجروح.
 ind: سرطان القولون والمستقيم المنتشر; سرطان الرئة غير صغير الخلايا غير الحرشفي; سرطان المبيض وعنق الرحم; ورم الدماغ glioblastoma وسرطان الكلى والكبد; التنكس البقعي الرطب (حقنة بالعين، خارج النشرة)
 dose: القولون: 5 ملغ/كغ كل أسبوعين أو 7.5 ملغ/كغ كل 3 أسابيع (10 ملغ/كغ كل أسبوعين مع FOLFOX4) | الرئة والمبيض وعنق الرحم والكبد: 15 ملغ/كغ كل 3 أسابيع | المبيض المقاوم للبلاتين: 10 ملغ/كغ كل أسبوعين مع باكليتاكسيل أسبوعي أو توبوتيكان أو دوكسوروبيسين ليبوزومي | الدماغ والكلى: 10 ملغ/كغ كل أسبوعين | التسريب: أول مرة 90 دقيقة، ثاني مرة 60، بعدين 30 | العمليات: وقّفه قبل بـ 28 يوم على الأقل، ورجّعه بعد 28 يوم على الأقل ولما يلتئم الجرح | العين: 1.25 ملغ في 0.05 مل كل شهر (اختصاصي)
 max: 15 ملغ/كغ كل 3 أسابيع
@@ -560,11 +560,11 @@ prec: سعال مع دم من قريب: لا تعطيه; بروتين بالبو
 preg: تجنّبه. منع حمل وقت العلاج و6 شهور بعده. لا رضاعة وقت العلاج ولـ 6 شهور بعده.
 mon: الضغط كل 2–3 أسابيع، بروتين البول قبل كل جرعة، النزيف، الجروح، ألم البطن
 ix: السونيتينيب: فقر دم من اعتلال الأوعية الدقيقة، تجنّبه; الأنثراسيكلينات: قصور قلب; مميعات الدم: نزيف; البايفوسفونات والدينوسوماب: نخر عظم الفك
-pearl: ألم بطن مفاجئ على البيفاسيزوماب هو ثقب لحد ما الـ CT يقول لا.
+pearl: ألم بطن حاد بيحتاج تصوير فوري لاستبعاد انثقاب الأمعاء. بيتوقف 28 يوم على الأقل قبل وبعد الجراحة الكبيرة ولحد ما يلتئم الجرح.
 
 @rituximab
 frm: مركز 10 ملغ/مل (100 ملغ/10 مل، 500 ملغ/50 مل) (MabThera والبدائل الحيوية)؛ تحت الجلد 1,400 ملغ
-moa: جسم مضاد لـ CD20 على اللمفاويات البائية، فبتختفي 6–12 شهر؛ وخلايا البلازما بتضل.
+moa: جسم مضاد وحيد النسيلة خيميري (IgG1) ضد CD20 على اللمفاويات البائية (طليعية وناضجة)، فبيستنزفها عن طريق المتممة وADCC والاستماتة؛ وبترجع بعد 6–12 شهر. الخلايا الجذعية والبلازمية ما عليها CD20، فمستوى الغلوبولينات بيضل محفوظ بشكل كبير بالبداية.
 ind: لمفوما غير هودجكن من الخلايا البائية; ابيضاض الدم اللمفاوي المزمن; الروماتويد بعد فشل حاصر TNF; التهاب الأوعية مع ANCA; الفقاع الشائع
 dose: اللمفوما: 375 ملغ/م² وريدي مرة بكل دورة كيماوي، أو كل أسبوع لـ 4 أسابيع لحاله | CLL: 375 ملغ/م² بأول دورة، بعدين 500 ملغ/م² بالدورات 2–6، كل 28 يوم | الروماتويد: 1,000 ملغ وريدي، وكررها بعد أسبوعين، مع ميثوتريكسات؛ والكورس الجاي بعد 24 أسبوع (مش قبل 16) | التهاب الأوعية: 375 ملغ/م² كل أسبوع لـ 4 أسابيع | الفقاع الشائع: 1,000 ملغ، وكررها بعد أسبوعين، مع كورتيزون بينزل بالتدريج؛ بعدين 500 ملغ كل 6 شهور | قبل كل جرعة: باراسيتامول ومضاد هيستامين؛ وزيد ميثيل بريدنيزولون 100 ملغ وريدي بالروماتويد | أول تسريب: ابدأ 50 ملغ/ساعة، وزيد 50 كل 30 دقيقة، لحد 400 ملغ/ساعة
 max: سرعة التسريب 400 ملغ/ساعة

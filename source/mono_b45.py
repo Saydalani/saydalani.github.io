@@ -2,7 +2,7 @@
 EN = r"""
 @deferasirox
 frm: Film-coated tablets 90, 180, 360 mg (Jadenu); dispersible tablets 125, 250, 500 mg (Exjade)
-moa: Oral iron chelator: holds ferric iron in the blood and tissues, and the pair leaves in the stool.
+moa: Tridentate oral iron chelator: binds Fe³⁺ selectively in a 2:1 ratio → the complex is excreted mainly in faeces through bile → lowers non-transferrin-bound iron and hepatic and cardiac iron stores. Low affinity for zinc and copper. Glucuronidated by UGT1A1 and UGT1A3; half-life 8–16 hours allows once-daily dosing.
 ind: Iron overload from repeated transfusions, from 2 years of age; Iron overload in thalassaemia without regular transfusions, from 10 years
 dose: Transfusions, film-coated tablet: start 14 mg/kg once daily | Transfusions, dispersible tablet: start 20 mg/kg once daily | No regular transfusions: film-coated 7 mg/kg, dispersible 10 mg/kg once daily | Adjust: every 3–6 months by ferritin; stop for a while when ferritin falls below 500 mcg/L (300 without transfusions) | eGFR 40–60: half the starting dose | Child-Pugh B: half the starting dose; C: do not use | How to take: film-coated on an empty stomach or with a light low-fat meal; dispersible at least 30 minutes before food, stirred in water, orange or apple juice
 max: Film-coated 28 mg/kg/day; dispersible 40 mg/kg/day
@@ -19,7 +19,7 @@ pearl: When a patient changes from Exjade to Jadenu, the dose in mg goes down by
 
 @denosumab
 frm: Prefilled syringe 60 mg/mL (Prolia); vial 120 mg/1.7 mL (Xgeva)
-moa: Antibody that blocks RANK ligand → bone-eating cells do not form, so bone loss slows. The effect ends when the drug ends.
+moa: Human IgG2 monoclonal antibody against RANKL → prevents RANKL–RANK binding on osteoclast precursors → ↓ osteoclast formation, function and survival → ↓ bone resorption, ↑ bone mineral density. Not incorporated into bone: stopping leads to rebound bone turnover and vertebral fractures unless a bisphosphonate follows. Not renally cleared.
 ind: Osteoporosis with a high fracture risk, in women after menopause and in men; Bone loss from steroids, aromatase inhibitors or androgen deprivation; Preventing fractures from bone metastases and myeloma (Xgeva); Giant cell tumour of bone (Xgeva); High calcium of cancer not responding to bisphosphonates (Xgeva)
 dose: Prolia: 60 mg SC every 6 months, in the upper arm, thigh or abdomen | With it: calcium 1,000 mg and vitamin D at least 400 IU daily | Xgeva, bone metastases: 120 mg SC every 4 weeks | Xgeva, giant cell tumour or high calcium: 120 mg every 4 weeks, with extra 120 mg on days 8 and 15 of the first month | Late dose: give it as soon as possible, then every 6 months from that day | Renal impairment: no dose change, but a high risk of low calcium below 30 mL/min
 max: Prolia 60 mg every 6 months; Xgeva 120 mg every 4 weeks after the first month
@@ -36,7 +36,7 @@ pearl: A delay beyond 7 months from the last injection is where spine fractures 
 
 @paliperidone
 frm: Extended-release tablets 3, 6, 9 mg (Invega); monthly injection 50, 75, 100, 150 mg (Invega Sustenna); 3-monthly injection (Trevicta)
-moa: The active metabolite of risperidone: blocks dopamine D2 and serotonin 5-HT2A receptors, plus alpha receptors. Leaves mainly through the kidney.
+moa: 9-hydroxyrisperidone, the active metabolite of risperidone: antagonist at D2 and 5-HT2A receptors (antipsychotic effect with fewer extrapyramidal effects than pure D2 blockade), and at α1, α2 and H1 receptors; no muscarinic affinity. Minimal hepatic metabolism; about 60% excreted unchanged in urine, so the dose follows renal function.
 ind: Schizophrenia; Schizoaffective disorder
 dose: Tablets: 6 mg once daily in the morning; raise by 3 mg after 5 days or more | Tablets, CrCl 50–79: start 3 mg, maximum 6 mg | Tablets, CrCl 10–49: start 1.5 mg, maximum 3 mg | Monthly injection, start: day 1 150 mg, day 8 100 mg, both in the deltoid | Monthly injection, continue: 75 mg every month (25–150 mg), deltoid or gluteal, from 5 weeks after the first injection | Monthly injection, CrCl 50–79: day 1 100 mg, day 8 75 mg, then 50 mg monthly; below 50: not recommended | 3-monthly injection: only after at least 4 months on the monthly one, at 3.5 times the monthly dose
 max: Tablets 12 mg/day; monthly injection 150 mg
@@ -53,7 +53,7 @@ pearl: Two ways to write the same syringe: 150 mg paliperidone is 234 mg paliper
 
 @tiotropium
 frm: Inhalation capsules 18 mcg (Spiriva HandiHaler); soft mist inhaler 2.5 mcg per puff (Spiriva Respimat)
-moa: Long-acting muscarinic blocker: stays on the M3 receptor for more than 24 hours → the airways stay open.
+moa: Long-acting muscarinic antagonist (LAMA): quaternary ammonium compound that dissociates very slowly from M3 receptors and faster from M2 (kinetic selectivity) → inhibits acetylcholine-mediated bronchoconstriction for more than 24 hours and reduces mucus secretion. Low systemic absorption; excreted by the kidney.
 ind: COPD, daily maintenance; Asthma from 6 years, added to an inhaled steroid (Respimat)
 dose: COPD, HandiHaler: one 18 mcg capsule once daily, breathed in twice from the same capsule | COPD, Respimat: 2 puffs (5 mcg) once daily | Asthma, Respimat: 2 puffs once daily — 5 mcg/day on the UK label, 2.5 mcg/day (1.25 mcg strength) on the US label | Same time every day; missed dose: take it when remembered, not two on the same day | CrCl below 60: use with monitoring | First use of Respimat: prime until mist is seen, then 3 more times
 max: One dose a day
@@ -66,11 +66,11 @@ prec: Not for a sudden attack — salbutamol is; Enlarged prostate or bladder ob
 preg: Better avoided, little data. Breastfeeding: weigh the benefit.
 mon: Breathlessness, number of attacks, inhaler technique, urine flow
 ix: Ipratropium and other anticholinergics — do not combine; Glycopyrronium or umeclidinium inhalers — duplication; Long-acting beta agonists and inhaled steroids — combined on purpose
-pearl: The capsules look like capsules, so some patients swallow them. Show the patient the device and say: for breathing in only.
+pearl: HandiHaler capsules are for inhalation only and are sometimes swallowed by mistake: demonstrate the device and check technique at each refill. Do not combine with ipratropium.
 
 @gemfibrozil
 frm: Tablets 600 mg, capsules 300 mg (Lopid)
-moa: Fibrate that activates PPAR-alpha → the liver makes less VLDL and lipoprotein lipase clears triglycerides; HDL rises.
+moa: Fibric acid derivative: PPAR-α activation → ↑ lipoprotein lipase, ↓ apoC-III and ↓ hepatic VLDL synthesis → triglycerides fall by 20–50% and HDL rises. Strong CYP2C8 and OATP1B1 inhibitor and inhibitor of statin glucuronidation, hence the high risk of rhabdomyolysis with statins (unlike fenofibrate).
 ind: Very high triglycerides with a risk of pancreatitis; High triglycerides with low HDL when diet is not enough; Mixed high lipids when a statin cannot be used
 dose: Adults: 600 mg twice daily, 30 minutes before breakfast and dinner | Alternative: 900 mg once daily before dinner (some countries) | Mild to moderate renal impairment: start 900 mg/day and check kidney function | Severe renal impairment: do not use | No effect after 3 months: stop | Children: not recommended
 max: 1,200 mg/day
@@ -87,7 +87,7 @@ pearl: It is the fibrate that does not go with a statin: it blocks the glucuroni
 
 @insulin-lispro
 frm: 100 units/mL vial, cartridge and pen; 200 units/mL pen (Humalog)
-moa: Insulin with two amino acids swapped, so it separates quickly under the skin: starts in 10–15 minutes, peaks at about 1 hour, lasts 3–5 hours.
+moa: Rapid-acting insulin analogue: inversion of proline B28 and lysine B29 → weaker hexamer and dimer self-association → rapid monomer absorption from subcutaneous tissue. Insulin-receptor agonist: ↑ GLUT4-mediated uptake in muscle and fat, ↓ hepatic glucose output, lipolysis and ketogenesis. Onset 10–15 minutes, peak ~1 hour, duration 3–5 hours.
 ind: Type 1 diabetes, with meals; Type 2 diabetes when basal insulin is not enough; Insulin pump; IV use in hospital (100 units/mL only)
 dose: With meals: SC within 15 minutes before the meal or right after it | Total daily need: usually 0.5–1 unit/kg, about half of it as mealtime insulin | Adding to basal in type 2: start 4 units or 10% of the basal dose at the main meal | Correction: 1 unit lowers glucose by about 1800 ÷ total daily units, in mg/dL | IV in hospital: diluted in saline to 0.1–1 unit/mL, with potassium checks | Renal or hepatic impairment: usually less, more frequent testing
 max: No fixed maximum; by glucose
@@ -100,11 +100,11 @@ prec: Do not inject and then skip the meal; Change the injection place each time
 preg: Can be used; needs change a lot in pregnancy and drop right after delivery. Breastfeeding: safe.
 mon: Glucose before and 2 hours after meals, HbA1c every 3 months, potassium with IV use
 ix: Sulfonylureas — low glucose; Beta-blockers — hide the shaking and fast heart; Steroids, thiazides, salbutamol — higher glucose; Alcohol — late low glucose; Pioglitazone — heart failure
-pearl: Clear insulin that goes with the plate in front of the patient. In use it stays out of the fridge, below 30 °C, for 28 days.
+pearl: Give within 15 minutes before or immediately after a meal, matched to the carbohydrate content. In-use vials and pens: below 30 °C, not refrigerated, for up to 28 days. U-200 pens must not be drawn into a syringe.
 
 @insulin-lispro-mix
 frm: 100 units/mL pen, cartridge and vial (Humalog Mix 25, Humalog Mix 50)
-moa: Lispro mixed with lispro protamine: Mix 25 is 25% fast and 75% intermediate, Mix 50 is half and half. One injection covers the meal and the hours after it.
+moa: Biphasic premix: soluble insulin lispro (prandial component, onset 10–15 minutes) plus insulin lispro protamine suspension, in which protamine delays absorption (intermediate component, duration up to 24 hours). Mix 25 contains 25% lispro and 75% lispro protamine; Mix 50 contains 50/50. Same insulin-receptor action as lispro.
 ind: Type 1 or type 2 diabetes when a fixed schedule with fewer injections is wanted
 dose: Usual: SC twice daily, within 15 minutes before breakfast and dinner | Mix 50: with larger or higher-carbohydrate meals, sometimes three times daily | Changing from basal insulin: the same total units split over two doses; lower by 20% if low sugar is a risk | Adjusting: by 2–4 units, breakfast dose by the glucose before dinner and dinner dose by the morning glucose | Renal or hepatic impairment: usually less, more frequent testing
 max: No fixed maximum; by glucose
@@ -121,7 +121,7 @@ pearl: Humalog, Mix 25 and Mix 50 boxes look alike. Read the name and the colour
 
 @penicillin-v
 frm: Tablets 250 mg, 500 mg; suspension 125 and 250 mg/5 mL (Ospen)
-moa: Acid-stable oral penicillin: blocks the building of the bacterial cell wall. Narrow spectrum, mainly streptococci.
+moa: Natural penicillin (phenoxymethylpenicillin), acid-stable: binds penicillin-binding proteins → inhibits peptidoglycan transpeptidation → autolysis (time-dependent bactericidal). Narrow Gram-positive spectrum, mainly S. pyogenes and other streptococci; hydrolysed by staphylococcal β-lactamase.
 ind: Streptococcal sore throat and scarlet fever; Mild skin infection such as erysipelas; Dental infection; Preventing rheumatic fever; Preventing pneumococcal infection without a spleen or in sickle cell disease
 dose: Adults and over 12 years: 250–500 mg every 6 hours | 6–12 years: 250 mg every 6 hours | 1–5 years: 125 mg every 6 hours | Under 1 year: 62.5 mg every 6 hours | Streptococcal sore throat: 500 mg twice daily for adults, 250 mg twice daily for a child under 27 kg, for 10 days | Rheumatic fever prevention: 250 mg twice daily, long term | No spleen or sickle cell: adults 500 mg, 6–12 years 250 mg, under 5 years 125 mg, every 12 hours | Severe renal impairment: lower the dose
 max: Adults 2 g/day as a rule, up to 4 g/day in severe infection
@@ -134,11 +134,11 @@ prec: Immediate severe reaction to a cephalosporin; Asthma or many allergies; Co
 preg: Can be used when needed. Breastfeeding: compatible; the baby may have loose stools.
 mon: Rash, fever after 48 hours, CBC and liver tests with long-term use
 ix: Methotrexate — higher level; Warfarin — check INR; Probenecid — higher level; Tetracyclines and macrolides — may weaken it; Guar gum — less absorption
-pearl: For a proven streptococcal throat it is still the first choice: no resistant group A streptococcus has been found, and it spares the wide-spectrum drugs.
+pearl: First-line for group A streptococcal pharyngitis (10 days): no penicillin-resistant isolate has been documented clinically, and the narrow spectrum limits resistance pressure and C. difficile risk.
 
 @roxithromycin
 frm: Tablets 150 mg, 300 mg
-moa: Macrolide: binds the 50S ribosome and stops bacterial protein building. Longer half-life than erythromycin, and gentler on the stomach.
+moa: Semisynthetic macrolide: binds 23S rRNA of the 50S subunit → blocks translocation and protein synthesis (bacteriostatic). Covers Gram-positive cocci, atypicals (Mycoplasma, Chlamydophila, Legionella) and some respiratory Gram-negatives. More acid-stable than erythromycin, half-life ~12 hours; weaker CYP3A4 inhibitor; prolongs QT.
 ind: Throat, tonsil and sinus infection in penicillin allergy; Bronchitis and community pneumonia, including atypical; Skin infection; Non-gonococcal urethritis
 dose: Adults: 150 mg twice daily or 300 mg once daily | Atypical pneumonia: 150 mg twice daily | Children 40 kg or more: 150 mg twice daily | Children under 40 kg: tablets not suitable | Duration: 5–10 days | Severe hepatic impairment: 150 mg once daily if it cannot be avoided | Renal impairment or elderly: no change | Food: at least 15 minutes before a meal
 max: 300 mg/day
@@ -155,7 +155,7 @@ pearl: It inhibits CYP3A4 much less than clarithromycin, but the ergot rule is t
 
 @pentoxifylline
 frm: Prolonged-release tablets 400 mg (Trental); injection 100 mg/5 mL
-moa: Methylxanthine: red cells become more flexible and blood less thick, so more oxygen reaches the leg muscles.
+moa: Methylxanthine derivative: non-selective phosphodiesterase inhibition → ↑ cAMP and ATP in erythrocytes → ↑ red-cell deformability; ↓ fibrinogen, platelet aggregation and TNF-α production → ↓ blood viscosity and better microcirculatory flow and tissue oxygenation in peripheral arterial disease.
 ind: Pain on walking from narrowed leg arteries (intermittent claudication); Venous leg ulcer, with compression (off-label)
 dose: Adults: 400 mg three times daily with meals | Stomach or head side effects: 400 mg twice daily; stop if they stay | CrCl below 30: 400 mg once daily | Trial: at least 8 weeks before judging the effect | Swallow whole, do not crush or chew | Children: not recommended
 max: 1,200 mg/day
@@ -172,7 +172,7 @@ pearl: Guidelines prefer cilostazol for claudication because the benefit of pent
 
 @methylphenidate
 frm: Tablets 10 mg (Ritalin); extended-release 18, 27, 36, 54 mg (Concerta); modified-release capsules (Medikinet Retard)
-moa: Blocks the reuptake of dopamine and noradrenaline → better attention and less impulsive behaviour.
+moa: CNS stimulant: blocks the dopamine (DAT) and noradrenaline (NET) transporters → ↑ extracellular dopamine and noradrenaline in the striatum and prefrontal cortex → improved attention and executive control. Hydrolysed by carboxylesterase 1 to inactive ritalinic acid (not CYP450); immediate-release half-life 2–3 hours.
 ind: ADHD from 6 years, within a full treatment plan; Narcolepsy (immediate-release)
 dose: Immediate-release, 6 years and over: 5 mg twice daily (breakfast and lunch), raise by 5–10 mg a week | Concerta: 18 mg once in the morning, raise by 18 mg a week | Medikinet Retard: 10 mg once in the morning with breakfast, raise weekly | Narcolepsy, adults: 20–30 mg/day in 2–3 doses before meals | Last dose: before 4–6 pm, for sleep | No benefit after one month at the right dose: stop
 max: 60 mg/day; Concerta 54 mg up to 12 years, 72 mg from 13 years
@@ -185,11 +185,11 @@ prec: Heart history and family history of sudden death before starting; Tics or 
 preg: Only if clearly needed. Breastfeeding: watch the baby for poor feeding and agitation.
 mon: BP and pulse at each dose change then every 6 months, height and weight every 6 months, mood, sleep, signs of misuse
 ix: MAO inhibitors — hypertensive crisis; Warfarin, phenytoin, tricyclics — higher level; Alcohol — faster release and more side effects; Decongestants — high BP; Antipsychotics — opposite effect; Halogenated anaesthetics — stop on the day of surgery
-pearl: Give it with or after breakfast so the child eats first: the appetite goes for the next hours. Weigh the child at every visit.
+pearl: Give with or after breakfast because appetite suppression follows each dose. Plot height, weight, BP and pulse at least every 6 months.
 
 @povidone-iodine
 frm: Skin solution 10%; scrub 7.5%; mouthwash 1%; ointment 10%; vaginal forms (Betadine)
-moa: Releases free iodine that oxidises proteins and membranes: kills bacteria, fungi, viruses and some spores.
+moa: Iodophor: polyvinylpyrrolidone complex that releases free iodine gradually → oxidation of thiol groups and iodination of amino acids and unsaturated fatty acids → loss of protein function and membrane integrity. Broad microbicidal spectrum: bacteria (including MRSA), fungi, viruses, protozoa and, with long contact, spores. Inactivated by organic matter.
 ind: Skin disinfection before surgery and injections; Small wounds, burns and ulcers, short term; Sore throat and mouth infection (gargle); Vaginal infection (vaginal forms)
 dose: Skin before a procedure: 10% solution, leave to dry fully, about 2–3 minutes | Small wounds: thin layer once or twice daily | Gargle 1%: up to 10 mL for 30 seconds, up to 4 times daily, no more than 14 days, not swallowed | Vaginal: by the product, usually at night, not during pregnancy without a doctor | Hand scrub 7.5%: 2–5 minutes
 max: Up to 14 days on a large area or as a gargle
@@ -202,11 +202,11 @@ prec: Deep wounds and large burns — absorption; Kidney impairment — iodine b
 preg: Avoid regular use, especially after the third month — the baby's thyroid. Breastfeeding: avoid regular use.
 mon: Thyroid function if used long or on a large area, healing
 ix: Silver sulfadiazine, hydrogen peroxide, collagenase — cancel each other; Lithium — underactive thyroid; Chlorhexidine — do not mix on the same area; Thyroid scan — false result for weeks
-pearl: It works when it dries, not when it is wet. A shellfish allergy is not an iodine allergy and does not prevent its use.
+pearl: Antisepsis requires contact until dry (about 2 minutes); blood and exudate inactivate it. Shellfish or contrast-media allergy is not a contraindication. Avoid on large areas or for long in neonates and thyroid disease.
 
 @sulpiride
 frm: Tablets 200 mg, capsules 50 mg (Dogmatil)
-moa: Selective dopamine D2 and D3 blocker. Low doses act on the presynaptic receptors and are activating; high doses are antipsychotic.
+moa: Substituted benzamide: selective D2/D3 antagonist without relevant affinity for D1, 5-HT2, H1, muscarinic or α receptors. Low doses block presynaptic autoreceptors → ↑ dopamine release (activating, antidepressant-like); doses above 600–800 mg/day block postsynaptic limbic receptors (antipsychotic). Marked hyperprolactinaemia; excreted unchanged by the kidney.
 ind: Schizophrenia; Anxiety or physical symptoms of stress, short term (50 mg capsules, some countries)
 dose: Schizophrenia, start: 400–800 mg/day in two doses, morning and early evening | Mostly hallucinations and delusions: at least 400 mg twice daily, up to 1,200 mg twice daily | Mostly withdrawal and flat mood: 400 mg twice daily, reduced towards 200 mg twice daily | Low-dose capsules: 50 mg, 1–3 times daily, no more than 4 weeks | Renal impairment: lower the dose or lengthen the interval | Under 14 years: not recommended
 max: 2,400 mg/day
@@ -219,11 +219,11 @@ prec: Agitated or aggressive patients — low doses can make it worse; Elderly w
 preg: Avoid if possible; late in pregnancy the newborn may be stiff or sleepy. Do not breastfeed.
 mon: ECG and potassium in patients at risk, creatinine, weight, glucose, menstrual changes, movements
 ix: Sucralfate and antacids — take sulpiride 2 hours before; Levodopa and ropinirole — cancel each other; Drugs that prolong QT — arrhythmia; Alcohol and sedatives — more sleepiness; Lithium — more movement effects; Antihypertensives — low BP
-pearl: Milk secretion or missed periods in a woman who takes a "stomach" or "nerves" capsule? Ask about Dogmatil before sending her for tests.
+pearl: Galactorrhoea, amenorrhoea or infertility in a patient on low-dose sulpiride (50 mg, prescribed for dyspepsia or vertigo) is drug-induced hyperprolactinaemia until excluded.
 
 @tropicamide
 frm: Eye drops 0.5%, 1% (Mydriacyl)
-moa: Short-acting muscarinic blocker on the eye: the pupil opens and focusing relaxes for a few hours.
+moa: Short-acting non-selective muscarinic antagonist (tertiary amine with good corneal penetration): blocks M3 receptors of the iris sphincter → mydriasis, and of the ciliary muscle → cycloplegia. Onset 15–30 minutes, recovery in about 4–8 hours, faster than cyclopentolate and atropine.
 ind: Widening the pupil for retina examination; Measuring refraction (1%); Before and after some eye operations
 dose: Retina examination: 1–2 drops of 0.5%, 15–20 minutes before | Refraction: 1–2 drops of 1%, repeat after 5 minutes; one more drop if not examined within 20–30 minutes | Infants and small children: 0.5%, the smallest number of drops | Technique: press the inner corner of the eye for 2–3 minutes after the drop | Lasts: 3–8 hours, sometimes up to 24
 max: By the examination; not for repeated daily use
@@ -240,7 +240,7 @@ pearl: Red painful eye, headache and vomiting in the hours after a pupil test is
 
 @iron-sucrose
 frm: Injection 20 mg iron/mL (100 mg/5 mL) (Venofer)
-moa: Iron held in sucrose: the liver and spleen take it up, and it is given to transferrin to make haemoglobin.
+moa: Polynuclear iron(III)-hydroxide core in a sucrose shell: taken up by the reticuloendothelial system (liver, spleen, marrow), where iron is released to ferritin or bound to transferrin → delivered to erythroblasts for haemoglobin synthesis. Bypasses hepcidin-mediated block of intestinal absorption, useful in CKD and inflammation.
 ind: Iron deficiency anaemia in chronic kidney disease; Iron deficiency when tablets fail, are not tolerated, or a fast effect is needed
 dose: Haemodialysis: 100 mg at each session, total 1,000 mg | Kidney disease without dialysis: 200 mg, 5 times within 14 days | Peritoneal dialysis: 300 mg, 300 mg, then 400 mg, two weeks apart | Children from 2 years with kidney disease: 0.5 mg/kg (maximum 100 mg) every 2–4 weeks for 12 weeks | Slow injection: up to 200 mg undiluted over 2–5 minutes | Infusion: 100 mg in up to 100 mL saline over at least 15 minutes | Other patients: total from weight and haemoglobin (Ganzoni), 100–200 mg up to 3 times a week
 max: 200 mg per injection; 1,000 mg per course as a rule
@@ -257,7 +257,7 @@ pearl: The dose is written as elemental iron. One 5 mL ampoule is 100 mg of iron
 
 @articaine-adrenaline
 frm: Dental cartridge, articaine 4% (40 mg/mL) with adrenaline 1:100,000 or 1:200,000, 1.7–1.8 mL
-moa: Amide local anaesthetic that blocks sodium channels in the nerve; adrenaline narrows the vessels, so it lasts longer and bleeds less. Broken down in the blood in about 20–30 minutes.
+moa: Amide local anaesthetic with a thiophene ring (greater lipid solubility, better diffusion through bone): blocks voltage-gated Na⁺ channels → inhibits impulse propagation. An additional ester group is hydrolysed by plasma esterases (half-life ~20–30 minutes) → low systemic accumulation. Adrenaline: α1 vasoconstriction → longer anaesthesia and haemostasis.
 ind: Local anaesthesia for dental procedures, adults and children from 4 years
 dose: Infiltration: 0.5–2.5 mL | Nerve block: 0.5–3.4 mL | Oral surgery: 1–5.1 mL | Children 4 years and over: by weight, the smallest amount that works | Routine work: 1:200,000; more bleeding control: 1:100,000 | Heart disease: adrenaline up to 0.04 mg a visit, about 2 cartridges of 1:100,000 | Technique: draw back first and inject slowly, about 1 mL a minute
 max: 7 mg/kg (0.175 mL/kg); in Europe up to 500 mg for adults and 385 mg for children
@@ -270,12 +270,12 @@ prec: Severe heart disease, very high BP, overactive thyroid; Liver disease; No 
 preg: Can be used when dental treatment is needed. Breastfeeding: pump and discard the milk for 4 hours (US label).
 mon: Talk to the patient during and after the injection, pulse and BP in heart patients
 ix: Propranolol and other non-selective beta-blockers — high BP and slow heart; Tricyclic antidepressants — stronger adrenaline effect; MAO inhibitors — high BP; Halogenated anaesthetics — arrhythmia; Other local anaesthetics — toxicity adds up
-pearl: Count in cartridges: a 20 kg child reaches the limit at 3.5 mL, which is two cartridges for the whole visit.
+pearl: Calculate the maximum by weight: 7 mg/kg (4% = 40 mg/mL, 0.175 mL/kg). A 20 kg child reaches it at 140 mg = 3.5 mL, about two 1.7 mL cartridges for the whole visit. Not recommended under 4 years.
 """
 AR = r"""
 @deferasirox
 frm: أقراص مغلفة 90، 180، 360 ملغ (Jadenu)؛ أقراص بتذوب 125، 250، 500 ملغ (Exjade)
-moa: خالب حديد بالفم: بيمسك الحديد بالدم والأنسجة، وبيطلعوا سوا مع البراز.
+moa: خالب حديد فموي ثلاثي المواقع: بيرتبط انتقائياً بـ Fe³⁺ بنسبة 2:1، والمعقد بينطرح أغلبه بالبراز عن طريق الصفراء، فبيقل الحديد غير المرتبط بالترانسفيرين ومخزون الحديد بالكبد والقلب. ألفته للزنك والنحاس قليلة. بيقترن بـ UGT1A1 وUGT1A3؛ عمر نصفه 8–16 ساعة فبيكفي مرة يومياً.
 ind: تراكم الحديد من نقل الدم المتكرر، من عمر سنتين; تراكم الحديد بالثلاسيميا بدون نقل دم منتظم، من عمر 10 سنين
 dose: مع نقل الدم، الأقراص المغلفة: ابدأ 14 ملغ/كغ مرة يومياً | مع نقل الدم، الأقراص اللي بتذوب: ابدأ 20 ملغ/كغ مرة يومياً | بدون نقل دم منتظم: المغلفة 7 ملغ/كغ، واللي بتذوب 10 ملغ/كغ مرة يومياً | التعديل: كل 3–6 شهور حسب الفيريتين؛ ووقّفه مؤقتاً لما ينزل تحت 500 mcg/L (300 بدون نقل دم) | eGFR بين 40 و60: نص جرعة البداية | Child-Pugh B: نص جرعة البداية؛ و C: لا تستعمله | كيف ينوخذ: المغلفة على معدة فاضية أو مع وجبة خفيفة قليلة الدهون؛ واللي بتذوب قبل الأكل بنص ساعة على الأقل، محلولة بمي أو عصير برتقال أو تفاح
 max: المغلفة 28 ملغ/كغ يومياً؛ واللي بتذوب 40 ملغ/كغ يومياً
@@ -292,7 +292,7 @@ pearl: لما المريض يغيّر من Exjade لـ Jadenu، الجرعة ب�
 
 @denosumab
 frm: سيرنج جاهز 60 ملغ/مل (Prolia)؛ فيال 120 ملغ/1.7 مل (Xgeva)
-moa: جسم مضاد بيمنع RANK ligand، فالخلايا اللي بتاكل العظم ما بتتكون وبيقل فقدان العظم. ومفعوله بيخلص لما يخلص الدوا.
+moa: جسم مضاد بشري وحيد النسيلة (IgG2) ضد RANKL، فبيمنع ارتباطه بـ RANK على طلائع ناقضات العظم، وبيقل تكوّن الناقضات ووظيفتها وبقاؤها، فبيقل ارتشاف العظم وبتزيد كثافته. ما بيترسب بالعظم: إيقافه بيعمل ارتداد بسرعة دوران العظم وكسور فقرات إذا ما تبعه بايفوسفونيت. ما بينطرح عن طريق الكلى.
 ind: هشاشة العظام مع خطر كسور عالي، للنساء بعد سن الأمل وللرجال; فقدان العظم من الكورتيزون أو مثبطات الأروماتيز أو علاج نقص الأندروجين; منع الكسور من نقائل العظم والمايلوما (Xgeva); ورم الخلايا العملاقة بالعظم (Xgeva); ارتفاع كالسيوم من السرطان ما استجاب للبايفوسفونات (Xgeva)
 dose: Prolia: 60 ملغ تحت الجلد كل 6 شهور، بأعلى الذراع أو الفخذ أو البطن | معه: كالسيوم 1,000 ملغ وفيتامين د 400 وحدة على الأقل يومياً | Xgeva، نقائل العظم: 120 ملغ تحت الجلد كل 4 أسابيع | Xgeva، ورم الخلايا العملاقة أو الكالسيوم العالي: 120 ملغ كل 4 أسابيع، مع 120 ملغ زيادة يوم 8 ويوم 15 من أول شهر | جرعة متأخرة: اعطيها بأسرع وقت، وبعدها كل 6 شهور من هداك اليوم | قصور كلوي: ما في تعديل جرعة، بس خطر نزول الكالسيوم عالي تحت 30 مل/دقيقة
 max: Prolia 60 ملغ كل 6 شهور؛ Xgeva 120 ملغ كل 4 أسابيع بعد أول شهر
@@ -309,7 +309,7 @@ pearl: التأخير أكثر من 7 شهور من آخر حقنة هو الو�
 
 @paliperidone
 frm: أقراص مديدة 3، 6، 9 ملغ (Invega)؛ حقنة شهرية 50، 75، 100، 150 ملغ (Invega Sustenna)؛ حقنة كل 3 شهور (Trevicta)
-moa: المستقلب الفعال للريسبيريدون: بيسكّر مستقبلات الدوبامين D2 والسيروتونين 5-HT2A ومعهم مستقبلات ألفا. وبيطلع أغلبه من الكلى.
+moa: 9-هيدروكسي ريسبيريدون، المستقلب الفعال للريسبيريدون: مضاد لمستقبلات D2 و5-HT2A (مفعول مضاد للذهان مع أعراض خارج هرمية أقل من حصر D2 لحاله)، ومضاد لـ α1 وα2 وH1؛ وبدون ألفة للمسكارين. أيضه الكبدي قليل؛ حوالي 60% بينطرح بدون تغيير بالبول، فالجرعة حسب وظيفة الكلى.
 ind: الفصام; الاضطراب الفصامي العاطفي
 dose: الأقراص: 6 ملغ مرة يومياً الصبح؛ وزيد 3 ملغ بعد 5 أيام أو أكثر | الأقراص، تصفية 50–79: ابدأ 3 ملغ، والحد 6 ملغ | الأقراص، تصفية 10–49: ابدأ 1.5 ملغ، والحد 3 ملغ | الحقنة الشهرية، البداية: يوم 1 150 ملغ، ويوم 8 100 ملغ، والثنتين بعضلة الكتف | الحقنة الشهرية، الاستمرار: 75 ملغ كل شهر (25–150 ملغ)، بالكتف أو الأليه، من 5 أسابيع بعد أول حقنة | الحقنة الشهرية، تصفية 50–79: يوم 1 100 ملغ، يوم 8 75 ملغ، بعدين 50 ملغ كل شهر؛ وأقل من 50: ما بينصح فيها | حقنة كل 3 شهور: بس بعد 4 شهور على الأقل من الشهرية، وبـ 3.5 ضعف الجرعة الشهرية
 max: الأقراص 12 ملغ يومياً؛ الحقنة الشهرية 150 ملغ
@@ -326,7 +326,7 @@ pearl: في طريقتين لكتابة نفس السيرنج: 150 ملغ بال
 
 @tiotropium
 frm: كبسولات استنشاق 18 ميكروغرام (Spiriva HandiHaler)؛ بخاخ رذاذ 2.5 ميكروغرام بالبخة (Spiriva Respimat)
-moa: مضاد مسكارين طويل المفعول: بيضل على مستقبل M3 أكثر من 24 ساعة، فالقصبات بتضل مفتوحة.
+moa: مضاد مسكاريني مديد المفعول (LAMA): أمونيوم رباعي بينفصل ببطء شديد عن مستقبلات M3 وأسرع عن M2 (انتقائية حركية)، فبيثبط تضيق القصبات بالأستيل كولين أكثر من 24 ساعة وبيقلل إفراز المخاط. امتصاصه الجهازي قليل؛ وبينطرح عن طريق الكلى.
 ind: الانسداد الرئوي المزمن COPD، علاج يومي ثابت; الربو من عمر 6 سنين، مع كورتيزون مستنشق (Respimat)
 dose: COPD، HandiHaler: كبسولة 18 ميكروغرام مرة يومياً، بتاخذ نفسين من نفس الكبسولة | COPD، Respimat: بختين (5 ميكروغرام) مرة يومياً | الربو، Respimat: بختين مرة يومياً: 5 ميكروغرام باليوم بالنشرة البريطانية، و2.5 ميكروغرام باليوم (عيار 1.25) بالنشرة الأمريكية | نفس الوقت كل يوم؛ وإذا نسيتها خذها لما تتذكر، مش جرعتين بنفس اليوم | تصفية أقل من 60: استعمله مع متابعة | أول استعمال للـ Respimat: جهّزه لحد ما تشوف الرذاذ، بعدين 3 مرات كمان
 max: جرعة وحدة باليوم
@@ -339,11 +339,11 @@ prec: مش للنوبة المفاجئة: السالبوتامول لإلها; �
 preg: الأفضل تجنّبه، المعلومات قليلة. الرضاعة: وازن الفائدة.
 mon: ضيق النفس، عدد النوبات، طريقة استعمال الجهاز، البول
 ix: إبراتروبيوم ومضادات كولين ثانية: لا تجمعهم; بخاخات غليكوبيرونيوم أو يوميكليدينيوم: تكرار; موسعات بيتا الطويلة والكورتيزون المستنشق: بيندمجوا معه بقصد
-pearl: الكبسولات شكلها كبسولات عادية، وفي مرضى بيبلعوها. ورجي المريض الجهاز وقله: هاي للنفس بس.
+pearl: كبسولات HandiHaler للاستنشاق فقط وأحياناً بتنبلع بالغلط: اعرض طريقة الجهاز وراجع التقنية مع كل صرف. ما بينجمع مع الإبراتروبيوم.
 
 @gemfibrozil
 frm: أقراص 600 ملغ، كبسولات 300 ملغ (Lopid)
-moa: فايبريت بينشّط PPAR-alpha، فالكبد بيعمل VLDL أقل وإنزيم lipoprotein lipase بينظف الدهون الثلاثية؛ وبيطلع HDL.
+moa: مشتق من حمض الفيبريك: بينشّط PPAR-α، فبيزيد الليبوبروتين ليباز وبيقل apoC-III وتصنيع VLDL بالكبد، فبتنزل الدهون الثلاثية 20–50% وبيرتفع HDL. مثبط قوي لـ CYP2C8 وOATP1B1 ولاقتران الستاتينات بالغلوكورونيد، ومن هون خطر انحلال العضلات العالي مع الستاتين (عكس الفينوفيبريت).
 ind: دهون ثلاثية عالية كثير مع خطر التهاب بنكرياس; دهون ثلاثية عالية مع HDL قليل لما الحمية ما بتكفي; ارتفاع دهون مختلط لما الستاتين ما بيزبط
 dose: بالغين: 600 ملغ مرتين يومياً، قبل الفطور والعشا بنص ساعة | بديل: 900 ملغ مرة يومياً قبل العشا (بعض الدول) | قصور كلوي خفيف لمتوسط: ابدأ 900 ملغ يومياً وافحص الكلى | قصور كلوي شديد: لا تستعمله | ما في فائدة بعد 3 شهور: وقّفه | أطفال: ما بينصح فيه
 max: 1,200 ملغ يومياً
@@ -360,7 +360,7 @@ pearl: هاد الفايبريت اللي ما بيمشي مع الستاتين:
 
 @insulin-lispro
 frm: 100 وحدة/مل فيال وخرطوشة وقلم؛ قلم 200 وحدة/مل (Humalog)
-moa: إنسولين متبدل فيه حمضين أمينيين، فبينفصل بسرعة تحت الجلد: بيبدأ بـ 10–15 دقيقة، قمته حوالي ساعة، وبيضل 3–5 ساعات.
+moa: مشابه إنسولين سريع المفعول: تبديل موقعي البرولين B28 والليسين B29 بيضعّف تجمّع الهكسامر والدايمر، فبتنمتص المونومرات بسرعة من تحت الجلد. ناهض لمستقبل الإنسولين: بيزيد دخول الغلوكوز للعضل والدهن عن طريق GLUT4 وبيقلل إنتاج الكبد للغلوكوز وتحلل الدهون وتكوّن الكيتون. البداية 10–15 دقيقة، الذروة حوالي ساعة، المدة 3–5 ساعات.
 ind: السكري النوع الأول، مع الوجبات; السكري النوع الثاني لما الإنسولين القاعدي ما بيكفي; مضخة الإنسولين; وريدي بالمستشفى (100 وحدة/مل بس)
 dose: مع الوجبات: تحت الجلد خلال 15 دقيقة قبل الأكل أو بعده مباشرة | الحاجة اليومية كلها: عادة 0.5–1 وحدة/كغ، ونصها تقريباً للوجبات | إضافته للقاعدي بالنوع الثاني: ابدأ 4 وحدات أو 10% من جرعة القاعدي مع أكبر وجبة | التصحيح: الوحدة بتنزّل السكر حوالي 1800 ÷ مجموع الوحدات باليوم، بالـ ملغ/دل | وريدي بالمستشفى: مخفف بمحلول ملحي 0.1–1 وحدة/مل، مع متابعة البوتاسيوم | قصور كلوي أو كبدي: عادة جرعة أقل، وفحص أكثر
 max: ما في حد أقصى ثابت؛ حسب السكر
@@ -373,11 +373,11 @@ prec: لا تحقن وبعدين تترك الوجبة; غيّر مكان الح
 preg: بينستعمل؛ والحاجة بتتغير كثير بالحمل وبتنزل مباشرة بعد الولادة. الرضاعة: آمن.
 mon: السكر قبل الأكل وبعده بساعتين، التراكمي كل 3 شهور، البوتاسيوم مع الوريدي
 ix: السلفونيل يوريا: هبوط سكر; حاصرات بيتا: بتخبي الرجفة وسرعة القلب; الكورتيزون والثيازايد والسالبوتامول: سكر أعلى; الكحول: هبوط سكر متأخر; بيوغليتازون: قصور قلب
-pearl: إنسولين شفاف بينوخذ والصحن قدام المريض. وقت الاستعمال بيضل برا الثلاجة، تحت 30 درجة، 28 يوم.
+pearl: بينعطى خلال 15 دقيقة قبل الوجبة أو بعدها مباشرة، وحسب كمية الكربوهيدرات. القلم أو الفيال المستعمل: تحت 30 °م وخارج الثلاجة لحد 28 يوم. أقلام U-200 ما بينسحب منها بسرنجة.
 
 @insulin-lispro-mix
 frm: 100 وحدة/مل قلم وخرطوشة وفيال (Humalog Mix 25، Humalog Mix 50)
-moa: ليسبرو مخلوط مع ليسبرو بروتامين: Mix 25 فيه 25% سريع و75% متوسط، و Mix 50 نص بنص. حقنة وحدة بتغطي الوجبة والساعات اللي بعدها.
+moa: خليط ثنائي الطور: إنسولين ليسبرو ذائب (جزء الوجبة، بدايته 10–15 دقيقة) مع معلق ليسبرو بروتامين، والبروتامين بيأخر الامتصاص (جزء متوسط المفعول، المدة لحد 24 ساعة). Mix 25 فيه 25% ليسبرو و75% ليسبرو بروتامين؛ وMix 50 فيه 50/50. نفس تأثير الليسبرو على مستقبل الإنسولين.
 ind: السكري النوع الأول أو الثاني لما بدك جدول ثابت وحقن أقل
 dose: المعتاد: تحت الجلد مرتين يومياً، خلال 15 دقيقة قبل الفطور والعشا | Mix 50: مع الوجبات الأكبر أو اللي كربوهيدراتها أكثر، وأحياناً ثلاث مرات يومياً | التحويل من القاعدي: نفس مجموع الوحدات مقسومة على جرعتين؛ ونزّل 20% إذا في خطر هبوط سكر | التعديل: 2–4 وحدات، جرعة الفطور حسب السكر قبل العشا، وجرعة العشا حسب سكر الصبح | قصور كلوي أو كبدي: عادة جرعة أقل، وفحص أكثر
 max: ما في حد أقصى ثابت؛ حسب السكر
@@ -394,7 +394,7 @@ pearl: علب Humalog و Mix 25 و Mix 50 بيشبهوا بعض. اقرأ الا
 
 @penicillin-v
 frm: أقراص 250 ملغ، 500 ملغ؛ معلق 125 و250 ملغ/5 مل (Ospen)
-moa: بنسلين بالفم بيتحمل حمض المعدة: بيوقف بناء جدار البكتيريا. طيفه ضيق، وأغلبه للعقديات.
+moa: بنسلين طبيعي (فينوكسي ميثيل بنسلين) ثابت بالحمض: بيرتبط بالبروتينات الرابطة للبنسلين (PBPs)، فبيثبط الترابط المتصالب للببتيدوغلايكان وبتتحلل الخلية (قاتل معتمد على الزمن). طيفه ضيق على إيجابيات الغرام، خصوصاً S. pyogenes والعقديات؛ وبتحلله β-لاكتاماز العنقوديات.
 ind: التهاب حلق بالعقديات والحمى القرمزية; التهاب جلد خفيف متل الحمرة; التهاب أسنان; منع الحمى الروماتيزمية; منع التهاب المكورات الرئوية بدون طحال أو مع فقر الدم المنجلي
 dose: بالغين وفوق 12 سنة: 250–500 ملغ كل 6 ساعات | 6–12 سنة: 250 ملغ كل 6 ساعات | 1–5 سنين: 125 ملغ كل 6 ساعات | تحت سنة: 62.5 ملغ كل 6 ساعات | التهاب حلق بالعقديات: 500 ملغ مرتين يومياً للبالغ، و250 ملغ مرتين يومياً لطفل أقل من 27 كغ، لـ 10 أيام | منع الحمى الروماتيزمية: 250 ملغ مرتين يومياً، لفترة طويلة | بدون طحال أو فقر دم منجلي: بالغ 500 ملغ، 6–12 سنة 250 ملغ، تحت 5 سنين 125 ملغ، كل 12 ساعة | قصور كلوي شديد: قلل الجرعة
 max: البالغ عادة 2 غ يومياً، ولحد 4 غ يومياً بالالتهاب الشديد
@@ -407,11 +407,11 @@ prec: تفاعل شديد فوري من سيفالوسبورين; ربو أو ح
 preg: بينستعمل عند الحاجة. الرضاعة: مناسب؛ والطفل ممكن يصير برازه لين.
 mon: الطفح، الحرارة بعد 48 ساعة، CBC وإنزيمات الكبد مع الاستعمال الطويل
 ix: ميثوتريكسات: مستوى أعلى; وارفارين: راقب INR; بروبينيسيد: مستوى أعلى; تتراسيكلين وماكروليد: ممكن يضعفوه; صمغ الغوار: امتصاص أقل
-pearl: لالتهاب الحلق المثبت بالعقديات لسا هو الخيار الأول: ما انلقت عقديات A مقاومة إله، وبيوفر المضادات الواسعة.
+pearl: الخط الأول لالتهاب البلعوم بالعقديات A ‏(10 أيام): ما توثّقت سريرياً عزلة مقاومة للبنسلين، والطيف الضيق بيقلل ضغط المقاومة وخطر C. difficile.
 
 @roxithromycin
 frm: أقراص 150 ملغ، 300 ملغ
-moa: ماكروليد: بيرتبط بالريبوسوم 50S وبيوقف بناء بروتين البكتيريا. نصف عمره أطول من الإريثروميسين، وألطف على المعدة.
+moa: ماكروليد نصف صناعي: بيرتبط بـ 23S rRNA بالوحدة 50S، فبيثبط الانتقال وتصنيع البروتين (كابح لنمو البكتيريا). بيغطي المكورات إيجابية الغرام والبكتيريا اللانمطية (Mycoplasma وChlamydophila وLegionella) وبعض السلبيات التنفسية. أثبت بالحمض من الإريثروميسين، عمر نصفه حوالي 12 ساعة؛ تثبيطه لـ CYP3A4 أضعف؛ وبيطوّل QT.
 ind: التهاب حلق ولوز وجيوب مع حساسية بنسلين; التهاب قصبات وذات رئة من المجتمع، ومنها غير النمطية; التهاب جلد; التهاب إحليل غير السيلان
 dose: بالغين: 150 ملغ مرتين يومياً أو 300 ملغ مرة يومياً | ذات رئة غير نمطية: 150 ملغ مرتين يومياً | أطفال 40 كغ أو أكثر: 150 ملغ مرتين يومياً | أطفال أقل من 40 كغ: الأقراص ما بتناسب | المدة: 5–10 أيام | قصور كبدي شديد: 150 ملغ مرة يومياً إذا ما في بديل | قصور كلوي أو كبار سن: ما في تعديل | الأكل: قبل الوجبة بـ 15 دقيقة على الأقل
 max: 300 ملغ يومياً
@@ -428,7 +428,7 @@ pearl: بيثبط CYP3A4 أقل بكثير من الكلاريثروميسين،
 
 @pentoxifylline
 frm: أقراص مديدة 400 ملغ (Trental)؛ حقن 100 ملغ/5 مل
-moa: ميثيل زانثين: بيخلي كريات الدم الحمرا أطرى والدم أقل لزوجة، فبيوصل أكسجين أكثر لعضل الرجل.
+moa: مشتق ميثيل زانثين: تثبيط غير انتقائي للفوسفودايستراز، فبيزيد cAMP وATP بالكريات الحمراء وبتزيد قابليتها للتشكّل؛ وبيقل الفيبرينوجين وتكدّس الصفيحات وإنتاج TNF-α، فبتنزل لزوجة الدم وبيتحسن الجريان الدقيق وأكسجة الأنسجة بمرض الشرايين الطرفية.
 ind: ألم الرجل مع المشي من تضيق الشرايين (العرج المتقطع); قرحة وريدية بالرجل، مع الضغط (خارج النشرة)
 dose: بالغين: 400 ملغ ثلاث مرات يومياً مع الأكل | أعراض معدة أو راس: 400 ملغ مرتين يومياً؛ ووقّفه إذا ضلت | تصفية أقل من 30: 400 ملغ مرة يومياً | التجربة: 8 أسابيع على الأقل قبل ما تحكم على الفائدة | بينبلع كامل، لا تطحنه ولا تمضغه | أطفال: ما بينصح فيه
 max: 1,200 ملغ يومياً
@@ -445,7 +445,7 @@ pearl: الإرشادات بتفضّل السيلوستازول للعرج لأ�
 
 @methylphenidate
 frm: أقراص 10 ملغ (Ritalin)؛ مديد 18، 27، 36، 54 ملغ (Concerta)؛ كبسولات معدلة الإطلاق (Medikinet Retard)
-moa: بيمنع إرجاع الدوبامين والنورأدرينالين، فالتركيز بيتحسن والاندفاع بيقل.
+moa: منبّه للجهاز العصبي المركزي: بيحصر ناقلي الدوبامين (DAT) والنورأدرينالين (NET)، فبيرتفع تركيزهم خارج الخلية بالجسم المخطط والقشرة الجبهية الأمامية، وبيتحسن الانتباه والوظائف التنفيذية. بيتحلل بإنزيم carboxylesterase 1 لحمض الريتالينيك غير الفعال (مش CYP450)؛ عمر النصف للشكل الفوري 2–3 ساعات.
 ind: ADHD من عمر 6 سنين، ضمن خطة علاج كاملة; النوم القهري (العادي)
 dose: العادي، 6 سنين وفوق: 5 ملغ مرتين يومياً (الفطور والغدا)، وزيد 5–10 ملغ بالأسبوع | Concerta: 18 ملغ مرة الصبح، وزيد 18 ملغ بالأسبوع | Medikinet Retard: 10 ملغ مرة الصبح مع الفطور، وزيد كل أسبوع | النوم القهري، بالغين: 20–30 ملغ يومياً على 2–3 جرعات قبل الأكل | آخر جرعة: قبل 4–6 العصر، عشان النوم | ما في فائدة بعد شهر على الجرعة المناسبة: وقّفه
 max: 60 ملغ يومياً؛ Concerta 54 ملغ لحد 12 سنة، و72 ملغ من 13 سنة
@@ -458,11 +458,11 @@ prec: تاريخ القلب وموت مفاجئ بالعيلة قبل البدا
 preg: بس إذا في حاجة واضحة. الرضاعة: راقب ضعف رضاعة الطفل والهيجان.
 mon: الضغط والنبض مع كل تعديل وبعدها كل 6 شهور، الطول والوزن كل 6 شهور، المزاج، النوم، علامات إساءة الاستعمال
 ix: مثبطات MAO: نوبة ضغط; وارفارين، فينيتوين، ثلاثيات الحلقة: مستوى أعلى; الكحول: إطلاق أسرع وأعراض أكثر; مضادات الاحتقان: ضغط عالي; مضادات الذهان: تأثير معاكس; غازات التخدير الهالوجينية: وقّفه يوم العملية
-pearl: اعطيه مع الفطور أو بعده عشان الطفل ياكل أول: الشهية بتروح بالساعات اللي بعدها. وزِن الطفل بكل زيارة.
+pearl: بينعطى مع الفطور أو بعده لأن تثبيط الشهية بييجي بعد كل جرعة. سجّل الطول والوزن والضغط والنبض كل 6 شهور على الأقل.
 
 @povidone-iodine
 frm: محلول جلد 10%؛ غسول جراحي 7.5%؛ غرغرة 1%؛ مرهم 10%؛ أشكال مهبلية (Betadine)
-moa: بيطلق يود حر بيأكسد البروتينات والأغشية: بيقتل البكتيريا والفطريات والفيروسات وبعض الأبواغ.
+moa: يودوفور: معقد بولي فينيل بيروليدون بيحرر اليود الحر تدريجياً، فبيأكسد مجموعات الثيول وبيضيف يود للأحماض الأمينية والدهنية غير المشبعة، وبتتعطل البروتينات وبيتخرب الغشاء. طيفه القاتل واسع: بكتيريا (وMRSA)، فطريات، فيروسات، أوليات، وأبواغ مع تماس طويل. المواد العضوية بتعطّله.
 ind: تعقيم الجلد قبل العمليات والحقن; جروح وحروق وقروح صغيرة، لفترة قصيرة; ألم الحلق والتهاب الفم (غرغرة); التهاب مهبلي (الأشكال المهبلية)
 dose: الجلد قبل إجراء: محلول 10%، واتركه ينشف كامل، حوالي 2–3 دقايق | جروح صغيرة: طبقة خفيفة مرة أو مرتين يومياً | غرغرة 1%: لحد 10 مل لـ 30 ثانية، لحد 4 مرات يومياً، مش أكثر من 14 يوم، وبدون بلع | مهبلي: حسب المستحضر، عادة بالليل، ومش بالحمل بدون طبيب | غسيل اليدين الجراحي 7.5%: 2–5 دقايق
 max: لحد 14 يوم على مساحة كبيرة أو كغرغرة
@@ -475,11 +475,11 @@ prec: جروح عميقة وحروق كبيرة: امتصاص; قصور كلوي
 preg: تجنّب الاستعمال المنتظم، خصوصاً بعد الشهر الثالث: غدة الجنين. الرضاعة: تجنّب الاستعمال المنتظم.
 mon: وظيفة الغدة إذا الاستعمال طويل أو على مساحة كبيرة، التئام الجرح
 ix: سلفاديازين الفضة، ماء الأكسجين، كولاجيناز: بيلغوا بعض; ليثيوم: كسل غدة; كلورهيكسيدين: لا تخلطهم على نفس المكان; تصوير الغدة: نتيجة غلط لأسابيع
-pearl: بيشتغل لما ينشف، مش وهو رطب. وحساسية المأكولات البحرية مش حساسية يود وما بتمنع استعماله.
+pearl: التطهير بيحتاج تماس لحد ما ينشف (حوالي دقيقتين)؛ والدم والإفرازات بيعطّلوه. حساسية المأكولات البحرية أو صبغة الأشعة مش مانع. تجنّب المساحات الكبيرة والمدة الطويلة عند حديثي الولادة وأمراض الدرقية.
 
 @sulpiride
 frm: أقراص 200 ملغ، كبسولات 50 ملغ (Dogmatil)
-moa: حاصر انتقائي للدوبامين D2 و D3. الجرعات القليلة بتشتغل على المستقبلات قبل المشبك وبتنشّط؛ والجرعات العالية مضادة للذهان.
+moa: بنزاميد مستبدل: مضاد انتقائي لـ D2/D3 بدون ألفة مهمة لـ D1 أو 5-HT2 أو H1 أو المسكارين أو α. الجرعات القليلة بتحصر المستقبلات الذاتية قبل المشبكية فبيزيد إفراز الدوبامين (تأثير منشّط شبيه بمضاد الاكتئاب)؛ والجرعات فوق 600–800 ملغ يومياً بتحصر المستقبلات بعد المشبكية الحوفية (مضاد ذهان). بيرفع البرولاكتين بشكل واضح؛ وبينطرح بدون تغيير عن طريق الكلى.
 ind: الفصام; القلق أو أعراض جسدية من التوتر، لفترة قصيرة (كبسولات 50 ملغ، بعض الدول)
 dose: الفصام، البداية: 400–800 ملغ يومياً على جرعتين، الصبح وأول المسا | هلوسة وأوهام أكثر: 400 ملغ مرتين يومياً على الأقل، ولحد 1,200 ملغ مرتين يومياً | انسحاب وبرود أكثر: 400 ملغ مرتين يومياً، وبتنزل باتجاه 200 ملغ مرتين يومياً | الكبسولات قليلة الجرعة: 50 ملغ، 1–3 مرات يومياً، مش أكثر من 4 أسابيع | قصور كلوي: قلل الجرعة أو باعد بينها | تحت 14 سنة: ما بينصح فيه
 max: 2,400 ملغ يومياً
@@ -492,11 +492,11 @@ prec: مريض هايج أو عدواني: الجرعات القليلة ممك�
 preg: تجنّبه إذا ممكن؛ وبآخر الحمل المولود ممكن يكون متيبس أو نعسان. لا رضاعة.
 mon: تخطيط قلب وبوتاسيوم للمرضى المعرضين، الكرياتينين، الوزن، السكر، تغير الدورة، الحركة
 ix: سكرالفات ومضادات الحموضة: خذ السولبيرايد قبلهم بساعتين; ليفودوبا وروبينيرول: بيلغوا بعض; أدوية بتطوّل QT: اضطراب نظم; الكحول والمهدئات: نعاس أكثر; ليثيوم: أعراض حركة أكثر; أدوية الضغط: نزول ضغط
-pearl: إفراز حليب أو انقطاع دورة عند وحدة بتوخذ كبسولة «للمعدة» أو «للأعصاب»؟ اسأل عن Dogmatil قبل ما تبعثها على الفحوصات.
+pearl: ثر الحليب أو انقطاع الطمث أو العقم عند مريضة على سولبيريد بجرعة قليلة (50 ملغ، موصوف لعسر الهضم أو الدوار) هو فرط برولاكتين دوائي لحد ما يُستبعد.
 
 @tropicamide
 frm: قطرة عين 0.5%، 1% (Mydriacyl)
-moa: مضاد مسكارين قصير المفعول على العين: البؤبؤ بيوسع والتركيز القريب بيرتخي كم ساعة.
+moa: مضاد مسكاريني غير انتقائي قصير المفعول (أمين ثالثي اختراقه للقرنية منيح): بيحصر مستقبلات M3 بمصرّة القزحية فبيعمل توسع حدقة، وبالعضلة الهدبية فبيعمل شلل مطابقة. البداية 15–30 دقيقة والرجوع خلال 4–8 ساعات تقريباً، أسرع من السيكلوبنتولات والأتروبين.
 ind: توسيع البؤبؤ لفحص الشبكية; قياس النظر (1%); قبل وبعد بعض عمليات العين
 dose: فحص الشبكية: 1–2 نقطة من 0.5%، قبل بـ 15–20 دقيقة | قياس النظر: 1–2 نقطة من 1%، وكررها بعد 5 دقايق؛ ونقطة كمان إذا ما انفحص خلال 20–30 دقيقة | الرضع والأطفال الصغار: 0.5%، وأقل عدد نقط | الطريقة: اضغط زاوية العين الداخلية 2–3 دقايق بعد النقطة | بيضل: 3–8 ساعات، وأحياناً لحد 24
 max: حسب الفحص؛ مش للاستعمال اليومي المتكرر
@@ -513,7 +513,7 @@ pearl: عين حمرا موجوعة مع صداع واستفراغ بالساع�
 
 @iron-sucrose
 frm: حقن 20 ملغ حديد/مل (100 ملغ/5 مل) (Venofer)
-moa: حديد محمول بالسكروز: بيوخذه الكبد والطحال، وبينعطى للترانسفيرين عشان ينعمل هيموغلوبين.
+moa: نواة حديد ثلاثي-هيدروكسيد متعددة النوى بغلاف سكروز: بيلتقطها الجهاز الشبكي البطاني (كبد، طحال، نقي)، وهناك بيتحرر الحديد للفيريتين أو بيرتبط بالترانسفيرين، وبيوصل للأرومات الحمراء لتصنيع الهيموغلوبين. بيتجاوز إحصار الهبسيدين لامتصاص الأمعاء، فبيفيد بمرض الكلى المزمن والالتهاب.
 ind: فقر دم نقص الحديد بمرض الكلى المزمن; نقص الحديد لما الحبوب ما تنفع أو ما تنحمل أو بدك مفعول سريع
 dose: غسيل دم: 100 ملغ بكل جلسة، والمجموع 1,000 ملغ | مرض كلى بدون غسيل: 200 ملغ، 5 مرات خلال 14 يوم | غسيل بريتوني: 300 ملغ، 300 ملغ، بعدين 400 ملغ، أسبوعين بينهم | أطفال من عمر سنتين مع مرض كلى: 0.5 ملغ/كغ (الحد 100 ملغ) كل 2–4 أسابيع لـ 12 أسبوع | حقن بطيء: لحد 200 ملغ بدون تخفيف على 2–5 دقايق | تسريب: 100 ملغ في لحد 100 مل محلول ملحي على 15 دقيقة على الأقل | مرضى ثانيين: المجموع حسب الوزن والهيموغلوبين (Ganzoni)، 100–200 ملغ لحد 3 مرات بالأسبوع
 max: 200 ملغ بالحقنة؛ وعادة 1,000 ملغ بالكورس
@@ -530,7 +530,7 @@ pearl: الجرعة بتنكتب حديد عنصري. أمبولة 5 مل فيه
 
 @articaine-adrenaline
 frm: خرطوشة أسنان، أرتيكايين 4% (40 ملغ/مل) مع أدرينالين 1:100,000 أو 1:200,000، 1.7–1.8 مل
-moa: مخدر موضعي أميدي بيسكّر قنوات الصوديوم بالعصب؛ والأدرينالين بيضيّق الأوعية فبيضل أكثر وبيقل النزيف. وبيتكسر بالدم بحوالي 20–30 دقيقة.
+moa: مخدر موضعي أميدي بحلقة ثيوفين (ذائبية أعلى بالدهون وانتشار أحسن بالعظم): بيحصر قنوات Na⁺ المعتمدة على الجهد فبيمنع انتشار السيالة. فيه مجموعة إستر إضافية بتحللها إسترازات البلازما (عمر النصف حوالي 20–30 دقيقة)، فتراكمه الجهازي قليل. الأدرينالين: قبض أوعية α1، فتخدير أطول وإرقاء.
 ind: تخدير موضعي لإجراءات الأسنان، للبالغين والأطفال من 4 سنين
 dose: ارتشاح: 0.5–2.5 مل | حصار عصب: 0.5–3.4 مل | جراحة فم: 1–5.1 مل | أطفال 4 سنين وفوق: حسب الوزن، وأقل كمية بتكفي | الشغل العادي: 1:200,000؛ وإذا بدك تحكم أكثر بالنزيف: 1:100,000 | مرض قلب: أدرينالين لحد 0.04 ملغ بالزيارة، يعني حوالي خرطوشتين من 1:100,000 | الطريقة: اسحب أول وبعدين احقن شوي شوي، حوالي 1 مل بالدقيقة
 max: 7 ملغ/كغ (0.175 مل/كغ)؛ وبأوروبا لحد 500 ملغ للبالغ و385 ملغ للطفل
@@ -543,5 +543,5 @@ prec: مرض قلب شديد أو ضغط عالي كثير أو نشاط غدة;
 preg: بينستعمل لما علاج الأسنان لازم. الرضاعة: اسحبي الحليب وكبّيه لـ 4 ساعات (النشرة الأمريكية).
 mon: احكي مع المريض وقت الحقنة وبعدها، النبض والضغط لمرضى القلب
 ix: بروبرانولول وحاصرات بيتا غير الانتقائية: ضغط عالي وقلب بطيء; ثلاثيات الحلقة: تأثير أدرينالين أقوى; مثبطات MAO: ضغط عالي; غازات التخدير الهالوجينية: اضطراب نظم; مخدرات موضعية ثانية: السمية بتنجمع
-pearl: عدّ بالخراطيش: طفل 20 كغ بيوصل الحد على 3.5 مل، يعني خرطوشتين لكل الزيارة.
+pearl: احسب الحد الأقصى حسب الوزن: 7 ملغ/كغ (4% = 40 ملغ/مل، يعني 0.175 مل/كغ). طفل 20 كغ بيوصله عند 140 ملغ = 3.5 مل، حوالي كارتريدجين (1.7 مل) لكل الزيارة. ما بينصح فيه تحت 4 سنين.
 """
